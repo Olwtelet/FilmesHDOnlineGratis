@@ -112,6 +112,8 @@ const Sessao = z
         cartaz: Imagem,
         direcao: Imagem,
         cenas: z.array(Imagem).min(1),
+        /** faixa do alto da página de sessão: recorte 2,4:1 para tela deitada e 4:5 para tela em pé (docs/FASE2.md) */
+        topo: z.object({ paisagem: Imagem, retrato: Imagem }).strict(),
       })
       .strict(),
   })

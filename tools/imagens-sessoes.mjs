@@ -4,6 +4,7 @@
 //   node tools/imagens-sessoes.mjs            só o que falta
 //   node tools/imagens-sessoes.mjs <slug>     uma sessão
 //   node tools/imagens-sessoes.mjs --forcar   refaz tudo
+//   node tools/imagens-sessoes.mjs <slug> --forcar   refaz uma sessão (necessário depois de mudar um recorte)
 // Os originais baixados ficam em reference/sessoes-origem/, fora do site publicado.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,6 +23,11 @@ const SO = args.find((a) => !a.startsWith('--'));
 const HERO = [1920, 1600, 1080, 800, 500];
 const CARTAZ = [800, 500];
 const CENA = [960, 640];
+// Faixa do alto da página de sessão (imagens.topo). Vai até 2560 porque o bundle aumenta a imagem 1,2 vez numa faixa da
+// largura da janela. Quando o recorte é menor que a maior largura, a maior versão sai na largura do próprio recorte, e
+// src/data/films.ts monta o srcset com os arquivos que existem.
+const TOPO = [2560, 1920, 1440, 960];
+const TOPO_RETRATO = [1200, 900, 600];
 const QUALIDADE = 76;
 
 async function baixar(url, destino) {
@@ -64,9 +70,27 @@ async function derivar(entrada, destino, largura, opcoes = {}) {
   await p.webp({ quality: QUALIDADE, effort: 5 }).toFile(destino);
 }
 
+/**
+ * Larguras de um recorte: as da lista que ele alcança e, se for menor que a maior, a dele mesmo. Uma largura da lista a
+ * menos de 15% da do recorte sairia quase igual a ela e fica de fora.
+ */
+async function larguras(entrada, recorte, lista) {
+  const { width } = await sharp(entrada).metadata();
+  const maxima = Math.floor((recorte ? recorte.largura : 1) * width);
+  const ls = lista.filter((l) => l <= (maxima < lista[0] ? maxima * 0.85 : maxima));
+  if (maxima < lista[0] && !ls.includes(maxima)) ls.unshift(maxima);
+  return ls;
+}
+
 async function preparar(sessao) {
   const pasta = path.join(SAIDA, sessao.slug);
-  const { hero, cartaz, direcao, cenas } = sessao.imagens;
+  const { hero, cartaz, direcao, cenas, topo } = sessao.imagens;
+  // um recorte novo muda as larguras: sem apagar, sobrariam versões do recorte antigo no srcset
+  if (FORCAR && fs.existsSync(pasta)) for (const a of fs.readdirSync(pasta).filter((a) => /^topo-/.test(a))) fs.rmSync(path.join(pasta, a));
+  for (const [img, nome, lista] of [[topo.paisagem, 'topo', TOPO], [topo.retrato, 'topo-retrato', TOPO_RETRATO]]) {
+    const o = await origem(img, sessao.slug, 'original');
+    for (const l of await larguras(o, img.recorte, lista)) await derivar(o, path.join(pasta, `${nome}-${l}.webp`), l, { recorte: img.recorte });
+  }
   const h = await origem(hero, sessao.slug, 'original');
   for (const l of HERO) await derivar(h, path.join(pasta, `hero-${l}.webp`), l, { recorte: hero.recorte });
   await derivar(h, path.join(pasta, 'miniatura-160.webp'), 160, { altura: 110, recorte: hero.recorte });

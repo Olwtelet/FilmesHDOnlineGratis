@@ -196,7 +196,27 @@
       {
         "tmdb": "veAaJEZdxthGPJY7xoUKA6dW6Cr.jpg"
       }
-    ]
+    ],
+    "topo": {
+      "paisagem": {
+        "tmdb": "veAaJEZdxthGPJY7xoUKA6dW6Cr.jpg",
+        "recorte": {
+          "x": 0,
+          "y": 0.0797,
+          "largura": 1,
+          "altura": 0.7405
+        }
+      },
+      "retrato": {
+        "tmdb": "veAaJEZdxthGPJY7xoUKA6dW6Cr.jpg",
+        "recorte": {
+          "x": 0.2849,
+          "y": 0,
+          "largura": 0.4501,
+          "altura": 1
+        }
+      }
+    }
   },
   "linhasTitulo": 2
 }

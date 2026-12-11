@@ -54,6 +54,10 @@
     "hero": { "tmdb": "arquivo-grande-do-tmdb.jpg" },
     "cartaz": { "tmdb": "cartaz-do-tmdb.jpg" },
     "direcao": { "tmdb": "cena-do-tmdb.jpg" },
-    "cenas": [{ "tmdb": "cena-1.jpg" }, { "tmdb": "cena-2.jpg" }, { "arquivo": "caminho/local/cena-3.jpg" }]
+    "cenas": [{ "tmdb": "cena-1.jpg" }, { "tmdb": "cena-2.jpg" }, { "arquivo": "caminho/local/cena-3.jpg" }],
+    "topo": {
+      "paisagem": { "tmdb": "cena-larga.jpg", "recorte": { "x": 0, "y": 0.1, "largura": 1, "altura": 0.74 } },
+      "retrato": { "tmdb": "cena-larga.jpg", "recorte": { "x": 0.3, "y": 0, "largura": 0.45, "altura": 1 } }
+    }
   }
 }

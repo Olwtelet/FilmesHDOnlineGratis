@@ -95,7 +95,8 @@ Sem banco de dados: um arquivo por sessão, e a home se reorganiza sozinha quand
 3. Em `filmes`, um item por filme. Sessão dupla tem dois itens, cada um com sua `hora` e seu trailer. Título de mais de 32 caracteres não cabe no ingresso e pede `tituloCurto`, de até 30.
 4. O trailer é o ID do YouTube. Antes de cadastrar, confira se o vídeo toca incorporado: o site usa `youtube-nocookie`.
 5. Em `imagens`, aponte para arquivos do TMDB (`{ "tmdb": "abc123.jpg" }`) ou para arquivos seus (`{ "arquivo": "caminho/no/projeto.jpg" }`). Pode haver menos de 14 cenas; o site repete até completar.
-6. Rode:
+6. Em `imagens.topo`, escolha e recorte a imagem da faixa do alto da página da sessão. O campo é obrigatório. O processo está logo abaixo, em "Faixa do topo".
+7. Rode:
 
 ```bash
 npm run imagens
@@ -114,6 +115,32 @@ npm run build
 ```
 
 `npm run imagens` baixa e gera as versões em `public/assets/img/sessoes/<slug>/`, e `npm run og` gera o cartão de compartilhamento. O build para com o arquivo e o campo quando há data inexistente, hora inválida, fim antes do início, texto maior que o espaço na tela, campo com nome errado, imagem sem origem ou arquivo de imagem faltando. `npm run textos` confere o que não é estrutura: palavras longas demais para o espaço, vocabulário vetado, frases e rótulos repetidos.
+
+**Faixa do topo.** A imagem do alto da página da sessão não é o `hero`. A faixa vai de 2,3:1 a 5,5:1 no computador, conforme a janela e as linhas do título (quanto mais linhas, mais estreita), e fica em pé no celular e no tablet. Além disso, o `app.js` aumenta a imagem 1,2 vez e a sobe 10% no parallax. Um still 16:9 inteiro mostrava o peito e cortava as cabeças. Por isso cada sessão tem dois recortes:
+
+- `paisagem`, de 2,4:1, para tela deitada;
+- `retrato`, de 4:5, para tela em pé, servido por `<picture>` com `media="(orientation: portrait)"`.
+
+Cada um é `{ "tmdb" | "arquivo", "recorte": { "x", "y", "largura", "altura" } }`, em frações da imagem original. Os dois podem vir de stills diferentes. Como escolher:
+
+- **Paisagem.** Na faixa mais estreita (título de 4 linhas numa janela de 2000x825, 5,5:1), aparecem só as linhas de 0,36 a 0,72 do recorte. Com 2 linhas (4,4:1), aparecem as linhas de 0,32 a 0,77. As colunas vão de 0,08 a 0,92. Ponha os olhos perto da metade da altura do recorte. Deixe o rosto fora do quarto esquerdo de cima, onde ficam o logo e o botão Programação, e do canto direito de cima, onde fica o ingresso.
+- **Retrato.** No tablet em pé (768x1024), aparecem as linhas de 0,23 a 0,91 do recorte com título de 1 linha, e de 0,31 a 0,79 com 4 linhas. No celular, de 0,17 a 1. Ponha os olhos perto de 45% da altura.
+- **Prefira still com o rosto no meio da altura.** Close com a cabeça no alto do quadro não serve: para descer o rosto, o recorte teria de aproximar até perder resolução. Aproximar também aumenta os rostos numa faixa larga. Mantenha o recorte deitado com pelo menos 1.800 px de largura, quando o original permite, e o em pé com pelo menos 900 px de altura.
+- **Nada de nudez, sangue ou cena do final**, como nas outras imagens.
+
+`npm run imagens` gera `topo-<largura>.webp` (até 2.560 px) e `topo-retrato-<largura>.webp` (até 1.200 px). Quando o recorte é menor, a maior versão sai na largura do próprio recorte. O srcset é montado com os arquivos que existem. Para conferir sem abrir o site, rode:
+
+```bash
+node tools/previa-topo.mjs <slug> --saida=<pasta>
+```
+
+A folha simula a faixa que a sessão tem, pelo `linhasTitulo`: janela de 2000x825 e de 1440x900, com as caixas do logo e do ingresso, celular e tablet. Depois de mudar um recorte, regere a sessão. Sem `--forcar`, os arquivos antigos ficam e o recorte novo não aparece:
+
+```bash
+node tools/imagens-sessoes.mjs <slug> --forcar
+```
+
+A escolha de cada sessão publicada está em `reference/fase2/relatorios/topo-das-sessoes.md`.
 
 Se a sessão nova mudar o estado da home (por exemplo, sai o aviso), o tutorial continua mostrando a home do dia da gravação. Para atualizar, com o site servido em 4322:
 
@@ -273,6 +300,40 @@ Depois de tirar o aperto das letras, sem o build anterior ao lado: Edge sem jane
 | Site original da Siena, no ar, Edge sem janela, n=6 | 3.913 | 3.736 | 1.710 e 1.713 |
 
 O ENTER é um timer fixo de 3,5 s, contado desde que o `app.js` começa a rodar (230 a 490 ms depois da navegação, nas 60 visitas abaixo). Em 60 visitas perfiladas com a abertura nova, 30 no Edge e 30 no Chrome, com jogo aberto, o timer atrasou no máximo 6 ms, a espera do quadro seguinte foi de no máximo 7 ms, e a preparação terminou de 2,75 a 3,3 s antes do timer, nunca depois. A referência antiga de 1.838 ms até a home era de antes da formatação do PC: o site original, medido agora, dá o mesmo valor deste site.
+
+### Faixa do topo das páginas de sessão, 10/12/2026
+
+Pedido do proprietário: a imagem do alto da página de cada filme ficava "meio aleatória/mal encaixada", com o peito das pessoas e as cabeças cortadas. Ele queria outra imagem, bem enquadrada nessas dimensões, em todos os filmes.
+
+**Causa.** A faixa usava o `hero` 16:9 inteiro, com `object-fit: cover`. A faixa vai de 2,3:1 a 5,5:1, e o `app.js` aumenta a imagem 1,2 vez e a sobe 10%. A 4,4:1, só apareciam as linhas de 0,32 a 0,77 do still, e nos heros os rostos costumam ficar no terço de cima.
+
+**O que mudou.**
+- `imagens.topo` ficou obrigatório, no esquema e no modelo. As 32 sessões ganharam um recorte deitado (2,4:1) e um em pé (4:5). Os 64 recortes saem de stills que a sessão já tinha cadastrados. A escolha de cada uma está em `reference/fase2/relatorios/topo-das-sessoes.md`, e o procedimento, na seção 4.
+- `tools/imagens-sessoes.mjs` gera `topo-*.webp` e `topo-retrato-*.webp`: 190 arquivos, 16 MB. Com `--forcar`, apaga antes os `topo-` da sessão.
+- `src/data/films.ts` monta o srcset com os arquivos que existem, e o build para se faltar um lado.
+- `CaseHero.astro` usa `<picture>`, com a fonte em pé para `orientation: portrait` e `sizes="120vw"`.
+- O `hero` continua no cartão da próxima sessão, nos prêmios e no trailer. Nenhum script reaproveita a imagem do cartão na transição; a imagem da página nova só aparece com fade.
+- `tools/previa-topo.mjs` é novo: simula a faixa de cada sessão a partir dos arquivos gerados.
+
+| Verificação | Resultado | Observação |
+|---|---|---|
+| `npm run build` | Passou | 40 páginas |
+| `tools/checar-textos.mjs` | 32 sessões dentro dos limites | |
+| Páginas reais no Edge sem janela | 32 sessões em 6 telas | 2000x825, 1440x900, 1280x720, 390x844, 768x1024 e 844x390. A imagem carregada é sempre um `topo-`: a deitada nas telas deitadas, a em pé no celular e no tablet. Opacidade 1. As folhas de captura foram vistas uma a uma; a posição medida da imagem confere com a simulação de `previa-topo.mjs` |
+| `tools/testes/paginas.mjs`, matriz | 1.230 de 1.230 | As 32 páginas de sessão a 1440x900 e 390x844, e três da amostra em mais 6 tamanhos, de 320x568 a 1920x1080: imagens completas, rede, CSP, nada transbordando, nenhum texto cortado |
+| `tools/testes/interacoes.mjs`, cadeia e peso | 60 de 60 | A página de sessão pesa 773 KB a 1440 px e 640 KB no celular, sem imagem baixada duas vezes |
+| `tools/testes/varredura.mjs` | Nenhum achado | Depois do último build |
+
+**Trocas depois da página real.** A simulação previu bem a posição da imagem; o que errou foi a posição dos rostos, estimada a olho nas folhas com grade. Na página real, foram refeitos:
+- os recortes deitados de 7 sessões (Entrevista com o Demônio, Pulp Fiction, Casamento Sangrento + A Viúva, The Long Walk, The Menu, O Mistério de Silver Lake e Cães de Guerra);
+- os em pé de 4, porque o tablet em pé corta mais em cima que o celular. Em Cães de Guerra e Silver Lake, o recorte em pé saiu de outra cena do cadastro.
+
+**Peso.** A 1440 px, a faixa baixa `topo-1920` (107 KB em média), contra 92 KB do `hero-1600` de antes. No celular de densidade 2,6, baixa `topo-retrato-1200` (169 KB em média), contra 44 KB do `hero-1080`. Esse still de 1080x608 aparecia ampliado cerca de 3 vezes na faixa em pé.
+
+**O que não foi verificado nesta parte.**
+- Safari, Firefox e aparelhos reais.
+- Celular deitado: a faixa vira uma tira de 0 a 153 px de altura, porque é a sobra da janela depois do texto (estrutura herdada). A 844x390, ela mostra as linhas de 0,40 a 0,65 do recorte, na altura dos olhos, e some em 8 das 32 sessões.
+- Sisu e Eles Vivem têm originais de 1.422 e 1.458 px de largura, que aparecem ampliados cerca de 1,7 vez numa janela de 2000 px.
 
 ### Sessões de dezembro de 2026 e janeiro de 2027, 10/12/2026
 

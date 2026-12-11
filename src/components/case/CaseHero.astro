@@ -1,6 +1,10 @@
 ---
 // Herói da sessão (header.cs-hero): imagem com parallax, volta à Programação, estado da sessão, título com os fios que o
 // app.js anima e a seta para o trailer (#second). O estado é escrito por components/SessoesOrdem.astro; a data é o padrão.
+// Imagem: os recortes de imagens.topo, não o hero. A faixa vai de 2,3:1 a 5,5:1 no computador, conforme as linhas do
+// título, e fica em pé no celular; o bundle aumenta a imagem 1,2 vez e a sobe 10% no parallax. Um still 16:9 inteiro
+// mostrava o peito e cortava os rostos. O recorte 2,4:1 serve às telas deitadas e o 4:5 às em pé; sizes é 120vw por
+// causa do aumento. Como escolher os recortes: docs/FASE2.md, seção 4, "Faixa do topo".
 // Fios: o bundle esconde o terceiro pelo tamanho do slug, que nada diz sobre o título. Aqui saem linhas + 1 fios, nunca
 // menos de 3 porque o bundle lê o terceiro, e o CSS da seção 7c do tema decide por data-linhas.
 import DownArrowButton from '../ui/DownArrowButton.astro';
@@ -22,7 +26,10 @@ const titulo = film.fullTitle.length <= TITULO_MAX ? film.fullTitle : film.title
 <header data-cs="herow" class="s fullbleed cs-hero bg-white">
   <div data-color="black" data-a="parallaxImg" class="cs-img-w">
     <div class="div-block-31">
-      <img src={film.hero.src} loading="eager" alt="" {...responsive(film.hero, '100vw')} class="cs-main-img" />
+      <picture>
+        <source media="(orientation: portrait)" srcset={film.top.portrait.srcset ?? film.top.portrait.src} sizes="120vw" />
+        <img src={film.top.landscape.src} loading="eager" alt="" {...responsive(film.top.landscape, '120vw')} class="cs-main-img" />
+      </picture>
     </div>
     <div class="abs top-grad">
       <div class="work-btn-w">

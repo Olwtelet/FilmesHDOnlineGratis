@@ -198,6 +198,26 @@
           "altura": 1
         }
       }
-    ]
+    ],
+    "topo": {
+      "paisagem": {
+        "tmdb": "pBU2NhLupLmuqaKp3JfcFCrF7q5.jpg",
+        "recorte": {
+          "x": 0.0675,
+          "y": 0,
+          "largura": 0.9325,
+          "altura": 0.6907
+        }
+      },
+      "retrato": {
+        "tmdb": "pBU2NhLupLmuqaKp3JfcFCrF7q5.jpg",
+        "recorte": {
+          "x": 0.2483,
+          "y": 0,
+          "largura": 0.3735,
+          "altura": 0.83
+        }
+      }
+    }
   }
 }

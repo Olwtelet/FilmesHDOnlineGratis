@@ -75,6 +75,8 @@ export interface Film {
   thumb: string;
   /** imagem de fundo do herói da página */
   hero: FilmImage;
+  /** faixa do alto da página de sessão: recorte deitado e recorte em pé (imagens.topo do JSON) */
+  top: { landscape: FilmImage; portrait: FilmImage };
   poster: FilmImage;
   directorImage: FilmImage;
   /** quadros do lightbox: sempre 14, número par exigido pelo shader */
@@ -152,6 +154,23 @@ function conferirArquivos(slug: string) {
   if (faltando.length) throw new Error(`Sessão "${slug}" sem arquivos: ${faltando.join(', ')}. Rode npm run imagens e npm run og.`);
 }
 
+/**
+ * Faixa do topo: as larguras dependem do tamanho do recorte (tools/imagens-sessoes.mjs), então o srcset sai dos arquivos
+ * que existem. Sem nenhum, o cadastro está incompleto e o build para.
+ */
+function faixa(slug: string, nome: 'topo' | 'topo-retrato'): FilmImage {
+  const re = new RegExp(`^${nome}-(\\d+)\\.webp$`);
+  const dir = path.join(process.cwd(), 'public', 'assets/img/sessoes', slug);
+  const ls = (fs.existsSync(dir) ? fs.readdirSync(dir) : [])
+    .map((a) => re.exec(a))
+    .filter((m): m is RegExpExecArray => m !== null)
+    .map((m) => Number(m[1]))
+    .sort((a, b) => a - b);
+  if (!ls.length) throw new Error(`Sessão "${slug}" sem ${nome}-*.webp. Rode npm run imagens.`);
+  const base = `${pasta(slug)}/${nome}`;
+  return { src: `${base}-${ls[ls.length - 1]}.webp`, srcset: srcset(base, ls) };
+}
+
 function paraFilm(s: SessaoDado): Film {
   conferirArquivos(s.slug);
   const base = pasta(s.slug);
@@ -180,6 +199,7 @@ function paraFilm(s: SessaoDado): Film {
     image: { src: `${base}/hero-1600.webp` },
     thumb: `${base}/miniatura-160.webp`,
     hero: { src: `${base}/hero-1920.webp`, srcset: srcset(`${base}/hero`, [500, 800, 1080, 1600, 1920]) },
+    top: { landscape: faixa(s.slug, 'topo'), portrait: faixa(s.slug, 'topo-retrato') },
     poster: { src: `${base}/cartaz-800.webp`, srcset: srcset(`${base}/cartaz`, [500, 800]) },
     directorImage: { src: `${base}/direcao-720.webp` },
     frames: ciclo(cenas, QUADROS).map((c) => `${c}-640.webp`),
@@ -227,6 +247,7 @@ export const AVISO: Film = {
   image: { src: `${CARTAO}-1600.webp` },
   thumb: `${CARTAO}-160.webp`,
   hero: { src: `${CARTAO}-1600.webp` },
+  top: { landscape: { src: `${CARTAO}-1600.webp` }, portrait: { src: `${CARTAO}-800.webp` } },
   poster: { src: `${CARTAO}-800.webp` },
   directorImage: { src: `${CARTAO}-800.webp` },
   frames: ciclo([`${CARTAO}-640.webp`], QUADROS),
