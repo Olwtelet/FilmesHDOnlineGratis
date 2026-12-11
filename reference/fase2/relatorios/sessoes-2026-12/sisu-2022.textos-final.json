@@ -1,0 +1,147 @@
+{
+  "texto": {
+    "manchete": "A lenda vem pelo rádio alemão",
+    "leitura": "Aatami quase não fala. Quem diz quem ele é são os outros: um narrador que não o nomeia, o rádio alemão citando um general, os russos que o chamam de Imortal. Helander monta o mito com a voz do inimigo, e o herói luta com o que é do inimigo: as minas, os corpos, o ar dos pulmões.",
+    "descricao": "No fim da guerra, um garimpeiro calado cruza a Lapônia arrasada com ouro nos alforjes e a SS atrás dele. A lenda dele chega pela voz do inimigo.",
+    "notasHome": [
+      {
+        "rotulo": "Rádio alemão",
+        "frase": "O inimigo lê a ficha do herói"
+      },
+      {
+        "rotulo": "Campo minado",
+        "frase": "Ele devolve as minas a quem as enterrou"
+      },
+      {
+        "rotulo": "Fôlego alheio",
+        "frase": "Submerso, respira o ar dos inimigos"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Para sempre, diz o narrador",
+        "frase": "O narrador jura que Aatami deixou a guerra para sempre. Ela segue passando no alto, em aviões, e ele não tira os olhos do garimpo."
+      },
+      {
+        "rotulo": "Nada lá adiante",
+        "frase": "Há enforcados nos postes, e um soldado avisa que não sobrou nada adiante: eles garantiram. A terra arrasada da narração tem autor."
+      },
+      {
+        "rotulo": "Todas as minas",
+        "frase": "O cavalo morre numa mina e Aatami cata o ouro diante da tropa. As minas que os alemães enterraram passam a explodir os alemães."
+      },
+      {
+        "rotulo": "Relatos não confirmados",
+        "frase": "O nome sai de uma placa de soldado e a fama, pelo rádio: mais de 300 russos mortos e um apelido dado por eles. Boato de inimigo."
+      },
+      {
+        "rotulo": "A saída é o ouro",
+        "frase": "Bruno admite que a guerra está perdida e que a forca os espera em casa. Como Aatami, quer sair da guerra, e pelo mesmo ouro."
+      },
+      {
+        "rotulo": "Impossível de traduzir",
+        "frase": "Uma prisioneira enfim conta a lenda em voz finlandesa. Ri dos soldados e traduz, em inglês, a palavra que diz não ter tradução."
+      }
+    ]
+  },
+  "mudancas": [
+    {
+      "campo": "leitura",
+      "antes": "Aatami quase não fala. Quem diz quem ele é são os outros: um narrador que não o nomeia, o rádio alemão citando um general, os russos que o chamaram de Imortal. Jalmari Helander monta o mito com a voz do inimigo, e o herói luta com o que o inimigo traz: as minas, os corpos, o ar dos pulmões.",
+      "depois": "Aatami quase não fala. Quem diz quem ele é são os outros: um narrador que não o nomeia, o rádio alemão citando um general, os russos que o chamam de Imortal. Helander monta o mito com a voz do inimigo, e o herói luta com o que é do inimigo: as minas, os corpos, o ar dos pulmões.",
+      "motivo": "Tinha 291 caracteres; o limite é 280. Ficou com 279. Só o sobrenome do diretor, como Tarantino no catálogo. \"Chamam\" segue a fala (\"They call him\"). \"O que é do inimigo\" é mais exato que \"o que o inimigo traz\": as minas foram enterradas por eles, e os corpos e o ar são deles."
+    },
+    {
+      "campo": "notasHome[2].frase",
+      "antes": "No lago, respira pela garganta do inimigo",
+      "depois": "Submerso, respira pela garganta do inimigo",
+      "motivo": "\"Lago\" não se sustenta. A Wikipedia en diz lago e, na mesma cena, margem do rio e outro lado do rio. Deep Focus e Film Companion dizem rio. Só os resumos DMTalkies e Taylor Holmes, que o dossiê manda não usar sem confirmação, dizem lago. O fato de respirar o ar que sai do pescoço tem quatro fontes. \"Pela garganta\" ficou: não fala em corte nem em sangue, e está no nível de notas já publicadas (\"Os mocinhos cortam suásticas em testas\", \"Da fábrica à cabeça de um menino\")."
+    },
+    {
+      "campo": "leituras[0].frase",
+      "antes": "O narrador jura que Aatami deixou a guerra para sempre. Ela segue passando por cima, em aviões, e ele não tira os olhos do garimpo.",
+      "depois": "O narrador jura que Aatami deixou a guerra para sempre. Ela segue passando no alto, em aviões, e ele não tira os olhos do garimpo.",
+      "motivo": "Tinha 131 caracteres; o limite é 130. Mudou uma palavra. O sentido é o mesmo."
+    },
+    {
+      "campo": "leituras[2].frase",
+      "antes": "O cavalo morre numa mina e Aatami cata o ouro sob a mira da tropa. As minas que os alemães enterraram passam a explodir os alemães.",
+      "depois": "O cavalo morre numa mina e Aatami cata o ouro diante da tropa. As minas que os alemães enterraram passam a explodir os alemães.",
+      "motivo": "Tinha 131 caracteres; o limite é 130. \"Sob a mira\" também passava da fonte: a Wikipedia diz que Helldorf e os homens dele olham (\"watch\"), e a transcrição não mostra arma apontada enquanto ele recolhe o ouro."
+    },
+    {
+      "campo": "leituras[3].frase",
+      "antes": "O nome sai de uma placa de soldado e a fama vem pelo rádio: 300 mortes não confirmadas e um apelido dado pelos russos. Boato de inimigo.",
+      "depois": "O nome sai de uma placa de soldado e a fama, pelo rádio: mais de 300 russos mortos e um apelido dado por eles. Boato de inimigo.",
+      "motivo": "Tinha 136 caracteres; o limite é 130. Corrigido também o número: a fala é \"over 300 Russian kills\", mais de 300, e de russos. O dossiê lista como mito a confusão com nazistas, e \"300 mortes\" sem dizer de quem a deixava aberta. A ressalva de que não há confirmação fica no rótulo e em \"Boato de inimigo\"."
+    },
+    {
+      "campo": "leituras[4].frase",
+      "antes": "Helldorf admite que a guerra está perdida e que a forca os espera em casa. Como Aatami, quer sair da guerra, e pelo mesmo ouro.",
+      "depois": "Bruno admite que a guerra está perdida e que a forca os espera em casa. Como Aatami, quer sair da guerra, e pelo mesmo ouro.",
+      "motivo": "Nome do personagem. Não há verificacao.json, então vale a proposta de ficha.json: o crédito é \"Bruno\", sem sobrenome (TMDB, Box Office Mojo, Apple TV Brasil, AdoroCinema). \"Helldorf\" vem só das bases e não aparece nas falas transcritas."
+    },
+    {
+      "campo": "leituras[5].frase",
+      "antes": "Quem enfim conta a lenda em voz finlandesa é uma prisioneira. Ri dos soldados e traduz, em inglês, a palavra que diz não ter tradução.",
+      "depois": "Uma prisioneira enfim conta a lenda em voz finlandesa. Ri dos soldados e traduz, em inglês, a palavra que diz não ter tradução.",
+      "motivo": "Tinha 134 caracteres; o limite é 130. A frase foi reordenada e o sentido é o mesmo."
+    },
+    {
+      "campo": "notasHome[2].frase",
+      "antes": "Submerso, respira pela garganta do inimigo",
+      "depois": "Submerso, respira o ar dos inimigos",
+      "motivo": "coordenação: versão menos gráfica para a home, sugerida pelo próprio revisor"
+    }
+  ],
+  "conferidos": [
+    {
+      "campo": "manchete",
+      "fonte": "Transcrição (springfieldspringfield, cópia em fontes-textos/sfsf.txt): \"Thank you, General... Over and out\" e, em seguida, o soldado repete o que o general disse (\"and I quote\"), com o apelido e as mortes. Na Wikipedia en, o comboio recebe ordens pelo rádio. f17 a f20."
+    },
+    {
+      "campo": "leitura",
+      "fonte": "Transcrição: o narrador não diz o nome (\"there is a man who has decided to leave the war behind him\"); o rádio cita o general; \"They call him Koschei, 'The Immortal'\"; \"How many mines did we bury here? All of them.\" Wikipedia en: o corpo de um soldado usado como escudo e o ar que sai do pescoço. Deep Focus, Newman e Taylor Holmes: o ar dos pulmões. Flickering Myth (2), Inverse e Variety (\"English dialogue\"): protagonista quase mudo. Nada depois da captura."
+    },
+    {
+      "campo": "descricao",
+      "fonte": "Transcrição: o narrador diz que a guerra está no fim e descreve a terra arrasada. Wikipedia en: fim de 1944, alforjes cheios de ouro, pelotão da Waffen-SS; os créditos dizem \"SS Soldier\". Flickering Myth (2): Aatami quase mudo. O texto só nomeia a SS, sem símbolo nem elogio."
+    },
+    {
+      "campo": "notasHome[0]",
+      "fonte": "Transcrição, falas do rádio e da placa de identificação. \"Lê a ficha\" é figura: o soldado repete o que ouviu do general. O texto não diz que ele lê um papel."
+    },
+    {
+      "campo": "notasHome[1]",
+      "fonte": "Transcrição (\"did we bury\"; The Wrap: \"did you bury\"; Time Out: \"did we use\"). Mina arremessada no rosto de um soldado: Taylor Holmes, Deep Focus, Newman (\"mine as a frisbee\"); Time Out, Empire e In Review Online pelo dossiê, sem reabrir."
+    },
+    {
+      "campo": "notasHome[2]",
+      "fonte": "Wikipedia en (\"slitting their throats underwater and breathes in the escaping air from their necks\"), Deep Focus, Newman (\"cutting the windpipe\"), Taylor Holmes. Lugar: rio na Deep Focus, na Film Companion e na margem citada pela Wikipedia; lago na Wikipedia, no DMTalkies e no Taylor Holmes. Por isso a frase não diz o lugar."
+    },
+    {
+      "campo": "leituras[0]",
+      "fonte": "Transcrição (\"For good.\"; aviões e explosões distantes durante a escavação). Film Companion: \"Nazi planes still soar overhead, even as his eyes remain firmly fixed on the ground\". Empire: aviões rugindo enquanto ele cozinha. IndieWire: bombardeiros passam por cima."
+    },
+    {
+      "campo": "leituras[1]",
+      "fonte": "Transcrição: \"There's nothing down there. We made sure of that.\" Empire e The Wrap: corpos pendurados em postes telefônicos. Film Companion: homens pendurados e deixados para morrer pelos nazistas. Wikipedia en: Helldorf destrói aldeias na retirada. A frase não diz quem são os enforcados (ver pendências)."
+    },
+    {
+      "campo": "leituras[2]",
+      "fonte": "Wikipedia en (o cavalo morre numa mina; ele recolhe o ouro \"while Helldorf and his men watch\"; soldados mandados atrás dele explodem nas minas). Transcrição: \"All of them.\" Taylor Holmes: o cavalo explode e ele recolhe o ouro espalhado."
+    },
+    {
+      "campo": "leituras[3]",
+      "fonte": "Transcrição: \"The dog tags belong to a man named Aatami Korpi\"; \"The reports are unconfirmed, but it looks like he has over 300 Russian kills\"; \"The Russians, they gave him a name.\""
+    },
+    {
+      "campo": "leituras[4]",
+      "fonte": "Transcrição: \"We are losing the war. We are. In a few months, this all will be over for us. When we get back, they will... hang us all. That gold is our way out.\" Transcrição, narrador: \"decided to leave the war behind him\". Nome pela ficha.json (Bruno)."
+    },
+    {
+      "campo": "leituras[5]",
+      "fonte": "Transcrição: \"We all know the story\"; \"He just refuses to die. We have a word for that in Finland, but it's impossible to translate\"; \"this is not about who's the strongest. This is about not giving up\". Há riso antes e depois. Deep Focus atribui a fala a Aino. A frase usa só o conteúdo: não diz que os soldados o julgam morto nem o que vem depois, como pede o finalNaoRevelar."
+    }
+  ]
+}

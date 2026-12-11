@@ -1,0 +1,187 @@
+{
+  "propostaFinal": {
+    "titulo": "Demolição",
+    "tituloOriginal": "Demolition",
+    "ano": 2015,
+    "direcao": "Jean-Marc Vallée",
+    "duracao": 101,
+    "classificacao": "16",
+    "generos": ["Drama", "Comédia Sombria"],
+    "categoria": "Drama",
+    "sinais": ["drama", "comédia", "indicação-da-semana"],
+    "tmdb": 303991,
+    "imdb": "tt1172049",
+    "trailer": {
+      "youtube": "3UnSXelOJo0",
+      "canal": "SearchlightPictures",
+      "idioma": "en",
+      "tituloVideo": "DEMOLITION: Official HD Trailer"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Bryan Sipe" },
+        { "funcao": "Fotografia", "nome": "Yves Bélanger" },
+        { "funcao": "Design de produção", "nome": "John Paino" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Lianne Halfon" },
+        { "funcao": "Produção", "nome": "Russ Smith" },
+        { "funcao": "Produção", "nome": "Molly Smith" },
+        { "funcao": "Produção", "nome": "Trent Luckinbill" }
+      ],
+      "elenco": [
+        { "funcao": "Davis Mitchell", "nome": "Jake Gyllenhaal" },
+        { "funcao": "Karen Moreno", "nome": "Naomi Watts" },
+        { "funcao": "Phil Eastwood", "nome": "Chris Cooper" },
+        { "funcao": "Chris", "nome": "Judah Lewis" },
+        { "funcao": "Carl", "nome": "C.J. Wilson" },
+        { "funcao": "Margot", "nome": "Polly Draper" }
+      ]
+    },
+    "sessao": "sábado, 30/01/2027, 20:30, Sala 24",
+    "nota": "Sem tituloCurto: 'Demolição' tem 9 caracteres (limite 32). Sem direcaoCurta: 'Jean-Marc Vallée' tem 16 (limite 26). Três créditos principais, como Django Livre, Bastardos Inglórios e O Lagosta. Maior função 18 caracteres ('Design de produção', limite 34), maior nome 16 ('Trent Luckinbill', limite 37)."
+  },
+  "slug": "demolition-2015",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/demolition-2015/verificacao.json",
+  "consulta": "09/12/2026 (data da rodada). Páginas baixadas em 10/12/2026. Dados brutos em demolition-2015/verif/raw/, scripts em demolition-2015/verif/scripts/, recortes do cartaz em demolition-2015/verif/img/.",
+  "decisoes": [
+    {
+      "ponto": "Montagem 'Jean-Marc Vallée (como Jay M. Glen)'",
+      "decisao": "Sai. A vaga fica livre e não é preenchida.",
+      "motivo": "A decisão mais recente do catálogo, com o mesmo método, é Entrevista com o Demônio: a ficha propôs Montagem dos irmãos Cairnes, que repetia a direção, e o arquivo publicado trocou por Design de produção. Aqui o Design de produção (John Paino) já está na lista, então a Montagem sai sem troca. O crédito existe e está confirmado: o bloco de créditos do cartaz americano diz 'EDITOR JAY M. GLEN'; o Box Office Mojo e o Letterboxd (dados do TMDB) dão 'Editor: Jean-Marc Vallée'. Há precedente contrário mais antigo: Obsessão (Curry Barker) e Aquilo que Você Deseja (Nicholas Tomnay) mantêm a Montagem do diretor. Esses dois vieram do site original, antes deste método. Se o proprietário quiser a Montagem de volta, o formato é o de Eles Vivem: 'Jean-Marc Vallée (como Jay M. Glen)', 35 caracteres.",
+      "fontes": [
+        "http://www.impawards.com/2016/posters/demolition_xlg.jpg (bloco de créditos, recortes em verif/img/bb-dir.png)",
+        "https://letterboxd.com/film/demolition/",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/late-night-with-the-devil-2023.json",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/sessoes-2026-11/late-night-with-the-devil-2023.ficha.json",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/obsession-2026.json",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/what-you-wish-for-2023.json"
+      ]
+    },
+    {
+      "ponto": "Quarta vaga dos créditos principais",
+      "decisao": "Fica vazia. Ficam Roteiro, Fotografia e Design de produção.",
+      "motivo": "A única candidata é 'Supervisão musical: Susan Jacobs'. Agora ela tem duas fontes: o cartaz americano ('MUSIC SUPERVISOR SUSAN JACOBS') e o AdoroCinema. Mas o catálogo não usa essa função. Django Livre, Bastardos Inglórios e Pulp Fiction também têm trilha de canções, sem compositor, e não levam supervisor musical: ficam com três ou quatro itens. Se o proprietário quiser a quarta vaga, a alternativa está confirmada.",
+      "fontes": [
+        "http://www.impawards.com/2016/posters/demolition_xlg.jpg (recorte em verif/img/bb-topo-esq.png)",
+        "https://www.adorocinema.com/filmes/filme-224661/creditos/"
+      ]
+    },
+    {
+      "ponto": "Russ Smith ou Russell Smith",
+      "decisao": "Russ Smith, como na ficha.",
+      "motivo": "É o crédito oficial: o bloco de créditos do cartaz diz 'PRODUCED BY LIANNE HALFON RUSS SMITH MOLLY SMITH TRENT LUCKINBILL SIDNEY KIMMEL JEAN-MARC VALLÉE'. A HBO Max, reaberta, também diz 'Russ Smith'. O Letterboxd (dados do TMDB) usa 'Russell Smith', a mesma pessoa. A ordem do cartaz confirma os quatro primeiros da ficha.",
+      "fontes": [
+        "http://www.impawards.com/2016/posters/demolition_xlg.jpg (recorte em verif/img/bb-dir.png)",
+        "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760",
+        "https://letterboxd.com/film/demolition/"
+      ]
+    },
+    {
+      "ponto": "Sexta vaga do elenco: Margot (Polly Draper) ou Julia (Heather Lind)",
+      "decisao": "Margot (Polly Draper), como na ficha.",
+      "motivo": "O catálogo segue a ordem dos créditos (Rocky: Thayer David em 6º). No Letterboxd (ordem do TMDB), Draper é a 6ª e Heather Lind, a 9ª, depois de Malachy Cleary e Debra Monk. Apple TV e Wikipedia en e fr, citadas na ficha, também põem Draper em 6º. O peso de Julia na história não muda a ordem.",
+      "fontes": ["https://letterboxd.com/film/demolition/"]
+    },
+    {
+      "ponto": "Gêneros: 'Drama e Comédia Sombria' ou 'Drama e Comédia'",
+      "decisao": "Drama e Comédia Sombria, como na ficha.",
+      "motivo": "No catálogo, 'Comédia Sombria' é o rótulo de comédia como gênero secundário em oito sessões: Bugonia, Entrevista com o Demônio, Pulp Fiction, Casamento Sangrento, O Lagosta, O Menu, O Mistério de Silver Lake e Cães de Guerra. 'Comédia' sozinha só aparece em Manual Prático da Vingança Lucrativa, onde é a categoria. Duas fontes brasileiras, reabertas, marcam humor ácido: a HBO Max ('Gêneros: Comédia, Humor Ácido') e a Netflix ('Humor ácido', 'Comédia dramática'). O Letterboxd dá 'Drama, Comedy'. Categoria Drama e sinais drama, comédia e indicação-da-semana estão no vocabulário em uso.",
+      "fontes": [
+        "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760",
+        "https://www.netflix.com/br/title/80083754",
+        "https://letterboxd.com/film/demolition/"
+      ]
+    },
+    {
+      "ponto": "Nome no campo trailer.canal",
+      "decisao": "SearchlightPictures, como na ficha.",
+      "motivo": "O catálogo grava o nome exibido do canal do YouTube, não o da empresa. Conferi os 33 trailers do catálogo contra o author_name do oEmbed: 33 iguais, entre eles 'SearchlightPictures' (Casamento Sangrento, já publicado) e 'ParisFilmes'. O oEmbed deste vídeo dá 'SearchlightPictures'.",
+      "fontes": ["demolition-2015/verif/raw/canais-catalogo.txt", "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=3UnSXelOJo0&format=json"]
+    },
+    {
+      "ponto": "TMDB 303991",
+      "decisao": "Confirmado em segunda fonte.",
+      "motivo": "https://letterboxd.com/tmdb/303991/ redireciona para https://letterboxd.com/film/demolition/, 'Demolition (2015) directed by Jean-Marc Vallée'. A página traz data-tmdb-id=\"303991\", link para themoviedb.org/movie/303991 e para imdb.com/title/tt1172049. O próprio TMDB segue com checagem anti-robô (403, 'Just a moment...'). Não contornei.",
+      "fontes": ["https://letterboxd.com/tmdb/303991/", "https://letterboxd.com/film/demolition/"]
+    }
+  ],
+  "fichaCorrecoes": [
+    {
+      "campo": "proposta.creditos.elenco[Chris Cooper].funcao",
+      "atual": "Phil",
+      "correto": "Phil Eastwood",
+      "motivo": "O nome completo é dito no filme. Na transcrição de legendas, Davis diz 'Phil Eastwood. My father-in-law. F-i-l. Phil.'; a bolsa se chama 'Julia Eastwood-Mitchell scholarship fund'. O Letterboxd (TMDB) também dá 'Phil Eastwood'. Pelo critério do catálogo, vale o nome que o filme diz, como Rocky Balboa e Apollo Creed em Rocky.",
+      "fontes": ["https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition", "https://letterboxd.com/film/demolition/"],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "proposta.creditos.elenco[Judah Lewis].funcao",
+      "atual": "Chris Moreno",
+      "correto": "Chris",
+      "motivo": "O sobrenome do menino não é dito no filme. A transcrição, lida até a carta final, tem 'Moreno' só para Karen ('This is Karen Moreno', 'Miss Moreno!'); Chris é só 'Chris' ('You must be Chris', 'I dunno, Chris'). O Box Office Mojo, citado na ficha, credita 'Chris'. Mesmo critério de Lilly em Entrevista com o Demônio e de Adrian, Paulie e Mickey em Rocky. 'Davis Mitchell' ('Mr. Davis Mitchell?') e 'Karen Moreno' ('This is Karen Moreno from Champion Vending') são ditos e ficam.",
+      "fontes": ["https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition", "https://www.boxofficemojo.com/title/tt1172049/credits/"],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "proposta.creditos.principais (Montagem)",
+      "atual": "{ \"funcao\": \"Montagem\", \"nome\": \"Jean-Marc Vallée (como Jay M. Glen)\" }",
+      "correto": "Item retirado. Ver decisoes[0].",
+      "gravidade": "decisão de catálogo"
+    },
+    {
+      "campo": "elenco[Phil].nota e elenco[Margot].nota",
+      "atual": "Só a Wikipedia en dá o sobrenome Eastwood. Não confirmei que o filme o diga.",
+      "correto": "O TMDB (via Letterboxd) também dá 'Phil Eastwood' e 'Margot Eastwood'. O filme diz 'Phil Eastwood'. Margot é chamada só de 'Margot' ('This is delicious, Margot', 'Hi, Margot'), então fica 'Margot'.",
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "producao[Russ Smith].nota e divergencias[1]",
+      "atual": "Não confirmei o crédito na tela.",
+      "correto": "Confirmado no bloco de créditos do cartaz americano: 'RUSS SMITH'.",
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "producaoNota e divergencias[2] (Vallée produtor ou produtor executivo)",
+      "atual": "Divergência entre produtor e produtor executivo.",
+      "correto": "No cartaz, Vallée está em 'PRODUCED BY', o 6º nome. Os produtores executivos do cartaz são Thad Luckinbill, Ellen H. Schwartz, Carla Hacken, Bruce Toll, Nathan Ross, John Malkovich, Jason Reitman e Helen Estabrook. Ele fica fora de qualquer jeito, pelo limite de 4.",
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "tmdbNota",
+      "atual": "Fonte única: Wikidata P4947.",
+      "correto": "Confirmado também pelo Letterboxd (redirecionamento /tmdb/303991/ e data-tmdb-id). Ver decisoes[6].",
+      "gravidade": "detalhe"
+    }
+  ],
+  "fichaConfirmados": [
+    "tituloBrasil 'Demolição': reabertos HBO Max ('Assista Demolição'), Prime Video ('Prime Video: Demolição') e Netflix ('Demolição 2015'), cada um com o filme certo (Gyllenhaal, Watts, Cooper; Vallée na HBO Max e no Prime Video). O Letterboxd lista 'Demolição' entre os títulos alternativos.",
+    "tituloOriginal 'Demolition' e imdb tt1172049: Letterboxd e cartaz.",
+    "ano 2015: o Letterboxd (datas do TMDB) dá 'Premiere 10 Sep 2015, Canada, Toronto International Film Festival'; o primeiro lançamento comercial é 06/04/2016 (Bélgica, França). Bate com a ficha.",
+    "direcao Jean-Marc Vallée: cartaz ('DIRECTED BY JEAN-MARC VALLÉE', 'A FILM BY JEAN-MARC VALLÉE') e Letterboxd.",
+    "duracao 101: Letterboxd '101 mins' e HBO Max '1h 41m'. O Prime Video dá 1h 36min, a versão de vídeo, como a ficha explica.",
+    "classificacao 16: fonte principal reaberta, HBO Max 'Classificação: 16', JSON \"rating\":\"16\", sem a letra A, filme certo (Vallée, Sipe, Gyllenhaal, Watts). Confirmam: Prime Video, selo principal maturityRatingBadge countryCode BR, djctq/16, 'Não recomendado para menores de 16 anos', id vcc_maturity_rating_djctq_16, sem A, direção Jean-Marc Vallee; Netflix 'Demolição 2015 16' e contentRating \"16\". Sem portaria no DOU, segundo a ficha; não refiz essa busca.",
+    "Roteiro Bryan Sipe: cartaz ('WRITTEN BY BRYAN SIPE'), Letterboxd, HBO Max.",
+    "Fotografia Yves Bélanger: cartaz ('DIRECTOR OF PHOTOGRAPHY YVES BÉLANGER, C.S.C.') e Letterboxd.",
+    "Design de produção John Paino: cartaz ('PRODUCTION DESIGNER JOHN PAINO') e Letterboxd ('Production Design').",
+    "Sem compositor: o cartaz não tem crédito de música original, só 'MUSIC SUPERVISOR SUSAN JACOBS'. O Letterboxd lista só 'Songs: Charles Aznavour'.",
+    "Produção Lianne Halfon, Russ Smith, Molly Smith, Trent Luckinbill: cartaz, nessa ordem; HBO Max na mesma ordem.",
+    "Elenco: Jake Gyllenhaal, Naomi Watts, Chris Cooper e 'introducing Judah Lewis' no cartaz. A ordem dos seis bate com o Letterboxd (TMDB): Gyllenhaal, Watts, Cooper, Lewis, C.J. Wilson, Draper. Carl ('Oh, I'm Carl') e Margot são ditos no filme.",
+    "Trailer 3UnSXelOJo0, refeito em 10/12/2026: oEmbed 200, 'DEMOLITION: Official HD Trailer', autor SearchlightPictures (@searchlightpictures, UCor9rW6PgxSQ9vUPWQdnaYQ); watch OK; playableInEmbed true; isFamilySafe true, sem trava de idade; BR entre 249 países; 147 s; 1080p; publicado em 04/02/2016. Prévia do iframe youtube-nocookie: ERROR ('Erro de configuração do player de vídeo') sem Referer e OK com Referer http://localhost:4321/.",
+    "Calibração da prévia com Referer, refeita: Bugonia giAMydh9_4I OK; Vivarium vLa0FX_xi08 (Vertigo Releasing) UNPLAYABLE, 'Este conteúdo tem restrição de idade'. Sem Referer, os dois também dão ERROR.",
+    "Canal oficial: SearchlightPictures é o canal da Searchlight Pictures, ex-Fox Searchlight, distribuidora nos Estados Unidos. É o mesmo canal já usado no catálogo em Casamento Sangrento.",
+    "Idioma 'en': título e descrição do vídeo em inglês, uma faixa de áudio só, sem legendas. A ficha viu o áudio em inglês no storyboard."
+  ],
+  "notasDeConferencia": [
+    "Ajuste do método, anotado: a prévia do iframe youtube-nocookie só funciona com o cabeçalho Referer. Sem ele, todos os vídeos dão ERROR, até os controles. Usei Referer http://localhost:4321/, como a ficha. O trailer ainda vai passar pelo teste de trailers do projeto, que toca no navegador.",
+    "Fontes novas, independentes da ficha: Letterboxd (créditos, ordem e personagens do elenco, datas e ids, todos vindos do TMDB); bloco de créditos do cartaz americano em IMP Awards (972x1500, lido em recortes ampliados); transcrição de legendas no Springfield! Springfield!, lida até a carta final. Reabertas: HBO Max, Netflix e Prime Video.",
+    "O Letterboxd com o slug demolition-2015 deu 404, e a aba /crew/ deu checagem anti-robô. A página principal, alcançada por /tmdb/303991/, abriu e já traz elenco, equipe e datas.",
+    "A transcrição é de legendas não oficiais. Ela basta para dizer que um nome é dito, mas não identifica quem fala.",
+    "Já existe src/data/sessoes/demolition-2015.json, fora do git. Ele ainda tem a Montagem e, provavelmente, os nomes de elenco antigos. Precisa receber a propostaFinal. Não editei o arquivo.",
+    "Nenhuma página consultada tinha texto dirigido ao verificador."
+  ],
+  "pendencias": [
+    "TMDB direto: a página segue bloqueada por checagem anti-robô. O id foi confirmado pelo Letterboxd, mas o ano exibido no TMDB e os títulos alternativos não foram vistos no próprio site.",
+    "DOU: não refiz a busca da portaria. A ficha registrou que a busca redirecionou para a página inicial. Os 16 vêm das plataformas brasileiras, sem portaria."
+  ]
+}

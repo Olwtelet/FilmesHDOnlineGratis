@@ -1,0 +1,729 @@
+{
+  "slug": "the-butterfly-effect-2004",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-butterfly-effect-2004/dossie.json",
+  "consulta": "10/12/2026 (data de referência da tarefa: 09/12/2026). Sem navegador: curl e fetch do Node. IMDb não consultado (403). rogerebert.com, Boston Globe e USA Today lidos pela cópia do Wayback Machine. Cópias locais em brutos/.",
+  "versaoDeReferencia": "Versão de cinema, 113 min, a mesma da ficha. A transcrição usada (springfieldspringfield) é dessa versão. O roteiro do IMSDb é um shooting draft: difere do filme em cartelas, nomes e cenas, e só vale como segunda fonte de descrição visual. O campo versao de cada fato diz se o fato está nas duas versões (ambas), só na de cinema (cinema) ou só na do diretor (diretor).",
+  "cuidados": [
+    "O filme tem abuso sexual de crianças na trama. George Miller filma Kayleigh e Evan, aos 7 anos, no porão de casa. O abuso fica fora de quadro, mas a cena é retomada várias vezes. Os textos não citam, não sugerem e não exploram esse fato. Não usar f08 nem as falas da câmera nova, do “filme” do pai de Kayleigh ou do porão.",
+    "Também ficam fora dos textos a morte do cachorro Crockett (f26) e o resultado da explosão da caixa de correio (f50). São crueldade contra animal e morte de mãe e bebê, e o segundo é revelação de apagão.",
+    "Fala de abertura (f02): pode ser citada como abertura. Não dizer onde Evan está nem a que ponto da trama a cena pertence."
+  ],
+  "fatos": [
+    {
+      "id": "f01",
+      "tipo": "forma",
+      "descricao": "O filme abre com uma cartela atribuída à teoria do caos: “It has been said that something as small as the flutter of a butterfly's wing can ultimately cause a typhoon halfway around the world.” Na cartela o fenômeno é um tufão e não há lugar. As paráfrases da crítica variam: Ebert fala em borboleta na Ásia e furacão, a Reelviews em Norte da África e o USA Today em furacão. O texto exato está só no Wikiquote; a existência da cartela e o sentido estão em três fontes.",
+      "momento": "Abertura (min 0)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikiquote.org/wiki/The_Butterfly_Effect",
+        "https://web.archive.org/web/2020/https://www.rogerebert.com/reviews/the-butterfly-effect-2004",
+        "https://reelviews.net/reelviews/butterfly-effect-the",
+        "https://web.archive.org/web/20120729024436/http://www.usatoday.com/life/movies/reviews/2004-01-22-butterfly-effect_x.htm"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f02",
+      "tipo": "cena",
+      "descricao": "Primeira cena: Evan adulto, de barba, escondido num escritório escuro enquanto guardas o procuram e chamam o nome dele, escreve um bilhete. Em off: “If anyone finds this, it means my plan didn't work and I'm already dead. But if I can somehow go back to the beginning of all this, I might be able to save her.” Pode ser citada como abertura, sem dizer onde ele está nem a que ponto da trama a cena pertence.",
+      "momento": "Abertura (min 0–1)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikiquote.org/wiki/The_Butterfly_Effect",
+        "https://web.archive.org/web/20120729024436/http://www.usatoday.com/life/movies/reviews/2004-01-22-butterfly-effect_x.htm",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f03",
+      "tipo": "fala",
+      "descricao": "Evan, aos 7 anos, pergunta à mãe se o pai vem à noite dos pais na escola. Andrea: “It's too dangerous for him.” Evan insiste que o pai de Lenny vem, e o de Tommy e Kayleigh também. Andrea encerra: “But I'm not so bad, am I?”",
+      "momento": "1º ato, aos 7 anos (aprox. min 1)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f04",
+      "tipo": "cena",
+      "descricao": "A professora chama Andrea. Pediu às crianças desenhos do que querem ser quando crescer: “Most of them made drawings of what their parents did. But this...” Ela diz que Evan não lembra de ter feito o desenho. No roteiro, o papel mostra uma criança com faca ensanguentada sobre corpos; Ebert diz que os desenhos são doentios e bons demais para uma criança. Quem fez o desenho é virada do filme (ver finalNaoRevelar).",
+      "momento": "1º ato, aos 7 anos (aprox. min 2–3)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html",
+        "https://web.archive.org/web/2020/https://www.rogerebert.com/reviews/the-butterfly-effect-2004"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f05",
+      "tipo": "fala",
+      "descricao": "No consultório, Andrea pede: “Just tell me he hasn't inherited his father's illness.” O médico receita um diário: “Just have him write down everything that he does... It could help jog his memory.” O diário nasce como tratamento para lembrar. Ebert e Reelviews registram que o diário foi sugestão do médico.",
+      "momento": "1º ato, aos 7 anos (aprox. min 4–5)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html",
+        "https://web.archive.org/web/2020/https://www.rogerebert.com/reviews/the-butterfly-effect-2004"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f06",
+      "tipo": "som",
+      "descricao": "As páginas do diário entram como narração na voz do menino. A primeira: “Today Mummy is taking me to play with Kayleigh and Tommy. I will meet their father and see what a real dad is like.” Não usar esta entrada nos textos: ela abre a sequência da casa dos Miller (ver cuidados). O recurso da narração infantil pode ser citado em geral.",
+      "momento": "1º ato, aos 7 anos (aprox. min 6)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f07",
+      "tipo": "estrutura",
+      "descricao": "Os apagões são lacunas na montagem. Andrea encontra o filho na cozinha com uma faca: “Evan, what are you doing with that knife?” Ele responde: “I don't remember.” O filme mostra o antes e o depois e salta o meio. A PopMatters observa que as entradas do diário são quase sempre o que vem antes do que ele não lembra. Ebert cita as facas de cozinha entre os sintomas.",
+      "momento": "1º ato, aos 7 anos (aprox. min 6)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://web.archive.org/web/2020/https://www.rogerebert.com/reviews/the-butterfly-effect-2004",
+        "https://www.popmatters.com/butterfly-effect-2496228528.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f08",
+      "tipo": "contexto-na-tela",
+      "descricao": "SENSÍVEL, NÃO USAR NOS TEXTOS. Na casa dos Miller, George anuncia uma câmera de vídeo nova e um “filme” com as crianças e pede segredo a Evan. O abuso fica fora de quadro. O filme corta para o apagão, e Evan reaparece sem saber onde está: “Where am I? Where did we all go?” O fato só serve para situar a trama.",
+      "momento": "1º ato, aos 7 anos (aprox. min 7–8)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://web.archive.org/web/2020/https://www.rogerebert.com/reviews/the-butterfly-effect-2004"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f09",
+      "tipo": "fala",
+      "descricao": "O médico diz que os exames não acharam lesão e que os apagões são de estresse. Andrea: “What kind of stress can a seven-year-old have?” Ele: “Plenty.” Propõe um encontro controlado com o pai: “A careful dose of sedatives for Jason, some security... no more missing father complex.”",
+      "momento": "1º ato, aos 7 anos (aprox. min 9)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f10",
+      "tipo": "fala",
+      "descricao": "Diário, 15 de abril: “Today I get to meet my father. His name is Jason and he's crazy. I hope he lets me call him Dad.” Na sala da instituição, Evan diz ao pai: “Mum says I have your smile and your hair.”",
+      "momento": "1º ato, aos 7 anos (aprox. min 10)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f11",
+      "tipo": "cena",
+      "descricao": "A visita vira ataque: Jason tenta estrangular o filho gritando “He has to die! It's the only way!” Os guardas o matam (Wikipedia), e o filme corta para o enterro: “In sure and certain hope of the resurrection to eternal life...” Não usar a fala de Jason nos textos, porque antecipa a leitura do final da versão do diretor.",
+      "momento": "1º ato, aos 7 anos (aprox. min 11–12)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f12",
+      "tipo": "estrutura",
+      "descricao": "A trama passa por três idades de Evan: 7 anos (Logan Lerman), 13 (John Patrick Amedori) e 20 (Ashton Kutcher). A Wikipedia diz que o filme se apoia em flashbacks dos 7 e dos 13 anos.",
+      "momento": "Filme todo",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://www.gamesradar.com/the-butterfly-effect-review",
+        "https://reelviews.net/reelviews/butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f13",
+      "tipo": "forma",
+      "descricao": "Os três atores de Evan usam o mesmo corte de cabelo, a mesma franja desgrenhada (GamesRadar/Total Film, que critica isso como muleta visual). Só uma fonte; conferir na tela antes de usar.",
+      "momento": "Filme todo",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.gamesradar.com/the-butterfly-effect-review"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f14",
+      "tipo": "objeto",
+      "descricao": "Aos 13 anos, no porão dos Miller, Tommy acha a dinamite do pai: “I knew Dad had a blockbuster down here! Let's blow the shit out of something.” Na fala, a dinamite se chama blockbuster. No roteiro é um quarto de banana guardado numa garrafa térmica do exército; a garrafa só está no roteiro.",
+      "momento": "1º ato, aos 13 anos (aprox. min 13)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f15",
+      "tipo": "fala",
+      "descricao": "Tommy passa o explosivo a Lenny. Lenny: “I'll get killed.” Tommy: “Not necessarily... It should buy you two minutes at least.” Antes ele já dizia: “Look how small this fuse is.” É Lenny quem acende.",
+      "momento": "1º ato, aos 13 anos (aprox. min 14)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f16",
+      "tipo": "estrutura",
+      "descricao": "A dinamite vai para uma caixa de correio do outro lado da rua, e os quatro se escondem no mato. O filme corta no apagão de Evan e o devolve correndo pelo mato, com Lenny em choque. O que acontece na caixa fica para depois (f50, revelação).",
+      "momento": "1º ato, aos 13 anos (aprox. min 14–15)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f17",
+      "tipo": "fala",
+      "descricao": "Tommy mente às mães: “We were just in the woods building a fort when Lenny freaked out.” Evan diz que apagou. Andrea: “Don't try to use your blackouts to get out of this one.”",
+      "momento": "1º ato, aos 13 anos (aprox. min 16)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f18",
+      "tipo": "fala",
+      "descricao": "Hipnose. O médico: “Think of it like a movie. You can pause, rewind, or slow down any details you wish.” Evan: “I'm standing next to Kayleigh. My hands are over her ears.” “Are you hurting her?” “No, I'm protecting her.”",
+      "momento": "1º ato, aos 13 anos (aprox. min 17)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f19",
+      "tipo": "fala",
+      "descricao": "A hipnose falha. Evan: “The car vanishes and all of a sudden I'm on the ground in the woods.” O médico: “The car doesn't vanish, Evan. The movie in your head is broken, that's all.” E insiste: “Remember, it's only a movie. You are completely safe.” Evan entra em convulsão, e a mãe pergunta: “Did it work?”",
+      "momento": "1º ato, aos 13 anos (aprox. min 18–19)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f20",
+      "tipo": "fala",
+      "descricao": "Quando Evan pergunta o que houve na caixa de correio, Tommy corta: “Don't you ever bring that shit up again. Not ever!”",
+      "momento": "1º ato, aos 13 anos (aprox. min 20)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f21",
+      "tipo": "fala",
+      "descricao": "Kayleigh a Evan: “You really don't remember anything that happened? You're so lucky.” É a primeira vez que alguém trata o esquecimento como sorte.",
+      "momento": "1º ato, aos 13 anos (aprox. min 21)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f22",
+      "tipo": "fala",
+      "descricao": "Kayleigh conta que a mãe de Lenny ligou para o pai dela e culpou os dois. Evan: “Your dad did that?” Ela: “I deserve a lot worse.” Ele: “What you deserve is a better father and brother.” E: “You really have no clue how beautiful you are, do you?” Os dois se beijam.",
+      "momento": "1º ato, aos 13 anos (aprox. min 21–22)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikiquote.org/wiki/The_Butterfly_Effect"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f23",
+      "tipo": "cena",
+      "descricao": "O beijo é no saguão de um cinema onde está em cartaz Seven (o roteiro diz que Tommy vê a sala com SEVEN; o Boston Globe diz que o filme de Fincher aparece numa cena de cinema). Tommy vê o beijo e espanca um adolescente que zomba dele (“Buying popcorn. What the fuck are you doing?”) até os seguranças o tirarem.",
+      "momento": "1º ato, aos 13 anos (aprox. min 22)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html",
+        "https://web.archive.org/web/20090210191438/http://www.boston.com/movies/display?display=movie&id=2150",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f24",
+      "tipo": "som",
+      "descricao": "Na TV da cozinha, o noticiário: “the peaceful town of Briarville was rocked this afternoon in the wake of a horrible act of vandalism”, “a simple act of criminal mischief gone awry”, “The police have no leads, no suspects and no motive”. Andrea desliga. Logo depois, a decisão: “We're moving.” O nome da cidade só está na transcrição.",
+      "momento": "1º ato, aos 13 anos (aprox. min 23–24)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f25",
+      "tipo": "fala",
+      "descricao": "Lenny volta da internação: “You can't sleep because everybody's screaming all night long. I never want to go back.”",
+      "momento": "1º ato, aos 13 anos (aprox. min 25)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f26",
+      "tipo": "cena",
+      "descricao": "SENSÍVEL, NÃO USAR NOS TEXTOS. No ferro-velho, Tommy mata Crockett, o cachorro de Evan, queimado dentro de um saco. Evan apaga no meio da cena.",
+      "momento": "1º ato, aos 13 anos (aprox. min 25)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://web.archive.org/web/20090210191438/http://www.boston.com/movies/display?display=movie&id=2150"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f27",
+      "tipo": "objeto",
+      "descricao": "Na mudança, do banco do caminhão, Evan escreve no diário e encosta a página na janela para Kayleigh: “I'll come back for you.” Ebert cita a promessa e diz que os saltos no tempo dão a ele a chance de cumpri-la.",
+      "momento": "Fim da parte dos 13 anos (aprox. min 25–26)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html",
+        "https://web.archive.org/web/2020/https://www.rogerebert.com/reviews/the-butterfly-effect-2004",
+        "https://en.wikiquote.org/wiki/The_Butterfly_Effect"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f28",
+      "tipo": "fala",
+      "descricao": "Sete anos depois, numa prova da faculdade, o professor recolhe os cadernos azuis: “You too, Mr Nelson. We're all in the same time-zone, here.” Evan estuda psicologia (“Typical psych major”, diz o professor; Ebert também).",
+      "momento": "2º bloco, faculdade (aprox. min 26)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://web.archive.org/web/2020/https://www.rogerebert.com/reviews/the-butterfly-effect-2004"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f29",
+      "tipo": "fala",
+      "descricao": "O professor: “Are you still planning to change the way we humble scientists view memory assimilation?” Evan: “Don't really have a choice.” O Boston Globe cita a primeira fala.",
+      "momento": "2º bloco, faculdade (aprox. min 26)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://web.archive.org/web/20090210191438/http://www.boston.com/movies/display?display=movie&id=2150"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f30",
+      "tipo": "fala",
+      "descricao": "Evan chama Thumper para sair e comemorar: “seven years, no blackouts.”",
+      "momento": "2º bloco, faculdade (aprox. min 28)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f31",
+      "tipo": "personagem",
+      "descricao": "Thumper, o colega de quarto, é gótico, de cabelo espetado e maquiagem (PopMatters). Evan brinca sobre o sucesso dele com as garotas: “I guess charisma and eyeliner go a long way.”",
+      "momento": "2º bloco, faculdade (aprox. min 27–30)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikiquote.org/wiki/The_Butterfly_Effect",
+        "https://www.popmatters.com/butterfly-effect-2496228528.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f32",
+      "tipo": "fala",
+      "descricao": "No bar, sobre os vermes que Evan cria: “It's a psych project actually. It's a study on memory loss... if I can figure out how the memories in a simple worm function, it should help me to understand the complexities of the human brain.”",
+      "momento": "2º bloco, faculdade (aprox. min 29)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f33",
+      "tipo": "objeto",
+      "descricao": "No quarto, a garota que Evan trouxe do bar acha a caixa debaixo da cama: “Most guys usually tuck porn under their bed. All you've got are comp books?” Evan: “Yeah, they're my journals. I've been keeping them since I was seven.” Ela pede: “Read me something.”",
+      "momento": "2º bloco, faculdade (aprox. min 31)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f34",
+      "tipo": "forma",
+      "descricao": "O salto: enquanto Evan lê, as letras saltam da página e dançam e o espaço em volta se deforma (PopMatters). O roteiro pede que o mundo vibre “like a tuning fork”, com sons ecoando. O Boston Globe resume o gesto: ler o diário e franzir a testa com força.",
+      "momento": "2º bloco, faculdade (aprox. min 31–32)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.popmatters.com/butterfly-effect-2496228528.html",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html",
+        "https://web.archive.org/web/20090210191438/http://www.boston.com/movies/display?display=movie&id=2150"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f35",
+      "tipo": "forma",
+      "descricao": "Cada volta de um passado alterado sai com sangue pelo nariz (Boston Globe, USA Today). Na transcrição: “Oh my God, Evan, you're bleeding.” Usar só como regra geral do jogo, sem dizer em que presente ele acorda.",
+      "momento": "Do 2º bloco em diante",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://web.archive.org/web/20090210191438/http://www.boston.com/movies/display?display=movie&id=2150",
+        "https://web.archive.org/web/20120729024436/http://www.usatoday.com/life/movies/reviews/2004-01-22-butterfly-effect_x.htm",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f36",
+      "tipo": "fala",
+      "descricao": "Depois do primeiro salto, a garota: “It's okay. It was just a dream.” Evan: “It didn't feel like a dream.” Ela: “Maybe because they never do.” E zomba: “So, Don Juan, you pass out on all your dates?”",
+      "momento": "2º bloco, faculdade (aprox. min 33)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f37",
+      "tipo": "cena",
+      "descricao": "Evan visita Lenny, que aos 20 anos vive no quarto de infância montando aeromodelos e mal fala. A frase que ele consegue dizer: “I couldn't cut the rope.” No roteiro o quarto não mudou em sete anos.",
+      "momento": "2º bloco (aprox. min 34)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f38",
+      "tipo": "fala",
+      "descricao": "Entrada do diário lida aos 20: “The last thing I remember before the blackout was holding my hands over Kayleigh's ears. I think I was more focused on her hands on mine than on the mailbox across the street.”",
+      "momento": "2º bloco (aprox. min 35)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f39",
+      "tipo": "fala",
+      "descricao": "Andrea sobre Jason: “he got straight As without ever touching a book. It was the one area his memory never failed him.” E: “when he was your age... almost exactly your age, come to think of it, he said he figured out a way to remember his past.” Ela corta: “Forget it. It's nothing.” É pista. Pode ser usada sem completar o que ela insinua.",
+      "momento": "2º bloco (aprox. min 37–39)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f40",
+      "tipo": "fala",
+      "descricao": "Thumper vê Evan se preparar para ler outro diário: “You could wake up a lot more fucked up than you are now.” Evan: “You think you know me? I don't know me!” A frase anterior de Thumper fala do porão e não deve ser usada.",
+      "momento": "2º bloco (aprox. min 40–41)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikiquote.org/wiki/The_Butterfly_Effect"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f41",
+      "tipo": "personagem",
+      "descricao": "Kayleigh aos 20 anos: garçonete numa lanchonete da cidade natal (Ridgewood Diner no roteiro; mais tarde, na transcrição, Evan pergunta ali se Kayleigh Miller ainda trabalha lá). Fuma (“I've quit like 100 times”). Conta que Tommy passou anos no reformatório e trabalha numa funilaria, a Dale's Auto Body, e que ela mesma se emancipou: “I emancipated myself at 15.” Não foi morar com a mãe: “she had a new family. Wasn't enough room.”",
+      "momento": "2º bloco (aprox. min 41–43)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f42",
+      "tipo": "fala",
+      "descricao": "Evan voltou à cidade para perguntar o que ela lembra. Kayleigh: “You come all the way back here to stir up my shit just because you have a bad memory?” “Nothing ever gets better.” “If I was so wonderful, Evan, why didn't you call me? Why did you just leave me here to rot?”",
+      "momento": "2º bloco (aprox. min 44–46)",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikiquote.org/wiki/The_Butterfly_Effect"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f43",
+      "tipo": "estrutura",
+      "descricao": "Duração das versões: a de cinema tem 113 min (Wikipedia, Slant, ficha). A do diretor tem cerca de 6 minutos a mais: no comparativo do movie-censorship.com, em PAL, 108:58 contra 114:44, o que dá cerca de 120 min em velocidade de cinema.",
+      "momento": "Não é cena",
+      "versao": "ambas",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://www.slantmagazine.com/film/the-butterfly-effect/",
+        "https://www.movie-censorship.com/report.php?ID=2027"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f44",
+      "tipo": "cena",
+      "descricao": "SÓ NA VERSÃO DO DIRETOR. Cenas extras no meio do filme: no sótão, Evan acha a certidão de óbito do avô (“My grandfather was crazy, too?”); depois, uma cartomante lê a mão de Evan, diz que ele não tem linha da vida e que não deveria estar vivo, e Andrea conta que perdeu duas gestações antes dele. Essas cenas preparam o final do diretor. Não usar.",
+      "momento": "Versão do diretor (aprox. min 15 e 37, em PAL)",
+      "versao": "diretor",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.movie-censorship.com/report.php?ID=2027",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f45",
+      "tipo": "virada",
+      "descricao": "Depois do encontro com Evan, Kayleigh se mata, e Tommy jura matá-lo. É o que leva Evan a mudar o passado pela primeira vez.",
+      "momento": "Meio do 2º bloco (aprox. min 47)",
+      "versao": "ambas",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://reelviews.net/reelviews/butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f46",
+      "tipo": "virada",
+      "descricao": "Os apagões da infância são os momentos em que o Evan adulto ocupa o corpo do menino. O desenho, a faca e os outros vazios do primeiro ato são visitas dele.",
+      "momento": "Revelado aos poucos, do meio ao fim",
+      "versao": "ambas",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://imsdb.com/scripts/Butterfly-Effect,-The.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f47",
+      "tipo": "virada",
+      "descricao": "Primeiro presente alterado: Evan de fraternidade e Kayleigh namorada dele, em tons pastel (PopMatters: suéter amarelo para ele, rosa para ela). Os dois têm um lema, “Hell or high water”. Ela estranha: “your accent's changed. You don't even walk the same.” Tommy, agora o alvo do pai, volta violento.",
+      "momento": "2º ato (aprox. min 50–65)",
+      "versao": "ambas",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://www.popmatters.com/butterfly-effect-2496228528.html",
+        "https://web.archive.org/web/20090210191438/http://www.boston.com/movies/display?display=movie&id=2150",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f48",
+      "tipo": "virada",
+      "descricao": "Os presentes seguintes: Evan preso depois de matar Tommy, com estigmas nas mãos; Lenny internado e Kayleigh prostituta, com cicatriz no rosto; Evan sem os braços e a mãe com câncer de pulmão. Na segunda visita ao pai, Jason diz: “You can't change who people are without destroying who they were.” e “You can't play God, son.”",
+      "momento": "2º e 3º atos (aprox. min 65–105)",
+      "versao": "ambas",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://www.salon.com/ent/movies/review/2004/01/23/butterfly/",
+        "https://web.archive.org/web/20120729024436/http://www.usatoday.com/life/movies/reviews/2004-01-22-butterfly-effect_x.htm"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f49",
+      "tipo": "virada",
+      "descricao": "Clímax: Evan internado, o médico diz que os diários nunca existiram (“There are no journals. There never were.”), e ele usa filmes caseiros para voltar. Aqui está a cena da abertura.",
+      "momento": "3º ato (aprox. min 105–110)",
+      "versao": "ambas",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the",
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://www.movie-censorship.com/report.php?ID=2027"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f50",
+      "tipo": "virada",
+      "descricao": "Revelação de apagão: a explosão da caixa de correio mata uma mãe e a filha bebê (Mrs. Halpern, na transcrição). Não usar: é revelação e é morte de criança.",
+      "momento": "Revelada no 2º bloco (aprox. min 35)",
+      "versao": "ambas",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://web.archive.org/web/20120729024436/http://www.usatoday.com/life/movies/reviews/2004-01-22-butterfly-effect_x.htm",
+        "https://web.archive.org/web/20090210191438/http://www.boston.com/movies/display?display=movie&id=2150"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f51",
+      "tipo": "final",
+      "descricao": "Final da versão de cinema: ver finalNaoRevelar. Registrado aqui só para marcar como spoiler.",
+      "momento": "Desfecho (aprox. min 110–113)",
+      "versao": "cinema",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://www.movie-censorship.com/report.php?ID=2027",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=butterfly-effect-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f52",
+      "tipo": "final",
+      "descricao": "Final da versão do diretor e os dois finais alternativos do DVD: ver finalNaoRevelar. Registrado aqui só para marcar como spoiler.",
+      "momento": "Desfecho",
+      "versao": "diretor",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+        "https://www.movie-censorship.com/report.php?ID=2027",
+        "https://www.theringer.com/2024/01/23/movies/butterfly-effect-movie-ending-time-travel"
+      ],
+      "confianca": "alta"
+    }
+  ],
+  "mitosAEvitar": [
+    "A cartela de abertura fala em tufão (typhoon), não em furacão, e não cita lugar. “Na Ásia” (Ebert) e “no Norte da África” (Reelviews) são paráfrases da crítica.",
+    "Evan não está “no fim dos 20 anos”, como diz a abertura da Wikipedia em inglês. Na parte da faculdade ele tem 20 (roteiro, Reelviews, Wikipedia no resto do artigo).",
+    "Evan não viaja olhando fotografias. Isso é de Efeito Borboleta 2 (2006). Aqui ele volta lendo os diários. Os filmes caseiros e o álbum de fotos do pai são do clímax e não entram no texto.",
+    "“Change one thing, change everything” é slogan do cartaz, não fala do filme.",
+    "O cachorro se chama Crockett na tela e na Wikipedia. O roteiro escreve Crickett. Kayleigh se escreve assim; a PopMatters erra para Kaleigh.",
+    "O nome do psiquiatra varia: Dr. Redfield no roteiro, Dr. Renfield na PopMatters. Não usar nome; dizer “o médico”.",
+    "A dinamite não é bomba caseira nem “bomba de cano”: é um pedaço de banana de dinamite que Tommy chama de blockbuster. O USA Today fala em “prank mailbox bomb”.",
+    "A Slant diz que há uma referência visual ao conto de Ray Bradbury “A Sound of Thunder”. Só essa fonte; não achei o plano. Não usar.",
+    "Bress e Gruber não dirigiram Premonição 2: só escreveram o roteiro, e quem dirigiu foi David R. Ellis (Wikipedia). Este é o primeiro filme que os dois dirigem. A PopMatters os chama de “writer-directors” de Premonição 2 e diz que este é o segundo filme deles. É bastidor de qualquer modo.",
+    "Foram filmados quatro finais, não três: o de cinema, um “feliz”, um “aberto” e o do diretor (Wikipedia). O final de cinema não é o “feliz” do DVD.",
+    "A cena de estupro de Evan na prisão não está na versão de cinema. O movie-censorship.com descreve na versão do diretor os presos chegando à cela e um corte. Não afirmar o que a versão do diretor mostra.",
+    "Não citar crítico, bilheteria, Sundance, o prêmio de Bruxelas, o Saturn ou a carreira de Kutcher. Tudo isso é bastidor ou recepção.",
+    "As minutagens deste dossiê são estimativas pela posição das falas na transcrição da versão de cinema (113 min). Não publicar minuto exato."
+  ],
+  "finalNaoRevelar": "O filme tem duas versões com finais diferentes, e os textos não podem revelar nenhum. A ficha usa a de cinema (113 min), e a do diretor tem cerca de 120 min. (1) Final de cinema: Evan volta ao dia em que conheceu Kayleigh, aos 7 anos, e a assusta para que ela nunca se aproxime dele. Com isso, ela e Tommy vão morar com a mãe. Ele acorda num presente em que Lenny divide o quarto com ele e não conhece Kayleigh, queima os diários e os filmes e, anos depois, numa calçada de Nova York, os dois se cruzam e seguem em frente. (2) Final do diretor: Evan volta, por um filme caseiro, ao parto da própria mãe e morre no útero. Ligadas a esse final estão as cenas da cartomante (“não tem linha da vida”), as duas gestações perdidas de Andrea e a certidão do avô (f44). (3) Finais alternativos do DVD: no “feliz”, os dois se apresentam na calçada e vão tomar café; no “aberto”, Evan hesita e segue Kayleigh. Além dos finais, não revelar: o suicídio de Kayleigh (f45); que os apagões da infância são visitas do Evan adulto (f46), nem quem fez o desenho ou por que o menino segura a faca; nenhum dos presentes alterados (fraternidade, prisão, estigmas, Lenny internado, Kayleigh prostituta, Evan sem braços, câncer da mãe, internação) (f47, f48, f49); o que a explosão da caixa de correio causou (f50); que o pai tinha o mesmo dom e o que ele diz na segunda visita; que os diários “nunca existiram” e que os filmes caseiros servem de passagem; o lugar e o momento da cena de abertura. Também evitar frases que apontem para qualquer final: salvar alguém sumindo da vida dela, nunca ter existido, sacrifício, “a única saída”, desistir de Kayleigh, “se apagar”, a fala de Jason “He has to die! It's the only way!” Pode-se dizer que Evan descobre que, lendo os diários, volta aos momentos apagados e pode mudá-los, que cada mudança altera o presente e que ele volta sangrando pelo nariz (premissa e regra do jogo, presentes em todas as sinopses), sem dizer em que presente ele acorda.",
+  "pistasDeTese": [
+    "Esquecer é privilégio de quem conduz a história. Os apagões livram Evan do que houve, e a mãe percebe que eles servem de desculpa. Kayleigh, que lembra, chama o esquecimento dele de sorte. Aos 20, Evan volta para perguntar o que ela não esqueceu e ouve que só veio mexer nisso porque tem memória ruim. O filme se põe ao lado de quem esqueceu, e é a ele que dá o poder de mudar a vida de quem lembra. Fatos: f07, f17, f21, f42, f45 (spoiler).",
+    "O remédio vira arma. O médico receita o diário para ajudar a lembrar, e o caderno vira passagem de volta. O registro deixa de ser memória e vira rascunho. Evan estuda perda de memória em vermes e guarda os cadernos debaixo da cama, onde os outros guardam pornografia. A cobaia do estudo é ele. Fatos: f05, f32, f33, f34, f35.",
+    "O filme na cabeça está quebrado. A hipnose descreve a memória como filme que se pode pausar, voltar e desacelerar, e o próprio médico admite que esse filme quebrou. A montagem segue a mesma lógica: mostra o antes e o depois e salta o meio, e o espectador fica com os mesmos vazios de Evan. “It's only a movie. You are completely safe” é o contrato da sala, e o filme o rompe. Até o beijo dos 13 anos acontece num cinema que exibe Seven. Fatos: f07, f16, f18, f19, f23, f34.",
+    "Proteger é tapar os ouvidos. O gesto de Evan com Kayleigh é cobrir os ouvidos dela, e ele diz que a protege. No diário, confessa que olhava mais as mãos dela do que a caixa de correio. A promessa no vidro do caminhão transforma Kayleigh em alguém a ser resgatado. Contra essa leitura de herói, a Kayleigh dos 20 anos já se emancipou sozinha aos 15 e pergunta por que ele nunca ligou. O filme é a promessa de voltar levada ao pé da letra, e é dele, não dela. Fatos: f18, f22, f27, f38, f41, f42.",
+    "Um tufão que cabe num bairro. A cartela fala de um bater de asas que causa um tufão do outro lado do mundo. O que se vê é um pavio “de dois minutos, pelo menos” numa cidade que o noticiário chama de pacata. Todo o caos fica entre quatro crianças, duas mães e um porão. A teoria do caos é pretexto, e o assunto é a culpa de vizinhança. Fatos: f01, f14, f15, f24.",
+    "Herança, com cautela. Evan tem o sorriso e o cabelo do pai, a mãe teme a mesma doença, e o pai disse ter achado um jeito de lembrar o passado “quase exatamente” na idade de Evan. Dá para ler a herança como o que o filho tenta reescrever, mas o desenvolvimento disso (o mesmo dom, a segunda visita, as cenas do avô na versão do diretor) é spoiler. Usar só o que está no primeiro ato. Fatos: f05, f10, f39, f44 (spoiler), f48 (spoiler)."
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "slug": "war-dogs-2016",
+  "titulo": "Cães de Guerra",
+  "categoria": "Crime",
+  "linhasTitulo": 2,
+  "sessao": {
+    "data": "2027-01-09",
+    "hora": "20:30",
+    "sala": "Sala 24",
+    "salaUrl": "https://discord.gg/B5DKdJuuWc"
+  },
+  "filmes": [
+    {
+      "titulo": "Cães de Guerra",
+      "tituloOriginal": "War Dogs",
+      "ano": 2016,
+      "direcao": "Todd Phillips",
+      "duracao": 114,
+      "classificacao": "16",
+      "generos": [
+        "Crime",
+        "Comédia Sombria",
+        "Drama"
+      ],
+      "trailer": {
+        "youtube": "EPFcsr0gpBE",
+        "canal": "Warner Bros. Pictures Brasil",
+        "idioma": "pt-BR legendado",
+        "tituloVideo": "Cães de Guerra - Trailer Oficial 2 (leg) [HD]"
+      },
+      "tmdb": 308266,
+      "imdb": "tt2005151"
+    }
+  ],
+  "sinais": [
+    "crime",
+    "comédia",
+    "drama",
+    "indicação-da-semana"
+  ],
+  "texto": {
+    "manchete": "Lençóis para os militares",
+    "leitura": "David começa vendendo lençóis de 400 fios a asilos, e o gerente acha 29 dólares demais para pele de 82 anos. O Pentágono não pode recusar e põe até migalhas num site. A Iz, ele diz que agora vende lençóis aos militares. Mente no produto e acerta o resto: só trocou de freguês.",
+    "descricao": "Dois amigos de Miami vendem armas pelo site de licitações do governo. A comédia faz do Pentágono o freguês que não pode dizer não.",
+    "notasHome": [
+      {
+        "rotulo": "Lençol de 400 fios",
+        "frase": "O asilo pode recusar, o Pentágono não"
+      },
+      {
+        "rotulo": "eBay da guerra",
+        "frase": "Até as migalhas valem milhões"
+      },
+      {
+        "rotulo": "Scarface na parede",
+        "frase": "Efraim vira quem cada um quer ver"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Soldado de 17.500 dólares",
+        "frase": "Onde se veria um rapaz do Arkansas cumprindo o dever, David vê capacete, colete e M16. Vê o preço: 17.500 dólares por soldado."
+      },
+      {
+        "rotulo": "Lagarto em caxemira",
+        "frase": "O asilo recusa lençol de 29 dólares: em pele de 82 anos, seria embrulhar lagarto em caxemira. Ninguém liga para velho, diz David."
+      },
+      {
+        "rotulo": "Troféu para todo mundo",
+        "frase": "O Pentágono não quer comprar de Efraim, tem de comprar: a regra nova dá troféu pequeno a todo mundo, como na liga infantil."
+      },
+      {
+        "rotulo": "Fornecedor no Paquistão",
+        "frase": "Iz é contra a guerra e tem dois primos no Iraque. Para ela, David vende lençóis aos militares e liga à noite para o Paquistão."
+      },
+      {
+        "rotulo": "Nem saímos do escritório",
+        "frase": "Pego na mentira, David garante que não tocam nem veem as armas e nem saem do escritório. Efraim interrompe: ele tem passaporte?"
+      },
+      {
+        "rotulo": "53 milhões abaixo",
+        "frase": "O lance sai 53 milhões abaixo do rival. Um se consola: o contribuinte enfim faz bom negócio. O outro responde com um palavrão."
+      }
+    ]
+  },
+  "creditos": {
+    "principais": [
+      {
+        "funcao": "Roteiro",
+        "nome": "S. Chin, T. Phillips & J. Smilovic"
+      },
+      {
+        "funcao": "Obra original",
+        "nome": "Guy Lawson"
+      },
+      {
+        "funcao": "Fotografia",
+        "nome": "Lawrence Sher"
+      },
+      {
+        "funcao": "Música",
+        "nome": "Cliff Martinez"
+      }
+    ],
+    "producao": [
+      {
+        "funcao": "Produção",
+        "nome": "Mark Gordon"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Todd Phillips"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Bradley Cooper"
+      }
+    ],
+    "elenco": [
+      {
+        "funcao": "Efraim Diveroli",
+        "nome": "Jonah Hill"
+      },
+      {
+        "funcao": "David Packouz",
+        "nome": "Miles Teller"
+      },
+      {
+        "funcao": "Iz",
+        "nome": "Ana de Armas"
+      },
+      {
+        "funcao": "Henry Girard",
+        "nome": "Bradley Cooper"
+      },
+      {
+        "funcao": "Ralph Slutsky",
+        "nome": "Kevin Pollak"
+      },
+      {
+        "funcao": "Marlboro",
+        "nome": "Shaun Toub"
+      }
+    ]
+  },
+  "imagens": {
+    "hero": {
+      "tmdb": "dTFJlBGWSqW6rMiawQidMPxleTd.jpg"
+    },
+    "cartaz": {
+      "tmdb": "uv9g0yF3z10tWWq24OQewQf6r5e.jpg"
+    },
+    "direcao": {
+      "tmdb": "sozaX8UpFqDcHi8JAoYMC7kkev3.jpg"
+    },
+    "cenas": [
+      {
+        "tmdb": "dTFJlBGWSqW6rMiawQidMPxleTd.jpg"
+      },
+      {
+        "tmdb": "sozaX8UpFqDcHi8JAoYMC7kkev3.jpg"
+      },
+      {
+        "tmdb": "oNoprEND25zXR6Fns8cIZUkuoMc.jpg"
+      },
+      {
+        "tmdb": "hI902UtUVh4T31cM0X8uw0F3bWp.jpg"
+      },
+      {
+        "tmdb": "dlywzqjNsPPdnbYumRCeESfAynl.jpg"
+      },
+      {
+        "tmdb": "em8yjUcpQth3v8EodMAWn3f19Cz.jpg"
+      },
+      {
+        "tmdb": "asUOcllKn4zgRZL5gxeXjQDNI6u.jpg"
+      },
+      {
+        "tmdb": "dTFJlBGWSqW6rMiawQidMPxleTd.jpg",
+        "recorte": {
+          "x": 0.1,
+          "y": 0.2,
+          "largura": 0.42,
+          "altura": 0.8
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "slug": "the-devils-advocate-1997",
+  "tmdbId": 1813,
+  "identidade": {
+    "tmdb": "https://www.themoviedb.org/movie/1813-the-devil-s-advocate?language=pt-BR",
+    "tituloTmdbPtBR": "Advogado do Diabo (1997)",
+    "direcaoTmdb": "Taylor Hackford",
+    "estreiaBrasilTmdb": "01/01/1998 (BR)",
+    "estreiaBrasilAdoroCinema": "1 de janeiro de 1998, no cinema (https://www.adorocinema.com/filmes/filme-5571/)",
+    "duracaoTmdb": "2h 23m",
+    "duracaoAdoroCinema": "2h 20min",
+    "classificacaoTmdbBR": "16 (dado do TMDB, não é registro oficial)"
+  },
+  "hero": {
+    "numeroNaFolha": "bd10",
+    "tmdb": "bHjrGR0Fzn4QEBhvjiwdyMPaYVH.jpg",
+    "largura": 2000,
+    "altura": 1125,
+    "idioma": "xx",
+    "tipo": "still",
+    "recorte": null,
+    "enviadoPor": "gustavohdh (imagem travada no TMDB)",
+    "motivo": "Kevin Lomax de óculos redondos e terno escuro, de pé no tribunal de Gainesville, com a plateia atrás. É o julgamento de Lloyd Gettys, que abre o filme (sinopse da Wikipedia). Só o advogado e o público aparecem: nada da vítima nem do réu. Prévias com os parâmetros do tools/imagens-sessoes.mjs: no 16:10 desktop o Kevin fica à direita e a plateia preenche o resto; no celular 720x1200 attention o rosto fica inteiro no alto e o centro cai no terno escuro (luminância média do centro 71 de 255; no corte central 390x844, 24); a miniatura 160x110 mostra o Kevin e a plateia. Para comparar, o hero aprovado de Laranja Mecânica mede 69 e o túnel reprovado mede 156 no mesmo teste. Original 2000x1125, acima de 1920. Não precisa de recorte. Ver alerta sobre o momento da cena."
+  },
+  "cartaz": {
+    "numeroNaFolha": "pt02",
+    "tmdb": "u6gFTFI22YAnjoUCUyRveN48S06.jpg",
+    "largura": 2000,
+    "altura": 3000,
+    "idioma": "pt-BR",
+    "tipo": "arte",
+    "recorte": null,
+    "enviadoPor": "Angela_MV",
+    "motivo": "Pôster pt-BR com o título certo, ADVOGADO DO DIABO, sobre a arte oficial de Milton com as mãos nos ombros de Kevin, fundo vermelho. Limpo: sem bloco de créditos, sem nomes, sem marca d'água. O letreiro tem o mesmo desenho do cartaz brasileiro de cinema da Warner (pt07), o que indica a tipografia do lançamento no Brasil. É o pôster que a página pt-BR do TMDB mostra (og:image). w780 real 780x1170. O título fica legível em 500 px (conferido na prévia)."
+  },
+  "direcao": {
+    "numeroNaFolha": "bd06",
+    "tmdb": "pBU2NhLupLmuqaKp3JfcFCrF7q5.jpg",
+    "largura": 1920,
+    "altura": 1080,
+    "idioma": "xx",
+    "tipo": "still",
+    "recorte": { "x": 0.12, "y": 0, "largura": 0.5, "altura": 1 },
+    "enviadoPor": "Angela_MV",
+    "motivo": "Kevin e Milton de sobretudo escuro conversando na calçada diante das colunas de um tribunal de Nova York. Sem recorte, o corte 720x1200 attention cortava o rosto de Kevin na borda esquerda. Com o recorte {x 0.12, y 0, largura 0.5, altura 1}, o script parte do original (960x1080 de área) e o corte 720x1200 attention mostra Kevin inteiro, de perfil, com a mão estendida; as colunas claras ficam no alto e o sobretudo escuro ocupa a metade de baixo, área escura para o nome. Luminância média do centro: 58. No 16:10 o quadro inteiro mostra os dois homens (esta é a cena 2, sem recorte). Original 1920x1080. Milton sai do recorte vertical: ver alerta."
+  },
+  "cenas": [
+    {
+      "numeroNaFolha": "bd10",
+      "tmdb": "bHjrGR0Fzn4QEBhvjiwdyMPaYVH.jpg",
+      "largura": 2000,
+      "altura": 1125,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "motivo": "Igual ao hero: Kevin de óculos no tribunal de Gainesville, plateia atrás. bd22 (5fXILYXBTVWFumFa0FKPJYOKXCD.jpg) é o mesmo quadro em 1920x1080."
+    },
+    {
+      "numeroNaFolha": "bd06",
+      "tmdb": "pBU2NhLupLmuqaKp3JfcFCrF7q5.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "motivo": "Igual à direção, sem recorte: Kevin e Milton de sobretudo diante das colunas do tribunal, os dois inteiros até a cintura, árvores sem folhas. bd31 (sQPwvY7DcD6tSxVug8qyPBAzk1M.jpg) é o mesmo quadro, com outra cor."
+    },
+    {
+      "numeroNaFolha": "bd05",
+      "tmdb": "tfu9nWT1VpxF4lN8eLfKGNS51aa.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "motivo": "Milton e Kevin no vagão de metrô lotado, Milton de olhos arregalados falando para a câmera, Kevin de lado. Interior escuro, passageiros ao fundo. Sem violência no quadro. Momento exato não conferido em vídeo; não há nada do final."
+    },
+    {
+      "numeroNaFolha": "bd26",
+      "tmdb": "1xnmUMFBQz3QQf0I67NVgkWBOYb.jpg",
+      "largura": 2234,
+      "altura": 1257,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "motivo": "Mary Ann rindo ao celular enquanto Kevin a abraça por trás, num gramado com cerca de arame e árvores. A única cena do casal na galeria, em clima leve. Blusa sem mangas, sem nudez. Momento exato não identificado."
+    },
+    {
+      "numeroNaFolha": "bd29",
+      "tmdb": "5qJ1TXmaEW2AZs2WGXbplg6auwC.jpg",
+      "largura": 2239,
+      "altura": 1259,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "motivo": "Milton de boina e lenço no pescoço diante de Kevin de capa bege, numa rua de Chinatown, sob o letreiro DOUBLE HAPPY RICE SHOPPE e cartazes em chinês (texto diegético, não é título). Figurino de rua diferente dos outros quadros. Momento exato não identificado."
+    },
+    {
+      "numeroNaFolha": "bd20",
+      "tmdb": "uEQGNoXSostlkVqQp3ueusI4jtv.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "motivo": "Plano mais fechado da mesma conversa da cena 2: Kevin encara Milton, que aparece de perfil, colunas desfocadas ao fundo. Outro enquadramento e outro ângulo, não o mesmo quadro; conta como still distinto, mas é a mesma cena da direção (ver alerta)."
+    }
+  ],
+  "cenasOpcionaisComRecorte": [
+    {
+      "numeroNaFolha": "bd29",
+      "tmdb": "5qJ1TXmaEW2AZs2WGXbplg6auwC.jpg",
+      "recorte": { "x": 0, "y": 0.28, "largura": 0.62, "altura": 0.72 },
+      "pixelsNoOriginal": "1388x906",
+      "motivo": "Retrato de Milton de boina e lenço, com parte do letreiro RICE SHOPPE atrás (texto diegético). Sugerida como cena 7. Não é still distinto."
+    },
+    {
+      "numeroNaFolha": "bd20",
+      "tmdb": "uEQGNoXSostlkVqQp3ueusI4jtv.jpg",
+      "recorte": { "x": 0, "y": 0, "largura": 0.5, "altura": 1 },
+      "pixelsNoOriginal": "1920x2160",
+      "motivo": "Retrato de Kevin de sobretudo e gravata listrada, olhar fechado, colunas atrás. Sugerida como cena 8. Não é still distinto."
+    },
+    {
+      "numeroNaFolha": "bd20",
+      "tmdb": "uEQGNoXSostlkVqQp3ueusI4jtv.jpg",
+      "recorte": { "x": 0.45, "y": 0, "largura": 0.55, "altura": 1 },
+      "pixelsNoOriginal": "2112x2160",
+      "motivo": "Milton de perfil. Só se quiser mais um item; repetiria o bd20 pela terceira vez."
+    }
+  ],
+  "descartadas": [
+    { "tmdb": "bFRyrzb16IqM8hTmxT0z1nCaqhr.jpg", "motivo": "bd01: arte do cartaz, rostos de Milton e Kevin sobre chamas e prédios; não é quadro do filme." },
+    { "tmdb": "2Y6Q7eYDXoolcHjYCAyJQlE2CVT.jpg", "motivo": "bd02: arte do cartaz, Milton com as mãos nos ombros de Kevin sobre fundo vermelho." },
+    { "tmdb": "gcgzxfjoThN4x0qqnDT4HDLxibk.jpg", "motivo": "bd03: arte com chamas, Milton, Kevin e Mary Ann (a do cartaz brasileiro de cinema)." },
+    { "tmdb": "i9lR2jLV0dHVfVs1u6QqqbQAE9I.jpg", "motivo": "bd04: variante da arte de bd02." },
+    { "tmdb": "d1m5SWHs5Qb1rtn9QCIayF3uQju.jpg", "motivo": "bd08: arte do cartaz em plano aberto, com a mesa vermelha." },
+    { "tmdb": "jIpNT2NfgUCANuiYXchsEIq2wr7.jpg", "motivo": "bd09: variante de bd08." },
+    { "tmdb": "1h1arpHTQucAzBRmGRsy4vdln2c.jpg", "motivo": "bd11: variante da arte de bd03." },
+    { "tmdb": "uJLoznYeXLLO8FIUDCHeBFFGJwV.jpg", "motivo": "bd12: variante de bd08." },
+    { "tmdb": "76eXfWh1c2MZeEUbFWTdxvkVs4l.jpg", "motivo": "bd14: variante de bd02." },
+    { "tmdb": "37SgICpHPVxEepfPwPGJA37ZcnM.jpg", "motivo": "bd16: montagem de duas artes do cartaz." },
+    { "tmdb": "h1h4krP9ZRuEqrgLTK5Q6slsAdc.jpg", "motivo": "bd21: variante da arte de bd03." },
+    { "tmdb": "qFwqv5GQuST4dcjzPnCziwcgOls.jpg", "motivo": "bd24: variante de bd02." },
+    { "tmdb": "3uDH5XuVWWMkp8vJN4FZgR8jPJE.jpg", "motivo": "bd25: ilustração dos dois de perfil, desenho e não quadro do filme." },
+    { "tmdb": "jd61mlFIUNSdgjWsRDNBZ7CQlyl.jpg", "motivo": "bd07: Milton de camisa aberta e colete ao lado de Christabella, diante da parede esculpida do escritório: o confronto final." },
+    { "tmdb": "icCPL3avmiJGO3Xhbv9g48eP0jh.jpg", "motivo": "bd13: mesmo plano de bd07, 1280x720. Final." },
+    { "tmdb": "305u873OUAuPioCK1VAfgrXSpA2.jpg", "motivo": "bd15: mesmo plano de bd07, 3840x2160. Final." },
+    { "tmdb": "mvfn7vr1f7BYFWJkvd0f3z4V4Op.jpg", "motivo": "bd27: mesmo plano de bd07, outro corte. Final." },
+    { "tmdb": "bh0wmDor3QWMSE8deX1BlYM6k9a.jpg", "motivo": "bd19: Milton gritando diante de fogo e clarão: clímax." },
+    { "tmdb": "yNdiYURB73SEST2xrtWUVoyZU4n.jpg", "motivo": "bd23: Milton envolto em chamas: clímax." },
+    { "tmdb": "lMWPM6P6TqPWTKY3vEGtbWTSyo1.jpg", "motivo": "bd28: Milton gritando diante da parede esculpida: clímax." },
+    { "tmdb": "ilNusmplv8rSG5DRWFF83gTRfbX.jpg", "motivo": "bd30: Milton gritando entre chamas: clímax." },
+    { "tmdb": "45iuYvhUEEdvI8RBEY0K7p4CgYa.jpg", "motivo": "bd33: Milton de braços abertos, camisa clara aberta, colete e paletó escuro, o mesmo figurino de bd07 e bd28: confronto final." },
+    { "tmdb": "y7z2l0V9U50FnKMtQH76m9YsWP7.jpg", "motivo": "bd38 (3840x2160): Milton atrás do ombro de Kevin, fundo escuro com luz alaranjada. Seria a melhor composição para o hero, mas o cabelo solto de Milton e o colarinho claro aberto sob o paletó escuro parecem o figurino do confronto final (bd33, do mesmo enviador, backdrop_data). Momento não confirmado; fora por precaução. Também é digitalização de foto com grão grosso (conferido em 1:1)." },
+    { "tmdb": "qK91OWEeU3DWQe8dqhxgM1HnK5f.jpg", "motivo": "bd17: mulher de braços erguidos tirando uma peça de roupa, com o rosto deformado em demônio: horror explícito e ombro nu." },
+    { "tmdb": "hrNQNV4XmxUUuhhnn5xi6w1f3Nf.jpg", "motivo": "bd18: mesma cena de bd17, antes da transformação; ombros nus e roupa sendo tirada. Fora por nudez possível." },
+    { "tmdb": "vvWb29HGIajPeMF5XUjX7dxktJy.jpg", "motivo": "bd34: pintura de três figuras de túnica branca, uma acorrentada, com torsos nus. Não identifiquei como quadro do filme." },
+    { "tmdb": "iCsItMXy5YyyxT6Mar2BfEPTl4k.jpg", "motivo": "bd35: pintura semelhante a bd34. Não identifiquei como quadro do filme." },
+    { "tmdb": "idnYnxe0VxFzd9t9K3WWhvkOYy3.jpg", "motivo": "bd36: pintura de cidade antiga em destruição, com estátua; 1280x720. Não é quadro do filme." },
+    { "tmdb": "xxrB5SDyoik01qMmYRDKhtxEPyY.jpg", "motivo": "bd37: pintura de cidade antiga com colunas e barcos. Não é quadro do filme." },
+    { "tmdb": "5fXILYXBTVWFumFa0FKPJYOKXCD.jpg", "motivo": "bd22: mesmo quadro do hero (bd10), menor (1920x1080)." },
+    { "tmdb": "sQPwvY7DcD6tSxVug8qyPBAzk1M.jpg", "motivo": "bd31: mesmo quadro da direção (bd06), cor mais fria; mesma nitidez." },
+    { "tmdb": "sZd10rPgTOtdiuLhMh2QqKznFCO.jpg", "motivo": "bd-pt01 (pt-BR): arte do cartaz com o letreiro ADVOGADO DO DIABO." },
+    { "tmdb": "AtnrdeG0zHnuuZzfcmckscsRDWl.jpg", "motivo": "bd-pt02 (pt-PT): arte com o letreiro O ADVOGADO DO DIABO." },
+    { "tmdb": "dFcelT7wWUK9W3CRqivn7sZ03rS.jpg", "motivo": "bd-pt03 (pt-PT): arte com o letreiro ADVOGADO DO DIABO." },
+    { "tmdb": "A5ch2nerUNv1WE9ZfK3rRu8RYH7.jpg", "motivo": "bd-de01: arte com letreiro em alemão e nomes." },
+    { "tmdb": "2wxTPnkbEvTqubWORLOx6suuRm3.jpg", "motivo": "bd-de02: arte com letreiro em alemão." },
+    { "tmdb": "noSIOqObckW8ZjSAZbxRkh184xp.jpg", "motivo": "bd-es01: arte com letreiro em espanhol." },
+    { "tmdb": "idGLVhprr40NYWoP0H807jCPFNg.jpg", "motivo": "bd-fi01: arte com letreiro em finlandês." },
+    { "tmdb": "vSJygMBUztULotLSMvVyZbVsH8h.jpg", "motivo": "bd-fr01: arte com letreiro em francês." },
+    { "tmdb": "67JnfDArxbzAIZ7vBe9ktB2JpMA.jpg", "motivo": "bd-en01: arte com letreiro DEVIL'S ADVOCATE." },
+    { "tmdb": "6xCWiQIS7MxxD6r9nG8kqEDXlQM.jpg", "motivo": "bd-en02: arte com letreiro e nomes." },
+    { "tmdb": "wATJYhxRQdQ1bSycYGq9TqAsp5V.jpg", "motivo": "bd-en03: arte com letreiro." },
+    { "tmdb": "kPVU6WysIkc4A9BMhrbJuKYhxuP.jpg", "motivo": "bd-en04: close de Milton com letreiro por cima." },
+    { "tmdb": "xfxFK4Xii6XfUPOLGMjhx0CYylc.jpg", "motivo": "bd-en05: arte com letreiro." },
+    { "tmdb": "zBunWM8UzOrgwEswq1FArpBsECD.jpg", "motivo": "bd-it01: arte com letreiro em italiano." },
+    { "tmdb": "rLaoPzI9OAzP3sbtzbDSUM21xbl.jpg", "motivo": "bd-ru01: montagem de artes com letreiro em russo." },
+    { "tmdb": "j7ONXJUnyp8KZ23j3Uku4Ot5fB7.jpg", "motivo": "Cartaz pt07 (pt-BR, 1000x1500, enviado por wxrl): o cartaz brasileiro de cinema, digitalizado. Tem \"Warner Bros. apresenta\", o bloco de créditos em português, a frase \"O mal tem seus meios de vencer.\" e www.warnerbros.com.br. É a procedência mais segura, mas tem bloco de créditos e logotipos, e só existe em 1000 px. Alternativa se o dono preferir o cartaz original." },
+    { "tmdb": "nnr27qKWwPLqUgg46LaQksUd9YI.jpg", "motivo": "Cartaz pt03 (pt-BR, 2000x3000, CapasBR): mesma arte, título no alto com os nomes KEANU REEVES e AL PACINO. Limpo também; segunda opção." },
+    { "tmdb": "ap3w0h5mjY2kbYULJ73Ae2Hcip9.jpg", "motivo": "Cartaz pt04 (pt-BR, 960x1440): mesma arte, mais escura e menor." },
+    { "tmdb": "berzKDnaOCkkY5k5EytY8DPH9Lp.jpg", "motivo": "Cartaz pt06 (pt-BR, 1000x1500): mesma composição de pt02, menor." },
+    { "tmdb": "qL17FxDhLDeTdgZxOg2MQrY8PMv.jpg", "motivo": "Cartaz pt01 (pt-PT, principal e travado do idioma pt): pôster de Portugal." },
+    { "tmdb": "9LGVfFAa7YHvBCJ2DDKZZEwR1lg.jpg", "motivo": "Cartaz pt05 (pt-PT, travado): pôster de Portugal." }
+  ],
+  "reservas": [
+    {
+      "numeroNaFolha": "bd32",
+      "tmdb": "5NnIe9Cishr5EcrVhMlEcjxNvRr.jpg",
+      "tamanho": "1920x1080",
+      "nota": "Milton muito perto de Mary Ann, que está de olhos fechados, de alcinha preta e colar de pérolas, com o braço erguido ajeitando o cabelo. Sem nudez. Ficou fora porque mostra Milton seduzindo Mary Ann, e a trama depois trata do estupro dela por Milton (sinopse da Wikipedia). O corte 720x1200 attention cai no braço. Entra só se o dono aceitar."
+    }
+  ],
+  "alertas": [
+    "Hero e cena 1 (bd10): o filme abre no tribunal de Gainesville e volta a ele no fim (sinopse da Wikipedia: Kevin se vê de novo no tribunal, no recesso do julgamento de Gettys). Não consegui provar se este quadro é do começo ou do fim. Visualmente é o mesmo lugar e o mesmo figurino do começo, e o quadro não mostra nada que só o final revela. Se o dono preferir zero dúvida, a troca de hero é bd20 (uEQGNoXSostlkVqQp3ueusI4jtv.jpg, 3840x2160), com os dois atores, mas com o centro claro (luminância 112, colunas cinza), e no celular o corte attention mostra só o perfil de Milton.",
+    "Hero: o julgamento de Gettys é sobre abuso de uma criança (sinopse da Wikipedia). O quadro não mostra a vítima nem o réu, só Kevin e a plateia. Textos que citem a imagem devem descrever só o que se vê.",
+    "Faltam cenas: o TMDB tem 38 backdrops sem idioma e só 6 stills distintos aceitáveis. Os outros são arte do cartaz (13), plano do confronto final (9, contando bd38 por precaução), horror com nudez possível (2), pinturas que não são quadros do filme (4) e duplicatas (2). Os 15 backdrops com idioma têm todos letreiro. A galeria vai com 6 stills; docs/FASE2.md aceita 6 sem buracos e o site repete até 14.",
+    "Para completar a galeria, como em Late Night with the Devil, ficam três recortes em cenasOpcionaisComRecorte. Recomendo os dois primeiros como cenas 7 e 8 (Milton de boina; Kevin diante do tribunal). Todos têm mais de 1280 px de largura no original do recorte.",
+    "Cenas 2 e 6 são a mesma conversa diante do tribunal, em dois enquadramentos diferentes (bd06 aberto, bd20 fechado). O recorte sugerido para a cena 8 também sai de bd20.",
+    "Direção com recorte: o painel 720x1200 mostra só Kevin; Milton fica fora. Sem recorte, o corte attention cortava o rosto de Kevin. O recorte vale só para direcao-720; a cena 2 entra sem recorte.",
+    "Três cenas têm 1920x1080 ou pouco mais no original: bd06, bd05 e bd10 (2000x1125). Todas acima de 1280. O hero tem 2000 de largura, acima de 1920.",
+    "Nenhuma imagem escolhida mostra o final, sangue, ferimento, nudez ou suástica. O confronto final (Milton e Christabella diante da parede esculpida, Milton em chamas) tem 9 imagens no TMDB e todas ficaram fora.",
+    "Cartaz: o escolhido (pt02) foi enviado por usuário do TMDB (Angela_MV) e não está travado. A arte é a oficial e o letreiro tem o mesmo desenho do cartaz brasileiro de cinema (pt07). Não confirmei se o arquivo é de distribuidora ou de streaming. Se o dono quiser procedência segura, pt07 é o cartaz brasileiro da Warner, com créditos e logotipos.",
+    "Momento exato não conferido em vídeo para bd05 (metrô), bd26 (casal no gramado) e bd29 (Chinatown). Nenhum deles tem sinal do final: figurino e lugares diferentes dos planos do confronto final.",
+    "Nota para a ficha, fora do papel de imagens: a duração diverge, TMDB 2h 23m e AdoroCinema 2h 20min. A estreia no Brasil bate: 01/01/1998 no TMDB e no AdoroCinema. O cartaz brasileiro (pt07) credita \"baseado no romance de Andrew Neiderman\" e \"escrito por Jonathan Lemkin e Tony Gilroy\"."
+  ],
+  "totais": {
+    "backdropsSemIdioma": 38,
+    "backdropsComIdioma": 15,
+    "postersPt": 7,
+    "postersPtBR": 5,
+    "postersOutros": 83,
+    "imagensVistas": 143
+  },
+  "folhasDeContato": [
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-backdrops-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-backdrops-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-backdrops-3.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-backdrops-4.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-backdrops-idiomas.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-posters-pt-xx.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-posters-en.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-posters-outros-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-posters-outros-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-posters-outros-3.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-finalistas-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-finalistas-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-cartaz-ptbr.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-recortes-cenas.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/folha-cenas-escolhidas.jpg"
+  ],
+  "previasDeRecorte": [
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/previa-hero.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/previa-direcao-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/previa-direcao-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/previa-direcao-recorte.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/folhas/previa-final-hero-direcao-cartaz.jpg"
+  ],
+  "verificacaoTamanhos": "HEAD 200 image/jpeg no original e na versão usada (w1280 nas cenas, w780 no cartaz) para as 7 escolhidas e 3 alternativas; tamanho real lido do cabeçalho JPEG por GET parcial, igual ao da página do TMDB em todas. Detalhe em tamanhos.json. Luminância do centro calibrada contra os heros publicados em public/assets/img/sessoes (de 17 a 177 no corte 720x1200 attention; Laranja Mecânica 69; túnel reprovado 156).",
+  "fontes": {
+    "filme": "https://www.themoviedb.org/movie/1813-the-devil-s-advocate?language=pt-BR",
+    "backdrops": "https://www.themoviedb.org/movie/1813-the-devil-s-advocate/images/backdrops?image_language=xx",
+    "backdropsOutrosIdiomas": "https://www.themoviedb.org/movie/1813-the-devil-s-advocate/images/backdrops?image_language={pt|de|es|fi|fr|en|it|ru}",
+    "postersPt": "https://www.themoviedb.org/movie/1813-the-devil-s-advocate/images/posters?image_language=pt",
+    "postersOutros": "https://www.themoviedb.org/movie/1813-the-devil-s-advocate/images/posters?image_language=<idioma> (22 idiomas)",
+    "cdn": "https://image.tmdb.org/t/p/{original|w1280|w780}/<arquivo>",
+    "sinopse": "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+    "adorocinema": "https://www.adorocinema.com/filmes/filme-5571/"
+  },
+  "dataDaConsulta": "09/12/2026",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/imagens.json"
+}

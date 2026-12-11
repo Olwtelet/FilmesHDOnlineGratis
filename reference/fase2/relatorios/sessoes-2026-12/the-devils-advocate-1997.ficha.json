@@ -1,0 +1,407 @@
+{
+  "slug": "the-devils-advocate-1997",
+  "proposta": {
+    "titulo": "Advogado do Diabo",
+    "tituloOriginal": "The Devil's Advocate",
+    "ano": 1997,
+    "direcao": "Taylor Hackford",
+    "duracao": 144,
+    "classificacao": "18",
+    "generos": ["Terror", "Suspense", "Drama"],
+    "categoria": "Terror",
+    "sinais": ["terror", "suspense", "drama", "perturbador", "clássico", "indicação-da-semana"],
+    "tmdb": 1813,
+    "imdb": "tt0118971",
+    "trailer": {
+      "youtube": "etrZJJC4ox8",
+      "canal": "Warner Bros. Rewind",
+      "idioma": "en",
+      "tituloVideo": "The Devil's Advocate - Trailer #1"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Jonathan Lemkin & Tony Gilroy" },
+        { "funcao": "Obra original", "nome": "Andrew Neiderman" },
+        { "funcao": "Fotografia", "nome": "Andrzej Bartkowiak" },
+        { "funcao": "Música", "nome": "James Newton Howard" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Arnon Milchan" },
+        { "funcao": "Produção", "nome": "Arnold Kopelson" },
+        { "funcao": "Produção", "nome": "Anne Kopelson" }
+      ],
+      "elenco": [
+        { "funcao": "Kevin Lomax", "nome": "Keanu Reeves" },
+        { "funcao": "John Milton", "nome": "Al Pacino" },
+        { "funcao": "Mary Ann Lomax", "nome": "Charlize Theron" },
+        { "funcao": "Eddie Barzoon", "nome": "Jeffrey Jones" },
+        { "funcao": "Alice Lomax", "nome": "Judith Ivey" },
+        { "funcao": "Christabella", "nome": "Connie Nielsen" }
+      ]
+    },
+    "nota": "Sem tituloCurto (17 caracteres, limite 32) e sem direcaoCurta (15 caracteres, limite 26). No JSON da sessão, o elenco usa o personagem em \"funcao\", como nas sessões publicadas. Sessão: sábado 19/12/2026, 20:30, Sala 24 (dado do proprietário, não pesquisado aqui)."
+  },
+  "tituloBrasil": {
+    "valor": "Advogado do Diabo",
+    "confere": true,
+    "fontes": [
+      "https://www1.folha.uol.com.br/fsp/ilustrad/fq010112.htm",
+      "https://www.adorocinema.com/filmes/filme-5571/",
+      "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+      "https://tv.apple.com/br/movie/advogado-do-diabo/umc.cmc.6xlnc88ukwbgt8lxv6hwn24eh",
+      "https://www.primevideo.com/-/pt/detail/0U43X4HH2Q1YGFIM6H9S4YEMBU",
+      "https://www.wikidata.org/wiki/Q224647"
+    ],
+    "nota": "É o título de lançamento no Brasil, sem artigo. A fonte primária é a Folha de S.Paulo de 01/01/1998, seção Cinema/Estreia: \"'Advogado do Diabo' é um pecado total\", com a ficha \"Filme: Advogado do Diabo\". Confirmam AdoroCinema, Wikipedia pt (título-bra), Apple TV Brasil e Prime Video Brasil (título da página). \"O Advogado do Diabo\", com artigo, é o título de Portugal (Wikipedia pt, título-prt), e aparece também na HBO Max Brasil e no JustWatch Brasil. O Wikidata não tem rótulo em português; os apelidos pt são \"O Advogado do Diabo\" e \"Advogado do Diabo\". O romance saiu no Brasil com o mesmo título, Advogado do Diabo (DarkSide Books, selo Macabra; https://www.amazon.com.br/dp/6555981997). São 17 caracteres: não precisa de tituloCurto."
+  },
+  "tituloOriginal": "The Devil's Advocate",
+  "tituloOriginalNota": "Recomendo \"The Devil's Advocate\", como na tabela do proprietário, no Wikidata (P1476), na BBFC (cinema, 1997), no Box Office Mojo, no AFI e na Wikipedia en. A Wikipedia en registra que o filme foi lançado comercialmente como \"Devil's Advocate\", sem o artigo. O trailer de cinema confirma as duas formas: a arte do título em chamas diz \"DEVIL'S ADVOCATE\", e o bloco de créditos do mesmo trailer diz \"THE DEVIL'S ADVOCATE\", entre aspas. Não vi o letreiro de abertura do longa.",
+  "tmdb": 1813,
+  "imdb": "tt0118971",
+  "identidadeFontes": {
+    "tmdb": "Wikidata P4947 = 1813 e o link \"Read More on The Movie DB\" da página do AFI (https://watch.afi.com/movie/devil-s-advocate) para themoviedb.org/movie/1813. A página do TMDB não abriu: devolveu 403 com a tela \"Just a moment... Checking your browser\" (desafio antirrobô). Não contornei. Nenhum dado desta ficha vem do TMDB.",
+    "imdb": "Wikidata P345, Box Office Mojo (/title/tt0118971/), AFI (link para imdb.com/title/tt0118971) e Wikipedia pt (código-IMDB 0118971). O IMDb não foi aberto: devolve 403 ao curl."
+  },
+  "wikipedia": "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+  "ano": {
+    "recomendado": 1997,
+    "estreiaMundial": "1997-10-13, premiere em Hollywood/Westwood, Los Angeles. Só uma fonte, e vista apenas no resultado de busca: registro da Reuters Screenocean (https://reuters.screenocean.com/record/387241), que ao ser aberto redirecionou para a página inicial. Não confirmado.",
+    "ondeEstreou": "Estados Unidos. Não achei exibição em festival antes do lançamento.",
+    "lancamentoComercial": "1997-10-17, Estados Unidos, Warner Bros. (Wikipedia en; Box Office Mojo, \"Earliest Release Date Fri Oct 17, 1997 (Domestic)\"; AFI, \"Release: October 17, 1997\"; Wikipedia pt).",
+    "lancamentoBrasil": "1998-01-01. Folha de S.Paulo de quinta, 01/01/1998: \"Quando: a partir de hoje, nos cines Lar Center 1, Astor, Eldorado 4 e circuito\". Confirmam AdoroCinema (\"1 de janeiro de 1998, No cinema\") e Wikipedia pt, que cita a Folha. O Prime Video Brasil mostra 1998 no selo de ano, que é o do lançamento brasileiro.",
+    "anoTmdb": null,
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+      "https://www.boxofficemojo.com/title/tt0118971/",
+      "https://watch.afi.com/movie/devil-s-advocate",
+      "https://www.wikidata.org/wiki/Q224647",
+      "https://www.bbfc.co.uk/release/the-devils-advocate-q29sbgvjdglvbjpwwc0xmdezndi1",
+      "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+      "https://www1.folha.uol.com.br/fsp/ilustrad/fq010112.htm",
+      "https://www.adorocinema.com/filmes/filme-5571/"
+    ],
+    "nota": "Pelo critério do catálogo, o ano é o da primeira exibição pública. Todas as datas candidatas caem em 1997: premiere em 13/10/1997 (fonte única, não confirmada), lançamento nos Estados Unidos em 17/10/1997 (Wikipedia en, Box Office Mojo, AFI) e classificação de cinema da BBFC em 31/10/1997. A crítica da Variety é de 10/10/1997 (Wikipedia en), de sessão para a imprensa. O Wikidata dá 1997 e, para a Alemanha, 22/01/1998. O Brasil recebeu o filme em 01/01/1998, o que não muda o ano. Ano do slug confirmado: 1997. O ano do TMDB não foi lido (página bloqueada)."
+  },
+  "direcao": {
+    "valor": "Taylor Hackford",
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+      "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+      "https://www.wikidata.org/wiki/Q224647",
+      "https://www.boxofficemojo.com/title/tt0118971/credits/",
+      "https://www.bbfc.co.uk/release/the-devils-advocate-q29sbgvjdglvbjpwwc0xmdezndi1",
+      "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+      "https://www.youtube.com/watch?v=etrZJJC4ox8"
+    ],
+    "nota": "No bloco de créditos do trailer de cinema: \"A Taylor Hackford film\" e \"Directed by Taylor Hackford\". 15 caracteres: não precisa de direcaoCurta."
+  },
+  "duracao": {
+    "recomendado": 144,
+    "porFonte": [
+      { "fonte": "BBFC, cópia de cinema classificada em 31/10/1997 (Warner Brothers): 143m 44s", "minutos": 144, "url": "https://www.bbfc.co.uk/release/the-devils-advocate-q29sbgvjdglvbjpwwc0xmdezndi1" },
+      { "fonte": "Wikipedia en (infobox 144; comentário no código: \"Theatrical runtime: 143:44\", citando a BBFC)", "minutos": 144, "url": "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159" },
+      { "fonte": "Wikipedia pt", "minutos": 144, "url": "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396" },
+      { "fonte": "Wikidata P2047", "minutos": 144, "url": "https://www.wikidata.org/wiki/Q224647" },
+      { "fonte": "Box Office Mojo (2 hr 24 min)", "minutos": 144, "url": "https://www.boxofficemojo.com/title/tt0118971/" },
+      { "fonte": "HBO Max Brasil (2h 24m)", "minutos": 144, "url": "https://www.hbomax.com/br/pt/movie/05e74132-dfa7-40ef-963c-20338f3e1624" },
+      { "fonte": "JustWatch Brasil (2h 24min)", "minutos": 144, "url": "https://www.justwatch.com/br/filme/advogado-do-diabo" },
+      { "fonte": "BBFC, \"Director's Cut\" em vídeo, classificado em 29/10/2014 (Warner Home Video): 143m 54s", "minutos": 144, "url": "https://www.bbfc.co.uk/release/the-devils-advocate-directors-cut-q29sbgvjdglvbjpwwc0xmdi1ndc1" },
+      { "fonte": "BBFC, vídeo de 1998 (Warner Home Video): 137m 55s e 138m 1s; streaming HBO Max no Reino Unido, 2026: 137m 58s", "minutos": 138, "url": "https://www.bbfc.co.uk/release/the-devils-advocate-q29sbgvjdglvbjpwwc0xmdezndi1" },
+      { "fonte": "AdoroCinema (2h 20min)", "minutos": 140, "url": "https://www.adorocinema.com/filmes/filme-5571/" },
+      { "fonte": "Prime Video Brasil (2 h 14 min; o JSON da página dá 8088 s)", "minutos": 135, "url": "https://www.primevideo.com/-/pt/detail/0U43X4HH2Q1YGFIM6H9S4YEMBU" },
+      { "fonte": "Apple TV Brasil (2h 10m)", "minutos": 130, "url": "https://tv.apple.com/br/movie/advogado-do-diabo/umc.cmc.6xlnc88ukwbgt8lxv6hwn24eh" },
+      { "fonte": "AFI, página de divulgação (Duration: 130 min; texto da All Movie Guide)", "minutos": 130, "url": "https://watch.afi.com/movie/devil-s-advocate" }
+    ],
+    "nota": "Recomendo 144. É a cópia de cinema medida pela BBFC (143m 44s) e o valor das duas Wikipedias, do Wikidata, do Box Office Mojo, da HBO Max e do JustWatch. O \"Director's Cut\" de 2014 tem 143m 54s, praticamente a mesma duração. Os 138 min das cópias britânicas de vídeo e streaming batem com a aceleração do PAL (143m 44s x 24/25 = 137m 59s) e não se aplicam. Os valores de 130 a 140 (AdoroCinema, Prime Video, Apple TV, AFI) não têm origem explicada e ficam como divergência; não encontrei versão do filme com essas durações. O catálogo AFI (catalog.afi.com) não abriu: desafio antirrobô da Cloudflare, não contornado."
+  },
+  "classificacao": {
+    "valor": "18",
+    "detalhe": "Não recomendado para menores de 18 anos. Indicação publicada pelas plataformas brasileiras com o número sem a letra A, o que, pelo critério do catálogo, é classificação do Ministério da Justiça exibida pela plataforma (central de ajuda da HBO Max, https://help.hbomax.com/br/Answer/Detail/000002586). Não é portaria: o DOU não pôde ser consultado (ver tentativasDOU).",
+    "fonte": "https://www.primevideo.com/-/pt/detail/0U43X4HH2Q1YGFIM6H9S4YEMBU",
+    "fonteDescricao": "Prime Video Brasil, página \"Advogado do Diabo\" (direção Taylor Hackford; elenco Keanu Reeves, Al Pacino, Charlize Theron; Warner Bros.; para alugar). Selo da classificação: imagem maturity-ratings-logos/png/djctq/18.png, sem o \"a\" de autoclassificação, com o texto \"Não recomendado para menores de 18 anos\".",
+    "modalidade": "Loja digital",
+    "dataConsulta": "09/12/2026",
+    "confirmam": [
+      "HBO Max Brasil, \"Classificação 18\", número sem a letra A (página \"O Advogado do Diabo\", 1997, 2h 24m, direção Taylor Hackford, roteiro Jonathan Lemkin e Tony Gilroy). A página avisa que o título não está disponível para assistir no país agora, mas mantém a classificação. https://www.hbomax.com/br/pt/movie/05e74132-dfa7-40ef-963c-20338f3e1624",
+      "Filmow, \"18 - Não recomendado para menores de 18 anos\": visto só no resultado de busca. A página devolveu 403 ao curl e não foi conferida. https://filmow.com/advogado-do-diabo-t4356/"
+    ],
+    "divergem": [
+      "JustWatch Brasil: 16, sem dizer a origem. Agregador; só vale como indício. https://www.justwatch.com/br/filme/advogado-do-diabo",
+      "Apple TV Brasil: \"Classificação AL, L (Livre para Todos os Públicos)\", com os avisos \"Violência, Conteúdo Sexual\" na mesma linha. AL é autoclassificação da plataforma, e o Livre contradiz os próprios avisos. Descartado como não confiável. https://tv.apple.com/br/movie/advogado-do-diabo/umc.cmc.6xlnc88ukwbgt8lxv6hwn24eh"
+    ],
+    "tentativasDOU": [
+      "Busca do DOU (https://www.in.gov.br/consulta/-/buscar/dou?q=\"Advogado do Diabo\"): o servidor respondeu 302 para https://www.gov.br/imprensanacional/pt-br, com fetch do Node e com curl, com e sem user agent de navegador.",
+      "Controle: a URL da portaria já registrada de Entrevista com o Demônio (in.gov.br/web/dou/-/portaria-cpcind/senajus/mjsp-n-1.083-...) e as páginas in.gov.br/leiturajornal, /consulta e a raiz também redirecionaram para a mesma página. O in.gov.br inteiro estava fora do alcance do curl nesta consulta; não foi uma busca sem resultado.",
+      "A página nova da Imprensa Nacional tem um bloco \"Busca DOU\" que só carrega com JavaScript. Não usei navegador.",
+      "Portal de consulta do ClassInd (classindportal.mj.gov.br/consulta-filmes e a API /api/solicitacao-classificacao-consultas/list): conexão encerrada pelo servidor (curl, erro 56).",
+      "Busca na web por portaria ou classificação de \"Advogado do Diabo\": nenhum resultado específico."
+    ],
+    "outrasEncontradas": [
+      "Netflix Brasil: o título 1181732 (ID do Wikidata) responde 404 no Brasil. Sem dado.",
+      "IMDb (certificados): não lido, 403 ao curl.",
+      "Fora do Brasil, não aplicáveis: Estados Unidos R (Box Office Mojo, AFI); Reino Unido 18 (BBFC 1997, \"strong violence, language and sex\"), com descritores de linguagem, violência, sexo, nudez, suicídio e referências a violência sexual."
+    ],
+    "nota": "Duas plataformas brasileiras, com o filme certo e o número sem a letra A, dão 18. A única fonte com idade menor é o JustWatch (16), agregador sem origem. Mesmo que houvesse dúvida, o critério manda ficar com a mais restritiva entre as confiáveis: 18. Se o DOU voltar a responder, vale repetir a busca por \"Advogado do Diabo\" e por \"Taylor Hackford\"."
+  },
+  "generos": ["Terror", "Suspense", "Drama"],
+  "generosFontes": "Wikipedia pt: suspense, terror e drama (a mesma trinca). Wikipedia en: \"supernatural horror film\"; o filme ganhou o Saturn de melhor filme de terror. HBO Max Brasil: Drama, Terror, Oculto, Mistério & Suspense. Apple TV Brasil: Terror. BBFC 1997: Drama, Fantasy, Mystery, Thriller; BBFC 2014: Thriller, Drama, Horror. Box Office Mojo: Drama, Fantasy, Mystery, Thriller. Wikidata: terror, fantasia, mistério, suspense, drama, filme satânico. AFI: Drama, Horror, SciFi/Fantasy, Suspense/Thriller. AdoroCinema: Fantasia. JustWatch: Drama, Fantasia, Terror, Mistério & Thriller. Recomendo Terror, Suspense e Drama, todos já no vocabulário do catálogo. \"Fantasia Sombria\" existe no catálogo e seria a alternativa para o terceiro gênero.",
+  "categoria": "Terror",
+  "sinais": ["terror", "suspense", "drama", "perturbador", "clássico", "indicação-da-semana"],
+  "sinaisNota": "Todos já existem no catálogo. \"perturbador\" pelo conteúdo que a BBFC descreve (estupro relatado, suicídio, violência sangrenta). \"clássico\" é escolha editorial: o catálogo já usa o sinal em filmes dos anos 1990 e 2000 (Pulp Fiction, De Olhos Bem Fechados, V de Vingança). O proprietário pode trocar por \"cult\" ou tirar.",
+  "pais": "Estados Unidos e Alemanha",
+  "paisNota": "Wikipedia en e pt, AFI e JustWatch dão Estados Unidos e Alemanha (coprodução; o AdoroCinema lista a Taurus Films entre as produtoras). Wikidata (P495) e AdoroCinema dão só Estados Unidos. A Folha de 1998 diz \"Produção: EUA, 1997\". O país não aparece no site.",
+  "idiomaOriginal": "Inglês",
+  "principais": [
+    {
+      "funcao": "Roteiro",
+      "nome": "Jonathan Lemkin & Tony Gilroy",
+      "fontes": [
+        "https://www.youtube.com/watch?v=etrZJJC4ox8",
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+        "https://www.wikidata.org/wiki/Q224647",
+        "https://www.hbomax.com/br/pt/movie/05e74132-dfa7-40ef-963c-20338f3e1624",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/"
+      ],
+      "nota": "Bloco de créditos do trailer de cinema: \"Screenplay by Jonathan Lemkin and Tony Gilroy\" (lido nas folhas de storyboard do YouTube). 29 caracteres (limite 37). Box Office Mojo e AFI põem Andrew Neiderman entre os roteiristas, mas ele é o autor do romance. O AdoroCinema só traz Tony Gilroy; é omissão, não outra versão do crédito."
+    },
+    {
+      "funcao": "Obra original",
+      "nome": "Andrew Neiderman",
+      "fontes": [
+        "https://www.youtube.com/watch?v=etrZJJC4ox8",
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+        "https://www.hbomax.com/br/pt/movie/05e74132-dfa7-40ef-963c-20338f3e1624",
+        "https://watch.afi.com/movie/devil-s-advocate"
+      ],
+      "nota": "Romance The Devil's Advocate, de 1990 (Wikipedia en: Simon and Schuster). Trailer: \"Based on the novel by Andrew Neiderman\". AdoroCinema: \"Autor da obra original\". HBO Max: \"Baseado na obra original\". No Brasil, o romance saiu como Advogado do Diabo (DarkSide Books, selo Macabra; https://www.amazon.com.br/dp/6555981997). O Wikidata não tem o campo \"baseado em\" (P144) preenchido."
+    },
+    {
+      "funcao": "Fotografia",
+      "nome": "Andrzej Bartkowiak",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+        "https://www.wikidata.org/wiki/Q224647",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/"
+      ],
+      "nota": "Não está no bloco de créditos do trailer."
+    },
+    {
+      "funcao": "Música",
+      "nome": "James Newton Howard",
+      "fontes": [
+        "https://www.youtube.com/watch?v=etrZJJC4ox8",
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+        "https://www.wikidata.org/wiki/Q224647",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/"
+      ],
+      "nota": "Trailer: \"Music by James Newton Howard\". Alternativa para esta vaga ou para a Montagem: Mark Warner (Wikipedia en e pt, Wikidata, Box Office Mojo, AdoroCinema, AFI). A Montagem ficou fora pelo precedente do catálogo: com Obra original, a Montagem sai."
+    }
+  ],
+  "producao": [
+    {
+      "funcao": "Produção",
+      "nome": "Arnon Milchan",
+      "fontes": [
+        "https://www.youtube.com/watch?v=etrZJJC4ox8",
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://www.wikidata.org/wiki/Q224647",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+        "https://www.primevideo.com/-/pt/detail/0U43X4HH2Q1YGFIM6H9S4YEMBU"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Arnold Kopelson",
+      "fontes": [
+        "https://www.youtube.com/watch?v=etrZJJC4ox8",
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://www.wikidata.org/wiki/Q224647",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.primevideo.com/-/pt/detail/0U43X4HH2Q1YGFIM6H9S4YEMBU"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Anne Kopelson",
+      "fontes": [
+        "https://www.youtube.com/watch?v=etrZJJC4ox8",
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.primevideo.com/-/pt/detail/0U43X4HH2Q1YGFIM6H9S4YEMBU"
+      ],
+      "nota": "Ordem do bloco de créditos do trailer: \"Produced by Arnon Milchan, Arnold Kopelson and Anne Kopelson\", a mesma da Wikipedia en, da HBO Max e do Prime Video. Box Office Mojo e Wikipedia pt usam ordem alfabética (Anne, Arnold, Arnon). O Wikidata não traz Anne Kopelson, e o AdoroCinema só traz Arnon Milchan. Produção executiva fica fora, como no padrão do catálogo: Taylor Hackford, Michael Tadross, Erwin Stoff, Barry Bernardi e Steve White (trailer, \"Executive producers\"). HBO Max e Prime Video misturam esses nomes na lista de produtores; o AdoroCinema os chama de \"Produtor de set\". Stephen Brown aparece como coprodutor no AdoroCinema e também fica fora."
+    }
+  ],
+  "elenco": [
+    {
+      "personagem": "Kevin Lomax",
+      "nome": "Keanu Reeves",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "nota": "Dito no filme: \"Kevin Lomax\" (apresentação a Milton; \"I'm Kevin Lomax. I'm a lawyer.\")."
+    },
+    {
+      "personagem": "John Milton",
+      "nome": "Al Pacino",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "nota": "Dito no filme: \"John Milton\". A Wikipedia en acrescenta \"(Satan)\" e o Wikidata registra o papel como Satanás; o crédito e a fala são John Milton, e usar o outro nome revelaria a virada do filme."
+    },
+    {
+      "personagem": "Mary Ann Lomax",
+      "nome": "Charlize Theron",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "nota": "Dito no filme: \"Kevin and Mary Ann Lomax\". A Wikipedia pt traz só \"Mary Ann\"."
+    },
+    {
+      "personagem": "Eddie Barzoon",
+      "nome": "Jeffrey Jones",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://www.boxofficemojo.com/title/tt0118971/credits/",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "nota": "Dito no filme: \"Eddie Barzoon, Managing Director\". A Wikipedia pt escreve \"Ed Barzoon\"."
+    },
+    {
+      "personagem": "Alice Lomax",
+      "nome": "Judith Ivey",
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+        "https://tv.apple.com/br/movie/advogado-do-diabo/umc.cmc.6xlnc88ukwbgt8lxv6hwn24eh",
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159"
+      ],
+      "nota": "A mãe de Kevin. No crédito final ela é \"Mrs. Lomax\" (Wikipedia en, que diz seguir os créditos finais). No filme, ela se apresenta a Milton como \"Alice Lomax\", e Milton se despede com \"Good night, Alice\" (transcrição das legendas). AdoroCinema e Apple TV: \"Mrs. Alice Lomax\"; Wikipedia pt: \"Alice Lomax\". Recomendo \"Alice Lomax\", o nome dito em cena, como em Rocky Balboa e Apollo Creed."
+    },
+    {
+      "personagem": "Christabella",
+      "nome": "Connie Nielsen",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate_(1997_film)&oldid=1390035159",
+        "https://pt.wikipedia.org/w/index.php?title=The_Devil%27s_Advocate&oldid=73339396",
+        "https://www.adorocinema.com/filmes/filme-5571/creditos/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "nota": "No crédito final, só \"Christabella\" (Wikipedia en). Wikipedia pt, AdoroCinema e Apple TV: \"Christabella Andreoli\". O sobrenome é dito numa apresentação no escritório, mas a transcrição das legendas o escreve \"Andrioli\". Como a grafia não se confirma pela tela, recomendo só \"Christabella\", o crédito final, como em Jergens (Rocky)."
+    }
+  ],
+  "elencoNota": "Ordem do elenco principal nos créditos finais (comentário da Wikipedia en), igual à da BBFC (Director's Cut) e à do Wikidata: Reeves, Pacino, Theron, Jones, Ivey, Nielsen, Nelson. HBO Max e Prime Video põem Craig T. Nelson antes de Connie Nielsen, e o infobox da Wikipedia en lista Nelson e não Nielsen. Alternativa para a sexta vaga: Craig T. Nelson como \"Alexander Cullen\" (dito no filme: \"Alexander Cullen\" e \"Alex Cullen\"; Wikipedia en e pt, AdoroCinema, Apple TV). O trailer de cinema só credita Keanu Reeves e Al Pacino.",
+  "trailer": {
+    "metodo": "Sem navegador, pelo método de reference/fase2/relatorios/sessoes-2026-11/trailers.json. Candidatos: busca do YouTube (ytInitialData via fetch do Node) com \"Advogado do Diabo trailer 1997\", \"The Devil's Advocate 1997 official trailer\", \"... 4K Ultra HD trailer\", \"... trailer Warner Bros\", \"Advogado do Diabo trailer dublado\", \"Advogado do Diabo HBO Max\" e \"... Regency trailer\"; e busca dentro dos canais Warner Bros. Pictures Brasil (@WarnerBrosPicturesBR), Warner Bros. Clockwork (@clockwork_wb), HBO Max Brasil (@HBOMaxBR), Warner Bros. Entertainment (@warnerbrosentertainment) e Warner Bros. Rewind (@WarnerBrosRewind). Checagem de cada ID (work/verify.mjs, saída em work/meta-<ID>.json): oEmbed; ytInitialPlayerResponse da página watch com Accept-Language pt-BR (playabilityStatus, playableInEmbed, trava de idade, availableCountries, duração, data, canal, maior altura em streamingData, legendas); prévia do iframe https://www.youtube-nocookie.com/embed/<ID>?enablejsapi=1&origin=http://localhost:4321 (previewPlayabilityStatus). Calibração refeita: giAMydh9_4I (Bugonia) deu OK; vLa0FX_xi08 (Vivarium UK) deu UNPLAYABLE, \"Este conteúdo tem restrição de idade\". Conteúdo conferido nas folhas de storyboard do YouTube (work/frames/). Nenhum vídeo foi reproduzido.",
+    "nota": "Não achei trailer brasileiro oficial. O canal Warner Bros. Pictures Brasil não tem vídeo do filme; Warner Bros. Clockwork e HBO Max Brasil também não. O AdoroCinema hospeda um \"Trailer Original\" de 2:11 no player próprio, fora do YouTube. Os uploads em português são de terceiros (SóTrailers, chamadas da TV Globo e do SBT gravadas por fãs). O dono é a Warner Bros. (distribuidora nos EUA e no Brasil; o cartão final do trailer traz o escudo da Warner e a Regency).",
+    "primario": {
+      "youtube": "etrZJJC4ox8",
+      "tituloVideo": "The Devil's Advocate - Trailer #1",
+      "canal": "Warner Bros. Rewind",
+      "canalId": "UCsQQo8qb62ikp9kc954V7eQ",
+      "canalOficial": "Warner Bros. Rewind (@WarnerBrosRewind, UCsQQo8qb62ikp9kc954V7eQ), verificado na busca e na página do canal (505 mil inscritos). Descrição do canal: canal da Warner para filmes dos anos 80, 90 e início dos 2000 (cita Matrix, Os Goonies, Blade Runner). É o canal de catálogo do estúdio dono do filme.",
+      "idioma": "en",
+      "playableInEmbed": true,
+      "status": "watch OK; prévia do iframe youtube-nocookie OK; sem trava de idade; isFamilySafe true",
+      "filmeCerto": "oEmbed \"The Devil's Advocate - Trailer #1\", autor Warner Bros. Rewind. Descrição: Kevin Lomax (Reeves) e John Milton (Pacino). O storyboard abre com os logotipos da Warner Bros. e da Regency, mostra Reeves e Pacino no escritório e em Nova York, os cartões \"KEANU REEVES\" e \"AL PACINO\" em chamas, o título \"DEVIL'S ADVOCATE\" e fecha no bloco de créditos com \"A Taylor Hackford film\", \"Screenplay by Jonathan Lemkin and Tony Gilroy\" e \"Produced by Arnon Milchan, Arnold Kopelson and Anne Kopelson\".",
+      "oembed": 200,
+      "brDisponivel": true,
+      "paises": 249,
+      "duracaoS": 137,
+      "alturaMax": 270,
+      "publicado": "2014-07-08",
+      "nota": "Problema: resolução máxima de 270p (480x270; o YouTube só oferece 240p e 144p e não tem miniatura maxres nem sd). Na página da sessão vai parecer borrado. O vídeo tem o escudo da Warner como marca d'água no canto inferior direito o tempo todo. Sem legendas e sem faixas de áudio extras. Link externo: https://www.youtube.com/watch?v=etrZJJC4ox8"
+    },
+    "alternativos": [
+      {
+        "youtube": "GX512hzQ6DA",
+        "tituloVideo": "The Devil's Advocate | Blood Money | Warner Bros. Entertainment",
+        "canal": "Warner Bros. Entertainment",
+        "canalId": "UCgKkNPU2Ib7_TcyAl8M2S-w",
+        "idioma": "en",
+        "status": "watch OK; prévia do iframe OK; sem trava de idade; BR na lista",
+        "duracaoS": 66,
+        "alturaMax": 480,
+        "publicado": "2012-09-06",
+        "nota": "Canal oficial e verificado da Warner, mas é uma cena do filme, não trailer. Só como reserva."
+      },
+      {
+        "youtube": "1Pv8L4Lnc0E",
+        "tituloVideo": "The Devil's Advocate | Puppeteer | Warner Bros. Entertainment",
+        "canal": "Warner Bros. Entertainment",
+        "canalId": "UCgKkNPU2Ib7_TcyAl8M2S-w",
+        "idioma": "en",
+        "status": "watch OK; prévia do iframe OK; sem trava de idade; BR na lista",
+        "duracaoS": 55,
+        "alturaMax": 480,
+        "publicado": "2012-09-06",
+        "nota": "Mesmo canal; cena do filme, não trailer. Só como reserva."
+      }
+    ],
+    "rejeitados": [
+      { "youtube": "40hHA9n4C2o", "motivo": "Rotten Tomatoes Classic Trailers, agregador. É o mesmo trailer de cinema do primário (mesmo bloco de créditos no storyboard), em 720p e 132 s, e toca incorporado (OK). Fica fora pela regra; se o proprietário aceitar exceção pela qualidade, é a opção." },
+      { "youtube": "lVWql4uPz00", "motivo": "SóTrailers, \"Advogado do Diabo 1997 Trailer Oficial Legendado\": reupload com legenda de terceiro. A página watch pede login por idade (LOGIN_REQUIRED)." },
+      { "youtube": "ZJ29dJfAVvI", "motivo": "Outro filme: \"Um Bom Advogado\" (2026), do mesmo canal SóTrailers." },
+      { "youtube": "qPBaEWbj1Sc", "motivo": "Cinéfilos OnLine: chamada da TV Globo gravada da TV, 30 s, 480p. Canal sem ligação com a Warner." },
+      { "youtube": "qkOrGmjWOMQ", "motivo": "Nolstalgia Anos 2000: chamada do Cine Espetacular (TV), gravação de fã. Não testado." },
+      { "youtube": "JNs0uWu-okA", "motivo": "filmes Tvrips: trecho da exibição no SBT com dublagem, gravação de fã. Não testado." },
+      { "youtube": "D3e0lWasY7k", "motivo": "Will Nostalgia: teaser de 30 s, canal de fã. Não testado." },
+      { "youtube": "YhfgbY4GxKs", "motivo": "Canal \"Advogado do Diabo\", sem ligação com o estúdio, 31 s. Não testado." },
+      { "youtube": "EmWyuJCOfDY", "motivo": "Forever Horror Video Archive, arquivo de terceiro (470p, 144 s). Toca incorporado (OK)." },
+      { "youtube": "ziD_fQuxPyY", "motivo": "KeanuReevesUS, canal de fã (360p). Toca incorporado (OK)." },
+      { "youtube": "pBHKotbDsCU", "motivo": "Tue Nguyen, \"Upscaled HD\", reupload ampliado por terceiro. Não testado." },
+      { "youtube": "yqdckkQzyng", "motivo": "MovinClassic, \"Modern Trailer\" feito por fã. Não testado." },
+      { "youtube": "WZ4xyhLE4Ag", "motivo": "Canal \"Classic Trailer\", spot de TV de 31 s, terceiro. Não testado." },
+      { "youtube": "7oAl9wo-a-U", "motivo": "Movie Trailer World, trailer do vídeo doméstico, terceiro. Não testado." },
+      { "youtube": "eLcO6wo2ncE", "motivo": "Girthicker, spot de TV de 1997, terceiro. Não testado." },
+      { "youtube": "i7LRHq-0l6I", "motivo": "CappaZack, spot de TV, terceiro. Não testado." },
+      { "youtube": "M7vyca4I7vU", "motivo": "\"4K Blu-ray\": cena do discurso de Milton tirada do disco, não trailer, canal de terceiro." },
+      { "youtube": "NFB_h-paIX4", "motivo": "\"Trailer fictício\" de fã." },
+      { "youtube": "VBKQ3ht4JxU", "motivo": "Cinefilissimo, canal de terceiro. Não testado." },
+      { "youtube": "X0TzYJrdQLs", "motivo": "Reel Mechanics, vídeo de 1h27, não é trailer." }
+    ]
+  },
+  "divergencias": [
+    "Título no Brasil: \"Advogado do Diabo\" na estreia (Folha, 01/01/1998), no AdoroCinema, na Wikipedia pt, na Apple TV e no Prime Video; \"O Advogado do Diabo\", título de Portugal, na HBO Max Brasil e no JustWatch Brasil. Recomendação: \"Advogado do Diabo\".",
+    "Título original: \"The Devil's Advocate\" (Wikidata, BBFC, Box Office Mojo, AFI, bloco de créditos do trailer) e \"Devil's Advocate\" (título comercial, segundo a Wikipedia en, e arte do título no trailer). Recomendação: \"The Devil's Advocate\".",
+    "Duração: 144 (BBFC 1997, 143m 44s; Wikipedias en e pt; Wikidata; Box Office Mojo; HBO Max; JustWatch); 138 (cópias britânicas de vídeo e streaming, aceleração do PAL); 140 (AdoroCinema); 135 (Prime Video); 130 (Apple TV e AFI). Recomendação: 144.",
+    "Classificação: 18 (Prime Video e HBO Max, sem a letra A; Filmow só pelo resultado de busca); 16 (JustWatch); AL Livre (Apple TV, autoclassificação contraditória, descartada). Recomendação: 18.",
+    "Mãe de Kevin: \"Mrs. Lomax\" no crédito final (Wikipedia en); \"Mrs. Alice Lomax\" (AdoroCinema, Apple TV); \"Alice Lomax\" (Wikipedia pt e a fala do filme). Recomendação: \"Alice Lomax\".",
+    "Connie Nielsen: \"Christabella\" no crédito final (Wikipedia en); \"Christabella Andreoli\" (Wikipedia pt, AdoroCinema, Apple TV); \"Andrioli\" na transcrição das legendas. Recomendação: \"Christabella\".",
+    "Jeffrey Jones: \"Eddie Barzoon\" (fala do filme, Wikipedia en, Box Office Mojo, AdoroCinema, Apple TV) e \"Ed Barzoon\" (Wikipedia pt). Recomendação: \"Eddie Barzoon\".",
+    "Ordem do elenco: Nielsen antes de Nelson nos créditos finais (Wikipedia en), na BBFC e no Wikidata; Nelson antes de Nielsen na HBO Max e no Prime Video; AdoroCinema põe Pacino primeiro.",
+    "Roteiro: Jonathan Lemkin e Tony Gilroy (trailer, Wikipedias, Wikidata, HBO Max); só Tony Gilroy no AdoroCinema; Box Office Mojo e AFI incluem Andrew Neiderman, que é o autor do romance.",
+    "Produção: ordem Milchan, Arnold Kopelson, Anne Kopelson no trailer, na Wikipedia en, na HBO Max e no Prime Video; alfabética no Box Office Mojo e na Wikipedia pt; o Wikidata não traz Anne Kopelson e o AdoroCinema só traz Arnon Milchan.",
+    "País: Estados Unidos e Alemanha (Wikipedias, AFI, JustWatch) ou só Estados Unidos (Wikidata, AdoroCinema, Folha 1998).",
+    "Gêneros: as fontes vão de Terror (Apple TV, Wikipedia en) a Fantasia (AdoroCinema) e Drama/Fantasy/Mystery/Thriller (BBFC, Box Office Mojo). Recomendação: Terror, Suspense e Drama, a trinca da Wikipedia pt.",
+    "Premiere: 13/10/1997 em Los Angeles só aparece num resultado de busca (Reuters Screenocean) e não foi confirmada. O ano não muda."
+  ],
+  "observacoes": [
+    "TMDB bloqueado: todas as páginas do themoviedb.org devolveram 403 com o desafio \"Checking your browser\". Não contornei. O TMDB 1813 vem do Wikidata e do link do AFI. Ficaram sem leitura a página pt-BR, o elenco, as datas de lançamento e o certificado brasileiro do TMDB. O papel de imagens pode encontrar o mesmo bloqueio no site (o CDN image.tmdb.org não foi testado aqui).",
+    "DOU e ClassInd fora do alcance nesta consulta (ver classificacao.tentativasDOU). O 18 é indicação de plataforma com número do Ministério, não portaria.",
+    "Catálogo AFI (catalog.afi.com, ID 60708 pelo Wikidata) bloqueado pela Cloudflare; usei a página de divulgação watch.afi.com, que tem dados da All Movie Guide.",
+    "Os nomes ditos em cena vêm de uma transcrição de legendas feita por terceiros (springfieldspringfield.co.uk), lida como página. Serve para saber se o nome é falado, não para a grafia.",
+    "Consultas feitas em 09/12/2026, algumas já depois da meia-noite."
+  ],
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/ficha.json"
+}

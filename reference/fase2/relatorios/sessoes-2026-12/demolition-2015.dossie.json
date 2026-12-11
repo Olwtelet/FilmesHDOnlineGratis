@@ -1,0 +1,683 @@
+{
+  "slug": "demolition-2015",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/demolition-2015/dossie.json",
+  "fatos": [
+    {
+      "id": "f01",
+      "tipo": "cena",
+      "descricao": "O filme abre dentro do carro, com Julia ao volante e Davis no banco do passageiro. Phil liga no viva-voz para falar do negócio Lightyear: os bancos não cedem e querem 5% de folga. Em seguida pergunta pela filha e diz que a mãe dela está chateada. Julia responde que aquilo é entre ela e a mãe. Pai e filha marcam de conversar no jantar de domingo.",
+      "momento": "Abertura (aprox. min 0–2)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f02",
+      "tipo": "fala",
+      "descricao": "Ainda no carro, Julia cobra a geladeira, que vaza há duas semanas. Pede que ele não faça aquilo de repetir parte do que ela disse para parecer atento (“so I'll think you're paying attention”). Lembra que o pai dele lhe deu ferramentas. Davis pergunta: “I have tools?”. Ela responde que são de dois Natais atrás.",
+      "momento": "Abertura (aprox. min 1–3)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f03",
+      "tipo": "forma",
+      "descricao": "A batida vem no meio de uma frase. Julia cita o lema de Davis, “Not my chair, not my problem”, e pergunta se é isso que ele diz. Outro carro atinge o deles pela lateral. O diálogo é filmado de frente, dentro do carro, e a Variety descreve o choque “mid-thought”. Depois, no trecho da carta sobre a festa em que os dois se conheceram, Davis diz a mesma frase sobre uma cadeira no caminho (transcrição).",
+      "momento": "Abertura (aprox. min 2–3); flashback da festa no 1º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.indiewire.com/criticism/culture/toronto-review-is-demolition-the-next-big-stop-on-jake-gyllenhaals-rise-to-leading-man-glory-58323/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f04",
+      "tipo": "cena",
+      "descricao": "No hospital, logo depois de saber da morte, Davis tenta comprar doce numa máquina, e o pacote fica preso. Pergunta a alguém se há uma chave para abrir. Ouve que a máquina não é do hospital, é de uma empresa de vending. Os pais dele chegam em seguida.",
+      "momento": "1º ato, hospital (aprox. min 3–4)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/",
+        "https://www.indiewire.com/criticism/culture/toronto-review-is-demolition-the-next-big-stop-on-jake-gyllenhaals-rise-to-leading-man-glory-58323/",
+        "https://www.commonsensemedia.org/movie-reviews/demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f05",
+      "tipo": "fala",
+      "descricao": "A primeira carta, em voz over, começa ditando a pontuação: “Dear Champion Vending Company, comma.” A queixa é sobre a máquina número 714, na UTI do Saint Andre's Hospital. Ele pôs cinco moedas de 25 centavos e apertou B2, que devia dar M&M's de amendoim. Diz que ficou chateado porque estava com fome e porque a mulher tinha morrido dez minutos antes. Diz também que saiu do acidente sem um arranhão.",
+      "momento": "1º ato (aprox. min 5–6)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.indiewire.com/criticism/culture/toronto-review-is-demolition-the-next-big-stop-on-jake-gyllenhaals-rise-to-leading-man-glory-58323/",
+        "https://www.indiewire.com/news/general-news/toronto-opening-night-jake-gyllenhaal-tears-his-life-apart-in-demolition-review-and-roundup-181088/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f06",
+      "tipo": "estrutura",
+      "descricao": "As cartas são o fio do primeiro ato, lidas em voz over por Davis. O pedido de reembolso vira autobiografia: “Maybe I should start from the beginning.” Ele fecha a primeira dizendo que a empresa merece a história inteira e assina “Davis C. Mitchell”. Depois o destinatário muda. Vira “dearest vending company” e, quando ele descobre quem lê, “Dear Karen”, com a pergunta se pode se dirigir a ela diretamente agora que “quase se conheceram”.",
+      "momento": "1º e 2º atos, recorrente",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.indiewire.com/criticism/culture/toronto-review-is-demolition-the-next-big-stop-on-jake-gyllenhaals-rise-to-leading-man-glory-58323/",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f07",
+      "tipo": "forma",
+      "descricao": "Vallée trata Julia como um fantasma. Usa jump cuts e cortes rápidos para o preto para passar a dormência no lugar do luto (Variety). O THR fala em jump cuts, flashbacks e gags visuais rápidas. O Plugged In descreve “encontros” de Davis com ela: às vezes lembrança, às vezes Julia posta no presente dele.",
+      "momento": "1º ato em diante",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f08",
+      "tipo": "fala",
+      "descricao": "Na carta, Davis conta a rotina. Acorda às 5h30 e pega o trem das 7h15 em White Plains. A um passageiro, John, que trabalha na equipe de gramado do Yankee Stadium, disse um dia que vendia colchões (“retail mattresses”). Não sabe por quê, e depois passou a evitá-lo. O THR identifica o trem como o Metro-North. O Plugged In registra que ele acorda às 5h30 e se exercita no dia seguinte à morte.",
+      "momento": "1º ato (aprox. min 6–8)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f09",
+      "tipo": "fala",
+      "descricao": "Sobre o trabalho: a firma do sogro é pequena e administra 6 bilhões de dólares. Compram barato e vendem caro, “but none of it's real”. Não há nada para segurar nas mãos, “It's all just numbers”, códigos atravessando o ar. Ele chama o emprego de nepotismo na forma mais pura. Phil começou a prepará-lo aos 27 anos, e Davis implica com o verbo “groom”: “Monkeys groom.”",
+      "momento": "1º ato (aprox. min 8–10)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f10",
+      "tipo": "fala",
+      "descricao": "Ainda na carta, Davis cita uma frase que atribui ao poeta francês Paul Valéry, de que o futuro não é mais o que era. Depois faz a piada do acrônimo: Phil, o sogro (father-in-law), é “F-I-L”. Ele sabe que Phil se escreve com P-H, mas ri disso por dentro.",
+      "momento": "1º ato (aprox. min 9–10)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f11",
+      "tipo": "fala",
+      "descricao": "O que Davis sabe de Julia cabe num parágrafo. Conheceram-se numa festa e transaram umas três horas depois. Ela trabalhava com crianças com necessidades especiais, roncava ao rir e chorava sempre que mostravam as torres caindo. “Other than that, I don't think I knew who she really was.” Ela sempre dizia que ele não prestava atenção. Ele conta também que vomitou na escultura de gelo da festa de noivado e que Phil um dia lhe disse que não gostava dele.",
+      "momento": "1º ato (aprox. min 10–13)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f12",
+      "tipo": "cena",
+      "descricao": "Davis volta ao escritório logo depois da morte. A assistente, Amy, achava que ele não viria e se desculpa chorando. Ele agradece e pede os números de receita da Alderman International, pede para adiar um almoço e diz que tem muito trabalho atrasado. Entrega a ela a carta para pôr no correio: “It's important.”",
+      "momento": "1º ato (aprox. min 13–15)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f13",
+      "tipo": "fala",
+      "descricao": "No bar, Phil fala da filha. Quem perde a mulher é viúvo, quem perde os pais é órfão, mas não há palavra para quem perde um filho, “And there shouldn't be”. Elogia Davis por guardar as emoções, “that's strong”. Davis responde com uma descoberta: os drinques custam 18 dólares porque se paga pelo ambiente. “It's the atmosphere.”",
+      "momento": "1º ato (aprox. min 15–17)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f14",
+      "tipo": "cena",
+      "descricao": "No mesmo bar, Phil propõe usar o seguro de vida de Julia, cerca de 2,6 milhões de dólares, numa fundação no nome dela: uma bolsa de estudos anual por mérito. “This'll be her legacy.” Davis repete a palavra, “Legacy...”, sem completar. É o hábito de que Julia reclamava no carro.",
+      "momento": "1º ato (aprox. min 17–18)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f15",
+      "tipo": "cena",
+      "descricao": "Uma caixa bloqueia a garagem: uma máquina de cappuccino que Davis não encomendou, no nome de Julia. Depois, numa ligação a Karen, ele diz: “I just dismantled a $2,000 cappuccino machine.” A IndieWire cita a cafeteira cara entre as coisas desmontadas.",
+      "momento": "1º ato (aprox. min 19); desmontagem no 2º ato (aprox. min 38)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.indiewire.com/criticism/culture/toronto-review-is-demolition-the-next-big-stop-on-jake-gyllenhaals-rise-to-leading-man-glory-58323/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f16",
+      "tipo": "cena",
+      "descricao": "O pai de Davis aduba o gramado às 7 da manhã porque “é a estação”. Avisa sobre as mariposas-ciganas (gypsy moths), que começam como lagarta, comem as folhas e destroem árvores. Pede que Davis mande o jardineiro dele borrifar e repete isso na despedida.",
+      "momento": "1º ato (aprox. min 19–21; despedida aprox. min 23)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f17",
+      "tipo": "cena",
+      "descricao": "No trem, Davis confessa a John que trabalha com finanças, não com colchões. John conta que foi demitido do Yankee Stadium e hoje é segurança numa loja de sapatos. Davis diz que não amava a mulher e que não sente tristeza, dor nem mágoa. John pergunta “Well, what do you feel?”, e Davis puxa o freio de emergência. Depois explica que talvez tenha feito isso porque enfim estava sendo honesto: “it felt like a legitimate emergency”.",
+      "momento": "1º ato (aprox. min 21–23)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f18",
+      "tipo": "fala",
+      "descricao": "Carta escrita no aeroporto: os pais partiram para Tampa, e Davis ficou duas horas a mais vendo gente passar com malas. Quer saber o que elas levam para quatro dias em Buffalo e despejar tudo numa pilha. Quer segurar a arma do soldado da Guarda Nacional. E escreve: “I'm starting to notice things I never saw before”. Corrige em seguida: talvez tenha visto, só não prestava atenção.",
+      "momento": "1º ato (aprox. min 24–25)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f19",
+      "tipo": "fala",
+      "descricao": "Na mesma carta, Davis diz que tudo virou metáfora. Tenta três versões de si: a árvore arrancada, a tempestade que arrancou a árvore, a frente fria que colidiu com a baixa pressão. E se corta: “Too much.” A IndieWire nota que é o próprio personagem quem aponta o simbolismo do filme.",
+      "momento": "1º ato (aprox. min 25–26)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.indiewire.com/criticism/culture/toronto-review-is-demolition-the-next-big-stop-on-jake-gyllenhaals-rise-to-leading-man-glory-58323/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f20",
+      "tipo": "cena",
+      "descricao": "A geladeira vazando “arranhava por dentro da cabeça” dele, e Davis a desmonta. Diz que é péssimo com mecânica e invoca o conselho de Phil: para consertar algo, é preciso desmontar tudo e descobrir o que importa. Na mesma sequência vem a comparação entre consertar o coração humano e consertar um carro: examinar tudo e depois remontar. O THR e o Plugged In listam a geladeira entre as primeiras coisas desmontadas.",
+      "momento": "1º ato (aprox. min 26–28)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f21",
+      "tipo": "cena",
+      "descricao": "Karen Moreno liga às duas da manhã sobre as quatro cartas recebidas. “I am the customer service department. It's just me.” Diz que as cartas a fizeram chorar e pergunta se ele tem com quem conversar. Davis pergunta se atendimento ao cliente é profissão. Na ligação seguinte, ela diz que pensou no assunto e concluiu que ele talvez tenha razão.",
+      "momento": "1º ato (aprox. min 28–31)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f22",
+      "tipo": "cena",
+      "descricao": "No jantar com os sogros, Phil diz que há quem se arraste pelo luto e que a mulher dele cozinha. Alguém à mesa, pelo contexto Margot, conta a briga com Julia: comprou para a filha toalhas de banho, ela não gostou e devolveu sem avisar, e as duas ficaram três dias sem se falar. A transcrição não identifica quem fala. A atribuição a Margot vem da ligação da abertura (f01).",
+      "momento": "1º ato (aprox. min 31)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f23",
+      "tipo": "fala",
+      "descricao": "Ao telefone, Davis comenta que “Moreno” quer dizer marrom em espanhol e pergunta se ela tem cabelo castanho e ascendência espanhola. Não tem: é loira. Ele diz que só tenta formar uma imagem mental dela. Depois, procurando Karen, ele a descreve como loira, olhos cor de avelã e não hispânica, como o nome sugere.",
+      "momento": "1º ato (aprox. min 33)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f24",
+      "tipo": "cena",
+      "descricao": "O encontro marcado numa lanchonete não acontece. Davis escolhe “Crazy on You”, do Heart, na jukebox de mesa, fica triste e sai. Karen está no estacionamento fumando maconha num Corolla e diz ter receita (mais tarde admite que mentiu). Nenhum dos dois entra. Ela prefere a imagem dele na janela comendo panqueca, e ele tem dela a imagem de um vulto fumando num Corolla.",
+      "momento": "1º ato (aprox. min 34–36)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f25",
+      "tipo": "cena",
+      "descricao": "Numa reunião de investimento, um colega fala em crescimento de dois ou três por cento. Phil pergunta se Davis quer contribuir. Davis pergunta à mesa se alguém consideraria “Crazy on You” uma canção triste, “supondo que conheçam o catálogo do Heart”.",
+      "momento": "1º ato (aprox. min 36)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f26",
+      "tipo": "cena",
+      "descricao": "Davis vai à sede da Champion Vending atrás de Karen e é recebido por Carl: “This is my company.” Davis diz ter um problema de atendimento e se recusa a explicar, porque haveria terreno demais a cobrir. Carl é namorado e chefe de Karen (Wikipedia; na transcrição, Chris o chama de “boyfriend/boss”).",
+      "momento": "1º ato (aprox. min 37)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f27",
+      "tipo": "cena",
+      "descricao": "No trem, uma mulher o encara, e Davis puxa conversa. Conta que os subordinados fazem o trabalho pesado e ele fica com o crédito, e que comprou trabalhos de faculdade de um colega, às vezes pagando com ecstasy. Ela pergunta por que ele se casou com Julia: “'Cause it was easy.” Ela desce rápido e esquece uma revista com o endereço. É Karen, que vinha seguindo Davis.",
+      "momento": "2º ato (aprox. min 40–42)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f28",
+      "tipo": "cena",
+      "descricao": "Phil chama Davis e lista o que ele desmontou: a luminária do banheiro da casa dos sogros, o computador e a porta da cabine do banheiro da firma. Davis explica a porta: rangia e provavelmente rangia havia muito tempo, “I just never noticed”. Agora nota tudo e quer ver como funciona. Aponta o relógio da bisavó de Phil, da década de 1890, e diz que quer espalhá-lo pelo chão. Phil já tinha cancelado o Lightyear por “intuição” e manda Davis tirar uma licença.",
+      "momento": "2º ato (aprox. min 47–49)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/",
+        "https://www.indiewire.com/criticism/culture/toronto-review-is-demolition-the-next-big-stop-on-jake-gyllenhaals-rise-to-leading-man-glory-58323/",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f29",
+      "tipo": "fala",
+      "descricao": "Carta a Karen que começa “Dear Karen. Fuck Phil.” Davis implica com o jeito de Phil se apoiar na quina da mesa com as mangas arregaçadas, como quem vai cavar uma vala. “From now on, it's me and my tools.”",
+      "momento": "2º ato (aprox. min 47–49)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f30",
+      "tipo": "cena",
+      "descricao": "A caminho de Karen, num bairro de ruas com nomes de pedras preciosas (Ruby Drive, Crystal Avenue), Davis para numa demolição. Os operários o tomam pelo “cara do seguro”. Ele se oferece para trabalhar de graça, depois oferece 50 dólares e acaba pagando 241 para bater na parede. Um operário comenta que ele é um animal. O THR destaca a cena do canteiro.",
+      "momento": "2º ato (aprox. min 50–53)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f31",
+      "tipo": "cena",
+      "descricao": "Karen diz a Davis que não pode transar com ele porque seria perigoso. Ele responde “There's that word again”, lembrando que ela já tinha chamado de “dangerous precedent” a visita dele ao escritório. Os dois dormem “together apart”. Ela diz que não ama Carl e que gostaria de ser completamente honesta como Davis. Ele diz que ela acabou de ser. Ela: “Not even close.”",
+      "momento": "2º ato (aprox. min 54–57)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f32",
+      "tipo": "fala",
+      "descricao": "Na manhã seguinte, Chris pergunta se Davis está transando com a mãe e xinga a cada frase. Davis lhe dá uma aula: “fuck” é uma ótima palavra, mas, usada demais, perde o valor, “And you sound stupid.” Mais tarde Chris volta ao assunto, e os dois testam a palavra juntos.",
+      "momento": "2º ato (aprox. min 57–58; retomada aprox. min 70)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f33",
+      "tipo": "fala",
+      "descricao": "A saudação da secretária eletrônica de Davis avisa: se você procura Julia, ela não está mais conosco, “which makes her also unavailable.” Phil deixa recado dizendo que Davis foi longe demais. Se ele não quer participar da “architecture of your wife's legacy”, que avise, e que apague aquela mensagem.",
+      "momento": "2º ato (aprox. min 59)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f34",
+      "tipo": "cena",
+      "descricao": "Uma perua (station wagon) segue Davis há dias. Ele liga para “Karen, customer service” e lista as dúvidas em itens a, b e c. A última é quem ainda dirige uma perua. A pergunta volta quando ele vê o carro de novo.",
+      "momento": "2º ato (aprox. min 60)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f35",
+      "tipo": "cena",
+      "descricao": "Karen leva Davis ao fornecedor de maconha dela, Ray, um senhor que diz nunca fumar porque o faz pensar demais. Ray mostra um carrossel que chegou de Paris em 1961. Ninguém quer mais carrossel, querem montanha-russa que vira de cabeça para baixo e faz vomitar. Vão derrubá-lo: muito conserto, muito dinheiro. Davis se oferece: “I have my own tools.”",
+      "momento": "2º ato (aprox. min 61–63)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/",
+        "https://www.commonsensemedia.org/movie-reviews/demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f36",
+      "tipo": "forma",
+      "descricao": "Numa consulta, Davis diz ao médico que sente dormência no peito há dez ou doze anos. O médico mostra que falta parte do coração e, “pelo padrão das mordidas”, culpa as mariposas-ciganas do aviso do pai (f16). A Variety e o Plugged In registram a fala dos dez a doze anos sem sentir. O absurdo da cena indica fantasia, mas as fontes não a classificam.",
+      "momento": "2º ato (aprox. min 64)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f37",
+      "tipo": "fala",
+      "descricao": "Carta a Karen sobre a infância: quando ficava doente, deitava a cabeça no colo da mãe, que passava os dedos no cabelo dele e beijava as pálpebras. “Do you think it's too late for that?”",
+      "momento": "2º ato (aprox. min 65)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f38",
+      "tipo": "cena",
+      "descricao": "Chris está suspenso da escola por uma apresentação na aula de atualidades sobre a presença militar no Oriente Médio, “por dizer a verdade”. Ele refaz o relato para Davis: na província de Helmand, um tenente para o Humvee para ajudar uma menina que carrega explosivos. Enquanto isso, queima brinquedos de guerra (o Plugged In fala num tanque de brinquedo com fogos e aerossol; o Common Sense, em brinquedos incendiados como demonstração de guerra).",
+      "momento": "2º ato (aprox. min 65–67)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/",
+        "https://www.commonsensemedia.org/movie-reviews/demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f39",
+      "tipo": "cena",
+      "descricao": "No jantar na casa de Karen, Chris reclama do “cara qualquer” comendo ali enquanto o “boyfriend/boss” da mãe viaja. Karen grita que o homem acabou de perder a mulher. Chris pergunta como. Davis: “Massive head trauma, car accident. Can you pass the salt?”",
+      "momento": "2º ato (aprox. min 67–69)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f40",
+      "tipo": "som",
+      "descricao": "A trilha é feita de canções. A Variety diz que Vallée aumenta o volume sempre que pode para tirar Davis do torpor e cita “Crazy on You” e a música com que Davis dança pelas ruas de Manhattan de fone no ouvido. O THR também destaca a dança espontânea na rua. A transcrição tem o verso com “Mister Big” na entrada de Davis no escritório. A música é “Mr. Big”, da banda Free, que a Variety inverte (ver mitos). Chris gosta de rock antigo (Variety).",
+      "momento": "2º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f41",
+      "tipo": "fala",
+      "descricao": "Karen pergunta quando foi a última vez que ele se importou de verdade com algo. Davis responde: correr rápido. No asfalto do recreio ele era sempre o mais lento. Queria vencer todos uma vez e ouvir a torcida para ele, não para os rápidos, cujos nomes ainda lembra. Queria isso mais do que dançar break.",
+      "momento": "2º ato (aprox. min 72)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f42",
+      "tipo": "cena",
+      "descricao": "Chris acha a arma de Carl. No mato, Davis veste um colete à prova de balas e deixa Chris atirar nele. Depois do tiro, diz que doeu, “but like a good kinda hurt”. Em seguida vem a troca “You are one fucked-up kid” / “You're one fucked-up adult” (transcrição; quem diz cada fala é inferido pelo contexto). A Variety chama a cena de irresponsável. O THR a cita entre os laços mais estranhos dos dois.",
+      "momento": "2º ato (aprox. min 74–76)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f43",
+      "tipo": "cena",
+      "descricao": "Davis entra nas entrevistas dos candidatos à bolsa com um prego atravessado no pé, pisado no canteiro. Para um candidato nadador, Todd, diz que largou a natação ao pensar em quanta gente urina na piscina. Phil acusa desprezo e manda: o termo assinado na mesa dele até amanhã, “or you're done here”.",
+      "momento": "2º ato (aprox. min 76–79)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f44",
+      "tipo": "cena",
+      "descricao": "Na loja de ferragens, Davis chama as marretas de ferramentas do ofício: “Destruction, devastation.” Chris lembra que a “coisa” de Davis é ser honesto em tudo e pergunta se ele acha que Chris é gay. A conversa vai a detalhes. O conselho de Davis é fingir gostar de meninas por alguns anos e depois mudar para a cidade, São Francisco ou Los Angeles, porque de todo modo ele vai ser torturado.",
+      "momento": "2º ato (aprox. min 80–83)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f45",
+      "tipo": "fala",
+      "descricao": "Todos em volta tratam a franqueza como a marca de Davis. Chris diz “that's your thing, being honest about everything”, e Davis confirma. Karen quer ser “completely honest” como ele (f31). A Variety fala da compulsão sem filtro de dizer a verdade. A IndieWire nota que até Davis desdenha da ideia de que a verdade seja o cartão de visita dele.",
+      "momento": "1º e 2º atos",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/",
+        "https://www.indiewire.com/criticism/culture/toronto-review-is-demolition-the-next-big-stop-on-jake-gyllenhaals-rise-to-leading-man-glory-58323/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f46",
+      "tipo": "cena",
+      "descricao": "Davis e Chris quebram a casa de Davis com marretas: vidros, móveis, paredes. Chris pergunta “What are we doing again?”, e Davis responde: “We're taking apart my marriage.” Depois chega um trator comprado no eBay. Davis espera que venha com manual e garantia.",
+      "momento": "Fim do 2º ato (aprox. min 84–86)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f47",
+      "tipo": "forma",
+      "descricao": "Segundo o Common Sense Media, Vallée usa câmera na mão e uma imagem acinzentada, de céu encoberto, que abafa o potencial de comédia e de calor. A fotografia é de Yves Bélanger (THR, Wikipedia).",
+      "momento": "Filme todo",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.commonsensemedia.org/movie-reviews/demolition",
+        "https://www.hollywoodreporter.com/news/general-news/demolition-tiff-review-822079/"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f48",
+      "tipo": "cena",
+      "descricao": "Na demolição da casa, Davis acha a imagem de um ultrassom de Julia, do ano anterior, e fica arrasado porque ela não lhe contou.",
+      "momento": "Fim do 2º ato / virada",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f49",
+      "tipo": "cena",
+      "descricao": "Na festa da bolsa, Davis leva Karen. Phil, furioso, diz que acorda todo dia pensando que devia ter sido Davis. Davis assina o termo. O nadador Todd, um dos três bolsistas, faz uma investida grosseira em Karen. Davis anuncia que Julia estava grávida. Margot revela que o filho não era dele, que Julia tinha outro homem e que ela própria a levou para abortar.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f50",
+      "tipo": "cena",
+      "descricao": "Carl volta, lê as cartas de Davis para Karen e o agride. Chris, depois de se assumir gay, é espancado por seis rapazes e vai para cirurgia. Karen promete ao filho que vai deixá-lo ser quem é.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)",
+        "https://variety.com/2015/film/reviews/demolition-film-review-jake-gyllenhaal-1201590449/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f51",
+      "tipo": "cena",
+      "descricao": "No túmulo de Julia, a perua aparece. O motorista, Michael, é quem dirigia o carro que bateu no deles. Davis o perdoa, revê Julia em flashbacks e enfim chora.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)",
+        "https://www.pluggedin.com/movie-reviews/demolition-2016/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f52",
+      "tipo": "cena",
+      "descricao": "Davis pede desculpas a Phil, diz que havia amor entre ele e Julia, mas que não cuidou dele, e propõe restaurar o carrossel de Ray como memorial. A carta final de Chris conta que ele se recupera, que ser ele mesmo é bom e que a mãe deixou Carl. Marca um encontro num píer, onde Davis assiste a uma implosão do outro lado do rio. Na última cena, Davis corre com um grupo de crianças e passa à frente.",
+      "momento": "Desfecho",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=demolition",
+        "https://en.wikipedia.org/wiki/Demolition_(2015_film)"
+      ],
+      "confianca": "alta"
+    }
+  ],
+  "mitosAEvitar": [
+    "Chris tem 15 anos. Karen diz: “he's 15, but looks 12 and acts 21” (transcrição). O THR e o Plugged In escrevem 12 anos. Não usar 12.",
+    "A máquina 714 fica na UTI (intensive care unit) do Saint Andre's Hospital, segundo a carta e a fala diante de Carl (transcrição; a IndieWire fala em “intensive care”). A Variety diz pronto-socorro (ER). Não escrever pronto-socorro.",
+    "O sobrenome de Phil e Margot é Eastwood (“Phil Eastwood” e “Julia Eastwood-Mitchell scholarship fund” na transcrição; Wikipedia). O Plugged In escreve Eastman.",
+    "A música com que Davis dança é “Mr. Big”, da banda Free. A Variety inverteu e escreveu “Free”, do Mr. Big. Não creditar sem conferir na tela ou nos créditos. Não reproduzir letra de nenhuma canção do filme, nem trechos.",
+    "O Plugged In diz que o pai de Chris morreu num atentado no Iraque. A transcrição só tem uma apresentação escolar sobre Helmand, que fica no Afeganistão, e um tenente com outro sobrenome. Nada liga esse tenente a Chris. Não afirmar nada sobre o pai de Chris.",
+    "A cor da perua não está fixada: a própria Wikipedia diz marrom num parágrafo e verde em outro. Não citar cor.",
+    "O que Davis compra no eBay a transcrição chama de bulldozer, a Wikipedia também, e o Plugged In fala em pá carregadeira. Se usar, dizer só “trator” ou “máquina de demolição”.",
+    "O conselho de Phil aparece com redações diferentes: “take everything apart and figure out what's important” (transcrição), “take it apart and put it back together” (Variety), “piece by piece” (THR). A frase sobre consertar o coração como um carro vem na mesma sequência, e a transcrição não deixa claro se é de Phil ou de Davis. Não pôr entre aspas como fala literal de Phil.",
+    "O relógio de Phil era da bisavó dele, da década de 1890 (transcrição). A Wikipedia fala em “grandmother clock” de 120 anos. Não dizer “relógio da avó”.",
+    "Davis não pede demissão no 2º ato, como a Variety sugere. Phil manda que ele tire uma licença e depois ameaça: “you're done here”.",
+    "Davis trabalha num fundo de investimento que compra empresas (6 bilhões de dólares, “committed capital”, “companies to buy”). A Wikipedia diz private equity. Resenhas dizem banqueiro de investimento ou financista de Wall Street. Preferir “financista” ou “investidor”, não “banqueiro”.",
+    "A frase sobre o futuro não ser mais o que era é atribuída no filme a Paul Valéry. Não discutir nem corrigir a autoria.",
+    "O píer do encontro final é 64 na transcrição e 54 na Wikipedia. É desfecho e não entra no texto.",
+    "Ano: a estreia foi na abertura do Festival de Toronto, em 10/9/2015 (Wikipedia, IndieWire). O lançamento comercial nos EUA foi em 8/4/2016, e por isso RT, Plugged In e outros sites usam 2016. O ano do slug, 2015, está de acordo com a estreia.",
+    "Não usar as minutagens como exatas. São estimativas pela posição das falas na transcrição, para cerca de 100 minutos.",
+    "As resenhas de festival citadas (Variety, IndieWire, THR) são de 10/9/2015 e podem descrever o corte exibido em Toronto. Os fatos centrais conferem com a transcrição."
+  ],
+  "finalNaoRevelar": "Não revelar nada da festa da bolsa em diante. Isso inclui o ultrassom achado na demolição da casa (f48); a gravidez de Julia, o caso dela e o aborto contado por Margot (f49); Phil dizendo que devia ter sido Davis; Davis assinando o termo; Carl lendo as cartas e agredindo Davis; Chris se assumindo e sendo espancado (f50). Também não revelar quem dirige a perua e o perdão no cemitério (f51), o primeiro choro de Davis, a restauração do carrossel como memorial, a carta final de Chris, o píer, a implosão e a corrida com as crianças (f52). Não dizer que Davis “enfim sente”, “enfim chora” ou “se reconstrói”, porque isso entrega o arco. A perua pode aparecer como mistério (f34), sem dono. O carrossel pode aparecer como coisa que Ray vai derrubar (f35), sem dizer o que vira. A lembrança da corrida no recreio (f41) só pode entrar sem ligação com o fim.",
+  "pistasDeTese": [
+    "A atenção que chega tarde. A última fala de Julia é uma acusação de desatenção: a geladeira vaza há duas semanas, ele repete frases para parecer atento e nem sabia que tinha ferramentas. Viúvo, Davis passa a notar tudo, a porta que rangia havia tempo, as malas no aeroporto, o relógio, e desmonta o que nota. O filme filma o luto como uma atenção que chega quando já não há a quem dá-la, e a demolição é a forma extrema de prestar atenção. Fatos: f02, f11, f14, f18, f20, f28.",
+    "Luto em formulário de reclamação. Davis só consegue contar a vida no gênero de uma queixa de consumidor: máquina 714, cinco moedas, botão B2, pedido de reembolso. A empresa responde com uma única pessoa, que é o atendimento inteiro. O vocabulário do dinheiro atravessa tudo: 6 bilhões de dólares que “não são reais”, drinques de 18 dólares pelo ambiente, o seguro de 2,6 milhões convertido em legado, 241 dólares pagos para quebrar uma parede. O afeto passa pelos canais de transação porque são os únicos que ele conhece. Fatos: f05, f06, f09, f13, f14, f21, f30.",
+    "A franqueza como sintoma, não virtude. Todos chamam a honestidade de “a coisa” de Davis, mas é a franqueza de quem não sente: diz no trem que não amava a mulher, confessa que fica com o crédito dos outros, responde sobre o acidente e pede o sal. Contra a linha pedida: o homem que não mente aconselha Chris a fingir gostar de meninas por alguns anos. A sinceridade sem afeto acaba ensinando o disfarce. Fatos: f17, f27, f31, f39, f44, f45.",
+    "O filme se antecipa à acusação de metáfora. É o próprio Davis quem diz que tudo virou metáfora, testa três imagens de si e corta: “Too much.” Depois o filme faz exatamente o que ele recusou: toma ao pé da letra o conselho de desmontar para consertar e põe mariposas comendo um coração. Dá para ler isso como autoironia ou como álibi. O texto pode explorar essa ambiguidade sem decidir. Fatos: f16, f19, f20, f36, f46.",
+    "Monumento contra desmontagem. Phil e Margot respondem à morte construindo: fundação, bolsa por mérito, “architecture of your wife's legacy”. Davis responde desmontando: cappuccino, relógio de família, a casa inteira. Entre os dois fica o carrossel de 1961 que ninguém quer mais e que Ray vai derrubar. O que o desfecho faz com ele é spoiler e não entra. Fatos: f14, f15, f28, f33, f35, f43, f52 (spoiler).",
+    "Sentir pelo corpo. Sem conseguir chorar, Davis procura dor física: o prego no pé no canteiro, o tiro no colete que ele chama de “um tipo bom de dor”, a consulta em que falta um pedaço do coração. A licença do luto vira teste de impacto. Fatos: f30, f36, f42, f43."
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "propostaFinal": {
+    "titulo": "Efeito Borboleta",
+    "tituloOriginal": "The Butterfly Effect",
+    "ano": 2004,
+    "direcao": "Eric Bress & J. Mackye Gruber",
+    "direcaoCurta": "Bress & Gruber",
+    "duracao": 113,
+    "classificacao": "16",
+    "generos": ["Ficção Científica", "Suspense", "Drama"],
+    "categoria": "Ficção Científica",
+    "sinais": ["ficção-científica", "suspense", "drama", "perturbador", "indicação-da-semana"],
+    "tmdb": 1954,
+    "imdb": "tt0289879",
+    "trailer": {
+      "youtube": "kkWQLjI2rAU",
+      "canal": "Rotten Tomatoes Classic Trailers",
+      "idioma": "en",
+      "tituloVideo": "The Butterfly Effect (2004) Trailer #1"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Eric Bress & J. Mackye Gruber" },
+        { "funcao": "Fotografia", "nome": "Matthew F. Leonetti" },
+        { "funcao": "Música", "nome": "Michael Suby" },
+        { "funcao": "Montagem", "nome": "Peter Amundson" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Chris Bender" },
+        { "funcao": "Produção", "nome": "A.J. Dix" },
+        { "funcao": "Produção", "nome": "Anthony Rhulen" },
+        { "funcao": "Produção", "nome": "J.C. Spink" }
+      ],
+      "elenco": [
+        { "funcao": "Evan Treborn", "nome": "Ashton Kutcher" },
+        { "funcao": "Kayleigh Miller", "nome": "Amy Smart" },
+        { "funcao": "George Miller", "nome": "Eric Stoltz" },
+        { "funcao": "Tommy Miller", "nome": "William Lee Scott" },
+        { "funcao": "Lenny Kagan", "nome": "Elden Henson" },
+        { "funcao": "Andrea Treborn", "nome": "Melora Walters" }
+      ]
+    }
+  },
+  "propostaFinalAvisos": [
+    "Nenhum valor da proposta mudou. O que mudou foi o estado de três pontos que a ficha deixou em aberto: o trailer, a versão da cópia e a ordem do elenco. As decisões estão em \"decisoes\".",
+    "Trailer: deixa de ser provisório. Entra como exceção ao padrão de canal oficial, pelo precedente de O Senhor das Armas (reference/fase2/relatorios/trailers.md, item 1 das decisões para o proprietário). É a segunda exceção do catálogo e precisa constar do relatório de trailers.",
+    "Duração 113 e classificação 16 valem para a versão de cinema. A versão do diretor (cerca de 120 min, outro final) fica só como divergência."
+  ],
+  "slug": "the-butterfly-effect-2004",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-butterfly-effect-2004/verificacao.json",
+  "dataConsulta": "09/12/2026 (data de referência da tarefa). As páginas foram abertas de novo em 10/12/2026, por curl e fetch do Node, sem navegador e sem login.",
+  "itens": [
+    {
+      "campo": "titulo",
+      "valor": "Efeito Borboleta",
+      "veredito": "confirmado",
+      "evidencia": "Fonte nova: Cineplayers, site brasileiro: \"Efeito Borboleta (2004)\", título original \"Butterfly Effect, The\", direção de Eric Bress e J. Mackye Gruber, 113 minutos. A lista de títulos alternativos do Letterboxd, que vem do TMDB, também traz \"Efeito Borboleta\". Reabertos: Apple TV Brasil (<title> \"Efeito Borboleta - Apple TV\") e AdoroCinema (\"Efeito Borboleta - Filme 2004\"). A Netflix Brasil continua com \"Efeito borboleta\", b minúsculo; a forma com maiúscula é a das demais fontes.",
+      "fontes": [
+        "https://www.cineplayers.com/filmes/efeito-borboleta",
+        "https://letterboxd.com/film/the-butterfly-effect/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo",
+        "https://www.adorocinema.com/filmes/filme-44449/"
+      ]
+    },
+    {
+      "campo": "tituloOriginal",
+      "valor": "The Butterfly Effect",
+      "veredito": "confirmado",
+      "evidencia": "Rotten Tomatoes (\"The Butterfly Effect: Full Cast & Crew\", 2004), Letterboxd e AdoroCinema (\"Título original The Butterfly Effect\").",
+      "fontes": [
+        "https://www.rottentomatoes.com/m/butterfly_effect/cast-and-crew",
+        "https://letterboxd.com/film/the-butterfly-effect/"
+      ]
+    },
+    {
+      "campo": "ano",
+      "valor": 2004,
+      "veredito": "confirmado",
+      "evidencia": "Fonte nova: as datas de lançamento do TMDB, reproduzidas no Letterboxd, dão \"Premiere 17 Jan 2004 USA Sundance Film Festival\" como primeira data. O dia 17 deixa de ter fonte única. A Wikipedia en \"2004 Sundance Film Festival\" põe o filme na mostra Premieres. Rotten Tomatoes dá \"Released: Jan 23, 2004\", e a Apple TV Brasil, datePublished 2004-01-23. Nenhuma fonte traz exibição pública em 2003. Um comercial de TV postado por fã com o título \"(2003) - TV Spot 1 (Coming Soon)\" é divulgação, não exibição.",
+      "fontes": [
+        "https://letterboxd.com/film/the-butterfly-effect/",
+        "https://en.wikipedia.org/wiki/2004_Sundance_Film_Festival",
+        "https://www.rottentomatoes.com/m/butterfly_effect/cast-and-crew",
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1390665683"
+      ]
+    },
+    {
+      "campo": "direcao e direcaoCurta",
+      "valor": "Eric Bress & J. Mackye Gruber / Bress & Gruber",
+      "veredito": "confirmado",
+      "evidencia": "Rotten Tomatoes (Eric Bress, \"Director, Writer\"; J. Mackye Gruber, \"Director, Writer\"), Letterboxd (twitter:data1 \"Eric Bress, J. Mackye Gruber\"), Cineplayers (\"Direção Eric Bress, J. Mackye Gruber\") e o JSON-LD da Apple TV Brasil, sempre com Bress primeiro. O nome completo tem 29 caracteres, acima do limite de 26 de direcaoCurta (src/data/sessoes/index.ts). \"Bress & Gruber\" tem 14 e segue o único precedente com dois sobrenomes diferentes, \"Bettinelli-Olpin & Gillett\". A outra forma do catálogo, \"Cameron & Colin Cairnes\", só serve para sobrenome comum.",
+      "fontes": [
+        "https://www.rottentomatoes.com/m/butterfly_effect/cast-and-crew",
+        "https://letterboxd.com/film/the-butterfly-effect/",
+        "https://www.cineplayers.com/filmes/efeito-borboleta",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ]
+    },
+    {
+      "campo": "duracao",
+      "valor": 113,
+      "veredito": "confirmado",
+      "evidencia": "Fontes novas: Rotten Tomatoes \"1h 53m\", Metacritic \"Duration: 1 h 53 m\", Letterboxd \"113 mins\" e Cineplayers \"113 minutos\". Reabertas: Apple TV Brasil \"1h53min\" e AdoroCinema \"1h 53min\". É a versão de cinema. A versão do diretor tem 120 min no Blu-ray.com (\"The Butterfly Effect Blu-ray (The Director's Cut)\", \"120 min\"), o que confirma o cálculo da ficha a partir do BBFC (114m 58s em PAL, cerca de 120 min). Fica só como divergência.",
+      "fontes": [
+        "https://www.rottentomatoes.com/m/butterfly_effect",
+        "https://www.metacritic.com/movie/the-butterfly-effect/",
+        "https://letterboxd.com/film/the-butterfly-effect/",
+        "https://www.blu-ray.com/movies/The-Butterfly-Effect-Blu-ray/40802/"
+      ]
+    },
+    {
+      "campo": "classificacao",
+      "valor": "16",
+      "veredito": "confirmado",
+      "evidencia": "Fonte principal reaberta: Apple TV Brasil, selo rating--br_movies_16 e texto \"Classificação 16\", sem a letra A, com os avisos \"Violência Extrema, Violência, Conteúdo Sexual, Drogas\". Filme certo: <title> \"Efeito Borboleta - Apple TV\", direção Eric Bress e J. Mackye Gruber, 2004-01-23, 1h53min. Confirmam, reabertas: Netflix Brasil (certificationValue \"16\", \"Efeito borboleta\", Ashton Kutcher, Amy Smart, Eric Stoltz, Eric Bress) e AdoroCinema (\"Não recomendado para menos de 16 anos\", 23 de julho de 2004 no cinema, distribuidor Europa Filmes, 1h 53min, Bress e Gruber). Fonte nova: as datas do TMDB no Letterboxd dão \"23 Jul 2004 Brazil 16\" no lançamento em cinema. Com isso, o 16 fica ligado à cópia de cinema de 2004, o que responde à ressalva da ficha. DOU: tentei de novo a busca do in.gov.br com \"The Butterfly Effect\" e o controle \"Late Night With The Devil\". As duas voltaram para https://www.gov.br/imprensanacional/pt-br, então não houve consulta. Pelo item 3 do critério de reference/fase2/relatorios/classificacao-etaria.md, vale 16 pelas plataformas brasileiras, conferidas entre si, sem divergência.",
+      "fontes": [
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo",
+        "https://www.netflix.com/br/title/60033299",
+        "https://www.adorocinema.com/filmes/filme-44449/",
+        "https://letterboxd.com/film/the-butterfly-effect/"
+      ]
+    },
+    {
+      "campo": "generos, categoria e sinais",
+      "valor": "Ficção Científica, Suspense, Drama / Ficção Científica / ficção-científica, suspense, drama, perturbador, indicação-da-semana",
+      "veredito": "confirmado",
+      "evidencia": "Todos os termos já existem no catálogo (conferi os gêneros, as categorias e os sinais dos JSON em src/data/sessoes). \"Ficção Científica\" tem 17 caracteres, dentro do limite de 20 da categoria. Fontes novas: Cineplayers (Fantasia, Ficção Científica, Drama, Suspense), Letterboxd/TMDB (Thriller, Science Fiction) e Rotten Tomatoes (Mystery & Thriller). \"perturbador\" tem apoio nos temas do Letterboxd: \"Intense violence and sexual transgression\" e \"Twisted dark psychological thriller\".",
+      "fontes": [
+        "https://www.cineplayers.com/filmes/efeito-borboleta",
+        "https://letterboxd.com/film/the-butterfly-effect/",
+        "https://www.rottentomatoes.com/m/butterfly_effect/cast-and-crew"
+      ]
+    },
+    {
+      "campo": "tmdb",
+      "valor": 1954,
+      "veredito": "confirmado",
+      "evidencia": "Fonte nova: a página do Letterboxd traz data-tmdb-id=\"1954\", data-tmdb-type=\"movie\" e o link themoviedb.org/movie/1954, ao lado de diretores, ano e elenco do filme certo. Antes, a única fonte era o Wikidata. A página https://www.themoviedb.org/movie/1954 também me deu 403 (\"Just a moment...\") e não foi contornada.",
+      "fontes": ["https://letterboxd.com/film/the-butterfly-effect/"]
+    },
+    {
+      "campo": "imdb",
+      "valor": "tt0289879",
+      "veredito": "confirmado",
+      "evidencia": "O Letterboxd liga para imdb.com/title/tt0289879. O Box Office Mojo da ficha usa o mesmo id. Não abri o IMDb, que devolve 403.",
+      "fontes": ["https://letterboxd.com/film/the-butterfly-effect/"]
+    },
+    {
+      "campo": "creditos.principais",
+      "valor": "Roteiro Eric Bress & J. Mackye Gruber; Fotografia Matthew F. Leonetti; Música Michael Suby; Montagem Peter Amundson",
+      "veredito": "confirmado",
+      "evidencia": "Rotten Tomatoes: Bress e Gruber \"Director, Writer\", Matthew F. Leonetti \"Cinematographer\", Michael Suby \"Original Music\", Peter Amundson \"Film Editing\". Letterboxd: os mesmos nomes como writer, cinematography, composer e editor. O Cineplayers lista o roteiro na ordem Gruber, Bress; as outras fontes põem Bress primeiro.",
+      "fontes": [
+        "https://www.rottentomatoes.com/m/butterfly_effect/cast-and-crew",
+        "https://letterboxd.com/film/the-butterfly-effect/"
+      ]
+    },
+    {
+      "campo": "creditos.producao",
+      "valor": "Chris Bender, A.J. Dix, Anthony Rhulen, J.C. Spink",
+      "veredito": "confirmado",
+      "evidencia": "Rotten Tomatoes dá os quatro como \"Producer\", na ordem Bender, Dix, Spink, Rhulen. Ashton Kutcher, William Shively, Jason Goldberg, Cale Boyter, Richard Brener, Toby Emmerich e David Krintzman aparecem como \"Executive Producer\" e ficam fora, como a ficha já fez. O Letterboxd mostra as mesmas grafias, A.J. Dix e J.C. Spink. A ordem da proposta é a da Wikipedia en e do Box Office Mojo (Bender, Dix, Rhulen, Spink).",
+      "fontes": [
+        "https://www.rottentomatoes.com/m/butterfly_effect/cast-and-crew",
+        "https://letterboxd.com/film/the-butterfly-effect/",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/"
+      ]
+    },
+    {
+      "campo": "creditos.elenco (nomes e personagens)",
+      "valor": "Kutcher/Evan Treborn, Smart/Kayleigh Miller, Stoltz/George Miller, Scott/Tommy Miller, Henson/Lenny Kagan, Walters/Andrea Treborn",
+      "veredito": "confirmado",
+      "evidencia": "Os seis personagens estão iguais no Rotten Tomatoes e no Letterboxd: Evan Treborn, Kayleigh Miller, George Miller, Tommy Miller, Lenny Kagan e Andrea Treborn. As duas fontes confirmam \"Lenny Kagan\" contra o \"Lenny Treborn\" da Apple TV. A ordem está em \"decisoes\".",
+      "fontes": [
+        "https://www.rottentomatoes.com/m/butterfly_effect/cast-and-crew",
+        "https://letterboxd.com/film/the-butterfly-effect/"
+      ]
+    },
+    {
+      "campo": "trailer",
+      "valor": "kkWQLjI2rAU, Rotten Tomatoes Classic Trailers, en",
+      "veredito": "confirmado como exceção (canal agregador, sem vídeo de estúdio ou distribuidora)",
+      "evidencia": "Refeito em 10/12/2026. oEmbed 200: \"The Butterfly Effect (2004) Trailer #1\", autor Rotten Tomatoes Classic Trailers (@RottenTomatoesCLASSICTRAILERS). Página watch: status OK, playableInEmbed true, isFamilySafe true, sem trava de idade, BR em availableCountries (249 países), 153 s, até 1080p, publicado em 03/01/2023, canal UCTCjFFoX1un-j7ni4B6HJ3Q. Prévia do iframe youtube-nocookie com origin http://localhost:4321: OK, playableInEmbed true. É o filme certo: a descrição traz Ashton Kutcher, Amy Smart, Eric Stoltz e a direção de Eric Bress. Idioma: título e descrição em inglês e só legenda automática \"en\". Fica en. O canal não é oficial: é o de trailers antigos do Rotten Tomatoes, da Fandango. Buscas novas nos canais que a ficha não listou, com \"Butterfly Effect\" e \"Kutcher\": Warner Bros. Rewind (UCsQQo8qb62ikp9kc954V7eQ, só outros filmes), Warner Bros. (@WarnerBros, só outros filmes) e, de novo, Warner Bros. Entertainment e New Line Cinema, a distribuidora original nos EUA (sem resultado). Uma busca geral (\"The Butterfly Effect 2004 official trailer New Line\") só trouxe agregadores, reuploads e cenas. Sem upload oficial, aceito a exceção pelo precedente de O Senhor das Armas, que usa o mesmo canal pelo mesmo motivo.",
+      "fontes": [
+        "https://www.youtube.com/watch?v=kkWQLjI2rAU",
+        "https://www.youtube.com/channel/UCsQQo8qb62ikp9kc954V7eQ",
+        "https://www.youtube.com/@NewLineCinema",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/trailers.md"
+      ]
+    },
+    {
+      "campo": "pais e idioma (fora da proposta)",
+      "valor": "Estados Unidos / Inglês",
+      "veredito": "confirmado",
+      "evidencia": "Letterboxd (Country USA, Language English) e Cineplayers (Origem: Estados Unidos).",
+      "fontes": [
+        "https://letterboxd.com/film/the-butterfly-effect/",
+        "https://www.cineplayers.com/filmes/efeito-borboleta"
+      ]
+    },
+    {
+      "campo": "sessao (fora da proposta)",
+      "valor": "2027-01-16, sábado, 20:30, Sala 24",
+      "veredito": "confirmado",
+      "evidencia": "1º/01/2027 cai numa sexta, então 16/01/2027 é sábado. Data, hora e sala batem com a tabela do LEIA-contexto.md.",
+      "fontes": []
+    }
+  ],
+  "decisoes": [
+    {
+      "ponto": "trailer",
+      "decisao": "Aceitar kkWQLjI2rAU (Rotten Tomatoes Classic Trailers, en) como exceção registrada.",
+      "motivo": "Não existe upload de estúdio ou distribuidora. A ficha procurou Europa Filmes, Warner Bros. Pictures Brasil, HBO Max Brasil, Netflix, Prime Video, Telecine, Warner Bros. Entertainment, @warnerbros e New Line Cinema. Eu procurei também Warner Bros. Rewind e Warner Bros. e repeti New Line Cinema e Warner Bros. Entertainment. Nada. O catálogo já aceita o mesmo canal pelo mesmo motivo em O Senhor das Armas (trailers.md, item 1). O vídeo passa em todas as checagens técnicas, em 1080p. O alternativo KctopagSGJE (HD Retro Trailers) é outro agregador, com a mesma duração; não traz vantagem."
+    },
+    {
+      "ponto": "versão da cópia",
+      "decisao": "Duração 113 e classificação 16, as da versão de cinema. A versão do diretor (cerca de 120 min, outro final) fica só como divergência.",
+      "motivo": "113 min em Rotten Tomatoes, Metacritic, Letterboxd, Cineplayers, Apple TV Brasil e AdoroCinema. O 16 vem do lançamento em cinema no Brasil em 23/07/2004 (AdoroCinema e as datas do TMDB) e da Apple TV, que mostra a cópia de 1h53min. A versão do diretor tem 120 min no Blu-ray.com e 114m 58s em PAL no BBFC. Nenhuma fonte brasileira mostra classificação só para ela."
+    },
+    {
+      "ponto": "direcaoCurta",
+      "decisao": "\"Bress & Gruber\".",
+      "motivo": "O nome completo tem 29 caracteres, acima do limite de 26. Ficam só os sobrenomes, como em \"Bettinelli-Olpin & Gillett\". \"Eric Bress & Mackye Gruber\" cabe (26), mas tira o \"J.\" do nome creditado."
+    },
+    {
+      "ponto": "ordem do elenco",
+      "decisao": "Ordem do cartaz: Kutcher, Smart, Stoltz, Scott, Henson, Walters (a proposta da ficha, sem mudança).",
+      "motivo": "É a ordem do bloco de créditos do cartaz, que a Wikipedia en usa no infobox (Kutcher, Smart, Stoltz, Scott, Henson, Lerman, Suplee, Walters). O Rotten Tomatoes segue a mesma sequência (Kutcher, Smart, Stoltz, Scott, Henson, depois as crianças, Suplee e Walters), e a Netflix Brasil também, nos cinco primeiros. A seleção da ficha é essa ordem sem as crianças (Logan Lerman, Evan aos 7) e sem Ethan Suplee, papel menor. Melora Walters fica na sexta vaga, a mesma posição de \"and Melora Walters\" no fim do cartaz. Já a ordem do rolo final (Kutcher, Walters, Smart, Henson, Scott, Stoltz) só tem uma fonte: um comentário oculto na lista de elenco da Wikipedia en. Ninguém a viu na tela. O TMDB (Kutcher, Smart, Walters, Henson, Scott, Stoltz) e o Box Office Mojo/IMDb (Kutcher, Smart, Walters, Henson) dão uma terceira ordem, parecida com a do rolo final, mas não igual. Os seis nomes são os mesmos em todas as fontes; só a ordem muda."
+    }
+  ],
+  "fichaCorrecoes": [
+    {
+      "campo": "propostaAvisos[0] e trailer.primario.situacao",
+      "atual": "TRAILER PROVISÓRIO (...) Ficou na proposta só para o JSON não quebrar o build (...) Depende do proprietário.",
+      "correto": "O trailer não é mais provisório. É exceção registrada pelo precedente de O Senhor das Armas, que usa o mesmo canal pelo mesmo motivo, e precisa entrar no relatório de trailers como a segunda exceção. As buscas novas em Warner Bros. Rewind, Warner Bros., Warner Bros. Entertainment e New Line Cinema não acharam upload oficial.",
+      "fontes": ["C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/trailers.md"],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "classificacao.nota (ressalva sobre a versão do 16)",
+      "atual": "Ressalva: as fontes não dizem de qual versão é o 16.",
+      "correto": "As datas do TMDB, vistas no Letterboxd, ligam o 16 ao lançamento em cinema no Brasil em 23/07/2004 (\"23 Jul 2004 Brazil 16\"), e o AdoroCinema dá 16 na página desse mesmo lançamento. O 16 vale para a versão de cinema. A versão do diretor continua sem classificação brasileira conhecida.",
+      "fontes": [
+        "https://letterboxd.com/film/the-butterfly-effect/",
+        "https://www.adorocinema.com/filmes/filme-44449/"
+      ],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "ano.nota e divergencias[0] (dia da estreia em Sundance)",
+      "atual": "o dia 17 tem, na prática, uma fonte só.",
+      "correto": "As datas do TMDB (no Letterboxd) também dão \"Premiere 17 Jan 2004 USA Sundance Film Festival\". Agora são duas bases (Wikipedia en e TMDB), mas nenhuma é fonte primária do festival. O site history.sundance.org devolveu 403.",
+      "fontes": ["https://letterboxd.com/film/the-butterfly-effect/"],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "divergencias[2] (lançamento no Brasil)",
+      "atual": "23/07/2004 no AdoroCinema; 23/07/2005 (um sábado) no Box Office Mojo. Não achei fonte primária para desempatar.",
+      "correto": "As datas do TMDB dão 23/07/2004 no Brasil, em cinema, com 16. Ficam duas fontes para 2004 (AdoroCinema e TMDB) contra uma para 2005 (Box Office Mojo). Continua sem fonte primária, e o dado não aparece no site.",
+      "fontes": ["https://letterboxd.com/film/the-butterfly-effect/"],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "tmdb.nota",
+      "atual": "Fonte única: Wikidata P4947 (...) não foi conferido na página do TMDB.",
+      "correto": "Segunda fonte: o Letterboxd, que importa os dados do TMDB, traz data-tmdb-id=\"1954\" e o link themoviedb.org/movie/1954 na página do filme certo. A página do próprio TMDB continua com 403.",
+      "fontes": ["https://letterboxd.com/film/the-butterfly-effect/"],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "divergencias (produtores)",
+      "atual": "Sem registro da ordem no Rotten Tomatoes e sem Johnny Fountain e Lisa Richardson.",
+      "correto": "Acrescentar: o Rotten Tomatoes lista os quatro produtores na ordem Bender, Dix, Spink, Rhulen. O Letterboxd/TMDB acrescenta Johnny Fountain e Lisa Richardson como \"producer\", mas Rotten Tomatoes, Wikipedia en e Box Office Mojo não os trazem como produtores. Ficam fora.",
+      "fontes": [
+        "https://www.rottentomatoes.com/m/butterfly_effect/cast-and-crew",
+        "https://letterboxd.com/film/the-butterfly-effect/"
+      ],
+      "gravidade": "detalhe"
+    }
+  ],
+  "divergenciasNovas": [
+    "Ordem do elenco no TMDB (Letterboxd): Kutcher, Smart, Walters, Henson, Scott, Stoltz, Suplee, Lerman. No Rotten Tomatoes: Kutcher, Smart, Stoltz, Scott, Henson, Lerman, Gorovaia, James, Suplee, Walters. No Box Office Mojo: Kutcher, Smart, Walters, Henson.",
+    "Roteiro: o Cineplayers põe Gruber antes de Bress; todas as outras fontes põem Bress primeiro.",
+    "Gêneros: o Cineplayers acrescenta Fantasia, como o AdoroCinema; o Rotten Tomatoes usa só \"Mystery & Thriller\".",
+    "Versão do diretor: 120 min no Blu-ray.com e 114m 58s em PAL no BBFC, contra 113 min da versão de cinema."
+  ],
+  "pendencias": [
+    "Trailer: é a segunda exceção ao padrão de canal oficial, depois de O Senhor das Armas. Aceitei pelo precedente, mas o relatório de trailers precisa registrá-la, e o proprietário pode vetar.",
+    "Cópia da sessão: se a sessão usar a versão do diretor, a duração passa a cerca de 120 min, e não há classificação brasileira publicada para essa versão.",
+    "DOU: a busca do in.gov.br voltou para a página inicial da Imprensa Nacional, inclusive no controle. Não dá para afirmar que não existe portaria.",
+    "TMDB: a página do filme deu 403 também nesta verificação. O id 1954 está confirmado pelo Letterboxd, mas o TMDB não foi aberto. A ordem de elenco do TMDB não é a do cartaz; se o catálogo seguir o TMDB como regra de ordem, a sexta vaga continua a mesma e só muda a sequência.",
+    "Ordem do rolo final: ninguém a viu na tela; só um comentário da Wikipedia en a descreve.",
+    "Nenhuma página aberta trazia texto dirigido ao verificador."
+  ],
+  "notasDeConferencia": [
+    "Fontes abertas nesta verificação: Letterboxd (página principal, com datas de lançamento do TMDB embutidas); Rotten Tomatoes (página do filme e elenco e equipe); Metacritic; Cineplayers; Wikipedia en (The_Butterfly_Effect, revisão 1390665683, e 2004_Sundance_Film_Festival), pela API; Apple TV Brasil, Netflix Brasil e AdoroCinema, reabertos; Blu-ray.com (busca e edição 40802); Box Office Mojo /credits, lido do arquivo salvo pela ficha; busca do DOU no in.gov.br; YouTube (oEmbed, página watch, prévia do iframe youtube-nocookie e buscas dentro dos canais).",
+    "Não abriram: themoviedb.org/movie/1954 (403, desafio de navegador), history.sundance.org (403), letterboxd.com/.../releases/ e /genres/ (403, desafio; os dados de lançamento vieram da página principal), Papo de Cinema e Omelete (404), DuckDuckGo (202 sem resultados), Bing (só dicionários). Nenhum desafio foi contornado.",
+    "Scripts e páginas baixadas: C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-butterfly-effect-2004/verif/ (scripts/baixa.mjs, scripts/yt.mjs e dl/).",
+    "A revisão da Wikipedia en mudou de 1387432738 (ficha) para 1390665683. Infobox, elenco e lançamento estão iguais nos pontos usados."
+  ]
+}

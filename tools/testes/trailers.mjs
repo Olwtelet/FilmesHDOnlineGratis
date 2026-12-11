@@ -309,6 +309,8 @@ const lerPlayer = (frame) =>
       erro: visivel ? e.innerText.replace(/\s+/g, ' ').trim().slice(0, 160) : null,
       anuncio: !!document.querySelector('.ad-showing'),
       legenda: document.querySelector('.ytp-caption-segment')?.innerText || null,
+      // faixa de áudio que o player escolheu: dublagem automática do YouTube aparece com outro idioma que o original
+      audio: (() => { const f = p?.getAudioTrack?.(); const i = f?.getLanguageInfo?.(); return f ? { id: i?.getId?.() ?? f.id ?? null, nome: i?.getName?.() ?? null, auto: f.isAutoDubbed ?? f.captionTrack?.kind ?? null } : null; })(),
       permiteAutoplay: document.featurePolicy?.allowsFeature?.('autoplay'),
       permiteTelaCheia: document.fullscreenEnabled,
     };
@@ -339,7 +341,7 @@ async function esperarTocando(page, id, { limite = 60000, avanco = 1.5, tocarSeP
   }
   return { ok: false, motivo: `não tocou em ${limite / 1000} s`, ultimo, ms: Date.now() - t0 };
 }
-const resumoPlayer = (r) => (r.ok ? `estado ${r.ultimo.estado}, ${r.primeiro.vT.toFixed(2)}→${r.ultimo.vT.toFixed(2)} s, mudo ${r.ultimo.mudo}, partiu em ${(r.ms / 1000).toFixed(1)} s${r.tocou ? ', pediu toque' : ''}${r.ultimo.anuncio ? ', ANÚNCIO' : ''}` : `${r.motivo} | ${JSON.stringify(r.ultimo || {}).slice(0, 220)}`);
+const resumoPlayer = (r) => (r.ok ? `estado ${r.ultimo.estado}, ${r.primeiro.vT.toFixed(2)}→${r.ultimo.vT.toFixed(2)} s, mudo ${r.ultimo.mudo}, áudio ${r.ultimo.audio ? r.ultimo.audio.id + " " + (r.ultimo.audio.nome || "") : "?"}, partiu em ${(r.ms / 1000).toFixed(1)} s${r.tocou ? ', pediu toque' : ''}${r.ultimo.anuncio ? ', ANÚNCIO' : ''}` : `${r.motivo} | ${JSON.stringify(r.ultimo || {}).slice(0, 220)}`);
 
 // Com o diálogo aberto: geometria, o que cobre o player (inclusive o que tem pointer-events: none) e o estado da página.
 // O estilo temporário faz elementsFromPoint enxergar as camadas que deixam o clique passar; ele sai antes de voltar.

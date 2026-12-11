@@ -1,0 +1,160 @@
+{
+  "propostaFinal": {
+    "titulo": "A Origem",
+    "tituloOriginal": "Inception",
+    "ano": 2010,
+    "direcao": "Christopher Nolan",
+    "duracao": 148,
+    "classificacao": "14",
+    "generos": ["Ficção Científica", "Ação", "Suspense"],
+    "categoria": "Ficção Científica",
+    "sinais": ["ficção-científica", "ação", "suspense", "clássico", "indicação-da-semana"],
+    "tmdb": 27205,
+    "imdb": "tt1375666",
+    "trailer": {
+      "youtube": "HiixbtN-O24",
+      "canal": "Warner Bros. Pictures Brasil",
+      "idioma": "pt-BR legendado",
+      "tituloVideo": "A Origem - Trailer Final (legendado) [HD]"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Christopher Nolan" },
+        { "funcao": "Fotografia", "nome": "Wally Pfister" },
+        { "funcao": "Música", "nome": "Hans Zimmer" },
+        { "funcao": "Montagem", "nome": "Lee Smith" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Emma Thomas" },
+        { "funcao": "Produção", "nome": "Christopher Nolan" }
+      ],
+      "elenco": [
+        { "funcao": "Dom Cobb", "nome": "Leonardo DiCaprio" },
+        { "funcao": "Saito", "nome": "Ken Watanabe" },
+        { "funcao": "Arthur", "nome": "Joseph Gordon-Levitt" },
+        { "funcao": "Mal", "nome": "Marion Cotillard" },
+        { "funcao": "Ariadne", "nome": "Elliot Page" },
+        { "funcao": "Eames", "nome": "Tom Hardy" }
+      ]
+    },
+    "nota": "Sem tituloCurto (8 caracteres) e sem direcaoCurta (17 caracteres). Data da sessão informada pelo coordenador: sábado, 02/01/2027, 20:30, Sala 24. Consulta: 09/12/2026. Decisões da verificação: Elliot Page, nome atual, pelo precedente de Wendy Carlos; trailer legendado HiixbtN-O24 mantido, com teste de reprodução real antes de publicar e troca para o dublado R_VX0e0PX90 (já conferido) se o player incorporado tocar a dublagem automática; \"clássico\" mantido, pelo precedente do catálogo e pela entrada no National Film Registry (seleção de 2025)."
+  },
+  "slug": "inception-2010",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/verificacao.json",
+  "resumo": "A ficha resiste à verificação. Nenhum valor da proposta muda. As três questões em aberto foram decididas sem trocar valores: Elliot Page, trailer legendado mantido com uma condição, e \"clássico\" mantido. Há duas correções de detalhe nas notas: a origem da evidência sobre o áudio do player e uma divergência de duração que faltava (The Numbers, 147).",
+  "dataConsulta": "Data do trabalho: 09/12/2026, pela regra do LEIA-contexto. Pelo relógio da máquina, as consultas desta verificação rodaram em 10/12/2026 (horários em verif/raw/yt-*.json).",
+  "decisoes": [
+    {
+      "ponto": "Elliot Page ou Ellen Page no elenco",
+      "decisao": "Elliot Page",
+      "motivo": "O catálogo já resolveu um caso igual: Laranja Mecânica exibe Wendy Carlos, o nome atual, embora o crédito de 1971 diga Walter Carlos. Para A Origem, o crédito de 2010 era Ellen Page. O The Numbers mostra isso: escreve \"Ellen Page*\", com \"Elliot Page\" no title da célula, ou seja, o nome creditado e o atual. As bases e plataformas de hoje usam Elliot Page: Rotten Tomatoes (\"Elliot Page Ariadne\"), Letterboxd, Prime Video Brasil e Apple TV Brasil (\"Elliot Page Ariadne\"). O nome cabe no campo (11 de 37 caracteres).",
+      "fontes": [
+        "https://www.the-numbers.com/movie/Inception",
+        "https://www.rottentomatoes.com/m/inception",
+        "https://letterboxd.com/film/inception/",
+        "https://www.primevideo.com/-/pt/detail/0FFJSDLK6HUWC5T8XJUQODMFJ3",
+        "https://tv.apple.com/br/movie/a-origem/umc.cmc.6loas01ow0w4lkatxxloz7a6e",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/sessoes-2026-11/a-clockwork-orange-1971.verificacao.json"
+      ]
+    },
+    {
+      "ponto": "Dublagem automática do YouTube no trailer legendado HiixbtN-O24",
+      "decisao": "Manter HiixbtN-O24. Antes de publicar, rodar o teste de reprodução real. Se o player incorporado tocar a faixa \"Português (BR)\" automática para navegador em pt-BR, trocar para R_VX0e0PX90, que já passou pelo mesmo método.",
+      "motivo": "Sem navegador, não deu para provar que o player incorporado é afetado. (1) A página watch confirma o quadro da ficha. Com navegador em pt-BR, a faixa padrão é a \"Português (BR)\" automática; em en-US, é a \"English (US) original\". O Doutor Sono do catálogo (oM4Jp05zI7E), do mesmo canal, tem hoje o mesmo quadro em pt-BR. (2) A página watch não é o player incorporado. A única medição do player incorporado é de novembro, em reference/fase2/relatorios/trailers.md, linha 109. Foi feita com navegador, lendo getAudioTrack() no clique para tocar. Para oM4Jp05zI7E, uSEDz-my7XQ e IHVzzxrPt1c, que têm o mesmo conjunto de dublagens automáticas, o player escolheu a faixa original em inglês, tanto em pt-BR quanto em en-US. Essa medição não registrou se a dublagem vinha marcada como padrão na época. (3) Tentei ler as faixas pelo contexto do próprio iframe (cliente WEB_EMBEDDED_PLAYER 2.20261207, tirado do ytcfg da página youtube-nocookie). A chamada /youtubei/v1/player devolveu ERROR \"Este vídeo não está disponível\", mas a prévia do mesmo iframe dá OK. Isso é limite do método sem navegador, não dado sobre o vídeo, e não insisti. Conclusão: não se mostrou que afeta, e a regra do coordenador era trocar só se afetasse. O legendado segue a prática do catálogo: 12 trailers pt-BR legendados e 1 dublado, só quando não havia legendado. O dublado tem o risco espelhado: em navegador en-US, a faixa padrão vira \"English (US)\", uma dublagem automática sobre a dublagem da Warner. Se o teste mostrar a dublagem automática, o mesmo vale para o Doutor Sono, já publicado.",
+      "conferenciaDoAlternativo": "R_VX0e0PX90, pelo mesmo método: oEmbed 200, \"A Origem - Trailer Final (dublado) [HD]\", Warner Bros. Pictures Brasil; watch OK; playableInEmbed true; isFamilySafe true, sem trava de idade; BR em availableCountries; prévia do iframe youtube-nocookie OK, com playableInEmbed true; 139 s; até 800p; publicado em 05/07/2010; canal UCEOVI4AmQE01FDKNFunkV2w. Faixas: em pt-BR, \"Português (BR) original\" é a padrão, com \"Inglês (US)\" à parte; em en-US, \"English (US)\" é a padrão. Bloco pronto para a troca: { \"youtube\": \"R_VX0e0PX90\", \"canal\": \"Warner Bros. Pictures Brasil\", \"idioma\": \"pt-BR dublado\", \"tituloVideo\": \"A Origem - Trailer Final (dublado) [HD]\" }.",
+      "fontes": [
+        "https://www.youtube.com/watch?v=HiixbtN-O24",
+        "https://www.youtube.com/watch?v=R_VX0e0PX90",
+        "https://www.youtube.com/watch?v=oM4Jp05zI7E",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/trailers.md",
+        "https://support.google.com/youtube/answer/15569972?hl=en"
+      ]
+    },
+    {
+      "ponto": "\"clássico\" nos sinais de um filme de 2010",
+      "decisao": "Manter \"clássico\".",
+      "motivo": "O catálogo já usa o sinal para filmes recentes: Django Livre (2012), Bastardos Inglórios (2009), O Senhor das Armas (2005) e V de Vingança (2005), conferidos em src/data/sessoes. Há também um marco externo: a Library of Congress incluiu \"Inception (2010)\" no National Film Registry, na seleção de 2025, anunciada em 29/01/2026. Confirmei pelo infoDOCKET, que reproduz o anúncio e a lista. As páginas do próprio loc.gov e da Smithsonian devolveram 403 e não as contornei. A entrada no registro também está na Wikipedia en, a fonte da ficha.",
+      "fontes": [
+        "https://www.infodocket.com/2026/01/29/library-of-congress-names-25-films-to-the-national-film-registry-selections-include-clueless-the-karate-kid-philadelphia-and-brooklyn-bridge/",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/django-unchained-2012.json",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/inglourious-basterds-2009.json"
+      ]
+    }
+  ],
+  "anoVeredito": "2010, confirmado. As fontes novas desta verificação dão 2010: Rotten Tomatoes (\"Release Date (Theaters) Jul 16, 2010, Wide\"), The Numbers (\"Domestic Releases: July 16th, 2010 (Wide) by Warner Bros.\"), Mubi Brasil (\"Estados Unidos, Reino Unido, 2010\"), Papo de Cinema (\"Ano: 2010\") e Apple TV Brasil (\"Lançamento 2010\"). A premiere de Londres em 08/07/2010 e o lançamento no Brasil em 06/08/2010 aparecem também no Letterboxd. Os dados de lançamento do Letterboxd vêm do TMDB, então não são fonte independente. Todas as datas caem em 2010, e o ano bate com o slug.",
+  "classificacaoVeredito": "14, confirmado. Reabri a fonte principal, Prime Video Brasil. O selo é \"14\" sem a letra A (djctq/14), com \"Não recomendado para menores de 14 anos\" no bloco \"Classificação do conteúdo\". O maturityRating BR com displayText \"14\" está ligado ao gti amzn1.dv.gti.04a9f72c-f9c8-c4d1-f97b-6d7ad986a51f, o título principal da página. A página é do filme certo: \"A Origem\", 2010, direção de Christopher Nolan, Ken Watanabe no elenco. Os outros selos da página (A16, 16, 12 etc.) são de títulos relacionados. Reabri também a Apple TV Brasil, que dá \"Classificação A14 14(Assassinato, Suicídio |)\", 2010, direção de Christopher Nolan, 2h28min. Fonte nova, independente da ficha: Papo de Cinema, com \"A Origem 14 ANOS 148 minutos Direção Christopher Nolan\". É um site brasileiro de crítica, então vale como indício. Nenhuma fonte diverge. Não refiz a busca no DOU: a ficha já mostrou que ela está inutilizável sem navegador.",
+  "fichaCorrecoes": [
+    {
+      "campo": "trailer.primario.nota (origem da evidência sobre o áudio no player incorporado)",
+      "atual": "Em novembro, o player incorporado escolheu a faixa original nesses casos, segundo o relatório de Laranja Mecânica.",
+      "correto": "A medição está em reference/fase2/relatorios/trailers.md, linha 109. Foi feita com navegador, lendo getAudioTrack() no clique para tocar, em oM4Jp05zI7E, uSEDz-my7XQ e IHVzzxrPt1c. O relatório de Laranja Mecânica só a repete (\"na rodada anterior o player escolheu o original\") e não testou o próprio trailer. A medição não registrou se a dublagem automática vinha marcada como padrão naquela época.",
+      "fontes": [
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/trailers.md",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/sessoes-2026-11.md"
+      ],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "duracao.porFonte e divergencias (Duração)",
+      "atual": "148 na maioria das fontes; 149 na versão IMAX; 142 nas cópias de vídeo aceleradas do PAL.",
+      "correto": "Acrescentar: The Numbers dá \"Running Time: 147 minutes\", provavelmente os 147m 57s do BBFC truncados. O Mubi Brasil dá 142 minutos, a cópia de vídeo. A recomendação de 148 não muda: Rotten Tomatoes (\"Runtime 2h 28m\"), Papo de Cinema (148 minutos) e Apple TV Brasil (2h28min) confirmam.",
+      "fontes": [
+        "https://www.the-numbers.com/movie/Inception",
+        "https://mubi.com/pt/br/films/inception",
+        "https://www.rottentomatoes.com/m/inception",
+        "https://www.papodecinema.com.br/filmes/a-origem/"
+      ],
+      "gravidade": "detalhe"
+    }
+  ],
+  "fichaConfirmados": [
+    "titulo \"A Origem\": confirmado por fontes novas. O Mubi Brasil dá \"A Origem (2010)\" no título da página e \"A ORIGEM Inception Dirigido por Christopher Nolan\". O Papo de Cinema dá \"A Origem\", \"Título original Inception\". O oEmbed dos dois trailers da Warner Bros. Pictures Brasil também traz \"A Origem\". 8 caracteres: não precisa de tituloCurto.",
+    "tituloOriginal \"Inception\": Rotten Tomatoes, The Numbers, Mubi e Papo de Cinema.",
+    "tmdb 27205 e imdb tt1375666: o Letterboxd liga themoviedb.org/movie/27205 e imdb.com/title/tt1375666 na página do filme, uma ligação independente do Wikidata da ficha. O IMDb não foi aberto (403).",
+    "direcao Christopher Nolan: Rotten Tomatoes (\"Director Christopher Nolan\"), The Numbers, Mubi, Papo de Cinema, Letterboxd e Apple TV Brasil.",
+    "duracao 148: Rotten Tomatoes (2h 28m), Papo de Cinema (148 minutos), Letterboxd (148 mins) e Apple TV Brasil (2h28min). As divergências 147, 142 e 141 estão na correção acima.",
+    "classificacao 14: ver classificacaoVeredito.",
+    "Roteiro Christopher Nolan, roteiro original: The Numbers dá \"Christopher Nolan Screenwriter\" e \"Source: Original Screenplay\". Não há obra de origem, então a quarta vaga para Montagem está certa.",
+    "Fotografia Wally Pfister: The Numbers (\"Wally Pfister Cinematographer\").",
+    "Música Hans Zimmer: The Numbers (\"Hans Zimmer Composer\"). O cartão final do trailer legendado também traz HANS ZIMMER, no storyboard aberto por mim.",
+    "Montagem Lee Smith: The Numbers (\"Lee Smith Editor\").",
+    "Produção Emma Thomas e Christopher Nolan, nessa ordem: The Numbers (\"Emma Thomas Producer, Christopher Nolan Producer\") e Rotten Tomatoes (\"Producer Emma Thomas\"). Chris Brigham e Thomas Tull são \"Executive Producer\" no The Numbers e ficaram fora com razão. O Prime Video junta executivos e produtores numa lista só, e não serve para a ordem.",
+    "Elenco Leonardo DiCaprio / Dom Cobb: Rotten Tomatoes e Mubi escrevem \"Dom Cobb\". O The Numbers escreve só \"Cobb\", variante já registrada na ficha.",
+    "Elenco Ken Watanabe / Saito: Rotten Tomatoes e The Numbers.",
+    "Elenco Joseph Gordon-Levitt / Arthur: Rotten Tomatoes e The Numbers.",
+    "Elenco Marion Cotillard / Mal: The Numbers (\"Mal\") e Apple TV Brasil (\"Mal\").",
+    "Elenco Elliot Page / Ariadne: Rotten Tomatoes, The Numbers (creditado como Ellen Page) e Apple TV Brasil. Ver decisoes.",
+    "Elenco Tom Hardy / Eames: Rotten Tomatoes e The Numbers.",
+    "generos Ficção Científica, Ação e Suspense: Mubi (\"Ficção Científica, Ação\"), Rotten Tomatoes (\"Sci-Fi, Mystery & Thriller, Action\"), The Numbers (\"Genre: Thriller/Suspense\", \"Creative Type: Science Fiction\"), Prime Video Brasil (\"Ficção científica • Suspense\") e Papo de Cinema (\"Ação, Aventura, Ficção Científica\"). Os três termos já existem no catálogo: Suspense em Doutor Sono e Os Oito Odiados, Ação em V de Vingança e Eles Vivem, Ficção Científica em Laranja Mecânica e Sem Limites.",
+    "categoria Ficção Científica: 17 caracteres (máximo 20). Já é categoria de Laranja Mecânica, Sem Limites, Eles Vivem, O Lagosta e Vivarium.",
+    "sinais: os cinco termos já existem no catálogo (src/data/sessoes). Ver decisoes para \"clássico\".",
+    "pais Estados Unidos e Reino Unido: The Numbers (\"Production Countries: United States, United Kingdom\"), Mubi e Papo de Cinema (\"EUA / Reino Unido\").",
+    "idiomaOriginal Inglês: Rotten Tomatoes (\"Original Language English\"). O The Numbers lista \"English, Japanese, French\", divergência já registrada na ficha.",
+    "Data da sessão: 02/01/2027 é sábado (01/01/2027 é sexta-feira).",
+    "Ordem do elenco: os seis nomes e personagens se confirmam. A ordem do cartaz (DiCaprio, Watanabe, Gordon-Levitt, Cotillard, Page, Hardy) não foi refeita em fonte independente. O cartão final do trailer brasileiro não tem bloco de elenco, e a página da Warner Bros. não lista elenco. A escolha está documentada na ficha."
+  ],
+  "trailerVeredito": {
+    "youtube": "HiixbtN-O24",
+    "veredito": "confirmado, com a condição da decisão sobre o áudio",
+    "oembed": "200, \"A Origem - Trailer Final (legendado) [HD]\", author_name Warner Bros. Pictures Brasil",
+    "watch": "OK; playableInEmbed true; isFamilySafe true, sem trava de idade; BR em availableCountries; 139 s; até 532p; publicado em 05/07/2010; canal UCEOVI4AmQE01FDKNFunkV2w",
+    "previaIframe": "youtube-nocookie.com/embed/HiixbtN-O24?autoplay=1&rel=0&playsinline=1, a mesma URL de public/assets/js/local-trailer.js, com Referer http://localhost:4321/: OK, playableInEmbed=true. Calibração na mesma rodada: giAMydh9_4I (Bugonia) deu OK, e vLa0FX_xi08 (Vivarium UK) deu UNPLAYABLE, \"Este conteúdo tem restrição de idade\". O método distingue os dois casos.",
+    "canalOficial": "Warner Bros. Pictures Brasil, UCEOVI4AmQE01FDKNFunkV2w. É o mesmo ID de canal do trailer de Doutor Sono já no catálogo (oM4Jp05zI7E, conferido nesta rodada). A Warner Bros. é a distribuidora: a Apple TV Brasil dá \"Estúdio Warner Bros.\", e o cartão final do trailer traz www.aorigemofilme.com.br e os logos de Legendary, Syncopy e Warner Bros. O selo de verificado na busca não foi refeito.",
+    "idioma": "pt-BR legendado, confirmado. A faixa original é \"Inglês (US) original\". A folha de storyboard M1, que abri, mostra legenda em português gravada na imagem (\"Chama-se Origem.\", \"Descobri um jeito de ir para casa...\", \"Os sonhos parecem reais enquanto estamos neles.\"). A descrição diz \"Trailer final (legendado)\".",
+    "audio": "Em pt-BR: Francês (FR), Hindi, Indonésio, Italiano, Português (BR) [PADRÃO] e Inglês (US) original. Em en-US: English (US) original [DEFAULT]. Ver decisoes."
+  },
+  "emDuvida": [
+    "Faixa de áudio que o player incorporado toca para visitante com navegador em pt-BR, em HiixbtN-O24 e no oM4Jp05zI7E já publicado: não deu para medir sem navegador. A decisão e o alternativo pronto estão em decisoes."
+  ],
+  "pendencias": [
+    "Antes de publicar, rodar a reprodução real com navegador em pt-BR (tools/testes/trailers.mjs ou o método de trailers.md, lendo getAudioTrack()) para HiixbtN-O24 e oM4Jp05zI7E. Se a faixa escolhida for a \"Português (BR)\" automática, trocar A Origem para R_VX0e0PX90 e avisar o proprietário sobre Doutor Sono. Não rodei: a regra deste trabalho é sem navegador.",
+    "Nenhuma página consultada trouxe texto dirigido ao verificador."
+  ],
+  "notasDeConferencia": [
+    "Fontes novas abertas nesta verificação, todas por fetch do Node: Rotten Tomatoes (m/inception), The Numbers (movie/Inception), Letterboxd (film/inception), Mubi Brasil (pt/br/films/inception), Papo de Cinema (filmes/a-origem), infoDOCKET (anúncio do National Film Registry 2025) e a central de ajuda do YouTube sobre dublagem automática (answer/15569972). Esta não fala de player incorporado. Reabertas: Prime Video Brasil e Apple TV Brasil.",
+    "Recusaram com 403, sem contorno: loc.gov (lista completa do registro), blogs.loc.gov e smithsonianmag.com.",
+    "YouTube: 6 páginas watch, 5 páginas de iframe e 5 oEmbeds, sem pedido anti-bot. Uma chamada /youtubei/v1/player com o contexto do iframe, em pt-BR e en-US, só para HiixbtN-O24, devolveu ERROR. Depois disso, desliguei o passo e não testei variantes.",
+    "Scripts e páginas brutas desta verificação: inception-2010/verif/ (vget.mjs, vtxt.mjs, vyt.mjs, vyt-en.mjs e raw/). A ficha, o dossiê e os demais arquivos da pasta não foram alterados.",
+    "Escopo: este arquivo verifica a ficha (ficha.json). O dossiê, as imagens e os textos não fazem parte deste papel."
+  ]
+}

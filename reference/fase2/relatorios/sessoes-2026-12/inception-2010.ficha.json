@@ -1,0 +1,448 @@
+{
+  "proposta": {
+    "titulo": "A Origem",
+    "tituloOriginal": "Inception",
+    "ano": 2010,
+    "direcao": "Christopher Nolan",
+    "duracao": 148,
+    "classificacao": "14",
+    "generos": ["Ficção Científica", "Ação", "Suspense"],
+    "categoria": "Ficção Científica",
+    "sinais": ["ficção-científica", "ação", "suspense", "clássico", "indicação-da-semana"],
+    "tmdb": 27205,
+    "imdb": "tt1375666",
+    "trailer": {
+      "youtube": "HiixbtN-O24",
+      "canal": "Warner Bros. Pictures Brasil",
+      "idioma": "pt-BR legendado",
+      "tituloVideo": "A Origem - Trailer Final (legendado) [HD]"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Christopher Nolan" },
+        { "funcao": "Fotografia", "nome": "Wally Pfister" },
+        { "funcao": "Música", "nome": "Hans Zimmer" },
+        { "funcao": "Montagem", "nome": "Lee Smith" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Emma Thomas" },
+        { "funcao": "Produção", "nome": "Christopher Nolan" }
+      ],
+      "elenco": [
+        { "funcao": "Dom Cobb", "nome": "Leonardo DiCaprio" },
+        { "funcao": "Saito", "nome": "Ken Watanabe" },
+        { "funcao": "Arthur", "nome": "Joseph Gordon-Levitt" },
+        { "funcao": "Mal", "nome": "Marion Cotillard" },
+        { "funcao": "Ariadne", "nome": "Elliot Page" },
+        { "funcao": "Eames", "nome": "Tom Hardy" }
+      ]
+    },
+    "nota": "Sem tituloCurto (8 caracteres) e sem direcaoCurta (17 caracteres). Data da sessão informada pelo coordenador: sábado, 02/01/2027, 20:30, Sala 24. Consulta: 09/12/2026."
+  },
+  "slug": "inception-2010",
+  "tituloBrasil": {
+    "valor": "A Origem",
+    "confere": true,
+    "fontes": [
+      "https://www.themoviedb.org/movie/27205-inception?language=pt-BR",
+      "https://www.themoviedb.org/movie/27205-inception/titles?language=pt-BR",
+      "https://www.adorocinema.com/filmes/filme-143692/",
+      "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+      "https://www.wikidata.org/wiki/Q25188",
+      "https://tv.apple.com/br/movie/a-origem/umc.cmc.6loas01ow0w4lkatxxloz7a6e",
+      "https://www.primevideo.com/-/pt/detail/0FFJSDLK6HUWC5T8XJUQODMFJ3",
+      "https://www.justwatch.com/br/filme/a-origem",
+      "https://www.youtube.com/watch?v=HiixbtN-O24"
+    ],
+    "nota": "É o título de lançamento no Brasil, sem variante. TMDB pt-BR (\"A Origem (2010)\"), a página de títulos alternativos do TMDB (Brasil: só \"A Origem\"), AdoroCinema, Wikipedia pt (o artigo \"Inception\" redireciona para \"A Origem\"; a predefinição BRPT-título dá o mesmo título no Brasil e em Portugal), rótulo pt-br do Wikidata, Apple TV Brasil, Prime Video Brasil, JustWatch BR e os trailers do canal Warner Bros. Pictures Brasil, cujo cartão final escreve \"A ORIGEM\". Tem 8 caracteres: não precisa de tituloCurto."
+  },
+  "tituloOriginal": "Inception",
+  "tmdb": 27205,
+  "imdb": "tt1375666",
+  "imdbFontes": "Wikidata P345 (tt1375666) e a URL do Box Office Mojo (https://www.boxofficemojo.com/title/tt1375666/). O Wikidata também liga o TMDB 27205 (P4947). O IMDb não foi aberto: devolve 403 para curl.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Inception",
+  "ano": {
+    "recomendado": 2010,
+    "estreiaMundial": "2010-07-08",
+    "ondeEstreou": "Premiere no Odeon Leicester Square, em Londres. Wikipedia en (infobox e introdução), Wikidata (P577 com local Londres) e TMDB (Pré-estreia/Festival, London, 08/07/2010). Foi uma premiere, não um festival.",
+    "lancamentoComercial": "2010-07-16 nos Estados Unidos e no Reino Unido (Wikipedia en; Wikidata, que acrescenta Canadá, Irlanda e Índia; TMDB). O Box Office Mojo dá como primeira data comercial 15/07/2010, em mercados da EMEA e da Ásia-Pacífico.",
+    "lancamentoBrasil": "2010-08-06, cinema (TMDB, AdoroCinema \"6 de agosto de 2010, No cinema\", Wikipedia pt). Distribuidora no Brasil: Warner Bros. (AdoroCinema).",
+    "anoTmdb": 2010,
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+      "https://www.wikidata.org/wiki/Q25188",
+      "https://www.themoviedb.org/movie/27205-inception/releases?language=pt-BR",
+      "https://www.boxofficemojo.com/title/tt1375666/",
+      "https://www.adorocinema.com/filmes/filme-143692/",
+      "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+      "https://www.bfi.org.uk/film/7666aa5b-0e00-50bc-8814-0028479d8767/inception"
+    ],
+    "nota": "Pelo critério do catálogo, vale a primeira exibição pública: a premiere de Londres em 08/07/2010. Todas as datas candidatas caem em 2010: Londres 08/07, premiere em Hollywood 13/07 (TMDB), mercados internacionais 15/07 (Box Office Mojo), EUA e Reino Unido 16/07, Brasil 06/08. O BFI também dá 2010. O ano bate com o slug. O BBFC registra \"Production year 2009\", o ano das filmagens (a Wikipedia en diz que começaram em Tóquio em 19 de junho, depois da compra do roteiro em fevereiro de 2009); não é exibição e não muda o ano."
+  },
+  "direcao": {
+    "valor": "Christopher Nolan",
+    "fontes": [
+      "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+      "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+      "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+      "https://www.wikidata.org/wiki/Q25188",
+      "https://www.bfi.org.uk/film/7666aa5b-0e00-50bc-8814-0028479d8767/inception",
+      "https://www.bbfc.co.uk/release/inception-q29sbgvjdglvbjpwwc00mjqznzc",
+      "https://www.boxofficemojo.com/title/tt1375666/credits/",
+      "https://www.adorocinema.com/filmes/filme-143692/creditos/"
+    ],
+    "nota": "17 caracteres: não precisa de direcaoCurta."
+  },
+  "duracao": {
+    "recomendado": 148,
+    "porFonte": [
+      { "fonte": "TMDB (2h 28m)", "minutos": 148, "url": "https://www.themoviedb.org/movie/27205-inception?language=pt-BR" },
+      { "fonte": "Wikipedia en (148 minutes, citando o BBFC)", "minutos": 148, "url": "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481" },
+      { "fonte": "Wikipedia pt", "minutos": 148, "url": "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542" },
+      { "fonte": "Wikidata P2047, qualificada como \"theatrical version\"", "minutos": 148, "url": "https://www.wikidata.org/wiki/Q25188" },
+      { "fonte": "BBFC, cópia 2D de cinema classificada em 29/06/2010 (Warner Brothers Entertainment UK): 147m 57s", "minutos": 148, "url": "https://www.bbfc.co.uk/release/inception-q29sbgvjdglvbjpwwc00mjqznzc" },
+      { "fonte": "BFI (148 minutes)", "minutos": 148, "url": "https://www.bfi.org.uk/film/7666aa5b-0e00-50bc-8814-0028479d8767/inception" },
+      { "fonte": "Box Office Mojo (2 hr 28 min)", "minutos": 148, "url": "https://www.boxofficemojo.com/title/tt1375666/" },
+      { "fonte": "AdoroCinema (2h 28min)", "minutos": 148, "url": "https://www.adorocinema.com/filmes/filme-143692/" },
+      { "fonte": "Apple TV Brasil (2h28min)", "minutos": 148, "url": "https://tv.apple.com/br/movie/a-origem/umc.cmc.6loas01ow0w4lkatxxloz7a6e" },
+      { "fonte": "JustWatch BR (2h 28min)", "minutos": 148, "url": "https://www.justwatch.com/br/filme/a-origem" },
+      { "fonte": "BBFC, versão IMAX de cinema classificada em 15/07/2010: 149m 5s", "minutos": 149, "url": "https://www.bbfc.co.uk/release/inception-q29sbgvjdglvbjpwwc00mjqznzc" },
+      { "fonte": "BBFC, vídeo doméstico (mídia física e VOD) classificado em 20/10/2010: 141m 59s", "minutos": 142, "url": "https://www.bbfc.co.uk/release/inception-q29sbgvjdglvbjpwwc00mjqznzc" },
+      { "fonte": "Prime Video Brasil (2 h 21 min; 8.519 s no dado da página)", "minutos": 142, "url": "https://www.primevideo.com/-/pt/detail/0FFJSDLK6HUWC5T8XJUQODMFJ3" }
+    ],
+    "nota": "Recomendo 148. É a cópia 2D de cinema medida pelo BBFC (147m 57s) e o valor de TMDB, das duas Wikipedias, do Wikidata, do BFI, do Box Office Mojo, do AdoroCinema, da Apple TV e do JustWatch. O 149 é a versão IMAX (BBFC). O 142 é a cópia de vídeo acelerada do PAL (147m 57s x 24/25 = 142,0 min): é a do BBFC de 20/10/2010 e, pelo mesmo tempo, a do Prime Video. Não se aplica à sessão."
+  },
+  "classificacao": {
+    "valor": "14",
+    "fonte": "https://www.primevideo.com/-/pt/detail/0FFJSDLK6HUWC5T8XJUQODMFJ3",
+    "fontePrincipal": "Prime Video Brasil, selo \"14\" sem a letra A: arquivo djctq/14.png, \"Não recomendado para menores de 14 anos\". O selo está no cabeçalho do filme e no bloco \"Classificação do conteúdo\" (maturityRating BR, id vcc_maturity_rating_djctq_14). A página é do filme certo: título \"A Origem\", 2010, direção de Christopher Nolan, Ken Watanabe no elenco. O link do JustWatch (app.primevideo.com/detail?gti=amzn1.dv.gti.04a9f72c-f9c8-c4d1-f97b-6d7ad986a51f) redireciona para esta página.",
+    "modalidade": "Loja digital e streaming (aluguel e compra no Prime Video; o JustWatch também lista HBO Max e HBO Max Amazon Channel). Indicação publicada pela plataforma, não portaria.",
+    "dataConsulta": "09/12/2026",
+    "confirmam": [
+      "Apple TV Brasil: selo \"Classificação A14\" (autoclassificação da plataforma). No bloco Informações, o campo Classificação diz \"A14 14(Assassinato, Suicídio |)\", com o número e os descritores. https://tv.apple.com/br/movie/a-origem/umc.cmc.6loas01ow0w4lkatxxloz7a6e",
+      "TMDB, datas de lançamento, Brasil: 14 no cinema (06/08/2010) e 14 em Bluray/DVD (09/12/2010). Base colaborativa; é a única fonte para a classificação da época do cinema. https://www.themoviedb.org/movie/27205-inception/releases?language=pt-BR",
+      "JustWatch BR: \"Classificação de idade 14\". Agregador; só vale como indício. https://www.justwatch.com/br/filme/a-origem"
+    ],
+    "divergem": [],
+    "naoUsadas": [
+      "HBO Max Brasil (https://www.hbomax.com/br/pt/movies/a-origem/14552c93-d318-4563-a00b-343df7e35d0b): 403 para curl; não contornei.",
+      "Filmow (14) e Guia da Semana (14): vistos só em resultados de busca; as páginas devolveram 403.",
+      "Portal N10 Indica (\"A14\"): agregador regional sem fonte própria.",
+      "AdoroCinema: a página do filme não mostra classificação.",
+      "IMDb, certificados: não aberto (403 para curl, regra do trabalho).",
+      "Fora do Brasil, não se aplicam: EUA PG-13 (Box Office Mojo, TMDB), Reino Unido 12A (TMDB; BBFC 2010, \"moderate violence\" e referências a suicídio), Portugal M/12, Canadá 14A (TMDB)."
+    ],
+    "tentativasOficiais": "Nenhuma portaria encontrada; o DOU não pôde ser consultado. (1) Busca do DOU em https://www.in.gov.br/consulta/-/buscar/dou?q=%22INCEPTION%22&s=todos&exactDate=all&sortType=0 e com \"A ORIGEM\" + \"Christopher Nolan\" e \"Christopher Nolan\": o curl teve a conexão fechada pelo servidor (HTTP 000, \"server closed abruptly\"); o fetch do Node, sem cabeçalho próprio, voltou 200, mas redirecionado para https://www.gov.br/imprensanacional/pt-br, a página inicial da Imprensa Nacional, sem resultados. O controle \"Late Night With The Devil\" também deu 0 resultado, e o endereço da própria Portaria 1.083/2024 de Entrevista com o Demônio redireciona para a mesma página inicial. A busca está inutilizável por este cliente, então o 0 não prova nada. (2) Pesquisa de Jornais da Imprensa Nacional (https://pesquisa.in.gov.br/imprensa/core/start.action), que cobre o DOU desde 1990 e alcançaria 2010: o envio do formulário de busca (\"INCEPTION\", DOU1, 2010) foi recusado pela borda Azion com HTTP 400 \"Bad Request\", duas vezes. Não insisti. (3) Busca na web por portaria ou despacho com o título: nada. (4) ClassInd: não refeito; em novembro a API pedia login no SSO. Em 2010 a classificação saía em despacho do Departamento de Justiça, Classificação, Títulos e Qualificação, que a busca textual pode nem indexar."
+  },
+  "generos": ["Ficção Científica", "Ação", "Suspense"],
+  "categoria": "Ficção Científica",
+  "sinais": ["ficção-científica", "ação", "suspense", "clássico", "indicação-da-semana"],
+  "generosNota": "Todos os termos já existem no vocabulário do catálogo. Ficção Científica: TMDB, Wikipedia en e pt, Wikidata, AdoroCinema, Apple TV, Box Office Mojo, BBFC. Ação: TMDB, Wikipedia pt, Wikidata, Apple TV. Suspense: AdoroCinema (\"Suspense\"), Box Office Mojo e BBFC (\"Thriller\"), Wikidata (\"filme de suspense\"). A categoria segue o primeiro gênero, como em Laranja Mecânica e Sem Limites. \"clássico\": o catálogo já usa para filmes desta época (Bastardos Inglórios, 2009; Django Livre, 2012), e a Wikipedia en registra a entrada no National Film Registry em 2025. Alternativa para o terceiro gênero: \"Crime\", pelo assalto à mente (TMDB \"Crime\"; Wikipedia en \"heist film\"; Wikidata \"filme de assalto\").",
+  "pais": "Estados Unidos e Reino Unido",
+  "paisFontes": "Wikipedia en (citando o Lumiere), Wikidata P495, BFI (\"USA, United Kingdom\"), Wikipedia pt. A Apple TV Brasil dá só Estados Unidos.",
+  "idiomaOriginal": "Inglês",
+  "idiomaFontes": "Wikipedia en e pt, TMDB (\"Idioma original Inglês\"). O Wikidata acrescenta japonês e francês, e o AdoroCinema, japonês: há diálogos nessas línguas, mas o filme é falado em inglês.",
+  "principais": [
+    {
+      "funcao": "Roteiro",
+      "nome": "Christopher Nolan",
+      "fontes": [
+        "https://www.bfi.org.uk/film/7666aa5b-0e00-50bc-8814-0028479d8767/inception",
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/"
+      ],
+      "nota": "Roteiro original, sem obra de origem: o BFI dá \"Written by Christopher Nolan\", o infobox da Wikipedia en não tem based_on, o Wikidata não tem P144, e a Wikipedia en lista a indicação ao Oscar de roteiro original. Por isso não há \"Obra original\", e a quarta vaga fica com a Montagem."
+    },
+    {
+      "funcao": "Fotografia",
+      "nome": "Wally Pfister",
+      "fontes": [
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/"
+      ]
+    },
+    {
+      "funcao": "Música",
+      "nome": "Hans Zimmer",
+      "fontes": [
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/"
+      ],
+      "nota": "O cartão final do trailer brasileiro também traz HANS ZIMMER no bloco de créditos (storyboard do YouTube)."
+    },
+    {
+      "funcao": "Montagem",
+      "nome": "Lee Smith",
+      "fontes": [
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/"
+      ],
+      "nota": "Entra porque o roteiro é original e sobra a quarta vaga. AdoroCinema: \"Montador chefe\"."
+    }
+  ],
+  "producao": [
+    {
+      "funcao": "Produção",
+      "nome": "Emma Thomas",
+      "fontes": [
+        "https://www.bfi.org.uk/film/7666aa5b-0e00-50bc-8814-0028479d8767/inception",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Christopher Nolan",
+      "fontes": [
+        "https://www.bfi.org.uk/film/7666aa5b-0e00-50bc-8814-0028479d8767/inception",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/"
+      ],
+      "nota": "Ordem Thomas, Nolan: BFI (\"Produced by Emma Thomas, Christopher Nolan\"), infobox da Wikipedia en, Wikidata, AdoroCinema e o cartão final do trailer brasileiro, onde EMMA THOMAS vem antes de CHRISTOPHER NOLAN depois de CHRIS BRIGHAM e THOMAS TULL (no storyboard os rótulos das funções são pequenos demais para ler). Box Office Mojo, Wikipedia pt e TMDB põem Nolan primeiro."
+    }
+  ],
+  "elenco": [
+    {
+      "personagem": "Dom Cobb",
+      "nome": "Leonardo DiCaprio",
+      "fontes": [
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/"
+      ],
+      "nota": "O filme diz os dois nomes: \"Dom\" 6 vezes (\"Come back to reality, Dom.\") e \"Cobb\" 46 vezes, na transcrição pública (fonte única, feita a partir de legendas). O Box Office Mojo credita só \"Cobb\". O \"Dominick Cobb\" do Wikidata não tem segunda fonte."
+    },
+    {
+      "personagem": "Saito",
+      "nome": "Ken Watanabe",
+      "fontes": [
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/"
+      ]
+    },
+    {
+      "personagem": "Arthur",
+      "nome": "Joseph Gordon-Levitt",
+      "fontes": [
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/"
+      ]
+    },
+    {
+      "personagem": "Mal",
+      "nome": "Marion Cotillard",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/",
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US"
+      ],
+      "nota": "\"Mal\" na Wikipedia en, no Wikidata e no AdoroCinema; \"Mal Cobb\" no TMDB e na Wikipedia pt. Na transcrição, \"Mal\" aparece 34 vezes, e o sobrenome só como \"Mrs. Cobb\", uma vez. Recomendo \"Mal\"."
+    },
+    {
+      "personagem": "Ariadne",
+      "nome": "Elliot Page",
+      "fontes": [
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://pt.wikipedia.org/w/index.php?title=A_Origem&oldid=73401542",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/",
+        "https://www.boxofficemojo.com/title/tt1375666/credits/",
+        "https://www.bbfc.co.uk/release/inception-q29sbgvjdglvbjpwwc00mjqznzc"
+      ],
+      "nota": "Nome que mudou. Em 2010 o crédito era Ellen Page: a Wikipedia pt anota \"Creditado como Ellen Page\", e a descrição do trailer da Warner UK (JE9z-gy4De4) e a sinopse do AdoroCinema usam Ellen Page. TMDB, Wikipedia en, Wikidata, Box Office Mojo, BBFC e a lista de créditos do AdoroCinema usam Elliot Page. Pelo precedente de Wendy Carlos em Laranja Mecânica, recomendo Elliot Page."
+    },
+    {
+      "personagem": "Eames",
+      "nome": "Tom Hardy",
+      "fontes": [
+        "https://www.themoviedb.org/movie/27205-inception/cast?language=en-US",
+        "https://en.wikipedia.org/w/index.php?title=Inception&oldid=1388471481",
+        "https://www.wikidata.org/wiki/Q25188",
+        "https://www.adorocinema.com/filmes/filme-143692/creditos/"
+      ]
+    }
+  ],
+  "divergencias": [
+    "Escolha do elenco: as seis vagas seguem a ordem de créditos do cartaz, que a Wikipedia en reproduz no infobox: DiCaprio, Watanabe, Gordon-Levitt, Cotillard, Page, Hardy. Depois vêm Cillian Murphy, Tom Berenger e Michael Caine. O TMDB usa outra ordem (DiCaprio, Gordon-Levitt, Watanabe, Hardy, Page, Rao, Murphy, Berenger, Cotillard). Alternativa para a sexta vaga: Cillian Murphy como \"Robert Fischer\", o alvo da missão. O nome completo é dito no filme (\"The world needs Robert Fischer\"). O TMDB escreve \"Robert Fischer, Jr.\" e o AdoroCinema só \"Fischer\".",
+    "Personagens nas bases: o Wikidata dá \"Eames\" para Tom Berenger e para Talulah Riley, porque Eames se disfarça de Browning e da loira; é erro de modelagem. O AdoroCinema escreve \"Yusef\" para Dileep Rao (as demais: Yusuf) e, na sinopse, chama Fischer de \"Richard\"; o filme diz Robert. Michael Caine: \"Stephen Miles\" no TMDB e na Wikipedia en, \"Miles\" no AdoroCinema; a transcrição só tem \"Miles\", uma vez, e nenhum \"Stephen\".",
+    "Produtores: o TMDB lista também Kanjiro Sakura e Yoshikuni Taki como \"Producer\". Nenhuma outra fonte consultada os traz: BFI, Wikipedia en e pt, Wikidata, Box Office Mojo e AdoroCinema dão só Emma Thomas e Christopher Nolan. Ficaram fora. Produção executiva: Chris Brigham e Thomas Tull (TMDB; os dois nomes aparecem no cartão final do trailer brasileiro). Coprodução: Jordan Goldberg (TMDB; AdoroCinema \"Coprodutor\"; Wikipedia en, \"Co-producer Jordan Goldberg\"). Produção associada: Thomas Hayslip (TMDB, AdoroCinema). Todos ficam fora de \"Produção\", como no padrão do catálogo.",
+    "Ordem dos produtores: Thomas, Nolan (BFI, Wikipedia en, Wikidata, AdoroCinema, cartão do trailer brasileiro) contra Nolan, Thomas (Box Office Mojo, Wikipedia pt, TMDB). Recomendo a primeira.",
+    "Duração: 148 na maioria das fontes; 149 na versão IMAX (BBFC 149m 5s); 142 nas cópias de vídeo aceleradas do PAL (BBFC 141m 59s; Prime Video 2h 21min). Recomendação: 148.",
+    "Ano: 2010 em todas as datas de exibição. Só o BBFC registra \"Production year 2009\", o ano das filmagens.",
+    "Data no Brasil: 06/08/2010 no TMDB, no AdoroCinema e na Wikipedia pt. Um resumo de busca do Filmow trazia \"8 Julho 2010\", que é a premiere de Londres; a página devolveu 403 e não foi aberta.",
+    "Gêneros: TMDB Ação, Ficção científica e Crime; AdoroCinema Ficção Científica e Suspense; Apple TV Ação e Ficção científica; Wikipedia pt ficção científica e ação; Wikipedia en \"science fiction heist film\"; Box Office Mojo e BBFC Adventure, Sci-fi e Thriller; Wikidata assalto, ficção científica, suspense, ação de ficção científica, aventura, drama, mistério e ação. Recomendação: Ficção Científica, Ação e Suspense.",
+    "País: Estados Unidos e Reino Unido (Wikipedia en e pt, Wikidata, BFI); a Apple TV Brasil dá só Estados Unidos.",
+    "Fontes que não abriram: AFI Catalog (https://catalog.afi.com/Film/66167-INCEPTION e /Catalog/moviedetails/66167) respondeu 403 com desafio do Cloudflare (\"Just a moment...\"); não contornei. Sem o AFI, os créditos de tela vêm do BFI, do BBFC e do cartão final do trailer. O IMDb não foi aberto (403). A transcrição do subslikescript respondeu com desafio e foi trocada pela do Springfield! Springfield! (https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception), fonte única, só para conferir nomes ditos em cena.",
+    "TMDB: o fetch do Node recebeu o desafio \"Checking your browser\" (403); o curl simples abriu as páginas normalmente (200), e todas as leituras do TMDB vieram dele. Não resolvi o desafio."
+  ],
+  "trailer": {
+    "metodo": "Mesmo método de reference/fase2/relatorios/sessoes-2026-11/trailers.json, sem navegador. Candidatos pela busca do YouTube (hl=pt-BR, gl=BR) e por busca dentro dos canais @WarnerBrosPicturesBR, @WarnerBros e @warnerbrosentertainment, lidas do ytInitialData com o fetch do Node (yt-search.mjs). Para cada ID (yt-verify.mjs, saída em raw/yt/meta-<ID>.json): oEmbed (código, título, author_name); ytInitialPlayerResponse da página watch com Accept-Language pt-BR (playabilityStatus, playableInEmbed, isFamilySafe, availableCountries, lengthSeconds, publishDate, canal, maior altura, faixas de legenda e de áudio); e a página do iframe https://www.youtube-nocookie.com/embed/<ID>?enablejsapi=1&origin=http://localhost:4321, de onde sai o previewPlayabilityStatus. Diferença desta rodada: sem o cabeçalho Referer, a prévia do iframe dá \"ERROR, Erro de configuração do player de vídeo\" até para a calibração. É o erro 153, o mesmo que o local-trailer.js do site evita com referrerPolicy. Com Referer http://localhost:4321/, a calibração volta a bater com novembro: giAMydh9_4I (Bugonia) dá OK com playableInEmbed true, e vLa0FX_xi08 (Vivarium UK) dá UNPLAYABLE, \"Este conteúdo tem restrição de idade\". Conteúdo conferido nas folhas de storyboard do próprio YouTube (storyboard.mjs, imagens em raw/yt/frames/) para o primário e o dublado. Faixas de áudio padrão comparadas com navegador em pt-BR e em inglês (yt-audio.mjs). Selo de verificado lido nos resultados da busca. Nenhum vídeo foi reproduzido: a reprodução real fica para tools/testes/trailers.mjs. Depois de cerca de 20 páginas watch, o YouTube passou a pedir \"Faça login para confirmar que você não é um bot\" em três vídeos; parei aí e não contornei.",
+    "nota": "A Origem (Inception), Christopher Nolan, 2010. A distribuidora no Brasil foi a Warner Bros. (AdoroCinema), e o canal Warner Bros. Pictures Brasil (@WarnerBrosPicturesBR, UCEOVI4AmQE01FDKNFunkV2w, verificado na busca) tem o trailer final legendado e dublado, o trailer 2, o teaser, quatro comerciais de TV e quatro chamadas do Festival Nolan de 2020. Cuidado com homônimos na busca: \"Vought: A Origem\" (Vought Rising, Prime Video, 2027), \"FROM: Origem\" e \"Origem\" (Globoplay) são séries, e há Tomb Raider: A Origem, Robin Hood: A Origem e Batman vs Superman: A Origem da Justiça. Com hl=pt-BR o YouTube traduz títulos de canais estrangeiros (\"A Origem | Trailer Digital\" é \"Inception | Digital Trailer\" no oEmbed); os títulos abaixo são os do oEmbed.",
+    "primario": {
+      "youtube": "HiixbtN-O24",
+      "tituloVideo": "A Origem - Trailer Final (legendado) [HD]",
+      "canal": "Warner Bros. Pictures Brasil",
+      "canalId": "UCEOVI4AmQE01FDKNFunkV2w",
+      "canalOficial": "Warner Bros. Pictures Brasil (@WarnerBrosPicturesBR), verificado na busca do YouTube. É o canal da distribuidora brasileira e já é usado no catálogo (Doutor Sono).",
+      "idioma": "pt-BR legendado",
+      "playableInEmbed": true,
+      "status": "watch OK; prévia do iframe youtube-nocookie OK (com Referer); sem trava de idade (isFamilySafe true)",
+      "filmeCerto": "oEmbed \"A Origem - Trailer Final (legendado) [HD]\"; a descrição diz \"Trailer final (legendado) do filme 'A Origem' (Inception), nova produção do diretor Christopher Nolan\". O storyboard abre com os logos Legendary, Warner Bros. e Syncopy e mostra o cartão \"DE CHRISTOPHER NOLAN / DIRETOR DE BATMAN - O CAVALEIRO DAS TREVAS\". Mostra DiCaprio, Michael Caine, Elliot Page, Gordon-Levitt e Tom Hardy, a rua de Paris e o trem, com legenda em português embutida (\"Segurança do subconsciente.\", \"Criamos o mundo do sonho.\"). Fecha com \"A ORIGEM\", \"BREVE NOS CINEMAS\", o bloco de créditos (Hans Zimmer, Chris Brigham, Thomas Tull, Emma Thomas, Christopher Nolan) e www.aorigemofilme.com.br.",
+      "oembed": 200,
+      "brDisponivel": true,
+      "duracaoS": 139,
+      "alturaMax": 532,
+      "publicado": "2010-07-05",
+      "nota": "Trailer final de cinema, 139 s. A altura máxima é 532 px: pelo formato 2,40:1 do storyboard (217x90), é 1280x532, a faixa 720p. A versão dublada do mesmo canal chega a 800 (1920x800). O cartão \"BREVE NOS CINEMAS\" é de 2010; há precedente no catálogo (Os Oito Odiados, \"dia 7/1/2016 nos cinemas\"). Países: contém BR (249). Legendas listadas: nenhuma (a legenda é embutida na imagem). Faixas de áudio: Inglês (US) original e dublagens automáticas do YouTube em francês, hindi, indonésio, italiano e português (BR). Com navegador em pt-BR, a faixa marcada como padrão é a \"Português (BR)\" automática; com navegador em inglês, é a original. Risco: o visitante brasileiro pode ouvir uma voz sintética em português sobre a legenda. O trailer de Doutor Sono já no catálogo (oM4Jp05zI7E) tem o mesmo quadro. Em novembro, o player incorporado escolheu a faixa original nesses casos, segundo o relatório de Laranja Mecânica. Isso não foi testado aqui. Confirmar no teste do projeto; se a dublagem automática tocar, usar o dublado R_VX0e0PX90. Link externo: https://www.youtube.com/watch?v=HiixbtN-O24"
+    },
+    "alternativos": [
+      {
+        "youtube": "R_VX0e0PX90",
+        "tituloVideo": "A Origem - Trailer Final (dublado) [HD]",
+        "canal": "Warner Bros. Pictures Brasil",
+        "canalId": "UCEOVI4AmQE01FDKNFunkV2w",
+        "idioma": "pt-BR dublado",
+        "playableInEmbed": true,
+        "status": "watch OK; prévia do iframe OK; sem trava de idade",
+        "filmeCerto": "oEmbed \"A Origem - Trailer Final (dublado) [HD]\"; mesma montagem do primário no storyboard, sem legenda, com o mesmo cartão final \"A ORIGEM / BREVE NOS CINEMAS\".",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 139,
+        "alturaMax": 800,
+        "publicado": "2010-07-05",
+        "nota": "Melhor imagem (1920x800) e sem o risco da dublagem automática para quem está no Brasil: a faixa original é a dublagem da Warner em português, padrão em pt-BR. Para navegador em inglês, o padrão vira uma dublagem automática em inglês. O catálogo prefere legendado (só Aquilo que Você Deseja usa dublado). Link externo: https://www.youtube.com/watch?v=R_VX0e0PX90"
+      },
+      {
+        "youtube": "0PIg7ttyegA",
+        "tituloVideo": "A Origem - Trailer 2 [HD]",
+        "canal": "Warner Bros. Pictures Brasil",
+        "idioma": "pt-BR legendado",
+        "status": "oEmbed 200; watch OK; embed true; prévia OK; BR (249); 77 s; 544p; publicado em 29/04/2010",
+        "nota": "A descrição diz \"Segundo trailer (legendado)\". Mais curto que o final. Tem as mesmas dublagens automáticas, com \"Português (BR)\" como padrão em pt-BR. Storyboard não conferido."
+      },
+      {
+        "youtube": "1o-BXdu_bC0",
+        "tituloVideo": "A Origem - Trailer Teaser [HD]",
+        "canal": "Warner Bros. Pictures Brasil",
+        "idioma": "pt-BR legendado",
+        "status": "oEmbed 200; watch OK; embed true; prévia OK; BR (249); 58 s; 532p; publicado em 29/04/2010",
+        "nota": "Teaser legendado (descrição), sem faixas de áudio extras. Curto e sem as cenas do trailer final. Storyboard não conferido."
+      },
+      {
+        "youtube": "JE9z-gy4De4",
+        "tituloVideo": "INCEPTION NEW TRAILER",
+        "canal": "Warner Bros. UK & Ireland",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; embed true; prévia OK; BR (249); 139 s; 800p; publicado em 11/05/2010",
+        "nota": "Melhor opção em inglês: canal oficial da Warner no Reino Unido, 1920x800. A descrição dá \"In cinemas 16th July 2010\" e o elenco. Sem selo de verificado na busca."
+      },
+      {
+        "youtube": "Jvurpf91omw",
+        "tituloVideo": "Inception",
+        "canal": "Warner Bros.",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; embed true; prévia OK; BR (249); 83 s; 798p; publicado em 08/01/2010",
+        "nota": "Canal oficial da Warner Bros. (@WarnerBros), verificado. Trailer de 83 s; a descrição começa com www.inceptionmovie.com."
+      },
+      {
+        "youtube": "Qwe6qXFTdgc",
+        "tituloVideo": "Inception | Digital Trailer | Warner Bros. Entertainment",
+        "canal": "Warner Bros. Entertainment",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; embed true; prévia OK; BR (249); 138 s; 360p; publicado em 19/10/2010",
+        "nota": "Oficial e verificado, mas só 360p. É o trailer do lançamento em vídeo, de outubro de 2010."
+      },
+      {
+        "youtube": "HLr7XDZO3tc",
+        "tituloVideo": "INCEPTION - Re-release - In Cinemas 13 August 2020",
+        "canal": "Warner Bros. Singapore",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; embed true; prévia OK; BR (249); 106 s; 1080p; publicado em 30/07/2020",
+        "nota": "Oficial, 1080p, mas é do relançamento de 2020 em Singapura e tem data no título."
+      },
+      {
+        "youtube": "hstBN0Qkqhc",
+        "tituloVideo": "INCEPTION teaser trailer",
+        "canal": "Warner Bros. UK & Ireland",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; embed true; prévia OK; BR (249); 59 s; 800p",
+        "nota": "Teaser. Do mesmo canal: W7OTkEY1tMI (\"INCEPTION trailer 2\", 73 s, 544p) e 5EiV_HXIIGs (\"Inception - IMAX Trailer - Warner Bros. UK\", 2020, 106 s, 480p), ambos OK."
+      },
+      {
+        "youtube": "v5ajLMT1BgQ",
+        "tituloVideo": "Festival Nolan - A Origem",
+        "canal": "Warner Bros. Pictures Brasil",
+        "idioma": "pt-BR",
+        "status": "oEmbed 200; watch OK; embed true; prévia OK; BR (249); 30 s; 720p; publicado em 13/10/2020",
+        "nota": "Chamada de 30 s do relançamento brasileiro de 2020 no Festival Nolan. Curta demais para trailer. O canal tem outras três: gQCVKqv65iE (30 s, OK), ZpFbqseEBoM e SLlwo8fQxBw (16 s, não testadas)."
+      },
+      {
+        "youtube": "M7O44CUIRYU",
+        "tituloVideo": "Inception - Original Theatrical Trailer #2",
+        "canal": "Warner Bros. Rewind",
+        "idioma": "en",
+        "status": "oEmbed 200; prévia do iframe OK (playableInEmbed true); página watch não lida: o YouTube pediu confirmação de que não sou um bot",
+        "nota": "Checagem incompleta. Do mesmo jeito ficaram zp_YGmAoht0 (\"Inception - Official Trailer [HD]\") e GuW4X4Gwq2w (\"Inception - Trailer 2\"), ambos do canal Legendary, verificado; a Legendary é coprodutora."
+      }
+    ],
+    "rejeitados": [
+      { "youtube": "qhlPD4svwHw", "motivo": "Warner Bros. Pictures Brasil, \"A Origem - Comercial de TV 1\": oficial, mas é comercial de TV de 60 s em 290p. Os comerciais 2, 3 e 4 (JrJnPZluObQ, eNvq1d1vOO8, D3Vhzee_ZmE) têm 31 s. Não testados." },
+      { "youtube": "ThiCfS7aEBM", "motivo": "WarnerBrosPortugal, \"Trailer Oficial Português - A ORIGEM\": oficial, mas para Portugal, e só 362p. Toca incorporado (OK)." },
+      { "youtube": "YoHD9XEInc0", "motivo": "Rotten Tomatoes Classic Trailers, agregador. Não testado." },
+      { "youtube": "E2hJlVoUD70", "motivo": "TrailersBR, republicação de terceiro (\"A Origem • Trailer 10º Aniversário (legendado)\"). Não testado." },
+      { "youtube": "DirGcY398kc", "motivo": "Omni Play, republicação com legenda de terceiro (\"LEGENDADO BY KABLAM\"). Não testado." },
+      { "youtube": "EkLQAY8vPts", "motivo": "kablamtrailers5, legenda de fã (\"LEGENDADO BY KABLAM\"). Não testado." },
+      { "youtube": "bL8kXX3XGG8", "motivo": "portaltablito, republicação de terceiro. Não testado." },
+      { "youtube": "9X9EyqF0-O8", "motivo": "DIGITAL FILMES, republicação de terceiro (\"10° Anos De Filme\"). Não testado." },
+      { "youtube": "8hP9D6kZseM", "motivo": "BoxOfficeSmashers, republicação. Não testado." },
+      { "youtube": "66TuSJo4dZM", "motivo": "hollywoodstreams, republicação. Não testado." },
+      { "youtube": "MoilAmwzxWM", "motivo": "GlobalTrailers, republicação. Não testado." },
+      { "youtube": "7hzSVf9Oeb0", "motivo": "WonkyMedia, montagem de fã (\"Sweet Dreams\")." },
+      { "youtube": "gj4rrLnj5N0", "motivo": "Abswayy, canal de terceiro (\"Original Trailer\" de 2026)." },
+      { "youtube": "XLz6CRrberA", "motivo": "Warner Bros. Thailand: oficial, mas de outro país (relançamento de 2020)." },
+      { "youtube": "HcoZbHBDHQA", "motivo": "Warner Bros. France, versão francesa (VF)." },
+      { "youtube": "TBjWBKAudEU", "motivo": "Outra obra: Vought: A Origem (Vought Rising), Prime Video. O mesmo vale para 42XQ-EG76lw, TAGL8r0Ywic, saiP35ZlN7s e VqtBbduMHHs." },
+      { "youtube": "sYXr3ZgyS2U", "motivo": "Outra obra: série FROM: Origem. Também QTwVRJOGx6g, wU7UgOLAkZ0, lvys-P5zoAo e 00S-RH-6k9M (séries Origem e FROM)." }
+    ]
+  },
+  "observacoes": [
+    "Achado fora desta ficha: o trailer de Doutor Sono já cadastrado (oM4Jp05zI7E, Warner Bros. Pictures Brasil, legendado) também tem dublagens automáticas do YouTube, com \"Português (BR)\" marcada como padrão quando o navegador está em pt-BR. Vale conferir na reprodução real do teste de trailers.",
+    "O endereço de busca do DOU usado nas rodadas anteriores (in.gov.br/consulta/-/buscar/dou) e até o link de uma portaria já registrada redirecionam agora, para o fetch do Node, à página inicial da Imprensa Nacional em gov.br. Se o proprietário quiser a portaria, a consulta precisa ser feita no navegador.",
+    "Scripts e páginas brutas desta pesquisa: pasta inception-2010/ (get.mjs, txt.mjs, wd.mjs, dou.mjs, pesq.mjs, yt-search.mjs, yt-verify.mjs, yt-audio.mjs, storyboard.mjs e raw/)."
+  ],
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/ficha.json"
+}

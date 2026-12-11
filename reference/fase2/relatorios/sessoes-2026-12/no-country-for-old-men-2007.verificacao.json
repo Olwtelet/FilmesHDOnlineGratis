@@ -1,0 +1,363 @@
+{
+  "slug": "no-country-for-old-men-2007",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/verificacao.json",
+  "dataConsulta": "09/12/2026 (data da rodada). As leituras desta verificação rodaram em 10/12/2026, por volta das 18:30 UTC (horários em verif/raw/yt-A0oNrgumrlE.json e nas saídas de verif/get.mjs).",
+  "propostaFinal": {
+    "titulo": "Onde os Fracos Não Têm Vez",
+    "tituloOriginal": "No Country for Old Men",
+    "ano": 2007,
+    "direcao": "Joel Coen & Ethan Coen",
+    "duracao": 122,
+    "classificacao": "16",
+    "generos": ["Suspense", "Crime", "Faroeste"],
+    "categoria": "Suspense",
+    "sinais": ["suspense", "crime", "faroeste", "perturbador", "clássico", "indicação-da-semana"],
+    "tmdb": 6977,
+    "imdb": "tt0477348",
+    "trailer": {
+      "youtube": "A0oNrgumrlE",
+      "canal": "Miramax",
+      "idioma": "en",
+      "tituloVideo": "No Country for Old Men | Official Trailer (HD) - Josh Brolin, Tommy Lee Jones | MIRAMAX"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Joel Coen & Ethan Coen" },
+        { "funcao": "Obra original", "nome": "Cormac McCarthy" },
+        { "funcao": "Fotografia", "nome": "Roger Deakins" },
+        { "funcao": "Música", "nome": "Carter Burwell" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Scott Rudin" },
+        { "funcao": "Produção", "nome": "Ethan Coen" },
+        { "funcao": "Produção", "nome": "Joel Coen" }
+      ],
+      "elenco": [
+        { "funcao": "Ed Tom Bell", "nome": "Tommy Lee Jones" },
+        { "funcao": "Anton Chigurh", "nome": "Javier Bardem" },
+        { "funcao": "Llewelyn Moss", "nome": "Josh Brolin" },
+        { "funcao": "Carson Wells", "nome": "Woody Harrelson" },
+        { "funcao": "Carla Jean Moss", "nome": "Kelly Macdonald" },
+        { "funcao": "Wendell", "nome": "Garret Dillahunt" }
+      ]
+    },
+    "nota": "Sem tituloCurto (26 caracteres, limite 32) e sem direcaoCurta (22, limite 26). No JSON da sessão, o elenco usa o personagem em \"funcao\", como nas sessões publicadas. Decisões desta verificação: categoria Suspense, com Crime e Faroeste como segundo e terceiro gêneros; \"perturbador\" e \"clássico\" mantidos; Joel antes de Ethan em direção e roteiro, e produção na ordem Rudin, Ethan, Joel, a ordem do registro do Oscar. Classificação 16: indicação de plataformas brasileiras, sem portaria vista. Sessão: sábado 23/01/2027, 20:30, Sala 24 (dado do proprietário, não pesquisado aqui)."
+  },
+  "resumo": "A ficha resiste à verificação. Nenhum valor da proposta muda: a propostaFinal é igual à proposta. Fontes novas e independentes da ficha confirmam título, ano, direção, duração, créditos, elenco, classificação 16 e trailer: o site oficial do Festival de Cannes, o registro do Oscar 2008 (oscars.org), Metacritic, Papo de Cinema, JustWatch Brasil, Wikipedia fr e a transcrição das legendas. Os três pontos em aberto foram decididos sem trocar valores. O registro do Oscar resolve a ordem dos nomes: \"Joel Coen and Ethan Coen\" na direção, \"Written for the screen by Joel Coen & Ethan Coen\" no roteiro e \"Scott Rudin, Ethan Coen and Joel Coen, Producers\" no Melhor Filme. Há quatro correções de detalhe nas notas da ficha, nenhuma na proposta.",
+  "decisoes": [
+    {
+      "ponto": "categoria (Suspense, Crime ou Faroeste)",
+      "decisao": "Suspense. Gêneros na ordem Suspense, Crime, Faroeste.",
+      "motivo": "No catálogo, a categoria é sempre igual ao primeiro gênero (os 29 arquivos de src/data/sessoes/*.json presentes na leitura, sem exceção). Nos relatórios de novembro, a categoria segue as fontes brasileiras (TMDB pt-BR, Wikipedia pt, AdoroCinema). Entre as fontes brasileiras, Suspense é o rótulo que abre: a Netflix Brasil mostra \"2007 16 Suspense\" no cabeçalho; o Prime Video Brasil, \"Suspense • Faroeste\"; o AdoroCinema põe \"Suspense\" primeiro no JSON-LD (a lista visível é alfabética); a Wikipedia pt dá Drama e Suspense, sem Crime. Crime vem primeiro no Papo de Cinema (\"Crime, Drama, Thriller\"), no Metacritic (\"Crime Drama Thriller\"), no JustWatch Brasil (\"Crime, Drama, Mistério & Thriller, Western\") e na Apple TV Brasil (\"Policial · Drama\"). Faroeste só abre na Wikipedia fr (gênero principal \"néo-western\"). Na Wikipedia en, \"neo-Western crime thriller\", o núcleo é thriller. Faroeste fica em terceiro: no catálogo, a categoria Faroeste está em dois faroestes de época (Django Livre e Os Oito Odiados), e este filme se passa em 1980. Crime fica em segundo por aparecer em mais fontes que Faroeste (Papo de Cinema, Metacritic, JustWatch, Apple TV, Netflix, AdoroCinema e Wikipedia en, contra Prime Video, AdoroCinema, JustWatch e as Wikipedias en e fr). Os três já existem no vocabulário do catálogo, como gênero e como sinal.",
+      "fontes": [
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/sessoes-2026-11.md",
+        "https://www.netflix.com/br/title/70071613",
+        "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1",
+        "https://www.adorocinema.com/filmes/filme-110096/",
+        "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5",
+        "https://www.papodecinema.com.br/filmes/onde-os-fracos-nao-tem-vez/",
+        "https://www.metacritic.com/movie/no-country-for-old-men/details/",
+        "https://apis.justwatch.com/graphql (busca pública, país BR)",
+        "https://fr.wikipedia.org/wiki/No_Country_for_Old_Men (revisão 240588899)"
+      ]
+    },
+    {
+      "ponto": "sinal \"perturbador\"",
+      "decisao": "Manter.",
+      "motivo": "No catálogo, o sinal marca filmes cuja violência ou clima é feito para incomodar (Laranja Mecânica, De Olhos Bem Fechados, Advogado do Diabo, Os Oito Odiados, Doutor Sono, The Menu, Vivarium, Bugonia, Entrevista com o Demônio, Obsessão). Fica fora dos filmes de violência estilizada ou de aventura (Pulp Fiction, Django Livre, Bastardos Inglórios, Sisu, The Running Man). Este filme está no primeiro grupo, como Os Oito Odiados, o faroeste violento do catálogo que tem o sinal. Fontes novas, além do BBFC citado na ficha: a Netflix Brasil o etiqueta como \"Violento\", \"Impactante\" e \"Sombrio\", e a Apple TV Brasil põe na classificação os descritores \"Assassinato; Atos criminosos; Banalização da violência; Exposição de Cadáver\". É escolha editorial: o proprietário pode tirar.",
+      "fontes": [
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/the-hateful-eight-2015.json",
+        "https://www.netflix.com/br/title/70071613",
+        "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5"
+      ]
+    },
+    {
+      "ponto": "sinal \"clássico\"",
+      "decisao": "Manter.",
+      "motivo": "No catálogo, \"clássico\" está em filmes de 1971 a 2012 (Laranja Mecânica, Rocky, Eles Vivem, Pulp Fiction, Advogado do Diabo, De Olhos Bem Fechados, V de Vingança, O Senhor das Armas, Bastardos Inglórios, A Origem, Django Livre). Ele só foi retirado de um filme de 2025 (docs/FASE2.md, seção 5). O catalog.md avisa que o rótulo é opinião, então ele precisa de base. Aqui ela é forte: o filme ganhou o Oscar de Melhor Filme de 2008, com 4 vitórias em 8 indicações (registro oficial em oscars.org). Nenhum outro filme de 2005 a 2012 com o sinal no catálogo tem base mais forte.",
+      "fontes": [
+        "https://www.oscars.org/oscars/ceremonies/2008",
+        "C:/Users/Usuario/Desktop/FHDOG/docs/FASE2.md",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/catalog.md"
+      ]
+    },
+    {
+      "ponto": "ordem dos nomes (Joel/Ethan) em direção, roteiro e produção",
+      "decisao": "Direção \"Joel Coen & Ethan Coen\"; Roteiro \"Joel Coen & Ethan Coen\"; Produção Scott Rudin, Ethan Coen, Joel Coen, nessa ordem.",
+      "motivo": "O registro oficial do Oscar 2008 dá as três ordens. Direção: \"Joel Coen and Ethan Coen\". Roteiro adaptado: \"Written for the screen by Joel Coen & Ethan Coen\", a forma do crédito de tela, com o \"&\". Melhor Filme: \"Scott Rudin, Ethan Coen and Joel Coen, Producers\". Confirmam Joel primeiro no roteiro: o site do Festival de Cannes (Screenplay: Joel Coen, Ethan Coen) e o Metacritic (Joel Coen, screenplay; Ethan Coen, screenplay). Na direção, Apple TV Brasil e AdoroCinema também põem Joel primeiro. Cannes, Metacritic, Netflix, Papo de Cinema e JustWatch põem Ethan primeiro na direção, ao que tudo indica por ordem alfabética, já que o próprio Cannes inverte a ordem no roteiro. O Metacritic lista os produtores em ordem alfabética (Ethan, Joel, Rudin), sem peso para a ordem.",
+      "fontes": [
+        "https://www.oscars.org/oscars/ceremonies/2008",
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/",
+        "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5"
+      ]
+    }
+  ],
+  "itens": [
+    {
+      "item": "titulo",
+      "valor": "Onde os Fracos Não Têm Vez",
+      "veredito": "confirmado",
+      "evidencia": "Fonte nova: Papo de Cinema, crítica e ficha \"Onde os Fracos Não Têm Vez\", título original No Country for Old Men, 2007, direção Ethan Coen e Joel Coen, exatamente com essa caixa e esses acentos. Reabri a Netflix Brasil (\"Onde os fracos não têm vez\", 2007), a Apple TV Brasil e o Prime Video Brasil (\"Onde os Fracos não Têm Vez\") e o AdoroCinema (\"Onde os Fracos Não Têm Vez\", cinema em 1º de fevereiro de 2008). Divergência nova: o JustWatch Brasil exibe \"Este País Não É Para Velhos\", o título de Portugal, com tmdbId 6977 e imdbId tt0477348. É erro da base, o mesmo visto em Cães de Guerra: todas as plataformas brasileiras abertas usam \"Onde os Fracos...\".",
+      "fontes": [
+        "https://www.papodecinema.com.br/filmes/onde-os-fracos-nao-tem-vez/",
+        "https://www.netflix.com/br/title/70071613",
+        "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5",
+        "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1",
+        "https://www.adorocinema.com/filmes/filme-110096/",
+        "https://apis.justwatch.com/graphql (busca pública, país BR)"
+      ]
+    },
+    {
+      "item": "tituloOriginal",
+      "valor": "No Country for Old Men",
+      "veredito": "confirmado",
+      "evidencia": "Festival de Cannes (\"NO COUNTRY FOR OLD MEN\"), registro do Oscar 2008, Metacritic e Papo de Cinema (\"Título original No Country for Old Men\").",
+      "fontes": [
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://www.oscars.org/oscars/ceremonies/2008",
+        "https://www.metacritic.com/movie/no-country-for-old-men/",
+        "https://www.papodecinema.com.br/filmes/onde-os-fracos-nao-tem-vez/"
+      ]
+    },
+    {
+      "item": "ano",
+      "valor": 2007,
+      "veredito": "confirmado",
+      "evidencia": "O site oficial do Festival de Cannes registra o filme em \"2007 In Competition\", com Ethan e Joel Coen, 122 minutos. A Wikipedia fr dá a sessão de Cannes em 19/05/2007 (competição oficial) e a estreia francesa em 23/01/2008. O Papo de Cinema tem dateCreated 2007-05-19 no JSON-LD e \"Ano: 2007\". O Metacritic dá o lançamento americano em 09/11/2007, e o registro do Oscar 2008 diz \"Honoring movies released in 2007\". JustWatch Brasil: originalReleaseYear 2007. Divergência nova: a página de Cannes diz \"Year of production: 2006\", o ano da filmagem. Pela regra do catálogo vale a primeira exibição pública, então fica 2007.",
+      "fontes": [
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://fr.wikipedia.org/wiki/No_Country_for_Old_Men (revisão 240588899)",
+        "https://www.papodecinema.com.br/filmes/onde-os-fracos-nao-tem-vez/",
+        "https://www.metacritic.com/movie/no-country-for-old-men/details/",
+        "https://www.oscars.org/oscars/ceremonies/2008"
+      ]
+    },
+    {
+      "item": "direcao",
+      "valor": "Joel Coen & Ethan Coen",
+      "veredito": "confirmado",
+      "evidencia": "Oscar 2008, Direção: \"Joel Coen and Ethan Coen\". Cannes: \"Directed by: Ethan COEN, Joel COEN\". Metacritic, Papo de Cinema, Netflix e JustWatch: Ethan e Joel. Apple TV Brasil: \"Direção Joel Coen, Ethan Coen\". Os dois irmãos estão em todas. A ordem está em \"decisoes\". 22 caracteres, sem direcaoCurta.",
+      "fontes": [
+        "https://www.oscars.org/oscars/ceremonies/2008",
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/",
+        "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5"
+      ]
+    },
+    {
+      "item": "duracao",
+      "valor": 122,
+      "veredito": "confirmado",
+      "evidencia": "Cannes \"Durée : 122 minutes\"; Metacritic \"2 h 2 m\"; Papo de Cinema \"122 minutos\" (PT2H2M); JustWatch Brasil runtime 122; Apple TV Brasil \"2h2min\"; Wikipedia fr 122. O Prime Video reaberto segue com \"1 h 57 min\", a cópia em PAL, divergência já registrada na ficha.",
+      "fontes": [
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://www.metacritic.com/movie/no-country-for-old-men/details/",
+        "https://www.papodecinema.com.br/filmes/onde-os-fracos-nao-tem-vez/",
+        "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5"
+      ]
+    },
+    {
+      "item": "classificacao",
+      "valor": "16",
+      "veredito": "confirmado",
+      "evidencia": "Critério de reference/fase2/relatorios/classificacao-etaria.md. (1) Portaria: o DOU continua indisponível. A busca por \"Onde os Fracos Não Têm Vez\" em in.gov.br devolveu 302 para https://www.gov.br/imprensanacional/pt-br em 10/12/2026. Não contornei. (2) Fonte principal reaberta: Netflix Brasil, contentAdvisory.certificationValue \"16\", sem a letra A. A página é do filme certo: 2007, diretores Ethan Coen e Joel Coen, elenco Tommy Lee Jones, Javier Bardem e Josh Brolin, disponível desde 22/05/2026 (availabilityStartTime). (3) Confirmação reaberta: Prime Video Brasil. O selo do cabeçalho é djctq/16, \"Não recomendado para menores de 16 anos\", countryCode BR, na página de \"Onde os Fracos não Têm Vez\" com Jones, Bardem e Brolin. Os demais selos da página (12, 14, A14, 16 e 18) estão junto de outros títulos da lista de sugestões. (4) Fontes novas: Papo de Cinema, contentRating \"16 ANOS\", na ficha do filme de 2007 dos Coen; JustWatch Brasil, ageCertification \"16\", com tmdbId 6977. A Apple TV Brasil segue com A16, autoclassificação da plataforma, e o AdoroCinema com \"Não recomendado para menos de 16 anos\". Nenhuma fonte brasileira diverge.",
+      "fontes": [
+        "https://www.netflix.com/br/title/70071613",
+        "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1",
+        "https://www.papodecinema.com.br/filmes/onde-os-fracos-nao-tem-vez/",
+        "https://apis.justwatch.com/graphql (busca pública, país BR)",
+        "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5",
+        "https://www.adorocinema.com/filmes/filme-110096/",
+        "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Onde+os+Fracos+N%C3%A3o+T%C3%AAm+Vez%22 (302)"
+      ]
+    },
+    {
+      "item": "generos e categoria",
+      "valor": "Suspense, Crime, Faroeste; categoria Suspense",
+      "veredito": "confirmado",
+      "evidencia": "Ver \"decisoes\". Fontes novas: Netflix Brasil (rótulo \"Suspense\"; gêneros Dramas, Filmes noir, Filmes de suspense, Filmes de suspense policiais, Filmes policiais, Filmes de drama policial), Apple TV Brasil (Policial, Drama), Papo de Cinema (Crime, Drama, Thriller), Metacritic (Crime, Drama, Thriller), JustWatch Brasil (Crime, Drama, Mistério & Thriller, Western), Wikipedia fr (néo-western como gênero principal; drame, thriller, néo-western, néo-noir). Os três gêneros e os três sinais já existem no catálogo.",
+      "fontes": [
+        "https://www.netflix.com/br/title/70071613",
+        "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5",
+        "https://www.papodecinema.com.br/filmes/onde-os-fracos-nao-tem-vez/",
+        "https://www.metacritic.com/movie/no-country-for-old-men/details/",
+        "https://fr.wikipedia.org/wiki/No_Country_for_Old_Men (revisão 240588899)"
+      ]
+    },
+    {
+      "item": "sinais",
+      "valor": "suspense, crime, faroeste, perturbador, clássico, indicação-da-semana",
+      "veredito": "confirmado",
+      "evidencia": "Os três primeiros acompanham os gêneros, como nas sessões publicadas. \"perturbador\" e \"clássico\": ver \"decisoes\". A ordem (gêneros, tom, clássico, indicação-da-semana) é a de Advogado do Diabo e Laranja Mecânica.",
+      "fontes": [
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/the-devils-advocate-1997.json",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/a-clockwork-orange-1971.json"
+      ]
+    },
+    {
+      "item": "tmdb e imdb",
+      "valor": "6977 / tt0477348",
+      "veredito": "confirmado",
+      "evidencia": "Fonte nova: JustWatch Brasil, externalIds tmdbId \"6977\" e imdbId \"tt0477348\" no registro do filme de 2007, 122 min, dos Coen. O Metacritic também traz tt0477348 na página do filme. A página do TMDB segue com 403 (\"Just a moment...\" do Cloudflare). Não contornei. O IMDb não foi aberto (regra da rodada).",
+      "fontes": [
+        "https://apis.justwatch.com/graphql (busca pública, país BR)",
+        "https://www.metacritic.com/movie/no-country-for-old-men/"
+      ]
+    },
+    {
+      "item": "creditos.principais: Roteiro",
+      "valor": "Joel Coen & Ethan Coen",
+      "veredito": "confirmado",
+      "evidencia": "Oscar 2008, roteiro adaptado: \"Written for the screen by Joel Coen & Ethan Coen\". Cannes: Screenplay Joel COEN, Ethan COEN. Metacritic: Joel Coen (screenplay), Ethan Coen (screenplay), Cormac McCarthy (novel). Wikipedia fr: \"Joel et Ethan Coen, d'après le roman ... de Cormac McCarthy\".",
+      "fontes": [
+        "https://www.oscars.org/oscars/ceremonies/2008",
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/"
+      ]
+    },
+    {
+      "item": "creditos.principais: Obra original",
+      "valor": "Cormac McCarthy",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic: \"Cormac McCarthy, novel\". Wikipedia fr: roteiro \"d'après le roman\" de Cormac McCarthy. O Oscar classifica o roteiro como adaptado.",
+      "fontes": [
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/",
+        "https://fr.wikipedia.org/wiki/No_Country_for_Old_Men (revisão 240588899)",
+        "https://www.oscars.org/oscars/ceremonies/2008"
+      ]
+    },
+    {
+      "item": "creditos.principais: Fotografia",
+      "valor": "Roger Deakins",
+      "veredito": "confirmado",
+      "evidencia": "Cannes \"Roger DEAKINS Cinematography\"; Oscar 2008, indicado em Fotografia por este filme; Metacritic \"director of photography\".",
+      "fontes": [
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://www.oscars.org/oscars/ceremonies/2008",
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/"
+      ]
+    },
+    {
+      "item": "creditos.principais: Música",
+      "valor": "Carter Burwell",
+      "veredito": "confirmado",
+      "evidencia": "Cannes \"Carter BURWELL Music\"; Metacritic, seção Music. Montagem fora da lista está certo (limite de 4, com Obra original). Cannes e o Oscar (indicação em Montagem) creditam \"Roderick Jaynes\", o que confirma a nota da ficha.",
+      "fontes": [
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/",
+        "https://www.oscars.org/oscars/ceremonies/2008"
+      ]
+    },
+    {
+      "item": "creditos.producao",
+      "valor": "Scott Rudin, Ethan Coen, Joel Coen",
+      "veredito": "confirmado",
+      "evidencia": "Oscar 2008, Melhor Filme: \"Scott Rudin, Ethan Coen and Joel Coen, Producers\", a mesma ordem da proposta. Metacritic: Ethan Coen, Joel Coen e Scott Rudin como \"producer\"; Robert Graf e Mark Roybal como \"executive producer\"; David Diliberto como \"associate producer\". Cannes registra as produtoras Scott Rudin Productions e Mike Zoss Productions.",
+      "fontes": [
+        "https://www.oscars.org/oscars/ceremonies/2008",
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/",
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/"
+      ]
+    },
+    {
+      "item": "creditos.elenco",
+      "valor": "Jones/Ed Tom Bell, Bardem/Anton Chigurh, Brolin/Llewelyn Moss, Harrelson/Carson Wells, Macdonald/Carla Jean Moss, Dillahunt/Wendell",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic dá os seis pares exatamente assim, nessa ordem, seguidos de Tess Harper (Loretta Bell) e Barry Corbin (Ellis). Cannes lista os mesmos seis atores (em ordem inversa) como Sheriff Bell, Anton Chigurh, Llewelyn Moss, Carson Wells, Carla Jean e Deputy Wendell. A Netflix Brasil dá a mesma ordem de atores. Na transcrição das legendas são ditos \"Anton Chigurh\" (\"Chigurh. Anton Chigurh.\"), \"Ed Tom\", \"Llewelyn\", \"Carla Jean\", \"Carson Wells\" e \"Wendell\". O Oscar de ator coadjuvante de Javier Bardem por este filme confirma o elenco.",
+      "fontes": [
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/",
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://www.netflix.com/br/title/70071613"
+      ]
+    },
+    {
+      "item": "trailer",
+      "valor": "A0oNrgumrlE",
+      "veredito": "confirmado",
+      "evidencia": "Refeito em 10/12/2026, por fetch do Node (verif/yt.mjs, saída em verif/raw/yt-A0oNrgumrlE.json). oEmbed 200: \"No Country for Old Men | Official Trailer (HD) - Josh Brolin, Tommy Lee Jones | MIRAMAX\", autor Miramax, @miramax. A página watch abriu sem pedir confirmação anti-robô: playabilityStatus OK, playableInEmbed true, isFamilySafe true, sem trava de idade (sem desktopLegacyAgeGateReason), BR em availableCountries (249 países), 165 s, 1080p, publicado em 26/11/2014. Prévia do iframe youtube-nocookie (origin http://localhost:4321): previewPlayabilityStatus OK, playableInEmbed true. Canal oficial: Miramax, canal com selo \"Verificado\" na página watch (2,8 milhões de inscritos), id UCFPRJAk5PTylG45BpLI5Xqw. O Metacritic lista a Miramax entre as produtoras do filme. Idioma en: a única legenda é en (asr), gerada do áudio; não há faixa de áudio extra; título e descrição em inglês. Nenhum vídeo foi reproduzido: a reprodução real fica para tools/testes/trailers.mjs.",
+      "fontes": [
+        "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=A0oNrgumrlE&format=json",
+        "https://www.youtube.com/watch?v=A0oNrgumrlE",
+        "https://www.youtube-nocookie.com/embed/A0oNrgumrlE?enablejsapi=1&origin=http://localhost:4321",
+        "https://www.metacritic.com/movie/no-country-for-old-men/details/"
+      ]
+    }
+  ],
+  "fichaCorrecoes": [
+    {
+      "campo": "divergencias (Produção executiva e outros)",
+      "atual": "o AdoroCinema lista Robert Graf e Mark Roybal como \"Produtor de set\". (...) Não confirmei a função exata deles.",
+      "correto": "O Metacritic credita Robert Graf e Mark Roybal como \"executive producer\" e David Diliberto como \"associate producer\". Ficam fora da Produção com razão: o Oscar de Melhor Filme nomeia só Scott Rudin, Ethan Coen e Joel Coen.",
+      "fontes": [
+        "https://www.metacritic.com/movie/no-country-for-old-men/credits/",
+        "https://www.oscars.org/oscars/ceremonies/2008"
+      ],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "direcao.nota e divergencias (ordem dos diretores, roteiristas e produtores)",
+      "atual": "Não vi o cartão da tela.",
+      "correto": "O registro do Oscar reproduz o crédito do roteiro como \"Written for the screen by Joel Coen & Ethan Coen\" e dá \"Joel Coen and Ethan Coen\" na direção e \"Scott Rudin, Ethan Coen and Joel Coen\" na produção. As três recomendações da ficha ficam confirmadas por uma fonte oficial. O cartão da tela continua não visto.",
+      "fontes": [
+        "https://www.oscars.org/oscars/ceremonies/2008"
+      ],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "elencoNota (\"Anton\")",
+      "atual": "Não conferi em transcrição se o primeiro nome \"Anton\" é dito em cena; ele está no crédito da tela.",
+      "correto": "É dito três vezes na transcrição das legendas: \"You know Anton Chigurh by sight, is that correct?\" (na contratação de Wells), \"His name is Chigurh. (...) Chigurh. Anton Chigurh.\" (Wells a Moss) e \"You can have the money, Anton.\" (Wells, a sós com Chigurh). A transcrição não identifica quem fala; a atribuição vem do contexto das cenas.",
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men"
+      ],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "ano.nota e divergencias (faltavam duas divergências)",
+      "atual": "Ano: o Prime Video mostra 2008, ano da estreia no Brasil; as demais fontes dão 2007.",
+      "correto": "Acrescentar: o site oficial de Cannes dá \"Year of production: 2006\", o ano da filmagem, e registra o filme em \"2007 In Competition\". O JustWatch Brasil exibe o título de Portugal, \"Este País Não É Para Velhos\", no registro com tmdbId 6977. Nenhuma das duas muda o ano nem o título.",
+      "fontes": [
+        "https://www.festival-cannes.com/en/f/no-country-for-old-men/",
+        "https://apis.justwatch.com/graphql (busca pública, país BR)"
+      ],
+      "gravidade": "detalhe"
+    }
+  ],
+  "fichaConfirmados": [
+    "titulo \"Onde os Fracos Não Têm Vez\" (Papo de Cinema, Netflix, Apple TV, Prime Video, AdoroCinema)",
+    "tituloOriginal \"No Country for Old Men\" (Cannes, Oscar, Metacritic, Papo de Cinema)",
+    "ano 2007: Cannes 2007, em competição; sessão em 19/05/2007 (Wikipedia fr, Papo de Cinema); Estados Unidos em 09/11/2007 (Metacritic)",
+    "direcao Joel Coen & Ethan Coen (Oscar, Cannes, Metacritic, Apple TV, Netflix, Papo de Cinema, JustWatch)",
+    "duracao 122 (Cannes, Metacritic, Papo de Cinema, JustWatch, Apple TV, Wikipedia fr)",
+    "classificacao 16 (Netflix e Prime Video reabertos; Papo de Cinema e JustWatch, fontes novas; Apple TV A16; AdoroCinema). DOU indisponível",
+    "tmdb 6977 e imdb tt0477348 (JustWatch externalIds; Metacritic para o IMDb)",
+    "Roteiro Joel Coen & Ethan Coen (Oscar, com \"&\"; Cannes; Metacritic)",
+    "Obra original Cormac McCarthy (Metacritic \"novel\"; Wikipedia fr)",
+    "Fotografia Roger Deakins (Cannes, Oscar, Metacritic)",
+    "Música Carter Burwell (Cannes, Metacritic)",
+    "Montagem Roderick Jaynes fora da lista, pelo limite de 4 com Obra original (Cannes e Oscar confirmam o nome)",
+    "Produção Scott Rudin, Ethan Coen, Joel Coen, nessa ordem (Oscar); Graf e Roybal são produtores executivos (Metacritic)",
+    "Elenco: os seis pares de ator e personagem, na ordem de créditos (Metacritic, Cannes, Netflix, transcrição)",
+    "Trailer A0oNrgumrlE: oEmbed, watch, prévia do iframe, canal oficial verificado e idioma en",
+    "Gêneros, categoria e sinais dentro do vocabulário do catálogo"
+  ],
+  "pendencias": [
+    "Classificação sem portaria: o DOU (in.gov.br) continua redirecionando para gov.br/imprensanacional, testado de novo em 10/12/2026. O 16 vem de fontes públicas brasileiras, todas iguais. Se o DOU voltar a responder, buscar \"Onde os Fracos Não Têm Vez\" e \"No Country for Old Men\" com Coen, já que o filme estreou no Brasil em 2008.",
+    "TMDB segue bloqueado (403 do Cloudflare). O id 6977 foi confirmado pelo JustWatch, mas ano, duração e datas do TMDB continuam sem leitura direta.",
+    "O cartão de créditos da tela não foi visto. A ordem dos nomes se apoia no registro oficial do Oscar.",
+    "A reprodução real do trailer fica para tools/testes/trailers.mjs. Os últimos cerca de 18 s são a tela final da Miramax, que pode ficar vazia no player incorporado (nota da ficha)."
+  ],
+  "notasDeConferencia": [
+    "Fontes abertas por mim, com fetch do Node (scripts e saídas em verif/ e verif/raw/): site do Festival de Cannes, registro da cerimônia do Oscar 2008 em oscars.org, Metacritic (página, detalhes e créditos), Papo de Cinema, Netflix Brasil, Prime Video Brasil, Apple TV Brasil, AdoroCinema, JustWatch Brasil (GraphQL público, sem login), Wikipedia fr pela API (revisão 240588899), transcrição de legendas do Springfield, e do YouTube o oEmbed, a página watch e a prévia youtube-nocookie de A0oNrgumrlE.",
+    "TMDB devolveu 403 (Cloudflare) e não foi contornado. A URL do JustWatch para o filme deu 404. Por isso usei a busca pública. O IMDb não foi aberto (regra da rodada). O DOU redirecionou (302).",
+    "A página watch do YouTube não pediu confirmação anti-robô nesta verificação. Uma leitura só, sem repetição.",
+    "A transcrição do Springfield vem de legendas, sem indicação de quem fala. Uso só para nomes ditos em cena.",
+    "A tabela do catálogo (categoria, gêneros, sinais) foi lida de src/data/sessoes/*.json, inclusive as quatro sessões novas ainda não commitadas. Em todas, a categoria é igual ao primeiro gênero.",
+    "No fim da verificação apareceu src/data/sessoes/no-country-for-old-men-2007.json, criado por outro agente, não por mim. Os campos de filme, categoria, gêneros, sinais, trailer e créditos são iguais à propostaFinal.",
+    "Nenhuma página aberta tinha texto dirigido a mim.",
+    "Nada do repositório foi editado."
+  ]
+}

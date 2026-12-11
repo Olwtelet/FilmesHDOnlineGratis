@@ -1,0 +1,97 @@
+{
+  "texto": {
+    "manchete": "Quem esquece segura a caneta",
+    "leitura": "Evan apaga trechos da infância, e a montagem salta esses trechos junto com ele, deixando quem assiste com os mesmos buracos. Aos 20 anos, o diário que o médico receitou para lembrar vira passagem de volta, e a caneta fica com quem menos sabe o que houve.",
+    "descricao": "Um universitário que apagou trechos da infância descobre que os diários o levam de volta a eles. O poder de mudar o passado fica justo com quem não lembra.",
+    "notasHome": [
+      { "rotulo": "Trecho pulado", "frase": "A montagem esquece junto com Evan" },
+      { "rotulo": "Sem desculpa", "frase": "A mãe não aceita o apagão como álibi" },
+      { "rotulo": "Diário receitado", "frase": "O remédio da memória vira passagem" }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Um desenho sem lembrança",
+        "frase": "A professora mostra à mãe um desenho de Evan, aos 7 anos, e ele não se lembra de ter feito. A infância começa por um buraco."
+      },
+      {
+        "rotulo": "Dois minutos de pavio",
+        "frase": "Tommy calcula que o pavio curto dá dois minutos, pelo menos. Evan tapa os ouvidos de Kayleigh, e a montagem salta o resto."
+      },
+      {
+        "rotulo": "Pausar, voltar, desacelerar",
+        "frase": "Na hipnose, o médico manda Evan ver a memória como filme, com pausa e volta. Logo avisa que o filme na cabeça dele quebrou."
+      },
+      {
+        "rotulo": "Sorte de quem não lembra",
+        "frase": "Tommy proíbe falar da caixa de correio. Kayleigh pergunta se Evan não lembra mesmo de nada e diz que ele tem sorte."
+      },
+      {
+        "rotulo": "Memória de verme",
+        "frase": "Sete anos sem apagão: Evan estuda memória em vermes e guarda sob a cama os cadernos que escreve desde os 7. A cobaia é ele."
+      },
+      {
+        "rotulo": "Por que nunca ligou",
+        "frase": "Aos 13, Evan encosta no vidro do caminhão a promessa de voltar. Volta aos 20, e Kayleigh pergunta por que ele nunca ligou."
+      }
+    ]
+  },
+  "mudancas": [
+    {
+      "campo": "leitura",
+      "antes": "Evan apaga os piores dias da infância, e a montagem salta esses trechos junto com ele. Kayleigh, que lembra, chama isso de sorte. Aos 20 anos, o diário que o médico receitou para lembrar vira passagem de volta, e quem esqueceu fica com a caneta da vida de quem lembra.",
+      "depois": "Evan apaga trechos da infância, e a montagem salta esses trechos junto com ele, deixando quem assiste com os mesmos buracos. Aos 20 anos, o diário que o médico receitou para lembrar vira passagem de volta, e a caneta fica com quem menos sabe o que houve.",
+      "motivo": "Tese longe demais do limite. 'Os piores dias da infância' somado a 'Kayleigh, que lembra' e 'a vida de quem lembra' faz do trauma de Kayleigh o assunto oculto da tese, e o que ela lembra, no filme, inclui o porão (na lanchonete Evan pergunta literalmente 'What happened in the basement?'). Outro ângulo, da pista 'o filme na cabeça está quebrado' (f07, f16): o espectador herda os buracos de Evan, e o poder de reescrever fica com quem menos sabe o que houve. A manchete continua valendo."
+    },
+    {
+      "campo": "descricao",
+      "antes": "Um universitário que apagou trechos da infância descobre que os diários o levam de volta. O poder de mudar fica com quem esqueceu, não com quem lembra.",
+      "depois": "Um universitário que apagou trechos da infância descobre que os diários o levam de volta a eles. O poder de mudar o passado fica justo com quem não lembra.",
+      "motivo": "Tira o contraponto 'quem lembra', que no resto da página apontava para Kayleigh. 'De volta a eles' diz para onde os diários levam, sem passar da premissa."
+    },
+    {
+      "campo": "notasHome[1]",
+      "antes": "Sorte, diz ela / Kayleigh lembra o que ele apagou",
+      "depois": "Sem desculpa / A mãe não aceita o apagão como álibi",
+      "motivo": "'Kayleigh lembra o que ele apagou' põe nela o conteúdo dos apagões, e o primeiro apagão com ela é o do porão. É alusão. A nova nota usa a fala da mãe depois da caixa de correio: 'Don't try to use your blackouts to get out of this one' (f17)."
+    },
+    {
+      "campo": "leituras[0].frase",
+      "antes": "A professora mostra à mãe um desenho de Evan, aos 7 anos, e ele não se lembra de ter feito. O filme começa por um buraco.",
+      "depois": "A professora mostra à mãe um desenho de Evan, aos 7 anos, e ele não se lembra de ter feito. A infância começa por um buraco.",
+      "motivo": "Fato inexato: o filme começa pela cartela e pela cena de Evan adulto escrevendo o bilhete (f01, f02), e o desenho vem depois da conversa com a mãe (f03). A frase agora fala da infância."
+    },
+    {
+      "campo": "leituras[1].frase",
+      "antes": "Tommy jura que o pavio curto dá dois minutos, pelo menos. Evan tapa os ouvidos de Kayleigh, e a montagem salta o resto.",
+      "depois": "Tommy calcula que o pavio curto dá dois minutos, pelo menos. Evan tapa os ouvidos de Kayleigh, e a montagem salta o resto.",
+      "motivo": "Exagero: a fala é 'It should buy you two minutes at least', uma estimativa, não um juramento."
+    },
+    {
+      "campo": "leituras[3].frase",
+      "antes": "A mãe avisa que o apagão não serve de desculpa. Kayleigh pergunta se ele não lembra mesmo de nada e diz que ele tem sorte.",
+      "depois": "Tommy proíbe falar da caixa de correio. Kayleigh pergunta se Evan não lembra mesmo de nada e diz que ele tem sorte.",
+      "motivo": "Na transcrição, a pergunta de Kayleigh vem logo depois de Evan perguntar da caixa de correio e de Tommy cortar o assunto (f20, f21). Ancorar a frase nesse episódio impede que 'sorte de não lembrar' seja lida como o porão. A fala da mãe foi para notasHome[1]."
+    },
+    {
+      "campo": "leituras[5].frase",
+      "antes": "Aos 13, Evan encostou no vidro a promessa de voltar. Volta aos 20 para perguntar o que ela lembra e ouve: por que nunca ligou?",
+      "depois": "Aos 13, Evan encosta no vidro do caminhão a promessa de voltar. Volta aos 20, e Kayleigh pergunta por que ele nunca ligou.",
+      "motivo": "'Perguntar o que ela lembra' descreve a pergunta sobre o porão: na lanchonete Evan fala do 'movie about Robin Hood' do pai dela e pergunta 'What happened in the basement?'. A frase fica com a promessa e a cobrança, que são do mesmo diálogo e não tocam o abuso."
+    }
+  ],
+  "conferidos": [
+    { "campo": "manchete", "fonte": "f05, f33, f34: diário receitado e diários como passagem (premissa de todas as sinopses). Metáfora; não revela presente alterado." },
+    { "campo": "leitura", "fonte": "Transcrição springfieldspringfield (apagões, faca 'I don't remember', corte do pavio para Evan correndo no mato; médico: 'It could help jog his memory'); Ebert (diário sugerido pelo médico); PopMatters (diário como o antes do que ele não lembra). f05, f07, f12, f16, f34." },
+    { "campo": "descricao", "fonte": "f28 (estudante de psicologia, transcrição e Ebert), f33, f34; premissa liberada em finalNaoRevelar." },
+    { "campo": "notasHome[0]", "fonte": "f07, f16: transcrição e roteiro IMSDb, corte no apagão." },
+    { "campo": "notasHome[1]", "fonte": "f17: transcrição, 'Don't try to use your blackouts to get out of this one.'" },
+    { "campo": "notasHome[2]", "fonte": "f05: transcrição, roteiro IMSDb e Ebert ('A shrink suggests that he keep a daily journal')." },
+    { "campo": "leituras[0]", "fonte": "f04: transcrição ('I think you really need to see this', 'he couldn't remember doing it'); roteiro IMSDb; Ebert. Ordem de abertura: f01, f02, f03." },
+    { "campo": "leituras[1]", "fonte": "f15, f16, f38: transcrição ('It should buy you two minutes at least', 'Look how small this fuse is'; diário: 'holding my hands over Kayleigh's ears'); roteiro IMSDb." },
+    { "campo": "leituras[2]", "fonte": "f18, f19: transcrição ('Think of it like a movie. You can pause, rewind, or slow down', 'The movie in your head is broken'); roteiro IMSDb." },
+    { "campo": "leituras[3]", "fonte": "f20, f21: transcrição, em sequência ('what the hell happened with the mailbox?' / 'Don't you ever bring that shit up again' / 'You really don't remember anything that happened? You're so lucky.'). Só uma fonte, a transcrição." },
+    { "campo": "leituras[4]", "fonte": "f30, f32, f33: transcrição ('seven years, no blackouts', 'a study on memory loss', 'comp books', 'since I was seven'). Só uma fonte, a transcrição; f33 também no roteiro IMSDb." },
+    { "campo": "leituras[5]", "fonte": "f27: roteiro IMSDb (U-HAUL, 'presses the journal to the window', 'I'll come back for you') e Ebert; f42: transcrição e Wikiquote ('why didn't you call me?')." },
+    { "campo": "nomes", "fonte": "verificacao.json, propostaFinal (apareceu durante a revisão): Evan Treborn, Kayleigh Miller, Tommy Miller. Grafias iguais às dos textos. O médico fica sem nome, como pede o dossiê." }
+  ]
+}

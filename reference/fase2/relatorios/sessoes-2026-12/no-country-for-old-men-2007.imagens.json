@@ -1,0 +1,514 @@
+{
+  "slug": "no-country-for-old-men-2007",
+  "tmdbId": 6977,
+  "identidade": {
+    "tmdb": "https://www.themoviedb.org/movie/6977-no-country-for-old-men?language=pt-BR",
+    "tituloTmdbPtBR": "Onde os Fracos Não Têm Vez (2007)",
+    "direcaoTmdb": "Joel Coen e Ethan Coen (os dois como Director, Writer)",
+    "obraOriginalTmdb": "Cormac McCarthy (Novel)",
+    "estreiaBrasilTmdb": "01/02/2008 (BR)",
+    "duracaoTmdb": "2h 2m"
+  },
+  "hero": {
+    "numeroNaFolha": "b38",
+    "tmdb": "gdUVg9jcPcgYmMCkz385wDOXXi0.jpg",
+    "largura": 3840,
+    "altura": 2160,
+    "idioma": "xx",
+    "tipo": "still",
+    "recorte": null,
+    "enviadaPor": "EpicMarigold",
+    "motivo": "Chigurh (Javier Bardem) ao volante, à noite: metade do rosto iluminada, luzes verdes desfocadas atrás. 3840x2160. Quadro quase todo escuro, então o rótulo da sessão e o título ficam legíveis no cartão do celular. Prévias com sharp a partir da w1280: no 720x1200 com position attention o rosto fica inteiro (também no corte central); no desktop 16:10 o rosto fica à direita do centro e sobra escuro à esquerda; a miniatura 160x110 attention pega o rosto. Sem sangue, sem arma no quadro, rosto sem ferimento. Momento exato não identificado; nada indica o fim. Não precisa de recorte. Testadas e recusadas para o hero: b05 (n7LXYfhGS89ZRMj8YaB9vRtQTpu.jpg, centro claro e o attention do celular perde Chigurh), b57 (ou1IrMkVf2YkN0xf46thOXkjDin.jpg, o attention fica com o abajur), b22 (i3QKzpkpdAh4G0vRXFUJaMrR1sv.jpg, o celular corta o rosto) e ko01 (7T9e6yS8SQ0EAWLQHrhLSyCtTz7.jpg, o celular corta metade do rosto). Alternativa aprovada no corte: b04 (aFZZrbHkv5j0KxJ2sfRXv9AuyJ3.jpg, close de Chigurh em tom marrom, 3840)."
+  },
+  "cartaz": {
+    "numeroNaFolha": "pt02",
+    "tmdb": "jdlY8Bhcb4Qzfldr1JaexYBgyW3.jpg",
+    "largura": 1708,
+    "altura": 2562,
+    "idioma": "pt-BR",
+    "tipo": "arte",
+    "recorte": null,
+    "enviadaPor": "Angela_MV",
+    "motivo": "Pôster pt-BR com o título brasileiro \"ONDE OS FRACOS NÃO TÊM VEZ\": os rostos de Bell, Chigurh e Moss no alto e Moss correndo diante da caminhonete com faróis, no amanhecer laranja. É o pôster que a página pt-BR do TMDB usa (og:image). O mais limpo dos cinco pt-BR: só o título, sem nomes do elenco, sem frase e sem bloco de créditos. Maior resolução entre os pt-BR (1708x2562); w780 real 780x1170. Conferido no original: o circunflexo de TÊM aparece; o til de NÃO existe, mas é pequeno e se mistura à letra gasta (ver alertas)."
+  },
+  "direcao": {
+    "numeroNaFolha": "b31",
+    "tmdb": "h2cNRCNIAspdC97nS5PgQVL2jUJ.jpg",
+    "largura": 1333,
+    "altura": 750,
+    "idioma": "xx",
+    "tipo": "still",
+    "recorte": null,
+    "enviadaPor": "bronsonhatch",
+    "motivo": "Corredor estreito de hotel, luminárias nas paredes, e ao fundo um homem de chapéu carregando uma maleta, em contraluz. Pelo chapéu, provavelmente Moss; não confirmado em vídeo. Composição central e vertical: no 720x1200 attention a partir da w1280 (1280x720) a figura fica no meio, com teto e piso escuros livres para o título; no 16:10 também. Sem letreiro. Original 1333x750: o corte de celular usa uma faixa de 432x720 da w1280 e amplia para 720x1200, como nas outras sessões. Testadas e recusadas para este espaço: b34 (aVcxLRcAkJUUb80Gm2RC2z1GtBp.jpg) e b18 (ycyjQkBbpJcArPVLkOMqVy7fvig.jpg), porque o corte de celular perde a pessoa; b09 (nI0hGTD9Z0w3RsmhYvxKqkol3kj.jpg), porque corta as duas figuras; b55 e b56, porque não têm figura."
+  },
+  "cenas": [
+    {
+      "numeroNaFolha": "b38",
+      "tmdb": "gdUVg9jcPcgYmMCkz385wDOXXi0.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "EpicMarigold",
+      "motivo": "Igual ao hero: Chigurh ao volante à noite, metade do rosto na luz."
+    },
+    {
+      "numeroNaFolha": "b31",
+      "tmdb": "h2cNRCNIAspdC97nS5PgQVL2jUJ.jpg",
+      "largura": 1333,
+      "altura": 750,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "bronsonhatch",
+      "motivo": "Igual à direção: corredor de hotel com um homem de chapéu e maleta ao fundo."
+    },
+    {
+      "numeroNaFolha": "b56",
+      "tmdb": "p1nCfonnFIOcqbquh3HIHg3Psup.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "Agust_H",
+      "motivo": "Céu de crepúsculo, laranja no horizonte, dois postes inclinados com fios sobre a terra escura. Sem pessoas. Parece um dos planos de paisagem da abertura; não confirmado. Dá respiro à galeria."
+    },
+    {
+      "numeroNaFolha": "b09",
+      "tmdb": "nI0hGTD9Z0w3RsmhYvxKqkol3kj.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "Donaukind",
+      "motivo": "Um ajudante do xerife leva Chigurh algemado até a viatura, os dois de costas, no descampado: a prisão do começo do filme. A placa da viatura (720 903) é texto de cena."
+    },
+    {
+      "numeroNaFolha": "b05",
+      "tmdb": "n7LXYfhGS89ZRMj8YaB9vRtQTpu.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "Cipri",
+      "motivo": "Chigurh caminha numa estrada do deserto ao lado da viatura, levando o cilindro de ar comprimido pela mangueira. Sem arma apontada, sem vítima e sem sangue no quadro. Ver alerta: o quadro antecede a morte de um motorista, que não aparece."
+    },
+    {
+      "numeroNaFolha": "b40",
+      "tmdb": "8YSPvk2XI2O5rxPvmQZGCdzWGko.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "jbone8901",
+      "motivo": "Moss (Josh Brolin) de chapéu, binóculo nas mãos e rifle no ombro, no deserto: a caçada do começo."
+    },
+    {
+      "numeroNaFolha": "b18",
+      "tmdb": "ycyjQkBbpJcArPVLkOMqVy7fvig.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "enzo94",
+      "motivo": "Moss caminha pelo chão claro do deserto em direção à caminhonete Ford, com algo escuro na mão e montanhas ao fundo. Plano aberto, figura pequena. FORD na tampa traseira é texto de cena."
+    },
+    {
+      "numeroNaFolha": "b41",
+      "tmdb": "1ZKBEoPM5Mv7QBoBvhPROb8L72x.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "jbone8901",
+      "motivo": "Mãos abrindo uma maleta cheia de maços de dólares: o dinheiro que Moss encontra. Objeto simples, legível no quadrado."
+    },
+    {
+      "numeroNaFolha": "b34",
+      "tmdb": "aVcxLRcAkJUUb80Gm2RC2z1GtBp.jpg",
+      "largura": 1600,
+      "altura": 900,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "owsaunders",
+      "motivo": "Noite azul no descampado: um homem corre com os faróis de um veículo atrás dele, entre silhuetas de arbustos. Compatível com a perseguição a Moss na noite em que ele volta ao local; não conferido em vídeo. 1600 de largura, acima de 1280."
+    },
+    {
+      "numeroNaFolha": "b23",
+      "tmdb": "pr0RZ0s5PyHGMLZ34xNiO7F2UID.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "user272837929",
+      "motivo": "Chigurh sentado num sofá diante de cortinas amarelas, com uma garrafa de leite à frente. Pelo cenário e pelo leite, a visita dele ao trailer de Moss; identificação pela imagem, sem conferência em vídeo."
+    },
+    {
+      "numeroNaFolha": "b22",
+      "tmdb": "i3QKzpkpdAh4G0vRXFUJaMrR1sv.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "aronone",
+      "motivo": "Chigurh no balcão de uma loja de posto, diante do dono, que aparece de costas em primeiro plano: a conversa da moeda. Tensão sem violência no quadro. Rótulos de produtos nas prateleiras são texto de cena."
+    },
+    {
+      "numeroNaFolha": "ko02",
+      "tmdb": "ypeRHd5imQOblCrO6ojFRgm3rXh.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "ko",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "aronone",
+      "motivo": "Receptor de rastreamento com antena e mostrador, e uma pistola ao lado, sobre o banco de um carro no escuro: o aparelho com que a maleta é seguida. Sem texto legível. O TMDB lista esta imagem como coreana, mas ela não tem letreiro (ver alertas)."
+    },
+    {
+      "numeroNaFolha": "b47",
+      "tmdb": "nPTpNLmhQaStYcbgumh4TsUvxyO.jpg",
+      "largura": 1446,
+      "altura": 813,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "hlprhehe",
+      "motivo": "Pernas de um homem de meias num corredor de piso claro, com o cano de uma arma à esquerda: alguém se aproximando sem fazer barulho. Pelo figurino, Chigurh; momento não conferido em vídeo. Sem sangue. 1446 de largura, acima de 1280."
+    },
+    {
+      "numeroNaFolha": "b37",
+      "tmdb": "kOjzty1EJen8IZ2wc55Kx5Y3vVc.jpg",
+      "largura": 1600,
+      "altura": 900,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadaPor": "Vintsukka",
+      "motivo": "O xerife Bell (Tommy Lee Jones), de uniforme e óculos, lendo o jornal à mesa. A única cena da galeria centrada nele. O jornal não tem letreiro legível. 1600 de largura, acima de 1280."
+    }
+  ],
+  "descartadas": [
+    {
+      "tmdb": "fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+      "motivo": "b01: arte; os olhos de Chigurh sobrepostos ao deserto, com Moss correndo. Base dos pôsteres."
+    },
+    {
+      "tmdb": "mkXwF7FFWpf2dkOGCzQoeWX7M6R.jpg",
+      "motivo": "b02: Moss correndo diante da caminhonete de faróis acesos, céu laranja saturado. É a mesma imagem dos pôsteres (pt02, fi01), com cor retocada; tratada como arte de divulgação."
+    },
+    {
+      "tmdb": "gddUsvfyySrM5k8B8wwJy2VRlBx.jpg",
+      "motivo": "b03: arte; rosto de Chigurh sobre Moss correndo."
+    },
+    {
+      "tmdb": "kd9jFTTabg4xJpHDgxY0h8F9BzG.jpg",
+      "motivo": "b06: Chigurh com a espingarda de silenciador e respingos de sangue na parede."
+    },
+    {
+      "tmdb": "ofo1yORVRGAXwRFWptmfSrd04vr.jpg",
+      "motivo": "b12: arte; os três rostos."
+    },
+    {
+      "tmdb": "mXV8C6pXmYDMv94CrKGAhSBzXlN.jpg",
+      "motivo": "b16: Chigurh com o rosto ensanguentado atrás do para-brisa quebrado: sangue e acidente do terço final."
+    },
+    {
+      "tmdb": "l7pFt01sCWnfrTymEfbFghym5qu.jpg",
+      "motivo": "b17: arte; tríptico com os três rostos."
+    },
+    {
+      "tmdb": "6hXPJTeOGi1yolcauNAEox3138i.jpg",
+      "motivo": "b59 (3840): Chigurh erguendo a pistola de ar comprimido diante do motorista, instantes antes de matá-lo. Fora por ameaça de morte em primeiro plano."
+    },
+    {
+      "tmdb": "g5pbF5ZuLc0Tvd2q9jtbon2RxFr.jpg",
+      "motivo": "b24: mesmo plano da b59, em 1920."
+    },
+    {
+      "tmdb": "8RmwM9JEm0UvhTxfZuWruRgXDMN.jpg",
+      "motivo": "b20: mesmo plano da b59, em 1600."
+    },
+    {
+      "tmdb": "7d7RFBhnSMd9jhcOwmYkkcr7oFg.jpg",
+      "motivo": "b25: arte ilustrada com os personagens e armas."
+    },
+    {
+      "tmdb": "usYcNeRyAOqBuAmvNkL7fz7TTyG.jpg",
+      "motivo": "b28: close dos olhos de Chigurh no mesmo tom acinzentado da arte b03; tratado como recorte de arte."
+    },
+    {
+      "tmdb": "qGVmuyLb9WuzG2IJEP0u9LV1Pt6.jpg",
+      "motivo": "b32: bastidores; os Coen com Bardem de sangue falso no rosto."
+    },
+    {
+      "tmdb": "qGf2qv9MxmKlKD1NykNJDZagGf.jpg",
+      "motivo": "b35: pés de um homem sobre o chão riscado de marcas de salto: compatível com o estrangulamento do ajudante na delegacia. Fora por violência."
+    },
+    {
+      "tmdb": "hZJlXlaS9P3qnVxjJkADRXgBFHx.jpg",
+      "motivo": "b36: Bell sem uniforme, de camisa xadrez, diante de uma janela de casa. Pode ser da última cena; fora por precaução."
+    },
+    {
+      "tmdb": "7VjD2TlwvIuasOPWGHNKPsh5xXn.jpg",
+      "motivo": "b39: Bell de chapéu na porta de um quarto escuro, faróis atrás, à noite. Compatível com a volta dele ao quarto do motel, no terço final; fora por precaução."
+    },
+    {
+      "tmdb": "rKSdsOTD9J9AJ1fdWKSjndGvtM2.jpg",
+      "motivo": "b43: homem de chapéu em silhueta, mão na cabeça, num quarto escuro. Momento não identificado, pode ser do terço final; fora por precaução."
+    },
+    {
+      "tmdb": "ymFOY23ShRPqRBwqIUpI4jbDVmW.jpg",
+      "motivo": "b45: Chigurh espreitando atrás de uma cortina; mancha vermelha no batente. Sangue e momento não identificado."
+    },
+    {
+      "tmdb": "uJlh7MAToLNA2eoTmk2yem0e81l.jpg",
+      "motivo": "b46: variante da b45, com a mesma mancha vermelha."
+    },
+    {
+      "tmdb": "uC9205u3ViE7UG7GIHbZ0YCF4cB.jpg",
+      "motivo": "b48: Chigurh sem camisa e suado à porta do banheiro: a cena em que ele cuida do ferimento."
+    },
+    {
+      "tmdb": "inErJinCVWmpLVi2r8GS4dggm20.jpg",
+      "motivo": "b49: botas sobre piso de madeira com uma sombra escura à frente; pode ser a cena em que Chigurh evita o sangue no chão. Fora por precaução."
+    },
+    {
+      "tmdb": "ox7a4ZMclcIzIbMOLqK9atEVpdH.jpg",
+      "motivo": "b50: mão estendendo uma nota de dólar manchada. Pode ser do fim, depois do acidente; fora por precaução."
+    },
+    {
+      "tmdb": "AnwyauT0MM2Q4TJAR22lUeUq3EZ.jpg",
+      "motivo": "b52: bastidores; os Coen no set."
+    },
+    {
+      "tmdb": "paYEsZNkxnetEm8Aysiw4VVLNXr.jpg",
+      "motivo": "b53: arte; três rostos e Moss correndo."
+    },
+    {
+      "tmdb": "5fybAoPdXQyWYhvFzylvZqoSrTO.jpg",
+      "motivo": "b58: Moss de rifle entre caminhonetes no local do tiroteio; um corpo e cães mortos no chão (conferido na w780)."
+    },
+    {
+      "tmdb": "iFHbly7IMCqMNoFNCtswnC3DvJR.jpg",
+      "motivo": "b60: mesmo plano da b58, com os corpos."
+    },
+    {
+      "tmdb": "ou1IrMkVf2YkN0xf46thOXkjDin.jpg",
+      "motivo": "b57: Chigurh sentado num quarto de hotel com a espingarda no colo, esperando. Provável cena da morte de Carson Wells, virada do terço final; fora por precaução."
+    },
+    {
+      "tmdb": "htViFWxLenhmeuPm8Yed6iWAmFU.jpg",
+      "motivo": "b61: Bell de uniforme junto a uma janela de madeira com telhado de zinco. Lugar e momento não identificados; fora por precaução. 1280x720."
+    },
+    {
+      "tmdb": "hZdE6rCJ1xO0AAC0Rpg9mr4NH8a.jpg",
+      "motivo": "b13: quase duplicata da b04 (close de Chigurh), outra cor, 1920."
+    },
+    {
+      "tmdb": "izYudgEIOiKFznbeTjnYeDQfxO1.jpg",
+      "motivo": "b15: quase duplicata da b22 (conversa da moeda)."
+    },
+    {
+      "tmdb": "e28EiQyuf9GfxjabDQT3CZoRJup.jpg",
+      "motivo": "b21: quase duplicata da b22 (conversa da moeda)."
+    },
+    {
+      "tmdb": "bQeuzbFtizthHztHpWW0Yw0ntHO.jpg",
+      "motivo": "b11: mesmo plano da b29 (Moss no rio), em 1920."
+    },
+    {
+      "tmdb": "3xNafEghS6WgTRdNsNdAlLWJnmW.jpg",
+      "motivo": "b33: mesmo plano da b18 (Moss e a caminhonete Ford)."
+    },
+    {
+      "tmdb": "4wvmNTekHiHLDpa5TJMnGMYKZtC.jpg",
+      "motivo": "b51: mesmo plano da b34 (corrida à noite)."
+    },
+    {
+      "tmdb": "4o3gPY1loVpEkJsdgW6nqbyqKMY.jpg",
+      "motivo": "Cartaz pt07 (pt-BR, 1400x2100): mesma arte com os nomes do elenco, \"No Country for Old Men\", \"Um filme dos Irmãos Coen\" e a frase \"Não existe fuga sem rastro\". Parece o cartaz brasileiro de cinema, mas é menos limpo. Primeira alternativa."
+    },
+    {
+      "tmdb": "b7X7kJCKg7tOQ5GwMoEYZPynJG.jpg",
+      "motivo": "Cartaz pt06 (pt-BR, 1400x2100): igual ao pt07 sem a linha dos Coen e sem a frase. Alternativa."
+    },
+    {
+      "tmdb": "g27VlaOe0MJSFBCZWm0CipIqkuO.jpg",
+      "motivo": "Cartaz pt08 (pt-BR, 800x1200): mesma arte do escolhido, em resolução menor."
+    },
+    {
+      "tmdb": "uTCIJuJ1iqQ75YURixlAyyTEXGn.jpg",
+      "motivo": "Cartaz pt09 (pt-BR, 853x1280): montagem de rostos sobre um crânio de animal; resolução baixa e arte menos clara."
+    },
+    {
+      "tmdb": "tcTmbP8G8VgcJ4QVGVfdHz7AN9o.jpg",
+      "motivo": "Cartaz pt01 (pt-PT): título português \"Este País Não É para Velhos\"."
+    },
+    {
+      "tmdb": "mCCoKay6QPxvgaYmTmF3aGpNS4k.jpg",
+      "motivo": "Cartaz pt03 (pt-PT): título português."
+    },
+    {
+      "tmdb": "8LIPfGpkmB7WYD8JfXte6O59Fzx.jpg",
+      "motivo": "Cartaz pt04 (pt-PT): título português."
+    },
+    {
+      "tmdb": "kjWtDHsKEcwGRUYGsg087og5kBM.jpg",
+      "motivo": "Cartaz pt05 (pt-PT, 600x850): título português e selo do Oscar."
+    }
+  ],
+  "reservas": [
+    {
+      "numeroNaFolha": "b04",
+      "tmdb": "aFZZrbHkv5j0KxJ2sfRXv9AuyJ3.jpg",
+      "tamanho": "3840x2160",
+      "nota": "close de Chigurh em tom marrom; alternativa aprovada para o hero"
+    },
+    {
+      "numeroNaFolha": "b29",
+      "tmdb": "hScfdMCTF2jWbFTYumsz5E8NGrf.jpg",
+      "tamanho": "3840x2160",
+      "nota": "Moss molhado à beira do rio, pistola apontada para a câmera; sem sangue visível na w780"
+    },
+    {
+      "numeroNaFolha": "ko01",
+      "tmdb": "7T9e6yS8SQ0EAWLQHrhLSyCtTz7.jpg",
+      "tamanho": "3840x2160",
+      "nota": "Chigurh à noite em corredor de motel; listada como coreana, sem letreiro"
+    },
+    {
+      "numeroNaFolha": "b07",
+      "tmdb": "hlYpKv36juHwX52nHjf6ozkFNlN.jpg",
+      "tamanho": "1920x1080",
+      "nota": "Moss de chapéu e rifle no deserto"
+    },
+    {
+      "numeroNaFolha": "b10",
+      "tmdb": "urgnU0MH0lYtUHgd5roXZZHA6nh.jpg",
+      "tamanho": "1920x1080",
+      "nota": "Moss de pé no deserto, armas na mão"
+    },
+    {
+      "numeroNaFolha": "b42",
+      "tmdb": "1Uwaw3BqZjwrai6IFofLDFmsn4w.jpg",
+      "tamanho": "1920x1080",
+      "nota": "Moss sentado numa pedra durante a caçada"
+    },
+    {
+      "numeroNaFolha": "b14",
+      "tmdb": "sGYqpLXCpqM0ryI5GX3MQVhKBiI.jpg",
+      "tamanho": "1920x1080",
+      "nota": "Chigurh no escuro, rosto iluminado por baixo; parece a mesma noite do hero"
+    },
+    {
+      "numeroNaFolha": "b08",
+      "tmdb": "vtWuSWf9CTK1TjiUmMhexz2TCDa.jpg",
+      "tamanho": "1920x1080",
+      "nota": "Chigurh em contra-plongée diante de letras de fachada (texto de cena)"
+    },
+    {
+      "numeroNaFolha": "b19",
+      "tmdb": "iaOUjPBLF1J9OjZqq8cssKaZVyO.jpg",
+      "tamanho": "1920x1080",
+      "nota": "Chigurh de pé junto à viatura, céu claro"
+    },
+    {
+      "numeroNaFolha": "b54",
+      "tmdb": "nq2530UGu2ATkTOY7ZrGDw5ExRJ.jpg",
+      "tamanho": "1624x910",
+      "nota": "Chigurh gesticula para o motorista na estrada; mesma sequência da b59"
+    },
+    {
+      "numeroNaFolha": "b30",
+      "tmdb": "e16HmEMTBhRMWoZXZhhkalWYoRf.jpg",
+      "tamanho": "1920x1080",
+      "nota": "Moss ao telefone num quarto escuro"
+    },
+    {
+      "numeroNaFolha": "b44",
+      "tmdb": "5aonpKtLpE8AGNZuBaPinaqYWMN.jpg",
+      "tamanho": "1446x814",
+      "nota": "Chigurh com a espingarda num quarto escuro"
+    },
+    {
+      "numeroNaFolha": "b27",
+      "tmdb": "4vlMYBQCFTJ6oeuiqEGy93mkkhe.jpg",
+      "tamanho": "1280x720",
+      "nota": "Moss disparando a espingarda num quarto de hotel; ação sem sangue"
+    },
+    {
+      "numeroNaFolha": "b26",
+      "tmdb": "fQVoeSXCC8VRD6MSJWXGbSI28QP.jpg",
+      "tamanho": "1280x720",
+      "nota": "Bell e o ajudante no descampado, com reboque de cavalos e um carro queimado"
+    },
+    {
+      "numeroNaFolha": "b55",
+      "tmdb": "9ddrLPaTLDLZkZfUxgO78sqzuQV.jpg",
+      "tamanho": "3840x2160",
+      "nota": "horizonte ao crepúsculo, sem pessoas; quase todo preto"
+    }
+  ],
+  "alertas": [
+    "Cartaz: o til de NÃO existe no letreiro, mas é pequeno e se perde na letra gasta; em tamanho pequeno lê-se \"NAO\". O circunflexo de TÊM aparece bem. Os quatro pôsteres pt-BR com esta tipografia (pt02, pt06, pt07, pt08) têm o mesmo desenho. Se o dono quiser o til mais visível, não há pôster pt-BR que resolva.",
+    "Cartaz: o escolhido (jdlY8Bhcb4Qzfldr1JaexYBgyW3.jpg) foi enviado ao TMDB pela usuária Angela_MV e não está travado. É o que a página pt-BR do TMDB exibe. Não confirmei se é arte da distribuidora brasileira. O pt07 (4o3gPY1loVpEkJsdgW6nqbyqKMY.jpg), com \"Um filme dos Irmãos Coen\" e \"Não existe fuga sem rastro\", parece mais com o cartaz de cinema brasileiro, mas também não foi confirmado.",
+    "Cena 5 (b05): Chigurh na estrada com o cilindro de ar comprimido. O quadro mostra só ele andando, mas na sequência ele mata o motorista. Se o dono preferir evitar, a troca é b07 (hlYpKv36juHwX52nHjf6ozkFNlN.jpg).",
+    "Cena 12 (ko02, ypeRHd5imQOblCrO6ojFRgm3rXh.jpg): o TMDB a lista em \"Coreano\", mas é um quadro sem letreiro, do mesmo enviador (aronone) e no mesmo 3840 das três imagens da conversa da moeda sem idioma. Mantida porque não tem texto.",
+    "Direção (b31) com original de 1333x750: o corte de celular amplia uma faixa de 432x720 da w1280, como nas outras sessões. A figura ao fundo é pequena e escura; a imagem vale pelo corredor. A identidade da figura (provavelmente Moss) não foi confirmada.",
+    "Quatro cenas têm original menor que 1920, todas acima de 1280: b31 (1333x750), b34 (1600x900), b37 (1600x900) e b47 (1446x813).",
+    "Nenhuma imagem do terço final, do acidente, do quarto de motel na volta de Bell nem da última cena. Ficaram fora por precaução as imagens de momento incerto (b36, b39, b43, b49, b50, b57, b61).",
+    "A posição de cada quadro no filme foi deduzida da imagem (cenário, figurino, objetos), sem conferência em vídeo. Os motivos descrevem o que se vê e marcam as identificações prováveis.",
+    "Checagem de sangue, nudez e insígnia nas miniaturas w500 das 82 imagens de fundo e na w780 das 14 escolhidas e de 4 dúvidas. Nenhuma suástica ou insígnia nazista. Nenhuma nudez nas escolhidas.",
+    "Ano e identidade: o TMDB pt-BR dá \"Onde os Fracos Não Têm Vez (2007)\", direção de Joel Coen e Ethan Coen, 2h 2m, estreia no Brasil em 01/02/2008. O ano bate com o slug. A estreia brasileira de 2008 não muda o ano exibido; fica como nota para a ficha.",
+    "Não revisei os termos de uso e de atribuição do TMDB; para cada escolhida ficam o arquivo e o usuário que a enviou."
+  ],
+  "totais": {
+    "backdropsSemIdioma": 61,
+    "backdropsOutrosIdiomas": 21,
+    "backdropsOutrosIdiomasDetalhe": "pt 3, en 5, de 1, ko 2, es 2, fi 2, fr 1, it 1, pl 1, ru 1, ss 1, tr 1. Todos com título escrito, menos ko01 e ko02 (stills sem texto) e ss01 (arte sem título).",
+    "postersPt": 9,
+    "postersPtBR": 5,
+    "postersPtPT": 4,
+    "postersOutros": 150,
+    "imagensVistasNasFolhas": 91,
+    "notaPosters": "Os 9 pôsteres pt foram vistos. As folhas de 7 pôsteres sem idioma e dos 15 primeiros en foram montadas, mas não analisadas, porque há pôster pt-BR limpo. Os demais idiomas de pôster (135) não foram abertos."
+  },
+  "folhasDeContato": [
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-backdrops-xx-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-backdrops-xx-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-backdrops-xx-3.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-backdrops-idiomas.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-posters-pt.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-cartaz-titulos.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-cartaz-nao.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-cenas-escolhidas.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/folha-duvidas.jpg"
+  ],
+  "previasDeRecorte": [
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/previa-hero.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/folhas/previa-direcao.jpg"
+  ],
+  "verificacaoTamanhos": "HEAD 200 no original e na versão usada (w1280 nas cenas e na direção, w780 no cartaz) para as 15 imagens escolhidas, em 10/12/2026. Tamanhos do original lidos dos atributos data-image-width e data-image-height das páginas de listagem do TMDB; w780 do cartaz e das cenas conferido no arquivo baixado (780x1170 e 780x439).",
+  "fontes": {
+    "filme": "https://www.themoviedb.org/movie/6977-no-country-for-old-men?language=pt-BR",
+    "backdrops": "https://www.themoviedb.org/movie/6977-no-country-for-old-men/images/backdrops?image_language=xx",
+    "backdropsKo": "https://www.themoviedb.org/movie/6977-no-country-for-old-men/images/backdrops?image_language=ko",
+    "backdropsOutros": "https://www.themoviedb.org/movie/6977-no-country-for-old-men/images/backdrops?image_language=<pt|en|de|es|fi|fr|it|pl|ru|ss|tr>",
+    "postersPt": "https://www.themoviedb.org/movie/6977-no-country-for-old-men/images/posters?image_language=pt",
+    "postersEn": "https://www.themoviedb.org/movie/6977-no-country-for-old-men/images/posters?image_language=en",
+    "postersXx": "https://www.themoviedb.org/movie/6977-no-country-for-old-men/images/posters?image_language=xx",
+    "cdn": "https://image.tmdb.org/t/p/{original|w1280|w780}/<arquivo>"
+  },
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/imagens.json"
+}

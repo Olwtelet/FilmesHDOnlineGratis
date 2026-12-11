@@ -1,0 +1,148 @@
+{
+  "propostaFinal": {
+    "titulo": "Sisu: Uma História de Determinação",
+    "tituloCurto": "Sisu",
+    "tituloOriginal": "Sisu",
+    "ano": 2022,
+    "direcao": "Jalmari Helander",
+    "duracao": 91,
+    "classificacao": "16",
+    "generos": ["Ação", "Guerra", "Thriller"],
+    "categoria": "Ação",
+    "sinais": ["ação", "guerra", "sobrevivência", "thriller", "indicação-da-semana"],
+    "tmdb": 840326,
+    "imdb": "tt14846026",
+    "trailer": {
+      "youtube": "OGbr-aAnKTo",
+      "canal": "Sony Pictures Releasing UK",
+      "idioma": "en",
+      "tituloVideo": "SISU - Official Trailer - Only In Cinemas Now"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Jalmari Helander" },
+        { "funcao": "Fotografia", "nome": "Kjell Lagerroos" },
+        { "funcao": "Música", "nome": "Juri Seppä & Tuomas Wäinölä" },
+        { "funcao": "Montagem", "nome": "Juho Virolainen" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Petri Jokiranta" }
+      ],
+      "elenco": [
+        { "funcao": "Aatami Korpi", "nome": "Jorma Tommila" },
+        { "funcao": "Bruno", "nome": "Aksel Hennie" },
+        { "funcao": "Wolf", "nome": "Jack Doolan" },
+        { "funcao": "Aino", "nome": "Mimosa Willamo" },
+        { "funcao": "Schütze", "nome": "Onni Tommila" },
+        { "funcao": "Soldado da SS", "nome": "Tatu Sinisalo" }
+      ]
+    },
+    "nota": "Valores prontos para src/data/sessoes/sisu-2022.json. Única troca em relação à ficha: o trailer passa a ser o da Sony Pictures Releasing UK (OGbr-aAnKTo, em inglês), e não o da HBO Max Brasil. O título tem 34 caracteres, acima do limite de 32 do ingresso, por isso o tituloCurto \"Sisu\" (4). A direção tem 16 caracteres e não precisa de direcaoCurta. Classificação 16: indicação da plataforma (selo A16 da Netflix Brasil e da Apple TV Brasil, autoclassificação), não portaria. Sessão: sábado, 26/12/2026, 20:30, Sala 24."
+  },
+  "slug": "sisu-2022",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/sisu-2022/verificacao.json",
+  "dataConsulta": "2026-12-09",
+  "decisoesEmAberto": [
+    {
+      "item": "trailer",
+      "decisao": "OGbr-aAnKTo, Sony Pictures Releasing UK, em inglês. Sai LkNCDW3R0Kg, da HBO Max Brasil.",
+      "motivo": "Não há precedente de trailer com anúncio datado de plataforma de streaming. No catálogo, o único canal de plataforma é a Looke Filmes (Aquilo que Você Deseja), registrada em reference/fase2/relatorios/trailers.json como \"br-distributor\". Ela tem só a marca fixa \"Original Looke\", sem data nem chamada de assinatura. Os cartões datados aceitos são de distribuidora ou estúdio e falam de cinema ou de disco: \"EM BREVE SOMENTE NOS CINEMAS\" (Diamond, Entrevista com o Demônio), \"BACK IN CINEMAS\" (Park Circus, De Olhos Bem Fechados) e \"OWN IT 9/21 ON 4K\" (Warner, Laranja Mecânica). O trailer da HBO Max Brasil tem o logo da plataforma e o selo \"DO CINEMA PARA SUA CASA\" em quase todos os quadros. O cartão de título traz \"ESTREIA EM 29 DE DEZEMBRO\" e \"SEM CUSTO ADICIONAL\". A descrição diz que o filme \"já está disponível\" na HBO Max, e ele hoje está na Netflix Brasil. Isso é promessa de streaming, que docs/FASE2.md (linha 133) tira dos textos do site. O da Sony vem da dona dos direitos internacionais, o Brasil incluído, e passa em todas as checagens. O único cartão datado dele é de cinema, \"MAY 26 / ONLY IN CINEMAS\" (estreia no Reino Unido em 2023), o mesmo tipo já aceito.",
+      "evidencia": "Refeito por mim em verif/yt.mjs, com saída em verif/raw/yt-OGbr-aAnKTo.json e as folhas em verif/raw/frames/. oEmbed 200, título \"SISU - Official Trailer - Only In Cinemas Now\", autor Sony Pictures Releasing UK (@SonyPicsUK). Página watch com gl=BR: status OK, playableInEmbed true, isFamilySafe true, sem trava de idade, 249 países com BR, 144 s, 1080p, publicado em 27/04/2023, canal UCJJap_3RGZ2UxqLTLz0K39g. Prévia do iframe youtube-nocookie (origin localhost:4321): OK. Storyboard, 74 quadros: abre com o logo Stage 6 Films \"a Sony Company\" e mostra \"FINLAND 1944\", Aatami garimpando, a citação \"OUTRAGEOUSLY ENTERTAINING\" (Variety), as prisioneiras armadas, o avião e o cartão \"SISU\". Fecha com \"MAY 26 / ONLY IN CINEMAS\" e o logo Stage 6. Não há cartão de classificação nem legenda embutida. Os letreiros estão em inglês, e não há faixas extras de áudio nem legendas listadas, então o idioma \"en\" confere. Canal oficial: a página do canal diz \"The official channel for Sony Pictures Releasing UK\" e mostra o selo \"Verificado\" (CHECK_CIRCLE_FILLED) junto do nome. Direitos: segundo a TheWrap (18/10/2022), \"Sony's Stage 6 Films financed the film and will handle international rights, with the exception of Nordics\". A reprodução real fica para tools/testes/trailers.mjs.",
+      "fontes": [
+        "https://www.youtube.com/watch?v=OGbr-aAnKTo",
+        "https://www.youtube.com/@SonyPicsUK/about",
+        "https://www.thewrap.com/lionsgate-acquires-sisu-tiff-midnight-madness/",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/trailers.json",
+        "C:/Users/Usuario/Desktop/FHDOG/reference/fase2/relatorios/sessoes-2026-11/trailers.json"
+      ]
+    },
+    {
+      "item": "classificacao",
+      "decisao": "16. Modalidade: streaming, indicação da plataforma (selo A16, autoclassificação), não portaria do Ministério da Justiça.",
+      "motivo": "Apliquei o critério de classificacao-etaria.md. Não há portaria no DOU: aceito a busca da ficha, que teve controles positivos e não refiz. Itens 3 e 5 do critério: valem as plataformas brasileiras conferidas entre si, e o selo com A é indicação da plataforma. As duas páginas reabertas são do filme certo e dão A16. Nenhuma fonte que o critério aceita diverge. É a mesma modalidade de Aquilo que Você Deseja (A18 do Prime Video).",
+      "evidencia": "Netflix Brasil (title/81680788), reaberta: \"Sisu - Uma História de Determinação 2022 A16 Ação\", com elenco Jorma Tommila, Aksel Hennie, Jack Doolan, Mimosa Willamo, Onni Tommila, Tatu Sinisalo e Wilhelm Enckell. Apple TV Brasil (umc.cmc.3mw4pbau8v6o6bxcujlnqz1r), reaberta: \"Classificação A16 / Não há inadequações\", direção Jalmari Helander, 1h31min, elenco com Aatami e Bruno. Divergência achada e descartada: o blog Salada de Cinema (12/12/2025) diz \"classificação indicativa de 18 anos, devido a cenas de violência gráfica\" e \"Disponível no Prime Video\". Não cita a origem, e blog não entra no critério. Os três IDs do Prime Video citados na ficha abrem hoje, com território BR, um documentário de ciclismo homônimo (\"SISU follows a ten person cycling team... around Iceland\", selo a12). Não são deste filme. Não achei a página brasileira do Prime Video do filme de Helander.",
+      "fontes": [
+        "https://www.netflix.com/br/title/81680788",
+        "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r",
+        "https://saladadecinema.com.br/sisu-uma-historia-de-determinacao-acao-prime-video/",
+        "https://www.primevideo.com/-/pt/detail/0RNE90BZEWK7DDPV8MXCK97L4M"
+      ]
+    },
+    {
+      "item": "elenco: Bruno ou Bruno Helldorf",
+      "decisao": "Bruno.",
+      "motivo": "O critério é o nome como o filme diz. Na transcrição das legendas em inglês, que reli, \"Bruno\" e \"Helldorf\" aparecem zero vezes. Os nomes ditos são Aatami Korpi (\"The dog tags belong to a man named Aatami Korpi\") e Wolf (\"Wolf. Go out there and kill him\"). As bases que costumam seguir o crédito da tela dão só \"Bruno\": Apple TV Brasil (reaberta), TMDB e Box Office Mojo (dados do IMDb). \"Bruno Helldorf\" vem da Wikipedia en e do Rotten Tomatoes (consultado agora), provavelmente do material de imprensa. Segue o precedente de Jergens em Rocky: vale o crédito da tela quando o nome completo não é dito. Não vi os créditos finais do filme, por isso fica uma ressalva nas pendências.",
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r",
+        "https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"
+      ]
+    },
+    {
+      "item": "tituloCurto",
+      "decisao": "\"Sisu\" (4 caracteres), confirmado.",
+      "motivo": "O título tem 34 caracteres e passa do limite de 32 (TITULO_MAX em index.ts). O tituloCurto aceita até 30. \"Sisu\" é o título original e a palavra em destaque em todas as fontes. Cortar no começo, como em \"Manual Prático da Vingança\", daria \"Sisu: Uma História\", que fica truncado e sem sentido."
+    }
+  ],
+  "vereditos": [
+    { "item": "titulo", "veredito": "confirmado", "evidencia": "Observatório do Cinema (crítica de 12/04/2026) e Salada de Cinema (12/12/2025), fontes novas, usam \"Sisu: Uma História de Determinação\" com dois-pontos e falam de Jalmari Helander. A Netflix Brasil, reaberta, usa hífen, e a Apple TV Brasil, reaberta, usa travessão com \"De\" maiúsculo. Isso confere com a divergência que a ficha registrou. A forma com dois-pontos fica.", "fontes": ["https://observatoriodocinema.com.br/criticas/sisu-critica-filme-netflix/", "https://saladadecinema.com.br/sisu-uma-historia-de-determinacao-acao-prime-video/", "https://www.netflix.com/br/title/81680788"] },
+    { "item": "tituloOriginal", "veredito": "confirmado", "evidencia": "\"Sisu\" no Rotten Tomatoes, no Letterboxd e no oEmbed da Sony UK.", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022", "https://letterboxd.com/film/sisu-2022/"] },
+    { "item": "ano", "veredito": "confirmado", "evidencia": "2022. A TheWrap (fonte nova, 18/10/2022) diz que o filme \"premiered at the Toronto International Film Festival\" como \"Midnight Madness favorite\". Isso põe a estreia pública antes de 18/10/2022 e confirma a sessão no TIFF de 2022. O Letterboxd dá \"Sisu (2022)\", e a Netflix Brasil também mostra 2022. Apple TV Brasil (\"Lançamento 2023\") e Rotten Tomatoes (2023, \"Released: Apr 28, 2023\") usam a estreia comercial, como a ficha já registrou. O ano do slug confere.", "fontes": ["https://www.thewrap.com/lionsgate-acquires-sisu-tiff-midnight-madness/", "https://letterboxd.com/film/sisu-2022/"] },
+    { "item": "direcao", "veredito": "confirmado", "evidencia": "Jalmari Helander no Rotten Tomatoes (\"Director, Screenwriter\"), no Letterboxd (\"directed by Jalmari Helander\") e na Apple TV Brasil.", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew", "https://letterboxd.com/film/sisu-2022/"] },
+    { "item": "duracao", "veredito": "confirmado", "evidencia": "91: Rotten Tomatoes \"1h 31m\", Letterboxd \"91 mins\" e Apple TV Brasil \"1h31min\".", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022", "https://letterboxd.com/film/sisu-2022/"] },
+    { "item": "classificacao", "veredito": "confirmado", "evidencia": "16, indicação da plataforma. Ver decisoesEmAberto." },
+    { "item": "generos, categoria e sinais", "veredito": "confirmado", "evidencia": "Rotten Tomatoes: \"Action/War\" (Genre: Action, War). Apple TV Brasil: Ação e Guerra. Netflix Brasil: Ação. Thriller vem do TMDB e do Box Office Mojo, segundo a ficha. Todos os termos já existem no catálogo: gêneros Ação (5), Guerra (1) e Thriller (4); categoria Ação (The Running Man, V de Vingança); sinais ação, guerra, sobrevivência, thriller e indicação-da-semana.", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022", "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/"] },
+    { "item": "tmdb e imdb", "veredito": "confirmado", "evidencia": "A página do Letterboxd do filme de Helander (2022) liga a themoviedb.org/movie/840326 e a imdb.com/title/tt14846026. O IMDb não foi aberto (403).", "fontes": ["https://letterboxd.com/film/sisu-2022/"] },
+    { "item": "Roteiro: Jalmari Helander", "veredito": "confirmado", "evidencia": "Rotten Tomatoes \"Director, Screenwriter\"; TheWrap: \"Written and directed by Jalmari Helander\".", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew", "https://www.thewrap.com/lionsgate-acquires-sisu-tiff-midnight-madness/"] },
+    { "item": "Fotografia: Kjell Lagerroos", "veredito": "confirmado", "evidencia": "Rotten Tomatoes \"Cinematographer\".", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"] },
+    { "item": "Música: Juri Seppä & Tuomas Wäinölä", "veredito": "confirmado", "evidencia": "Rotten Tomatoes \"Original Music\" para os dois, nesta ordem e com trema.", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"] },
+    { "item": "Montagem: Juho Virolainen", "veredito": "confirmado", "evidencia": "Rotten Tomatoes \"Film Editing, Film Editor\".", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"] },
+    { "item": "Produção: Petri Jokiranta", "veredito": "confirmado", "evidencia": "Rotten Tomatoes \"Producer\", único. Mike Goodridge, Gregory Ouanhon e Antonio Salas aparecem como \"Executive Producer\", e ficaram de fora com razão.", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"] },
+    { "item": "Elenco: Jorma Tommila como Aatami Korpi", "veredito": "confirmado", "evidencia": "O nome completo é dito na tela (\"The dog tags belong to a man named Aatami Korpi\"; \"the rope I used to hang Korpi with\"). Rotten Tomatoes: \"Aatami Korpi\". Apple TV Brasil: \"Aatami\".", "fontes": ["https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu", "https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"] },
+    { "item": "Elenco: Aksel Hennie como Bruno", "veredito": "confirmado, com ressalva", "evidencia": "Ver decisoesEmAberto. Rotten Tomatoes diverge: \"Bruno Helldorf\"." },
+    { "item": "Elenco: Jack Doolan como Wolf", "veredito": "confirmado", "evidencia": "Nome dito na tela (\"Wolf. Go out there and kill him.\"); Rotten Tomatoes e Apple TV Brasil: Wolf.", "fontes": ["https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu", "https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"] },
+    { "item": "Elenco: Mimosa Willamo como Aino", "veredito": "confirmado", "evidencia": "Rotten Tomatoes e Apple TV Brasil: Aino. O nome não aparece na transcrição; vale o crédito.", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"] },
+    { "item": "Elenco: Onni Tommila como Schütze", "veredito": "confirmado", "evidencia": "Rotten Tomatoes e Apple TV Brasil: Schütze, com trema. Em Bastardos Inglórios as patentes ligadas a um nome foram traduzidas (\"Tenente Aldo Raine\"). Aqui \"Schütze\" é o crédito inteiro e funciona como nome. Traduzir para \"Soldado\" confundiria com \"Soldado da SS\". Fica como está.", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew"] },
+    { "item": "Elenco: Tatu Sinisalo como Soldado da SS", "veredito": "confirmado", "evidencia": "Rotten Tomatoes e Apple TV Brasil: \"SS Soldier\". Na Netflix Brasil ele é o sexto do elenco. Na Apple TV e no Rotten Tomatoes, Arttu Kapulainen (Rower) vem antes dele, então a ordem varia entre as fontes. Tradução descritiva, como \"Andarilho\" em Eles Vivem.", "fontes": ["https://www.rottentomatoes.com/m/sisu_2022/cast-and-crew", "https://www.netflix.com/br/title/81680788"] }
+  ],
+  "fichaCorrecoes": [
+    {
+      "campo": "proposta.trailer",
+      "atual": "LkNCDW3R0Kg, HBO Max Brasil, pt-BR legendado, \"Sisu: Uma História de Determinação | Trailer Oficial | HBO Max\"",
+      "correto": "OGbr-aAnKTo, Sony Pictures Releasing UK, en, \"SISU - Official Trailer - Only In Cinemas Now\"",
+      "motivo": "Trailer com promessa datada de plataforma, sem precedente no catálogo. Ver decisoesEmAberto.",
+      "gravidade": "decisão"
+    },
+    {
+      "campo": "trailer.primario.nota (\"Mesmo padrão aceito no trailer da Diamond de Entrevista com o Demônio\")",
+      "atual": "Compara o cartão da HBO Max ao da Diamond.",
+      "correto": "Não é o mesmo padrão. O cartão da Diamond é da distribuidora e anuncia cinema (\"EM BREVE SOMENTE NOS CINEMAS\"). O da HBO Max anuncia estreia e assinatura numa plataforma (\"ESTREIA EM 29 DE DEZEMBRO\", \"SEM CUSTO ADICIONAL\", \"já está disponível na #HBOMax\").",
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "trailer.alternativos[0].nota (OGbr-aAnKTo)",
+      "atual": "\"Only In Cinemas Now\" no título, \"provavelmente também num cartão final\". Storyboard não conferido.",
+      "correto": "Conferi o storyboard: o cartão final diz \"MAY 26 / ONLY IN CINEMAS\" (data do Reino Unido, 2023), com o logo Stage 6. O vídeo abre com o logo Stage 6 Films \"a Sony Company\", sem cartão do BBFC. O canal tem o selo de verificado.",
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "classificacao.outrasEncontradas (Prime Video)",
+      "atual": "As três páginas achadas mostram \"Não class.\" e não são do catálogo brasileiro.",
+      "correto": "Hoje, abertas do Brasil (currentTerritory BR), as três mostram outro filme: um documentário de ciclismo chamado SISU, com selo a12. Continuam fora. Também apareceu o 18 do blog Salada de Cinema, descartado (ver decisoesEmAberto).",
+      "gravidade": "detalhe"
+    }
+  ],
+  "pendencias": [
+    "Elenco: \"Bruno\" segue o crédito das bases (Apple TV, TMDB, Box Office Mojo). Rotten Tomatoes e Wikipedia en dão \"Bruno Helldorf\". Não vi os créditos finais do filme, e a Elonet, que os teria, devolve 403. Se o proprietário aceitar o nome das bases de imprensa, \"Bruno Helldorf\" tem 13 caracteres.",
+    "Classificação: o blog Salada de Cinema (12/12/2025) fala em 18 anos e diz que o filme está no Prime Video. Não achei a página brasileira do Prime Video do filme para conferir o selo adjctq. Se ela mostrar A18, a regra da mais restritiva entre fontes confiáveis levaria a 18. Hoje as duas plataformas conferidas dão A16.",
+    "Trailer: a escolha deixa de lado o único trailer oficial em português. Se o proprietário preferir legenda em português e aceitar a marca e a data da HBO Max, LkNCDW3R0Kg continua válido tecnicamente: refeito por mim, oEmbed 200, watch OK, playableInEmbed true, BR, prévia do iframe OK, 129 s, 1080p.",
+    "Não rechequei o alternativo kiBiBZVXYqw (Sony Pics at Home UK, sem chamada de cinema): a página watch pediu confirmação anti-robô (\"Faça login para confirmar que você não é um bot\"), e não insisti. A prévia do iframe deu OK.",
+    "Nenhuma página consultada tinha texto dirigido a mim."
+  ],
+  "notasDeConferencia": [
+    "Fontes abertas por mim nesta verificação: YouTube (oEmbed, watch com gl=BR, iframe youtube-nocookie e storyboard) de OGbr-aAnKTo e LkNCDW3R0Kg; página do canal @SonyPicsUK; Netflix Brasil e Apple TV Brasil, reabertas; os três IDs do Prime Video; Rotten Tomatoes (filme e elenco e equipe); Letterboxd; TheWrap (18/10/2022); transcrição Springfield; Observatório do Cinema; Salada de Cinema. As buscas na web serviram só para achar URLs. O TMDB respondeu 301 ao curl e não foi seguido; o Letterboxd bastou para os IDs.",
+    "Scripts e páginas brutas em C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/sisu-2022/verif/ (yt.mjs, raw/yt-*.json, raw/frames/).",
+    "A primeira rodada pegou o desafio anti-robô do YouTube no segundo e no terceiro vídeo. LkNCDW3R0Kg foi refeito minutos depois e passou. Nada foi contornado.",
+    "A data registrada é a das regras comuns (09/12/2026). As consultas rodaram na madrugada de 10/12/2026, horário de Brasília."
+  ]
+}

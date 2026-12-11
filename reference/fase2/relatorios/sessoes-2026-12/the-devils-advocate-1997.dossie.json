@@ -1,0 +1,735 @@
+{
+  "slug": "the-devils-advocate-1997",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-devils-advocate-1997/dossie.json",
+  "dataDaConsulta": "09/12/2026",
+  "notaSobreFontes": "Base principal: transcrição das legendas do filme no Springfield! Springfield! (falas). O roteiro do IMSDb é o 'revised shooting draft' de 18/01/1997 e difere do filme em vários pontos: serve para atribuir falas e descrever cenas só quando outra fonte confirma. Críticas de 1997 a 2015 (Variety, EW, Salon, Christian Science Monitor, Austin Chronicle, Reelviews, Total Film/GamesRadar, Christianity Today, National Catholic Register) e duas críticas longas posteriores (Moria, Deep Focus Review). Roger Ebert, NYT, AFI Catalog, Chicago Reader e Metro Times devolveram 403 e não foram contornados. As minutagens são estimativas pela posição das falas na transcrição, para 144 minutos de filme.",
+  "fatos": [
+    {
+      "id": "f01",
+      "tipo": "cena",
+      "descricao": "Abertura num tribunal da Flórida. Barbara, aluna de oitava série (Heather Matarazzo), conta à promotoria que o professor de matemática Gettys a mandou ficar depois da aula, pôs a mão dentro da blusa e disse que estava “testando” os sentimentos dela. Kevin Lomax, o advogado de defesa, pede um recesso curto (“Any chance, Your Honor, for a short recess?”), e o juiz dá 15 minutos.",
+      "momento": "Abertura (aprox. min 0–3)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.ncregister.com/features/beelzebub-takes-manhattan"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f02",
+      "tipo": "fala",
+      "descricao": "No corredor, Kevin manda Gettys se afastar dele “como seu advogado”. Diz que a esposa, o filho e a indignação o enganaram (“The wife, the kid, the outrage. You definitely had me fooled”) e ironiza: por que não pôr Gettys no banco para ele se masturbar para o juiz? Gettys responde que a menina mente. Kevin já sabe que o cliente é culpado e decide seguir com a defesa.",
+      "momento": "Abertura, recesso (aprox. min 2–3)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f03",
+      "tipo": "forma",
+      "descricao": "Como Kevin descobre a culpa: no roteiro de filmagem, durante o depoimento só ele vê a mão de Gettys, sob a mesa, acariciando o pé da cadeira, e os olhares dos dois se cruzam. A fala do corredor (f02) é coerente com isso, mas nenhuma outra fonte descreve a imagem. Conferir no filme antes de usar.",
+      "momento": "Abertura (aprox. min 1–2)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Devil's-Advocate.html"
+      ],
+      "confianca": "baixa"
+    },
+    {
+      "id": "f04",
+      "tipo": "fala",
+      "descricao": "No banheiro do fórum, o repórter Larry cobra uma declaração: tem prazo às 4:30. Kevin o manda embora com um palavrão. Uma reportagem de TV especula que a série invicta do jovem advogado vai acabar naquele tribunal, e uma voz consola: “It was a nice run, Kev. Had to close out someday. Nobody wins them all.” (A volta dessas falas no fim é spoiler: ver f52.)",
+      "momento": "Abertura, recesso (aprox. min 3–4)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f05",
+      "tipo": "cena",
+      "descricao": "Na reinquirição, Kevin apresenta a “Defense Exhibit A”: um bilhete de Barbara que chama Gettys de “huge hog beast” e diz que ele “deve comer mil panquecas no café”. Antes ele cita errado (“disgusting pig monster”) e se corrige. Pergunta por uma festa sem os pais e por um jogo sexual chamado “Special Places”, e a acusa de ameaçar as amigas para mentirem. Ela responde: “I didn't want to be the only one.” Um homem na plateia xinga Kevin e é retirado; Kevin encerra sem mais perguntas.",
+      "momento": "1º ato (aprox. min 5–8)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://www.ncregister.com/features/beelzebub-takes-manhattan"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f06",
+      "tipo": "cena",
+      "descricao": "Comemoração num bar: brindam “ao melhor advogado de júri do condado de Alachua”, e Kevin e Mary Ann dançam (Salon). Leamon Heath se apresenta com um cartão de “Milton, Chadwick, Waters”, de Nova York. Kevin acha que é trote de um amigo e chega a ironizar o fato de Heath ser negro. A proposta: ajudar a escolher um júri em Nova York na semana seguinte, com viagem de primeira classe para o casal e pagamento fixo qualquer que seja o veredito.",
+      "momento": "1º ato (aprox. min 9–13)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://www.salon.com/1997/10/17/devil_4/",
+        "https://www.reelviews.net/reelviews/devil-s-advocate-the"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f07",
+      "tipo": "som",
+      "descricao": "Domingo na igreja da mãe, em Gainesville: um pregador expulsa Satanás “em nome do Senhor Jesus”, e o coro canta Romanos 16:19, com o verso de que Deus vai esmagar Satanás sob os pés dos fiéis. A mãe reclama que o filho trabalha no domingo.",
+      "momento": "1º ato (aprox. min 13–15)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f08",
+      "tipo": "fala",
+      "descricao": "A mãe, Alice Lomax (Judith Ivey), sente “a mão de Mary Ann” na aventura e cita o Apocalipse 18 sobre Nova York: “Fallen, fallen is Babylon. It has become a dwelling place of demons.” Kevin diz que não esqueceria nem se quisesse e recita o verso seguinte de cor (“Thou mighty city, in one hour has thy mighty judgment come”); ela completa o seguinte. Mais tarde Mary Ann conta que a sogra ligou com o seu “bad feeling”, e Kevin diz que de vez em quando ela acerta.",
+      "momento": "1º ato (aprox. min 15–17)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://www.csmonitor.com/1997/1020/102097.feat.film.1.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f09",
+      "tipo": "cena",
+      "descricao": "Seleção do júri em Nova York, contra a opinião do advogado da casa, Meisel (“This is New York. We're not squeezing oranges here”). Kevin quer dispensar o jurado 4, de dreadlocks: engraxa os sapatos toda noite, faz as próprias roupas, e Kevin vê “um homem com uma arma debaixo da cama”. Quer dispensar também a 6, professora católica: “Somebody hurt her and she wants revenge.” Perguntado como sabe, responde “I don't know”.",
+      "momento": "1º ato (aprox. min 16–18)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://moviemistakes.com/film1561/questions"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f10",
+      "tipo": "cena",
+      "descricao": "O júri escolhido por Kevin delibera 38 minutos. Ele finge para Mary Ann que perdeu e depois grita o “not guilty”, repetindo “my jury” e “I'm too good”.",
+      "momento": "1º ato (aprox. min 18–19)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f11",
+      "tipo": "fala",
+      "descricao": "Na firma, Heath explica que Milton passa muito tempo “no ar” (estava retido na Indonésia) e que a casa representa 25 países estrangeiros. Milton aparece pelas costas de Kevin. Pergunta se a mulher dele se divertiu e diz: “That's our secret: Kill you with kindness. What's your secret?”",
+      "momento": "1º ato (aprox. min 20–22)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f12",
+      "tipo": "fala",
+      "descricao": "Milton recita o currículo: cinco anos na promotoria de Jacksonville, “sixty-four straight convictions. What a number”. Kevin: “I didn't plea out a lot.” Sobre Gettys, diz que o promotor vacilou e que começou o caso “com a consciência limpa”, sem dizer se o cliente era culpado. Heath já dissera: “You've never lost a case.”",
+      "momento": "1º ato (aprox. min 22–23)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.csmonitor.com/1997/1020/102097.feat.film.1.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f13",
+      "tipo": "fala",
+      "descricao": "O segredo de Kevin: no banheiro masculino de cima do fórum do condado de Duval há um furo na parede para a sala vizinha. “I spent five years listening to juries deliberate.” Milton: “I love it.” Kevin pede que ele não repita, porque a Ordem dos Advogados da Flórida não ia gostar.",
+      "momento": "1º ato (aprox. min 23–24)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f14",
+      "tipo": "forma",
+      "descricao": "“Walk with me”: painéis do escritório se abrem para um terraço no alto do prédio, com um espelho d'água que vai até a borda, sem parapeito, e uma passarela estreita no meio. Milton: “Some people can't handle it.” Kevin: “It's peaceful.” Milton: “Different when you're looking down, isn't it?”",
+      "momento": "1º ato (aprox. min 24–27)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.salon.com/1997/10/17/devil_4/",
+        "https://moriareviews.com/fantasy/devils-advocate-1997.htm",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f15",
+      "tipo": "fala",
+      "descricao": "No terraço, Kevin conta que não conheceu o pai, morto antes de ele nascer, e que a mãe “não era casada da primeira vez”. Ela é filha de pastor e trabalha numa fábrica de aves. Segue a frase “Behold, I send you out as sheep amidst the wolves”, e Kevin responde “So they say”. A ordem das falas indica Milton; no roteiro, ele cita outro versículo nesse ponto. Sobre a igreja, Kevin diz: “I'm on parole. Early release for time served.” (A volta do versículo no fim é spoiler: ver f51.)",
+      "momento": "1º ato (aprox. min 25–26)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.ncregister.com/features/beelzebub-takes-manhattan",
+        "https://www.austinchronicle.com/screens/devils-advocate-11916695/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f16",
+      "tipo": "fala",
+      "descricao": "Milton pergunta pela pressão: “Some people, you squeeze them, they focus. Others fold.” Kevin consegue render quando quer? Cumprir prazo? “Can you sleep at night?” Kevin pergunta quando falam de dinheiro, e Milton responde: “That's the easy part.”",
+      "momento": "1º ato (aprox. min 26–27)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f17",
+      "tipo": "cena",
+      "descricao": "O apartamento fica na Quinta Avenida, em Carnegie Hill, num prédio comprado por Milton: “Follow the money all the way to the top.” Barzoon mora no 16º andar e Milton na torre. São dois apartamentos por andar, com os Heath em frente. É um “Classic Eight”, pintado todo de branco “para ver nu antes de escolher a paleta” (Jackie), regalia de sócio. Jackie diz que eles levaram seis anos para entrar. Três quartos, e alguém conclui: “Babies.”",
+      "momento": "1º ato (aprox. min 27–30)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://www.ncregister.com/features/beelzebub-takes-manhattan"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f18",
+      "tipo": "fala",
+      "descricao": "Kevin diz que só aceita se Mary Ann quiser. Ela ironiza a volta a Gainesville: ele caçando clientes, ela retomando carros para um tal Akamian, e “em uns cinco anos” poderiam pagar um bebê e uma casinha em Gulf Shores. Antes, ao telefone, ela cobrava uma prestação de carro atrasada.",
+      "momento": "1º ato (aprox. min 30)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f19",
+      "tipo": "personagem",
+      "descricao": "Os sócios se apresentam por especialidade: mídia, direito marítimo, energia (Bashir Toabal “cuida do subgrupo islâmico”), fusões, Eddie Barzoon (diretor-gerente e imobiliário), propriedade intelectual e Christabella Andrioli (comércio internacional e alfândega, CE e G7). Pam Garrety, 14 anos na promotoria do Brooklyn, vira assistente de Kevin, que atua “pro hac vice” enquanto a inscrição em Nova York não sai.",
+      "momento": "1º ato (aprox. min 31–32)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f20",
+      "tipo": "fala",
+      "descricao": "O primeiro caso é de código sanitário e “um perdedor”. Kevin conclui que Milton quer ver se ele aceita acordo: “It's a test, right?” Pam: “Isn't everything?”",
+      "momento": "1º ato (aprox. min 32–33)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f21",
+      "tipo": "cena",
+      "descricao": "Kevin desce ao porão de Philippe Moyez (Delroy Lindo, sem crédito segundo a Variety), acusado de sacrificar animais. Moyez: “We have an investment in blood. Think of it as spiritual currency.” Pergunta o nome do promotor (Arnold Merto) e diz “With this tongue, we create silence”. No roteiro, ele crava pregos numa língua de boi; a fala está na transcrição, a imagem só no roteiro.",
+      "momento": "1º/2º ato (aprox. min 34–35)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f22",
+      "tipo": "cena",
+      "descricao": "No julgamento, Kevin bate uma peça de vitela carimbada pelo USDA na mesa: “Men kill animals and eat their flesh. Philippe Moyez killed a goat.” Compara com a circuncisão, a crença de que o vinho vira sangue, quem manipula cobras e quem anda no fogo, e invoca a liberdade religiosa. O juiz lembra que a lei protege o abate kosher e que ele conhece a cashrut. Kevin pede a absolvição sumária. Chamado a responder, o promotor Merto não consegue falar (“Mr. Merto. For God's sake, man...”). O NCRegister diz que o filme sugere feitiço, sem afirmar.",
+      "momento": "2º ato (aprox. min 38–40)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.ncregister.com/features/beelzebub-takes-manhattan",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f23",
+      "tipo": "fala",
+      "descricao": "Milton aplaude no corredor (“Bravo!”) e pergunta a Moyez se está satisfeito: “Always.” Depois conta a Kevin que Moyez, morando num buraco, tem 15 milhões de dólares no banco. “Tarzan, we're billing you out at 400 an hour.” Nada de trabalho gratuito no futuro dele.",
+      "momento": "2º ato (aprox. min 40–41)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f24",
+      "tipo": "fala",
+      "descricao": "Na rua, Milton ensina a se manter pequeno (“Be the little guy”: o nerd, o leproso, o surfista caipira) e diz que é subestimado desde o primeiro dia. A única fraqueza de Kevin é a pinta de garanhão da Flórida. “I'm the hand up Mona Lisa's skirt. I'm a surprise, Kevin. They don't see me coming.” Lembra uma galinha famosa que joga jogo da velha e nunca perde, “como você”. Fecha com: “Learn the subways... Stay in the trenches. Only way I travel.”",
+      "momento": "2º ato (aprox. min 41–44)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.gamesradar.com/devils-advocate-review/",
+        "https://www.csmonitor.com/1997/1020/102097.feat.film.1.html",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f25",
+      "tipo": "cena",
+      "descricao": "Mary Ann prova tons de verde nas paredes: arbor green (“não com a sua pele”), Caribbean green, algo “mais frio”, e ouve “Ugh, too institutional”. A vizinha Jackie diz que gosta de verde, mas que vestir é uma coisa e ter na parede é outra, e termina com um “a parede é sua”. Mais tarde Kevin chega e pergunta o que houve com o verde: “I loved the green.”",
+      "momento": "2º ato (aprox. min 36 e 44)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f26",
+      "tipo": "fala",
+      "descricao": "Mary Ann diz que é a primeira vez desde os 13 anos que não tem emprego, “ou dois”, e que se sente boiando. Jackie conta que marca hora para ver o marido e resume as opções: “The Holy Trinity: You can work... you can play... or you can breed.” Pelo contexto, a fala é de Jackie; não está no roteiro.",
+      "momento": "2º ato (aprox. min 37–38)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f27",
+      "tipo": "fala",
+      "descricao": "No corredor há uma parede aberta, obra parada. Mary Ann explica: “It was going to be a nursery... then I remembered you'd have to be home long enough to knock me up. So now I'm thinking of building a law library.” Ela tinha arrancado o papel de parede (roteiro). A Salon descreve um momento em que, desanimada com a decoração, ela enfia um pedaço de frango frito na boca.",
+      "momento": "2º ato (aprox. min 44–45)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.salon.com/1997/10/17/devil_4/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f28",
+      "tipo": "cena",
+      "descricao": "Festa de Barzoon: “Top of the food chain and dinner is served.” Ele faz essas festas duas vezes por ano, e todos ali são “players” e “prospects”. Apresenta o senador Alfonse D'Amato, no papel dele mesmo, e o embaixador Gagano: “os republicanos de Nova York”. Kevin promete a Mary Ann não deixá-la sozinha.",
+      "momento": "2º ato (aprox. min 45–48)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://www.salon.com/1997/10/17/devil_4/",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f29",
+      "tipo": "fala",
+      "descricao": "Milton aconselha Mary Ann sobre o cabelo: “You're too alive for a perm”. Manda prender o cabelo e depois cortar. “A woman's shoulders are the frontlines of her mystique”, e o pescoço é uma terra de ninguém “entre a mente e o corpo”. A cor natural realçaria os olhos. Ela conta que a única coisa pior que não ter pai é ter o dela. Mais tarde aparece de cabelo curto e escuro (Salon), e Kevin fala na “coisa radical” que ela fez no cabelo.",
+      "momento": "2º ato (aprox. min 49–51; cabelo novo perto de min 65)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.salon.com/1997/10/17/devil_4/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f30",
+      "tipo": "fala",
+      "descricao": "No terraço de Barzoon, Christabella pergunta a Kevin: “Do you have this view?” Ele mora 12 andares abaixo. Ela: “Bet you like to be on top... Of the situation.” Ele: “Depends on the view.” A mesma pergunta volta na cena de sexo com Mary Ann (f35); quem a diz ali não está claro na transcrição.",
+      "momento": "2º ato (aprox. min 51–53)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f31",
+      "tipo": "forma",
+      "descricao": "O apartamento de Milton é um cômodo só, sem quarto. “Where does he sleep?” “Who says he sleeps?” “Where does he fuck?” Milton: “Everywhere.” Uma parede inteira é um grande relevo de corpos nus entre nuvens. Lareiras acesas no escritório e em casa (Variety, Moria, Wikipedia). Nessa noite, Leamon informa que a firma cobrou 16.242 horas de Alex Cullen no ano anterior, e Milton anuncia que Cullen foi acusado de matar a mulher, o enteado e uma empregada.",
+      "momento": "2º ato (aprox. min 54–56)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://moriareviews.com/fantasy/devils-advocate-1997.htm",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.gamesradar.com/devils-advocate-review/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f32",
+      "tipo": "cena",
+      "descricao": "Kevin some da festa por três horas sem avisar. Ao telefone, corta a mulher com “Stop. Reset.” e explica que pode pegar um réu de homicídio triplo. Ela: “For three whole hours. The next time you make a promise, try and keep it.” E o manda dormir no sofá.",
+      "momento": "2º ato (aprox. min 57–58)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f33",
+      "tipo": "cena",
+      "descricao": "Reunião com Cullen (Craig T. Nelson), magnata imobiliário. Kevin: “Jury selection started today at every breakfast table in the city.” Há digitais na arma e meia mão em sangue na parede. Cullen: “I touched the goddamn wall. I panicked.” Milton: “they'll never see him coming.” Cullen: “You better be every fucking inch as good as he says you are.” Depois, ao saber que Cullen anda armado (“nove ameaças de morte”), Kevin toma a arma: “This is a deal breaker.”",
+      "momento": "2º ato (aprox. min 59–71)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f34",
+      "tipo": "cena",
+      "descricao": "Compras com as esposas da firma: um vestido de 3.000 dólares, o conselho de “ter um relacionamento com o dinheiro” do marido que nunca se vê, a piada da “cláusula de celulite” no acordo pré-nupcial, Jackie mostrando os seios novos. No provador, Mary Ann vê o rosto de Jackie se transformar num monstro e foge, largando o vestido na loja. A Variety marca aí, perto de uma hora de filme, a entrada no sobrenatural.",
+      "momento": "2º ato (aprox. min 62–64)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://moriareviews.com/fantasy/devils-advocate-1997.htm",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f35",
+      "tipo": "cena",
+      "descricao": "Mary Ann desabafa: tem o apartamento inteiro para encher, e o dinheiro devia ser divertido e não é. “It's like a test. The whole thing is like one big test... I am so lonely.” Kevin propõe fazer um bebê. Na cena de sexo, o rosto dela se alterna com o de Christabella. Ela para: “God. Where are you?” “I'm right here.” “No, you're not.”",
+      "momento": "2º ato (aprox. min 65–68)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://ew.com/article/1997/10/24/movie-review-devils-advocate-2/",
+        "https://moriareviews.com/fantasy/devils-advocate-1997.htm",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f36",
+      "tipo": "cena",
+      "descricao": "A mãe visita. No saguão, Kevin diz “Welcome to Babylon, Ma”, e Milton, que espera o elevador com Christabella e outra mulher “recém-chegada de Paris”, emenda: “Speak of the devil.” Elogia a criação do filho. Mary Ann insinua que Kevin trabalha até tarde com Christabella. Na manhã seguinte, a mãe vai embora: sente falta da igreja e diz que o lugar não faz bem a Mary Ann. Kevin responde que Nova York deve ter 20 mil igrejas e que não volta para Gainesville. Ela: “Wide is the gate and broad is the way that leadeth to temptation.”",
+      "momento": "2º ato (aprox. min 71–76)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.ncregister.com/features/beelzebub-takes-manhattan"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f37",
+      "tipo": "cena",
+      "descricao": "De noite na firma, Barzoon comanda uma fragmentação de papéis: nada de triturar no lixo do prédio. Fala em Vagada Holdings, Guatemala, Sudão, Chipre, e pede a Kevin: “If anyone should ask... you never saw this.” Menciona a Comissão Weaver, do Departamento de Justiça, de que Kevin nunca ouviu falar.",
+      "momento": "2º ato (aprox. min 77–78)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f38",
+      "tipo": "cena",
+      "descricao": "No metrô para o Madison Square Garden, um homem ameaça cortar a garganta de Milton. Milton fala com ele (em espanhol, no roteiro), e o homem desce perguntando como ele sabia, com um “You ain't right, man”. A Kevin, Milton diz que avisou que Kevin lhe daria uma surra. Na luta de Roy Jones Jr., apresenta Kevin como “my new heavyweight” e adivinha que uma moça é de Michigan. Ao telefone, Kevin defende o chefe para Mary Ann: “This guy pays our bills. The food, the heat, the rent on that enormous apartment we live in.” Ela: “I live there too.”",
+      "momento": "2º ato (aprox. min 78–83)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f39",
+      "tipo": "cena",
+      "descricao": "Sozinha em casa, Mary Ann encontra um bebê brincando com o que ela vê como os próprios ovários. Kevin diz que foi sonho; ela responde que não é sonho se for verdade. O médico confirmou a infertilidade (“non-specific ovarian failure”), ela que podia “acertar o relógio” pela menstruação. Ela pergunta: “Did you like the green? ... We should go back to the green.” O telefone toca com o caso Cullen e Kevin atende.",
+      "momento": "2º ato (aprox. min 83–86)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://imsdb.com/scripts/Devil's-Advocate.html",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f40",
+      "tipo": "fala",
+      "descricao": "Milton tira Kevin do caso: “I want you to drop this case.” Pergunta se ele ama a mulher, diz que ela está doente e que todos vão entender: “I'll understand.” Kevin recusa: “You know what scares me? I quit the case, she gets better... and I hate her for it.” Quer ganhar primeiro e depois se dedicar a ela. Milton: “I stand corrected.” (O uso dessa fala no fim é spoiler: ver f52.)",
+      "momento": "2º ato (aprox. min 89–91)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/",
+        "https://www.ncregister.com/features/beelzebub-takes-manhattan"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f41",
+      "tipo": "fala",
+      "descricao": "Antes, Cullen admitira que dormia com a assistente Melissa na noite do crime. A esposa dissera a uma amiga que podia provar a traição, e o acordo pré-nupcial caía em caso de infidelidade. Na abertura do julgamento, Kevin diz ao júri: “I don't like Alexander Cullen”, “this isn't a popularity contest. It's a murder trial” e “Is not liking this man reason enough to convict him of murder?” A Cullen, explica: enquanto ele estava com Melissa, não estava em casa matando a mulher.",
+      "momento": "2º ato (aprox. min 86–94)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f42",
+      "tipo": "fala",
+      "descricao": "Barzoon acusa Kevin: o nome dele está no contrato social da firma “como se estivesse lá há anos”. Ameaça atender a Comissão Weaver. Milton chama Barzoon de “garoto-propaganda do próximo milênio” e faz um monólogo: o apetite humano afiado a ponto de “partir átomos”, “egos do tamanho de catedrais”, “comprar futuros, vender futuros, quando não há futuro”, “um bilhão de Eddie Barzoons correndo para o futuro” para somar as “billable hours”. (O que acontece com Barzoon durante esse monólogo é spoiler: ver f46.)",
+      "momento": "2º ato (aprox. min 95–100)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f43",
+      "tipo": "forma",
+      "descricao": "Planos da linha do horizonte de Nova York em câmera acelerada, com nuvens correndo. A Moria lê isso como sublinhado das profecias da mãe sobre a Babilônia, e a Deep Focus vê nos ângulos tortos e na aceleração um ar estranho. O roteiro marca um “time lapse”, do dia para a noite e de volta, logo depois de Milton ver Kevin pela primeira vez, na saída do tribunal em Nova York.",
+      "momento": "Recorrente, a partir do 1º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://moriareviews.com/fantasy/devils-advocate-1997.htm",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/",
+        "https://imsdb.com/scripts/Devil's-Advocate.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f44",
+      "tipo": "forma",
+      "descricao": "Ficha técnica: 144 minutos (Variety, Wikipedia; a Reelviews diz 145 e a Deep Focus 143). Technicolor, tela larga Panavision. Fotografia de Andrzej Bartkowiak, montagem de Mark Warner, música de James Newton Howard, direção de arte de Bruno Rubeo e demônios de Rick Baker. Roteiro de Jonathan Lemkin e Tony Gilroy, a partir do romance de Andrew Neiderman.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.reelviews.net/reelviews/devil-s-advocate-the",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f45",
+      "tipo": "estrutura",
+      "descricao": "O filme semeia pistas da natureza de Milton e só as confirma em palavras no 3º ato. As pistas são lareiras sempre acesas, a falta de sono, o poder sobre adversários, o nome, as viagens de metrô, os clientes de culto e o escritório quente demais. Segundo a Deep Focus, também os dentes amarelos e o cabelo cada vez mais desgrenhado. A Variety e a Deep Focus notam que o trailer já entregava quem ele é. A Total Film diz que fica óbvio em meia hora, e a plateia espera Kevin perceber.",
+      "momento": "1º e 2º atos",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/",
+        "https://www.gamesradar.com/devils-advocate-review/",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f46",
+      "tipo": "montagem",
+      "descricao": "O monólogo de Milton (f42) é intercalado com Barzoon correndo no Central Park, onde dois sem-teto o abordam (“Give me your watch”) e o espancam até a morte. Kevin recebe a notícia no dia seguinte. Hackford quis deixar ambíguo se Milton causa as mortes (Wikipedia); a Deep Focus afirma que Milton o matou.",
+      "momento": "2º ato, virada (aprox. min 99–104)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f47",
+      "tipo": "cena",
+      "descricao": "No ensaio do depoimento, Kevin pergunta a Melissa se Cullen é circuncidado. Ela hesita e explode, e Kevin conclui que ela mente e que Cullen o armou. Milton diz que ele nunca vai saber, que vai apoiá-lo de qualquer jeito, “Maybe it's your time to lose”, e repete a lição da pressão: “Take a big whiff.” Kevin chama Melissa ao banco, e o falso álibi absolve Cullen.",
+      "momento": "Fim do 2º ato (aprox. min 102–106)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://moviemistakes.com/film1561/questions"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f48",
+      "tipo": "cena",
+      "descricao": "Numa igreja (Church of the Heavenly Hope), Mary Ann diz que Milton a estuprou à tarde e mostra o corpo cortado. Kevin responde que Milton passou a tarde no tribunal com ele e a interna numa clínica psiquiátrica. Ali ela fala em “blood money”: os dois sabiam que os clientes eram culpados. A Deep Focus diz que a clínica tem o mesmo tom de verde das paredes recusadas (uma fonte só).",
+      "momento": "3º ato (aprox. min 106–110)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f49",
+      "tipo": "forma",
+      "descricao": "No velório de Barzoon, sozinho junto à pia de água benta, Milton olha para a câmera, sorri e mergulha o dedo, e a água ferve. A Deep Focus descreve o plano de cima e o olhar para a lente; a Salon e a Austin Chronicle citam a água fervendo (a Salon diz que estava no trailer).",
+      "momento": "3º ato (aprox. min 110–112)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/",
+        "https://www.salon.com/1997/10/17/devil_4/",
+        "https://www.austinchronicle.com/screens/devils-advocate-11916695/",
+        "https://imsdb.com/scripts/Devil's-Advocate.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f50",
+      "tipo": "cena",
+      "descricao": "Mitch Weaver, do Departamento de Justiça, aborda Kevin no velório. Conta o que a firma faz: tráfico de armas, armas químicas, lixo tóxico, lavagem de dinheiro e contas para juízes. Diz que Barzoon ia depor e que Gettys foi achado com o corpo de uma menina de 10 anos no porta-malas. Logo depois Weaver é atropelado.",
+      "momento": "3º ato (aprox. min 112–114)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f51",
+      "tipo": "cena",
+      "descricao": "Na clínica, Mary Ann vê Pam como demônio e se mata. A mãe revela que, numa cruzada batista de jovens em 1966, aos 16 anos, hospedada no Hotel Tremont em Nova York, se envolveu com um garçom que sabia a Bíblia de cor. Na despedida, ele lhe disse “Behold, I send you out as sheep amidst the wolves”. Milton é o pai de Kevin. A resposta “Yes” dela no elevador (f36) era mentira.",
+      "momento": "3º ato (aprox. min 114–120)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f52",
+      "tipo": "cena",
+      "descricao": "O confronto. Kevin anda pela 57th Street vazia. Atira em Milton, sem efeito. Milton diz que só monta o palco (“I only set the stage. You pull your own strings”), repete as falas do repórter e do colega na abertura e se nomeia: “I have so many names. Satan. Call me Dad.” Devolve a Kevin a frase sobre odiar Mary Ann e diz que vaidade é seu pecado favorito. Revela Christabella como meia-irmã, faz o discurso de Deus como “absentee landlord”, do século XX “entirely mine” e da lei como “new priesthood”. Dubla Sinatra (“It Happened in Monterey”), o relevo ganha vida, e ele propõe gerar o Anticristo. Kevin pergunta “Better to reign in hell than serve in heaven, is that it?”, invoca o livre-arbítrio e se mata. O fogo toma a sala, e Milton vira um anjo alado com o rosto de Kevin.",
+      "momento": "Clímax (aprox. min 120–140)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://variety.com/1997/film/reviews/the-devil-s-advocate-1117339860/",
+        "https://www.ncregister.com/features/beelzebub-takes-manhattan",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/",
+        "https://www.gamesradar.com/devils-advocate-review/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f53",
+      "tipo": "cena",
+      "descricao": "Kevin acorda no recesso do julgamento de Gettys, em Gainesville, com Mary Ann viva. Diz ao juiz que não pode mais representar o cliente, mesmo arriscando a cassação. O repórter Larry oferece uma exclusiva que o fará estrela. Mary Ann incentiva, e Kevin aceita. Larry vira Milton, olha para a câmera e diz “Vanity. Definitely my favorite sin.” A Wikipedia registra “Paint It Black” no fim.",
+      "momento": "Desfecho (aprox. min 140–144)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=the-devils-advocate",
+        "https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)",
+        "https://www.deepfocusreview.com/reviews/the-devils-advocate/",
+        "https://www.christianitytoday.com/1998/01/ultimate-lawyer-joke/",
+        "https://www.reelviews.net/reelviews/devil-s-advocate-the"
+      ],
+      "confianca": "alta"
+    }
+  ],
+  "mitosAEvitar": [
+    "“Better to reign in hell than serve in heaven” não é dita por Milton: é Kevin quem a diz, como pergunta, no clímax (transcrição; Wikipedia). Numa versão anterior do roteiro, a frase era de Milton. De todo modo é spoiler.",
+    "Kevin não é “advogado de Jacksonville” (EW) nem “promotor de Gainesville” (Austin Chronicle). No filme ele defende Gettys no condado de Alachua (Gainesville) e diz ter passado cinco anos na promotoria de Jacksonville. O furo na parede fica no fórum do condado de Duval.",
+    "Não somar números: “64 straight convictions” são da carreira de promotor (fala de Milton). Como advogado, a fala é “You've never lost a case”. O NCRegister escreve “64 vitórias e nenhuma derrota”, e a Reelviews, “mais de 60 casos”.",
+    "O nome do cliente é Alexander (Alex) Cullen. O NCRegister escreve “Andrew Cullen”.",
+    "A Deep Focus chama Cullen de pedófilo e afirma que Milton matou Barzoon. Nenhuma outra fonte consultada sustenta a primeira coisa. Sobre a segunda, a Wikipedia registra que Hackford quis deixar ambíguo se Milton causa as mortes. Não afirmar nenhuma das duas.",
+    "Que o promotor Merto perde a voz por feitiço de Moyez é sugestão, não fato dito no filme (o NCRegister usa “implied”). Pode-se dizer que ele não consegue falar. Não afirmar a causa.",
+    "Os ternos de Kevin “escurecendo” conforme ele se corrompe vêm de um debate on-line noticiado pelo HuffPost (via Wikipedia), com a objeção de que só refletem a ascensão social. Não usar como fato.",
+    "O filme só diz com todas as letras que Milton é Satanás no 3º ato; o trailer e o cartaz já entregavam (Variety, Wikipedia). Os textos podem tratá-lo como o diabo, já que o título diz isso, mas não podem citar a cena da revelação nem o que ela traz junto (paternidade, meia-irmã, Anticristo).",
+    "O roteiro do IMSDb (revised shooting draft de 18/01/1997) difere do filme: no terraço, Milton cita outro versículo; a fala em espanhol no metrô é outra; a cena da tinta verde nem tem diálogo. Não citar o roteiro como se fosse o filme.",
+    "A mão de Gettys sob a mesa (f03) só tem o roteiro como fonte. Não usar até conferir no filme.",
+    "Atribuições incertas: “Isn't everything?” é de Pam pelo roteiro. “The Holy Trinity” é de Jackie só pelo contexto. Quem diz “Babies” diante dos três quartos não está claro. A volta de “Do you have this view?” na cena de sexo não tem falante claro.",
+    "O relevo do apartamento de Milton foi alvo do processo Hart v. Warner Bros., e versões posteriores alteraram a cena digitalmente (Wikipedia, Moria). Isso é bastidor e envolve o clímax: não usar.",
+    "Esvaziar a 57th Street, filmar o apartamento de Cullen na cobertura de Donald Trump, acrescentar a água do terraço por computador e dublar Pacino com a voz de Sinatra são bastidores (Wikipedia). Não entram no texto.",
+    "As minutagens são estimativas pela posição das falas na transcrição. Não publicar minuto exato.",
+    "Não reproduzir a letra do hino gospel da igreja de Gainesville, de “It Happened in Monterey” nem de “Paint It Black”."
+  ],
+  "finalNaoRevelar": "Não revelar nada da morte de Barzoon em diante. Barzoon é morto no parque enquanto Milton discursa. Kevin põe Melissa para mentir e absolve Cullen. Mary Ann acusa Milton de estupro, aparece cortada, é internada e se mata. A água benta ferve no velório. Weaver conta o que a firma faz, que Gettys foi preso com o corpo de uma menina, e é atropelado. A mãe revela que Milton é o pai de Kevin, e Christabella é meia-irmã. Milton se nomeia Satanás, discursa sobre Deus, quer gerar o Anticristo, dubla Sinatra, e o relevo ganha vida. Kevin se mata. Tudo volta ao recesso de Gainesville. Kevin abandona o cliente, e Larry vira Milton para falar da vaidade. Também não dizer que Kevin “absolve Cullen”, “perde a mulher” ou “abandona o caso”, nem citar as falas finais. Pode-se dizer que Milton é o diabo, porque título e cartaz dizem. Pode-se usar a oferta de Milton para tirar Kevin do caso e a recusa dele (f40), sem dizer que Milton depois a usa contra ele. A frase do terraço (f15) pode ser usada sem ligação com a história da mãe.",
+  "pistasDeTese": [
+    "O vício chegou antes do diabo. Antes de Milton aparecer, Kevin já descobriu a culpa de Gettys, pediu um recesso e voltou para desmontar Barbara. Já ouvia júris por um furo no banheiro durante cinco anos e lê jurados sem saber explicar como. Milton contrata um talento pronto e só diz “I love it”. Contra a linha: o final sugere que o talento é herança (spoiler), e os textos não podem tocar nisso. Fatos: f01, f02, f05, f09, f12, f13.",
+    "O diabo como anfitrião. O método declarado é “kill you with kindness”: apartamento de sócio pintado de branco, três quartos, o chefe que paga “a comida, o aquecimento e o aluguel”, conselhos de cabelo à mulher. Milton chega a mandar Kevin largar o caso pela esposa, e a saída é recusada pelo próprio Kevin. A tentação aqui é conforto e escolha, não coação. Fatos: f11, f17, f29, f38, f40.",
+    "Duas provas, uma paga. Para Kevin, “It's a test, right?” e “Isn't everything?” valem 400 dólares a hora. Para Mary Ann, sem emprego pela primeira vez desde os 13, o apartamento “is like one big test”, sem salário. O verde vetado, o quarto do bebê que vira piada de biblioteca e as três horas sozinha na festa medem o preço da subida dele. Contra a linha: a Moria acha a queda dela mal motivada, um mal-estar moral vitoriano, e o texto pode assumir essa fraqueza. Fatos: f20, f23, f25, f26, f27, f32, f35, f39.",
+    "Todos sabem a Bíblia. A mãe cita o Apocalipse, Kevin responde com o verso seguinte de cor, o coro canta Satanás esmagado, e Milton cita as ovelhas entre lobos e diz “Speak of the devil”. Saber o texto não protege ninguém: a Escritura é uma língua comum, que o diabo fala com mais graça. Fatos: f07, f08, f15, f36.",
+    "A lei nivela a fé. Para livrar Moyez, Kevin põe a cabra sacrificada ao lado da circuncisão, do vinho que vira sangue e do abate kosher. Toda fé vira costume equivalente, o sangue vira “spiritual currency”, e quem acusa perde a voz. O talento de Kevin é tornar qualquer coisa banal diante do tribunal. Fatos: f21, f22, f23.",
+    "Pequeno no discurso, enorme na tela. Milton prega o disfarce (“be the little guy”, “they don't see me coming”, só anda de metrô), mas mora numa torre com piscina sem parapeito, lareiras acesas e um relevo de corpos nus. O filme diz que o diabo se esconde e o mostra em todo plano. O suspense não é quem ele é, mas quando Kevin vai admitir. Fatos: f14, f24, f31, f43, f45."
+  ]
+}

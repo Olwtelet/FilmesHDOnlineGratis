@@ -1,0 +1,205 @@
+{
+  "slug": "demolition-2015",
+  "titulo": "Demolição",
+  "categoria": "Drama",
+  "linhasTitulo": 1,
+  "sessao": {
+    "data": "2027-01-30",
+    "hora": "20:30",
+    "sala": "Sala 24",
+    "salaUrl": "https://discord.gg/B5DKdJuuWc"
+  },
+  "filmes": [
+    {
+      "titulo": "Demolição",
+      "tituloOriginal": "Demolition",
+      "ano": 2015,
+      "direcao": "Jean-Marc Vallée",
+      "duracao": 101,
+      "classificacao": "16",
+      "generos": [
+        "Drama",
+        "Comédia Sombria"
+      ],
+      "trailer": {
+        "youtube": "3UnSXelOJo0",
+        "canal": "SearchlightPictures",
+        "idioma": "en",
+        "tituloVideo": "DEMOLITION: Official HD Trailer"
+      },
+      "tmdb": 303991,
+      "imdb": "tt1172049"
+    }
+  ],
+  "sinais": [
+    "drama",
+    "comédia",
+    "indicação-da-semana"
+  ],
+  "texto": {
+    "manchete": "Desmontar para prestar atenção",
+    "leitura": "No carro, Julia cobra a geladeira que vaza há duas semanas e acusa Davis de repetir frases para parecer atento. Viúvo, ele conta a vida numa queixa sobre cinco moedas e desmonta a porta que rangia havia tempo. Jean-Marc Vallée filma o luto como atenção atrasada.",
+    "descricao": "Um viúvo escreve queixas a uma empresa de máquinas de doce e desmonta tudo o que nunca tinha notado. O luto filmado como atenção que chega tarde.",
+    "notasHome": [
+      {
+        "rotulo": "Máquina 714",
+        "frase": "Cinco moedas e uma vida inteira na queixa"
+      },
+      {
+        "rotulo": "Seis bilhões",
+        "frase": "Muito dinheiro e nada para pegar na mão"
+      },
+      {
+        "rotulo": "Tiro no colete",
+        "frase": "Chris atira, e Davis fala em dor boa"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Ferramentas de dois Natais",
+        "frase": "Julia lembra que as ferramentas foram presente de dois Natais atrás. Davis nem sabia que as tinha. A batida corta a conversa."
+      },
+      {
+        "rotulo": "O botão B2",
+        "frase": "Dez minutos depois da morte, Davis põe cinco moedas na máquina 714 e aperta B2. Na carta, o pedido de reembolso vira biografia."
+      },
+      {
+        "rotulo": "A árvore arrancada",
+        "frase": "Davis escreve que tudo virou metáfora: a árvore arrancada, a tempestade, a frente fria. Ele mesmo se interrompe: exagerou."
+      },
+      {
+        "rotulo": "O atendimento inteiro",
+        "frase": "Karen liga às duas da manhã e diz ser o atendimento inteiro. Davis duvida que seja profissão, e ela admite que ele pode ter razão."
+      },
+      {
+        "rotulo": "A porta que rangia",
+        "frase": "A Phil, Davis explica a porta desmontada: rangia havia tempo, e ele nunca notou. Agora quer abrir o relógio da bisavó do sogro."
+      },
+      {
+        "rotulo": "Desmontar o casamento",
+        "frase": "De marreta, Davis e Chris quebram vidros e paredes. Chris pergunta o que fazem ali, e Davis diz: desmontam o casamento dele."
+      }
+    ]
+  },
+  "creditos": {
+    "principais": [
+      {
+        "funcao": "Roteiro",
+        "nome": "Bryan Sipe"
+      },
+      {
+        "funcao": "Fotografia",
+        "nome": "Yves Bélanger"
+      },
+      {
+        "funcao": "Design de produção",
+        "nome": "John Paino"
+      }
+    ],
+    "producao": [
+      {
+        "funcao": "Produção",
+        "nome": "Lianne Halfon"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Russ Smith"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Molly Smith"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Trent Luckinbill"
+      }
+    ],
+    "elenco": [
+      {
+        "funcao": "Davis Mitchell",
+        "nome": "Jake Gyllenhaal"
+      },
+      {
+        "funcao": "Karen Moreno",
+        "nome": "Naomi Watts"
+      },
+      {
+        "funcao": "Phil Eastwood",
+        "nome": "Chris Cooper"
+      },
+      {
+        "funcao": "Chris",
+        "nome": "Judah Lewis"
+      },
+      {
+        "funcao": "Carl",
+        "nome": "C.J. Wilson"
+      },
+      {
+        "funcao": "Margot",
+        "nome": "Polly Draper"
+      }
+    ]
+  },
+  "imagens": {
+    "hero": {
+      "tmdb": "lWjRlmZIRnkTU8Ws02fqywghHQx.jpg",
+      "recorte": {
+        "x": 0.2,
+        "y": 0,
+        "largura": 0.6,
+        "altura": 1
+      }
+    },
+    "cartaz": {
+      "tmdb": "mGYN1J27AD8E2IhozvtcJ5uEoAI.jpg"
+    },
+    "direcao": {
+      "tmdb": "mmIlLbIr9o3AvUK6mNaVgHm8pKB.jpg"
+    },
+    "cenas": [
+      {
+        "tmdb": "lWjRlmZIRnkTU8Ws02fqywghHQx.jpg"
+      },
+      {
+        "tmdb": "mmIlLbIr9o3AvUK6mNaVgHm8pKB.jpg"
+      },
+      {
+        "tmdb": "nsDCyoTxPTfC218PTa92K95HAc3.jpg"
+      },
+      {
+        "tmdb": "48wydlUeUyVNmyjbhCwuR9RnZCE.jpg"
+      },
+      {
+        "tmdb": "eiXtlFb8CEtq0bqzl2fUfFa9irA.jpg"
+      },
+      {
+        "tmdb": "qWWRwcfluP9TG6JuBZXiGix1fvX.jpg"
+      },
+      {
+        "tmdb": "oOMAFCkYPsPVkPfOS8SpWmnRI1O.jpg"
+      },
+      {
+        "tmdb": "hDtxXK4kmzUWZm3pJUN6mraWUNI.jpg"
+      },
+      {
+        "tmdb": "apBXKZDKWnwtVB317d5pLlgXXbu.jpg"
+      },
+      {
+        "tmdb": "fi5XS4yWZ1qHZ8dQTI7oYTZyTto.jpg"
+      },
+      {
+        "tmdb": "kdR1GdBXliDcZZhOqXGP41iwVUg.jpg"
+      },
+      {
+        "tmdb": "tmZlHCTNPyAYEn5bmflUO5XHUIy.jpg"
+      },
+      {
+        "tmdb": "9cwRL9XBLEFNFSLZWNZh0TeSCm7.jpg"
+      },
+      {
+        "tmdb": "rk8ikYcA068YV9iD0kK1RpdUChy.jpg"
+      }
+    ]
+  }
+}

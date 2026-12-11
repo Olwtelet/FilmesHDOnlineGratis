@@ -1,0 +1,407 @@
+{
+  "proposta": {
+    "titulo": "Sisu: Uma História de Determinação",
+    "tituloCurto": "Sisu",
+    "tituloOriginal": "Sisu",
+    "ano": 2022,
+    "direcao": "Jalmari Helander",
+    "duracao": 91,
+    "classificacao": "16",
+    "generos": ["Ação", "Guerra", "Thriller"],
+    "categoria": "Ação",
+    "sinais": ["ação", "guerra", "sobrevivência", "thriller", "indicação-da-semana"],
+    "tmdb": 840326,
+    "imdb": "tt14846026",
+    "trailer": {
+      "youtube": "LkNCDW3R0Kg",
+      "canal": "HBO Max Brasil",
+      "idioma": "pt-BR legendado",
+      "tituloVideo": "Sisu: Uma História de Determinação | Trailer Oficial | HBO Max"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Jalmari Helander" },
+        { "funcao": "Fotografia", "nome": "Kjell Lagerroos" },
+        { "funcao": "Música", "nome": "Juri Seppä & Tuomas Wäinölä" },
+        { "funcao": "Montagem", "nome": "Juho Virolainen" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Petri Jokiranta" }
+      ],
+      "elenco": [
+        { "funcao": "Aatami Korpi", "nome": "Jorma Tommila" },
+        { "funcao": "Bruno", "nome": "Aksel Hennie" },
+        { "funcao": "Wolf", "nome": "Jack Doolan" },
+        { "funcao": "Aino", "nome": "Mimosa Willamo" },
+        { "funcao": "Schütze", "nome": "Onni Tommila" },
+        { "funcao": "Soldado da SS", "nome": "Tatu Sinisalo" }
+      ]
+    },
+    "nota": "Valores prontos para src/data/sessoes/sisu-2022.json. O título tem 34 caracteres, acima do limite de 32 do ingresso, por isso o tituloCurto \"Sisu\" (4). A direção tem 16 caracteres e não precisa de direcaoCurta. Sessão: sábado, 26/12/2026, 20:30, Sala 24."
+  },
+  "slug": "sisu-2022",
+  "dataConsulta": "2026-12-09",
+  "tituloBrasil": {
+    "valor": "Sisu: Uma História de Determinação",
+    "confere": true,
+    "fontes": [
+      "https://www.themoviedb.org/movie/840326-sisu?language=pt-BR",
+      "https://www.adorocinema.com/filmes/filme-293633/",
+      "https://www.netflix.com/br/title/81680788",
+      "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r",
+      "https://www.justwatch.com/br/filme/sisu-2023",
+      "https://www.youtube.com/watch?v=LkNCDW3R0Kg",
+      "https://www.tecmundo.com.br/minha-serie/275458-hbo-max-recebe-otimo-filme-estilo-john-wick-conheca-sisu.htm"
+    ],
+    "nota": "É o título do filme pedido: o TMDB pt-BR, o AdoroCinema e as plataformas brasileiras ligam esse título a Jalmari Helander, Jorma Tommila e 1h31. Só a pontuação varia. Usam dois-pontos: TMDB pt-BR, AdoroCinema, o título do vídeo da HBO Max Brasil e a TecMundo. Usam hífen: Netflix Brasil e JustWatch BR (\"Sisu - Uma História de Determinação\"). A Apple TV Brasil usa travessão e \"De\" maiúsculo (\"Sisu – Uma História De Determinação\"). O cartão do trailer brasileiro traz \"SISU\" e, abaixo, \"UMA HISTÓRIA DE DETERMINAÇÃO.\". Recomendo a forma com dois-pontos, a mesma do pedido e do padrão do catálogo. São 34 caracteres: passa do limite de 32 do ingresso. Proposta de tituloCurto: \"Sisu\", o título original e a palavra que todas as fontes destacam. Não há artigo na Wikipedia em português, e o Wikidata não tem rótulo em pt nem pt-br."
+  },
+  "tituloOriginal": "Sisu",
+  "tmdb": 840326,
+  "imdb": "tt14846026",
+  "identidadeFontes": {
+    "tmdb": ["https://www.wikidata.org/wiki/Q111803528 (P4947 = 840326)", "https://www.themoviedb.org/movie/840326-sisu?language=pt-BR"],
+    "imdb": ["https://www.wikidata.org/wiki/Q111803528 (P345 = tt14846026)", "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428 (predefinição IMDb title 14846026)", "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724 (campo imdb 14846026)", "https://www.boxofficemojo.com/title/tt14846026/"],
+    "nota": "O IMDb não foi aberto: a regra do projeto é não contornar o 403. O id vem de quatro fontes que concordam."
+  },
+  "wikipedia": "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+  "ano": {
+    "recomendado": 2022,
+    "estreiaMundial": "2022-09-09",
+    "ondeEstreou": "Festival Internacional de Cinema de Toronto (TIFF), mostra Midnight Madness. É exibição em festival, que vale pela regra do proprietário.",
+    "outrasExibicoes2022": "Festival de Sitges, 12/10/2022 (TMDB, Espanha, \"Pré-Estréia/Festival\"). O filme ganhou ali melhor filme, ator, fotografia e música (Wikipedia en, tabela de prêmios de 2022).",
+    "lancamentoComercial": "Finlândia, 27/01/2023, pela Nordisk Film (TMDB, Wikipedia en e fi, Wikidata, Box Office Mojo). Estados Unidos, 28/04/2023, pela Lionsgate.",
+    "lancamentoBrasil": "Não achei estreia em cinema no Brasil: o TMDB não tem data brasileira e o Box Office Mojo não lista o Brasil entre os 37 mercados. No streaming, o AdoroCinema dá \"6 de dezembro de 2023 em HBO Max\"; o cartão final do trailer da HBO Max Brasil, publicado em 29/12/2023, diz \"ESTREIA EM 29 DE DEZEMBRO\"; a TecMundo, em 30/12/2023, chama o filme de \"adição recente\" da HBO Max. Hoje o filme está na Netflix Brasil.",
+    "anoTmdb": 2022,
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+      "https://www.wikidata.org/wiki/Q111803528",
+      "https://www.themoviedb.org/movie/840326-sisu/releases",
+      "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+      "https://ses.fi/en/story/jalmari-helanders-sisu-to-premiere-at-toronto-iff",
+      "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+      "https://www.boxofficemojo.com/title/tt14846026/",
+      "https://www.bbfc.co.uk/release/sisu-q29sbgvjdglvbjpwwc0xmdexntgw",
+      "https://www.adorocinema.com/filmes/filme-293633/",
+      "https://www.netflix.com/br/title/81680788"
+    ],
+    "nota": "Pelo critério do catálogo, o ano é o da primeira exibição pública, festival incluído: 2022. A data de 09/09/2022 no TIFF aparece na Wikipedia en (\"debuted in the Midnight Madness series ... on 9 September 2022\"), no Wikidata (P577 com local Toronto) e no TMDB (Canadá, 09/09/2022, festival). A Variety (crítica de 01/10/2022) registra a sessão no TIFF, Midnight Madness, e o Finnish Film Institute (ses.fi, 05/08/2022) anuncia a estreia no TIFF, de 8 a 18/09/2022. Também dão 2022: BBFC (ano de produção), AdoroCinema (ano de produção), Netflix Brasil e o título do TMDB. Dão 2023, pela data comercial: Apple TV Brasil (\"Lançamento 2023\"), JustWatch BR (\"(2023)\"), Box Office Mojo (\"Earliest Release Date Jan 27, 2023 (Finland)\") e a Wikipedia fi, que chama o filme de lançamento de 2023. O ano do slug (2022) confere."
+  },
+  "direcao": {
+    "valor": "Jalmari Helander",
+    "fontes": [
+      "https://www.themoviedb.org/movie/840326-sisu/cast",
+      "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+      "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+      "https://www.wikidata.org/wiki/Q111803528",
+      "https://www.bbfc.co.uk/release/sisu-q29sbgvjdglvbjpwwc0xmdexntgw",
+      "https://www.boxofficemojo.com/title/tt14846026/credits/",
+      "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+      "https://www.adorocinema.com/filmes/filme-293633/creditos/",
+      "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r"
+    ],
+    "nota": "16 caracteres; não precisa de direcaoCurta."
+  },
+  "duracao": {
+    "recomendado": 91,
+    "porFonte": [
+      { "fonte": "BBFC, cópia de cinema classificada em 27/02/2023 (Columbia Pictures Corporation Ltd.): 91m 11s", "minutos": 91, "url": "https://www.bbfc.co.uk/release/sisu-q29sbgvjdglvbjpwwc0xmdexntgw" },
+      { "fonte": "Wikipedia en (91 min; comentário no infobox: 91:11, citando o BBFC)", "minutos": 91, "url": "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428" },
+      { "fonte": "TMDB (1h 31m)", "minutos": 91, "url": "https://www.themoviedb.org/movie/840326-sisu?language=pt-BR" },
+      { "fonte": "Wikidata P2047", "minutos": 91, "url": "https://www.wikidata.org/wiki/Q111803528" },
+      { "fonte": "Wikipedia fi (91 minuuttia)", "minutos": 91, "url": "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724" },
+      { "fonte": "Variety, crítica do TIFF (\"Running time: 91 MIN.\")", "minutos": 91, "url": "https://variety.com/2022/film/reviews/sisu-review-1235375854/" },
+      { "fonte": "Box Office Mojo (1 hr 31 min)", "minutos": 91, "url": "https://www.boxofficemojo.com/title/tt14846026/" },
+      { "fonte": "AdoroCinema (1h 31min)", "minutos": 91, "url": "https://www.adorocinema.com/filmes/filme-293633/" },
+      { "fonte": "Apple TV Brasil (1h31min)", "minutos": 91, "url": "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r" },
+      { "fonte": "JustWatch BR (1h 31min)", "minutos": 91, "url": "https://www.justwatch.com/br/filme/sisu-2023" },
+      { "fonte": "BBFC, versão de vídeo e streaming classificada em 16/05/2023 (Sony Pictures Home Entertainment): 87m 52s", "minutos": 88, "url": "https://www.bbfc.co.uk/release/sisu-q29sbgvjdglvbjpwwc0xmdexntgw" }
+    ],
+    "nota": "Recomendo 91. É a cópia de cinema medida pelo BBFC (91m 11s) e o valor de todas as outras fontes. Só a versão de vídeo e streaming do BBFC tem 87m 52s, e o cabeçalho da página do BBFC mostra \"Approx. running minutes 88m\" por causa dela. A diferença não foi explicada nas fontes."
+  },
+  "classificacao": {
+    "valor": "16",
+    "fonte": "Netflix Brasil, selo A16 (autoclassificação da plataforma)",
+    "url": "https://www.netflix.com/br/title/81680788",
+    "modalidade": "Streaming; indicação da plataforma, não portaria. O filme não teve estreia em cinema no Brasil que eu tenha achado.",
+    "dataConsulta": "2026-12-09",
+    "confirmam": [
+      "Apple TV Brasil: \"Classificação A16\", sistema br_movies, código BR_MOVIES_A16; o campo de motivo diz \"Não há inadequações\" (https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r). Página do filme certo: Jalmari Helander, Jorma Tommila, 1h31.",
+      "JustWatch BR: \"Classificação de idade 16\", sem dizer a origem (https://www.justwatch.com/br/filme/sisu-2023). Agregador; só vale como indício."
+    ],
+    "divergem": [],
+    "dou": "Sem portaria encontrada. (1) A busca do in.gov.br (consulta/-/buscar/dou) responde 302 para a página inicial da Imprensa Nacional em gov.br, e até a URL conhecida da portaria de Entrevista com o Demônio faz o mesmo; não insisti. (2) Usei o portal \"Pesquisa Diário Oficial da União\" (https://pesquisa.in.gov.br/imprensa/core/start.action), indicado pela própria Imprensa Nacional para atos desde 1990, na Seção 1, ano a ano. Controles que funcionaram: \"Late Night With The Devil\" em 2024 acha o DOU de 05/06/2024, p. 65 (Diamond Films), e \"Rocky\" em 2026 acha as portarias de Eu Sou o Rocky. Buscas sem ato de classificação: \"Helander\" em 2022 a 2026 (0 resultados em todos os anos); \"Jalmari\" e \"Tommila\" em 2022 a 2026 (só atos de outros assuntos, de imigração); \"Sisu\" em 2023 (7 resultados, todos do Sistema de Seleção Unificada do MEC); \"Sisu Determinação\", \"Sisu Finlândia\", \"Sisu Longa-metragem\", \"Sisu Título\" e \"Sisu Trailer\" em 2022 a 2026 (nada do filme); \"Road to Revenge\" em 2025 e 2026 (0). Limite: o índice parece incompleto (só 7 atos com \"Sisu\" em 2023), então a ausência não prova que a portaria não exista.",
+    "detalhe": "Pelo critério de classificacao-etaria.md: sem portaria, vale a classificação publicada para o Brasil em fonte pública sem login. Netflix Brasil e Apple TV Brasil, as duas páginas do filme certo, dão A16, o selo com a letra A da autoclassificação da plataforma. O JustWatch BR dá 16. Nenhuma fonte brasileira diverge. O valor é 16, como indicação da plataforma, a mesma modalidade de Aquilo que Você Deseja (A18 do Prime Video).",
+    "outrasEncontradas": [
+      "Prime Video: as páginas achadas (0RNE90BZEWK7DDPV8MXCK97L4M, 0PZ17ROF7BMRW0IFCOEYHFFABL, 0N0GWCK04YPXA2XGHRJCHDPZF3) mostram \"Não class.\" e \"VERIFIQUE A CLASSIFICAÇÃO INDICATIVA\", mas não são do catálogo brasileiro; o AdoroCinema diz que o filme se aluga no Prime Video. Não usado.",
+      "Filmow: um resultado de busca dá 16, mas a página devolve 403 com desafio do Cloudflare. Não contornei e não usei o trecho.",
+      "HBO Max Brasil: não achei a página do filme; o trailer do canal termina com \"VERIFIQUE A CLASSIFICAÇÃO INDICATIVA\", sem idade.",
+      "AdoroCinema: não mostra idade; remete ao portal do Ministério da Justiça.",
+      "Referências estrangeiras, que não se aplicam (TMDB, datas de lançamento): Finlândia K-16; Estados Unidos R; Reino Unido 15 (BBFC: violência sangrenta forte, gore, linguagem); Alemanha 18; França 12; Espanha 16."
+    ]
+  },
+  "generos": ["Ação", "Guerra", "Thriller"],
+  "categoria": "Ação",
+  "sinais": ["ação", "guerra", "sobrevivência", "thriller", "indicação-da-semana"],
+  "generosNota": "TMDB: Ação, Guerra, Thriller. Box Office Mojo: Action, Thriller, War. Wikipedia en: \"action thriller film\". AdoroCinema, Apple TV Brasil, BBFC e Wikidata: Ação e Guerra. Netflix Brasil: Ação. Todos os termos já existem no catálogo. Categoria Ação, o primeiro gênero em TMDB, AdoroCinema, Apple TV e Netflix. Alternativas: gêneros só Ação e Guerra (as fontes brasileiras); categoria Guerra (precedente de Bastardos Inglórios). Sinais: \"sobrevivência\" porque o enredo é uma caçada em que o garimpeiro escapa de minas, cães e forca; \"vingança\" ficou fora porque a vingança é passado do personagem (Wikipedia en), não o motor do enredo, que é o ouro. Se o proprietário quiser, entra antes de \"indicação-da-semana\".",
+  "pais": "Finlândia",
+  "paisNota": "Finlândia: AdoroCinema (Nacionalidade), Wikipedia fi, Variety (\"Production: (Finland)\"). O ses.fi diz que é produção da finlandesa Subzero Film Entertainment em coprodução com a britânica Good Chaos, apresentada pela Stage 6 Films (Sony). Wikipedia en e Wikidata: Finlândia e Estados Unidos. Apple TV Brasil e JustWatch BR: Finlândia, Estados Unidos e Reino Unido. Recomendo Finlândia; o campo não aparece no site.",
+  "idiomaOriginal": "Inglês",
+  "idiomaNota": "Inglês: Variety (\"English dialogue\"), Wikipedia en (language English), AdoroCinema, Netflix Brasil (\"Inglês [original]\"). TMDB: finlandês. Wikidata e Wikipedia fi: finlandês e inglês. Apple TV Brasil: Inglês, Inglês (Reino Unido) e Finlandês. O diálogo principal é em inglês, com falas em finlandês; a transcrição do filme marca duas falas \"(IN FINNISH)\", sem transcrevê-las.",
+  "principais": [
+    {
+      "funcao": "Roteiro",
+      "nome": "Jalmari Helander",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://www.wikidata.org/wiki/Q111803528",
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.adorocinema.com/filmes/filme-293633/creditos/"
+      ],
+      "nota": "Roteiro original. Sem obra de origem: o campo perustuu da Wikipedia fi está vazio, e nenhuma fonte cita livro ou conto. Helander cita First Blood (1982) e o atirador Simo Häyhä como inspiração (Wikipedia en); isso não é crédito."
+    },
+    {
+      "funcao": "Fotografia",
+      "nome": "Kjell Lagerroos",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://www.wikidata.org/wiki/Q111803528",
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/"
+      ]
+    },
+    {
+      "funcao": "Música",
+      "nome": "Juri Seppä & Tuomas Wäinölä",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/"
+      ],
+      "nota": "Os dois em todas as fontes, nesta ordem. A Variety grafa sem trema (Juri Seppa, Tuomas Wainola); TMDB, Box Office Mojo e as Wikipedias usam Seppä e Wäinölä. São 27 caracteres, dentro do limite de 37."
+    },
+    {
+      "funcao": "Montagem",
+      "nome": "Juho Virolainen",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/"
+      ],
+      "nota": "Entra porque não há obra original e sobra a quarta vaga."
+    }
+  ],
+  "producao": [
+    {
+      "funcao": "Produção",
+      "nome": "Petri Jokiranta",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://ses.fi/en/story/jalmari-helanders-sisu-to-premiere-at-toronto-iff",
+        "https://www.adorocinema.com/filmes/filme-293633/creditos/"
+      ],
+      "nota": "Único produtor em todas as fontes. Ficaram fora os produtores executivos Mike Goodridge, Gregory Ouanhon e Antonio Salas (Variety, TMDB, AdoroCinema) e a produtora de linha Sirkka Rautiainen (TMDB)."
+    }
+  ],
+  "elenco": [
+    {
+      "personagem": "Aatami Korpi",
+      "nome": "Jorma Tommila",
+      "fontes": [
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "nota": "O crédito é \"Aatami\" (TMDB, Apple TV Brasil, AdoroCinema), mas o nome completo é dito no filme: na transcrição, uma fala informa que a placa de identificação pertence a Aatami Korpi, e mais tarde um dos alemães fala em Korpi. Box Office Mojo, Wikipedia en e fi e Wikidata usam Aatami Korpi."
+    },
+    {
+      "personagem": "Bruno",
+      "nome": "Aksel Hennie",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r",
+        "https://www.adorocinema.com/filmes/filme-293633/creditos/"
+      ],
+      "nota": "Crédito \"Bruno\" em TMDB, Box Office Mojo, Apple TV Brasil e AdoroCinema. Wikipedia en e fi, Wikidata e a sinopse do TMDB usam Bruno Helldorf, mas o sobrenome não aparece na transcrição das falas em inglês. Ver divergências."
+    },
+    {
+      "personagem": "Wolf",
+      "nome": "Jack Doolan",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "nota": "Nome dito no filme (a transcrição tem uma ordem dirigida a Wolf)."
+    },
+    {
+      "personagem": "Aino",
+      "nome": "Mimosa Willamo",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://www.boxofficemojo.com/title/tt14846026/credits/",
+        "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r"
+      ],
+      "nota": "Crédito \"Aino\" em todas as fontes. O nome não aparece nas falas em inglês da transcrição; vale o crédito da tela, como em Rocky."
+    },
+    {
+      "personagem": "Schütze",
+      "nome": "Onni Tommila",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://tv.apple.com/br/movie/sisu--uma-historia-de-determinacao/umc.cmc.3mw4pbau8v6o6bxcujlnqz1r",
+        "https://www.adorocinema.com/filmes/filme-293633/creditos/"
+      ],
+      "nota": "Crédito \"Schütze\" em todas as fontes. Schütze é uma patente alemã (soldado raso); o filme usa a palavra como nome do motorista do tanque (Wikipedia en: \"tank driver Schütze\"). Manter com trema."
+    },
+    {
+      "personagem": "Soldado da SS",
+      "nome": "Tatu Sinisalo",
+      "fontes": [
+        "https://www.themoviedb.org/movie/840326-sisu/cast",
+        "https://en.wikipedia.org/w/index.php?title=Sisu_(film)&oldid=1384448428",
+        "https://fi.wikipedia.org/w/index.php?title=Sisu_(elokuva)&oldid=24395724",
+        "https://www.netflix.com/br/title/81680788"
+      ],
+      "nota": "Sexto na ordem de créditos de TMDB, Wikipedia en e fi e Netflix Brasil. O crédito é \"SS Soldier 1\" (\"SS-sotilas 1\" na Wikipedia fi); o personagem não tem nome, então vira descrição. Alternativa com nome: Elina Saarela como Saara, uma das prisioneiras (10ª no TMDB e na Wikipedia fi; ausente da lista da Wikipedia en)."
+    }
+  ],
+  "trailer": {
+    "metodo": "Sem navegador, como em trailers.json de novembro. Candidatos: busca do YouTube e busca dentro dos canais (/@canal/search), lidas do ytInitialData com fetch do Node (scripts/yt-search.mjs). Para cada ID (scripts/yt-verify.mjs, saída em raw/yt/meta-<ID>.json): oEmbed; ytInitialPlayerResponse da página watch com Accept-Language pt-BR (playabilityStatus, playableInEmbed, isFamilySafe, availableCountries, lengthSeconds, publishDate, ownerChannelName, externalChannelId, maior altura, legendas e faixas de áudio); e a página do iframe https://www.youtube-nocookie.com/embed/<ID>?enablejsapi=1&origin=http://localhost:4321, de onde sai o previewPlayabilityStatus. Conteúdo do primário conferido nas folhas de storyboard do YouTube (scripts/storyboard.mjs, imagens em raw/yt/frames/). Nenhum vídeo foi reproduzido: a reprodução real fica para tools/testes/trailers.mjs. Canais buscados por dentro: Sony Pics at Home BR (@SonyPicsatHomeBR), Sony Pictures Brasil (@SonyPicturesBrasil) e Lionsgate Movies (@LionsgateMovies).",
+    "primario": {
+      "youtube": "LkNCDW3R0Kg",
+      "tituloVideo": "Sisu: Uma História de Determinação | Trailer Oficial | HBO Max",
+      "canal": "HBO Max Brasil",
+      "canalId": "UCR7ZwQz60rW9dK59Dirdc8w",
+      "canalOficial": "HBO Max Brasil (@HBOMaxBR), canal da plataforma que lançou o filme no Brasil (AdoroCinema: \"6 de dezembro de 2023 em HBO Max\"; TecMundo, 30/12/2023). Sem selo de verificado na busca. A Sony, dona dos direitos fora dos países nórdicos e da América do Norte, não publicou trailer do primeiro filme nos canais brasileiros: Sony Pics at Home BR só tem o da sequência, e Sony Pictures Brasil não tem nenhum.",
+      "idioma": "pt-BR legendado",
+      "playableInEmbed": true,
+      "status": "watch OK; prévia do iframe youtube-nocookie OK; isFamilySafe true, sem trava de idade",
+      "filmeCerto": "oEmbed \"Sisu: Uma História de Determinação | Trailer Oficial | HBO Max\". O storyboard mostra o letreiro \"FINLÂNDIA 1944\", Aatami garimpando com o cachorro, legendas em português embutidas (\"Ele era um comandante finlandês.\"), a citação da Variety traduzida e o cartão de título \"SISU / UMA HISTÓRIA DE DETERMINAÇÃO.\".",
+      "oembed": 200,
+      "brDisponivel": true,
+      "duracaoS": 129,
+      "alturaMax": 1080,
+      "publicado": "2023-12-29",
+      "nota": "Legendas em português embutidas. Marcas fixas: logo HBO Max no canto superior direito e selo \"DO CINEMA PARA SUA CASA\" no superior esquerdo, em quase todos os quadros. O cartão de título diz \"ESTREIA EM 29 DE DEZEMBRO\" e \"SEM CUSTO ADICIONAL\", e o fim tem a vinheta HBO Max com \"VERIFIQUE A CLASSIFICAÇÃO INDICATIVA\". É datado e anuncia a HBO Max, mas hoje o filme está na Netflix Brasil. Mesmo padrão aceito no trailer da Diamond de Entrevista com o Demônio. Faixas de áudio listadas: Inglês (US) e Português (BR) original, o mesmo rótulo de canal brasileiro visto em novembro. Legendas listadas: en(asr). Países: contém BR (249). Link externo: https://www.youtube.com/watch?v=LkNCDW3R0Kg"
+    },
+    "alternativos": [
+      {
+        "youtube": "OGbr-aAnKTo",
+        "tituloVideo": "SISU - Official Trailer - Only In Cinemas Now",
+        "canal": "Sony Pictures Releasing UK",
+        "canalId": "UCJJap_3RGZ2UxqLTLz0K39g",
+        "canalOficial": "Sony Pictures Releasing UK (@SonyPicsUK), verificado na busca. A Sony tem os direitos do filme fora dos países nórdicos e da América do Norte (Wikipedia en; ses.fi), o Brasil incluído.",
+        "idioma": "en",
+        "playableInEmbed": true,
+        "status": "watch OK; prévia do iframe youtube-nocookie OK; isFamilySafe true",
+        "filmeCerto": "Descrição com a sinopse oficial (\"a solitary prospector (Jorma Tommila) crosses paths with Nazis\") e a hashtag #SISUmovie. Storyboard não conferido.",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 144,
+        "alturaMax": 1080,
+        "publicado": "2023-04-27",
+        "nota": "Melhor reserva em inglês, do dono dos direitos no Brasil. O título fala em \"Only In Cinemas Now\", provavelmente também num cartão final. Sem faixas extras de áudio nem legendas listadas. Link externo: https://www.youtube.com/watch?v=OGbr-aAnKTo"
+      },
+      {
+        "youtube": "kiBiBZVXYqw",
+        "tituloVideo": "Sisu | Trailer",
+        "canal": "Sony Pics at Home UK",
+        "canalId": "UC73A9DqkczBxUHHiDbDwwtA",
+        "canalOficial": "Sony Pics at Home UK (@SonyPicsatHomeUK), verificado na busca; braço de vídeo doméstico da Sony no Reino Unido.",
+        "idioma": "en",
+        "playableInEmbed": true,
+        "status": "watch OK; prévia do iframe youtube-nocookie OK; isFamilySafe true",
+        "filmeCerto": "Descrição com a sinopse e o elenco (Tommila, Hennie, Doolan, Willamo). Storyboard não conferido.",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 115,
+        "alturaMax": 1080,
+        "publicado": "2023-07-11",
+        "nota": "Corte de 115 s para o lançamento doméstico; sem a chamada de cinema. Link externo: https://www.youtube.com/watch?v=kiBiBZVXYqw"
+      },
+      {
+        "youtube": "d2k4QAItiSA",
+        "tituloVideo": "Sisu (2023) Official Red Band Trailer - Jorma Tommila, Aksel Hennie",
+        "canal": "Lionsgate Movies",
+        "canalId": "UCJ6nMHaJPZvsJ-HmUmj1SeA",
+        "canalOficial": "Lionsgate Movies (@LionsgateMovies), verificado na busca; distribuidora na América do Norte.",
+        "idioma": "en",
+        "playableInEmbed": true,
+        "status": "watch OK; prévia do iframe youtube-nocookie OK; isFamilySafe true, sem trava de idade",
+        "filmeCerto": "Descrição com \"Only in theaters April 28th\" e o elenco completo dos cinco principais.",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 145,
+        "alturaMax": 1440,
+        "publicado": "2023-02-21",
+        "nota": "É o trailer \"red band\", feito para mostrar mais violência; avaliar antes de usar. A busca no canal não achou o trailer comum da Lionsgate. O título aparece traduzido automaticamente pelo YouTube em pt (\"Trailer oficial da banda vermelha\"). Faixas de áudio listadas, de dublagem automática: Alemão, Espanhol, Francês, Hindi, Indonésio, Italiano, Português (BR) e Inglês (US) original. Link externo: https://www.youtube.com/watch?v=d2k4QAItiSA"
+      }
+    ],
+    "rejeitados": [
+      { "youtube": "UqVmwfS7ahc", "motivo": "Sony Pictures Portugal, oficial, mas para Portugal (\"Trailer Oficial\", 144 s). Toca incorporado (OK). Não é pt-BR." },
+      { "youtube": "88f77kkiqDs", "motivo": "NordiskFilmFinland, oficial da distribuidora finlandesa (\"SISU elokuvateattereissa 27.1.2023 (traileri)\"), citado pela Wikipedia fi. UNPLAYABLE fora da Finlândia: availableCountries tem 1 país, sem BR; a prévia do iframe dá \"Vídeo indisponível\"." },
+      { "youtube": "Uy_sJSmuTGw", "motivo": "HBO Max Latinoamérica, versão em espanhol do mesmo trailer (\"Sisu: Una historia de determinación\"). Não testado." },
+      { "youtube": "8mEZv1nQdVw", "motivo": "Planeta Terror, canal de terceiro com legenda própria. Toca incorporado (OK), mas não é dono dos direitos." },
+      { "youtube": "VklHrBsN5dE", "motivo": "SóTrailers, agregador. Não testado." },
+      { "youtube": "LBXOWnWg1HU", "motivo": "MxPlay, agregador. Não testado." },
+      { "youtube": "YN2LujnFNkk", "motivo": "NR16 Extreme Force, reupload com legenda de terceiro. Não testado." },
+      { "youtube": "CwnokYOxXHA", "motivo": "FilmIsNow Action Movies, agregador (red band). Não testado." },
+      { "youtube": "2igtMVKeNno", "motivo": "Canal pessoal, 12 s. Não testado." },
+      { "youtube": "vqt5Skqopxc", "motivo": "Vídeo de reação. Não testado." },
+      { "youtube": "WE2B02u7npQ", "motivo": "Ei Nerd, crítica em vídeo, não trailer." },
+      { "youtube": "ziKvQo1WCRE", "motivo": "Lionsgate Movies, cena (clip), não trailer. O mesmo vale para _TRVlVB_4LQ, DXxIuG_-6xU, gR4DS51rAus e kEnzbMVsKKQ." },
+      { "youtube": "jpU8QbcIPWo", "motivo": "Outro filme: a sequência SISU: Estrada da Vingança (Sony Pics at Home BR)." },
+      { "youtube": "VmStqCXIgio", "motivo": "Outro filme: Sisu: Road to Revenge (Sony Pictures Entertainment)." },
+      { "youtube": "SDHhJDVfa5k", "motivo": "Outro filme: a sequência, Sony Pictures Portugal. O mesmo vale para 5JYmBJuTRrE e Clu1wFx3uS0 (SóTrailers)." },
+      { "youtube": "Y56uYZgeroA", "motivo": "\"SISU 3 (2026) - First Trailer\", vídeo falso de canal de terceiro." },
+      { "youtube": "0qH1MW-vRXA", "motivo": "Resumo da sequência em canal de terceiro, 1h25. O mesmo vale para T-IFHn8bUBM." }
+    ]
+  },
+  "divergencias": [
+    "Ano: 2022 pela primeira exibição (TIFF, 09/09/2022: Wikipedia en, Wikidata, TMDB; Variety e ses.fi confirmam a sessão no TIFF de 2022). 2023 em Apple TV Brasil, JustWatch BR, Box Office Mojo, Wikipedia fi e nos títulos de vídeos de terceiros e da Lionsgate, pela estreia comercial na Finlândia (27/01/2023). Recomendação: 2022, que é também o ano do slug.",
+    "Lançamento no Brasil: sem estreia em cinema achada. HBO Max em 06/12/2023 segundo o AdoroCinema; \"ESTREIA EM 29 DE DEZEMBRO\" no cartão do trailer da HBO Max Brasil, publicado em 29/12/2023. Pode ser a diferença entre a chegada ao catálogo e a estreia no canal; não confirmei. Há críticas de usuários no AdoroCinema desde 23/07/2023, o que sugere locação digital antes disso; também não confirmei.",
+    "Título brasileiro: dois-pontos (TMDB pt-BR, AdoroCinema, vídeo da HBO Max Brasil, TecMundo), hífen (Netflix Brasil, JustWatch BR) e travessão com \"De\" maiúsculo (Apple TV Brasil). Recomendação: dois-pontos.",
+    "Nome de Aksel Hennie: o crédito é \"Bruno\" (TMDB, Box Office Mojo, Apple TV Brasil, AdoroCinema). As bases e a sinopse do TMDB dizem \"SS Obersturmführer Bruno Helldorf\"; a TecMundo chama de \"general\", o que está errado. Na transcrição das falas em inglês não aparecem \"Bruno\" nem \"Helldorf\"; as duas falas em finlandês não estão transcritas. Recomendo \"Bruno\", o crédito da tela, como no caso de Jergens em Rocky. Se o proprietário aceitar o nome das bases, \"Bruno Helldorf\" tem 13 caracteres.",
+    "Nome de Jorma Tommila: crédito \"Aatami\" (TMDB, Apple TV Brasil, AdoroCinema); \"Aatami Korpi\" em Box Office Mojo, Wikipedia en e fi e Wikidata. O nome completo é dito no filme, segundo a transcrição. Recomendação: Aatami Korpi, como Rocky Balboa.",
+    "Aino e Schütze: só os créditos dão esses nomes; eles não aparecem nas falas em inglês da transcrição. Ficam pelo crédito da tela.",
+    "Transcrição: a única fonte para o que é dito em cena é a transcrição pública de springfieldspringfield.co.uk, feita das legendas em inglês. É fonte única e não oficial. O subslikescript devolveu desafio de navegador e não foi usado.",
+    "Duração: 91 em todas as fontes, salvo a versão de vídeo e streaming do BBFC (87m 52s). Recomendação: 91.",
+    "País: Finlândia (AdoroCinema, Wikipedia fi, Variety); Finlândia e Estados Unidos (Wikipedia en, Wikidata); Finlândia, Estados Unidos e Reino Unido (Apple TV Brasil, JustWatch BR). A Good Chaos, coprodutora, é britânica (ses.fi), e a Stage 6 Films, da Sony, é americana.",
+    "Idioma: inglês (Variety, Wikipedia en, AdoroCinema, Netflix Brasil) contra finlandês (TMDB) e finlandês com inglês (Wikidata, Wikipedia fi, Apple TV Brasil).",
+    "Classificação: nenhuma divergência entre fontes brasileiras (A16 Netflix, A16 Apple TV, 16 JustWatch). Sem portaria no DOU, então é indicação da plataforma, não classificação do Ministério da Justiça. Se aparecer portaria, troca-se o valor.",
+    "Alerta, não é divergência: existe a sequência Sisu: Road to Revenge (2025), no Brasil \"SISU: Estrada da Vingança\" (Apple TV Brasil, Sony Pics at Home BR). Buscas de trailer e de imagens devolvem esse filme, e há um vídeo falso de \"SISU 3\". Conferir ano e elenco em cada ativo; a sequência tem Stephen Lang e Richard Brake.",
+    "Alerta: o trailer escolhido anuncia a HBO Max e uma estreia em 29 de dezembro (de 2023), e o filme hoje está na Netflix Brasil. Se o proprietário preferir um trailer sem marca de plataforma, a reserva é o da Sony Pictures Releasing UK (OGbr-aAnKTo), em inglês."
+  ],
+  "fontesInacessiveis": [
+    "TMDB: o fetch do Node com user agent de navegador recebeu 403 com o desafio \"Checking your browser\"; o curl simples, sem cabeçalho especial, recebeu as páginas normais (filme, datas, elenco, títulos). Nenhum desafio foi resolvido.",
+    "Elonet (base nacional finlandesa, id 1626785 segundo a Wikipedia fi) e a API do Finna: 403 com desafio do Cloudflare. Não contornei. Seria a melhor fonte para os créditos da tela.",
+    "IMDb: não aberto, pela regra do projeto.",
+    "in.gov.br: 302 para a página inicial da Imprensa Nacional; usada a pesquisa legada do DOU.",
+    "TIFF (tiff.net): 202 com corpo vazio. Filmow e subslikescript: desafio de navegador. finlandabroad.fi (embaixada): 403.",
+    "Wikipedia em português: não há artigo sobre o filme.",
+    "AFI Catalog e BFI: não consultados; o filme é finlandês de 2022 e as outras fontes bastaram."
+  ],
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/sisu-2022/ficha.json"
+}

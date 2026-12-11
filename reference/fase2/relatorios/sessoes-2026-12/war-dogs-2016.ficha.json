@@ -1,0 +1,447 @@
+{
+  "proposta": {
+    "titulo": "Cães de Guerra",
+    "tituloOriginal": "War Dogs",
+    "ano": 2016,
+    "direcao": "Todd Phillips",
+    "duracao": 114,
+    "classificacao": "16",
+    "generos": ["Comédia Sombria", "Crime", "Drama"],
+    "categoria": "Comédia Sombria",
+    "sinais": ["comédia", "crime", "drama", "indicação-da-semana"],
+    "tmdb": 308266,
+    "imdb": "tt2005151",
+    "trailer": {
+      "youtube": "EPFcsr0gpBE",
+      "canal": "Warner Bros. Pictures Brasil",
+      "idioma": "pt-BR legendado",
+      "tituloVideo": "Cães de Guerra - Trailer Oficial 2 (leg) [HD]"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Chin, Phillips & Smilovic" },
+        { "funcao": "Obra original", "nome": "Guy Lawson" },
+        { "funcao": "Fotografia", "nome": "Lawrence Sher" },
+        { "funcao": "Música", "nome": "Cliff Martinez" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Mark Gordon" },
+        { "funcao": "Produção", "nome": "Todd Phillips" },
+        { "funcao": "Produção", "nome": "Bradley Cooper" }
+      ],
+      "elenco": [
+        { "funcao": "Efraim Diveroli", "nome": "Jonah Hill" },
+        { "funcao": "David Packouz", "nome": "Miles Teller" },
+        { "funcao": "Iz", "nome": "Ana de Armas" },
+        { "funcao": "Henry Girard", "nome": "Bradley Cooper" },
+        { "funcao": "Ralph Slutsky", "nome": "Kevin Pollak" },
+        { "funcao": "Capitão Phillip Santos", "nome": "Patrick St. Esprit" }
+      ]
+    },
+    "nota": "Sem tituloCurto (14 caracteres) e sem direcaoCurta (13). Pendências que o proprietário decide: a forma do roteiro (três nomes não cabem em 37 caracteres), a grafia Slutsky ou Slutzky, a sexta vaga do elenco e a categoria. Ver as notas de cada item e as divergências."
+  },
+  "slug": "war-dogs-2016",
+  "dataConsulta": "2026-12-09",
+  "sessao": "Sábado, 09/01/2027, 20:30, Sala 24",
+  "identificacao": "Confere com o pedido: Cães de Guerra (War Dogs), 2016, direção de Todd Phillips, com Jonah Hill e Miles Teller. Cuidado: outros filmes têm o mesmo título em português. \"Cães de Guerra\" (Hounds of War, 2024, Isaac Florentine, com Frank Grillo), \"Cães de Guerra\" (The Dogs of War, 1980, AdoroCinema filme-1190) e \"Como Cães de Guerra\". A busca em inglês traz ainda o jogo WARDOGS (2025-2026).",
+  "tituloBrasil": {
+    "valor": "Cães de Guerra",
+    "confere": true,
+    "fontes": [
+      "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+      "https://www.wikidata.org/wiki/Q19872548",
+      "https://www.adorocinema.com/filmes/filme-196253/",
+      "https://www.netflix.com/br/title/80080359",
+      "https://tv.apple.com/br/movie/caes-de-guerra/umc.cmc.36rhtrycnyn2cbm8kx8zn2omw",
+      "https://www.youtube.com/watch?v=EPFcsr0gpBE",
+      "https://rollingstone.com.br/noticia/baseado-em-artigo-da-irolling-stonei-icaes-de-guerrai-mostra-como-dois-garotos-boboes-ficaram-ricos-de-forma-improvavel/",
+      "https://www.omelete.com.br/filmes/criticas/caes-de-guerra-critica",
+      "https://www.claro.com.br/tv-por-assinatura/programacao/grade/programa/hbo-pop-hd/1-2368/caes-de-guerra/1-569016"
+    ],
+    "nota": "Título de lançamento no Brasil. Wikipedia pt (título-BRA), rótulo pt-br do Wikidata, Netflix Brasil, Rolling Stone Brasil, Omelete, Claro tv+ e os trailers da Warner Bros. Pictures Brasil escrevem \"Cães de Guerra\". AdoroCinema e Apple TV escrevem \"Cães De Guerra\", com D maiúsculo. O cartão do trailer brasileiro traz \"CÃES DE GUERRA\", a hashtag #CãesdeGuerra e o site caesdeguerrafilme.com.br. Em Portugal o filme se chama \"Os Traficantes\" (Wikipedia pt; é o rótulo pt do Wikidata). São 14 caracteres: não precisa de tituloCurto."
+  },
+  "tituloOriginal": "War Dogs",
+  "tmdb": 308266,
+  "imdb": "tt2005151",
+  "wikipedia": "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+  "idsFontes": "TMDB 308266: Wikidata P4947 e o link da página do Letterboxd. IMDb tt2005151: Wikidata P345, Box Office Mojo, Letterboxd e Wikipedia pt (código-IMDB 2005151). As páginas do TMDB não abriram (ver fontesInacessiveis).",
+  "ano": {
+    "recomendado": 2016,
+    "estreiaMundial": "2016-08-03",
+    "ondeEstreou": "Premiere em Nova York (Wikipedia en, infobox e texto). Não achei exibição em festival antes dela.",
+    "lancamentoComercial": "2016-08-18 nos primeiros países (Box Office Mojo, \"Earliest Release Date Thu Aug 18, 2016 (EMEA, APAC)\"; Wikidata P577 traz 18/08/2016 para a Hungria); 2016-08-19 nos Estados Unidos (Wikipedia en, Box Office Mojo, Rotten Tomatoes, Warner Bros.)",
+    "lancamentoBrasil": "2016-09-08 segundo Rolling Stone Brasil (\"estreia nesta quinta, 8\", publicada em 08/09/2016), a descrição dos trailers da Warner Bros. Pictures Brasil (\"Estreia 8 de setembro nos cinemas\"), AdoroCinema, Wikipedia pt e a data do item no iTunes Brasil; 2016-09-07 segundo o Box Office Mojo",
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+      "https://www.boxofficemojo.com/title/tt2005151/",
+      "https://www.wikidata.org/wiki/Q19872548",
+      "https://www.rottentomatoes.com/m/war_dogs_2016",
+      "https://www.warnerbros.com/movies/war-dogs",
+      "https://www.adorocinema.com/filmes/filme-196253/",
+      "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+      "https://rollingstone.com.br/noticia/baseado-em-artigo-da-irolling-stonei-icaes-de-guerrai-mostra-como-dois-garotos-boboes-ficaram-ricos-de-forma-improvavel/",
+      "https://itunes.apple.com/lookup?id=1141492726&country=br"
+    ],
+    "nota": "Todas as datas caem em 2016: premiere em 03/08, primeiros lançamentos em 18/08, Estados Unidos em 19/08, Brasil em 08/09. O ano do slug está certo. A BBFC classificou a cópia de cinema em 19/07/2016, o que também é 2016."
+  },
+  "direcao": {
+    "valor": "Todd Phillips",
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+      "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+      "https://www.wikidata.org/wiki/Q19872548",
+      "https://www.boxofficemojo.com/title/tt2005151/credits/",
+      "https://www.adorocinema.com/filmes/filme-196253/creditos/",
+      "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+      "https://letterboxd.com/film/war-dogs-2016/",
+      "https://www.youtube.com/watch?v=EPFcsr0gpBE"
+    ],
+    "nota": "O cartão final do trailer brasileiro 2 traz \"DIREÇÃO TODD PHILLIPS\" (folha de storyboard do YouTube). 13 caracteres: não precisa de direcaoCurta."
+  },
+  "duracao": {
+    "recomendado": 114,
+    "porFonte": [
+      { "fonte": "BBFC, cópia de cinema classificada em 19/07/2016 (Warner Brothers Entertainment UK): 114m 2s", "minutos": 114, "url": "https://www.bbfc.co.uk/release/war-dogs-q29sbgvjdglvbjpwwc00mzm0mja" },
+      { "fonte": "Wikipedia en (infobox: 114 minutes; comentário no código: 114:02, citando a BBFC)", "minutos": 114, "url": "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347" },
+      { "fonte": "Wikipedia pt", "minutos": 114, "url": "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675" },
+      { "fonte": "Wikidata P2047", "minutos": 114, "url": "https://www.wikidata.org/wiki/Q19872548" },
+      { "fonte": "Box Office Mojo (1 hr 54 min)", "minutos": 114, "url": "https://www.boxofficemojo.com/title/tt2005151/" },
+      { "fonte": "Rotten Tomatoes (1h 54m)", "minutos": 114, "url": "https://www.rottentomatoes.com/m/war_dogs_2016" },
+      { "fonte": "Letterboxd, dados do TMDB (114 mins)", "minutos": 114, "url": "https://letterboxd.com/film/war-dogs-2016/" },
+      { "fonte": "Apple TV Brasil (1h 54m)", "minutos": 114, "url": "https://tv.apple.com/br/movie/caes-de-guerra/umc.cmc.36rhtrycnyn2cbm8kx8zn2omw" },
+      { "fonte": "iTunes Brasil, trackTimeMillis 6850955 (114 min 11 s)", "minutos": 114, "url": "https://itunes.apple.com/lookup?id=1141492726&country=br" },
+      { "fonte": "AdoroCinema (1h 55min)", "minutos": 115, "url": "https://www.adorocinema.com/filmes/filme-196253/" },
+      { "fonte": "Omelete, ficha da crítica (119 min)", "minutos": 119, "url": "https://www.omelete.com.br/filmes/criticas/caes-de-guerra-critica" },
+      { "fonte": "Claro tv+, grade da HBO Pop HD (124min, o tamanho do horário na grade)", "minutos": 124, "url": "https://www.claro.com.br/tv-por-assinatura/programacao/grade/programa/hbo-pop-hd/1-2368/caes-de-guerra/1-569016" },
+      { "fonte": "BBFC, vídeo doméstico classificado em 18/11/2016: 109m 28s (aceleração do PAL; não se aplica)", "minutos": 109, "url": "https://www.bbfc.co.uk/release/war-dogs-q29sbgvjdglvbjpwwc00mzm0mja" }
+    ],
+    "nota": "Recomendo 114. É a cópia de cinema medida pela BBFC (114m 2s) e o valor de Wikipedia en e pt, Wikidata, Box Office Mojo, Rotten Tomatoes, TMDB (via Letterboxd) e Apple TV. O 115 do AdoroCinema deve ser arredondamento para cima. O 119 do Omelete não bate com nenhuma outra fonte. O 124 da Claro tv+ é o horário reservado na grade da TV, com intervalos. O 109 da BBFC é o vídeo doméstico em PAL."
+  },
+  "classificacao": {
+    "valor": "16",
+    "fonte": "Netflix Brasil, \"16\" sem a letra A: https://www.netflix.com/br/title/80080359",
+    "modalidade": "Streaming. A página pública mostra a idade, mas avisa que o título não está disponível para assistir no Brasil hoje.",
+    "dataConsulta": "2026-12-09",
+    "confirmam": [
+      "AdoroCinema: \"Não recomendado para menos de 16 anos\", ficha do lançamento em cinema de 08/09/2016, Warner (https://www.adorocinema.com/filmes/filme-196253/).",
+      "Claro tv+: \"16 anos\", na grade da HBO Pop HD, com direção de Todd Phillips e elenco de Jonah Hill e Miles Teller (https://www.claro.com.br/tv-por-assinatura/programacao/grade/programa/hbo-pop-hd/1-2368/caes-de-guerra/1-569016).",
+      "Apple TV Brasil: selo A16, que pelo critério é autoclassificação da plataforma. O campo de motivo da página traz \"16(Drogas; Linguagem Imprópria; Violência.)\", no formato dos descritores do Ministério da Justiça (https://tv.apple.com/br/movie/caes-de-guerra/umc.cmc.36rhtrycnyn2cbm8kx8zn2omw). O iTunes Brasil dá contentAdvisoryRating \"A16\" (https://itunes.apple.com/lookup?id=1141492726&country=br).",
+      "Omelete: \"16\" na ficha da crítica (https://www.omelete.com.br/filmes/criticas/caes-de-guerra-critica).",
+      "Indício fraco: o trailer de vídeo doméstico da Warner Home Video Brasil (ZKNriWisoHU) fecha com um selo vermelho com \"16\" ao lado do logo da Warner. A leitura é de uma folha de storyboard em baixa resolução.",
+      "Só por resultado de busca, sem abrir a página: Filmow, \"16 - Não recomendado para menores de 16 anos\". A página devolveu 403 ao fetch."
+    ],
+    "divergem": [],
+    "detalhe": "Não achei a portaria. (1) Diário Oficial da União: toda URL do in.gov.br, a busca (\"Cães de Guerra\" e \"War Dogs\") e até a página de uma portaria já conhecida (a 1.083/2024), respondeu 302 para https://www.gov.br/imprensanacional/pt-br. Com o user agent padrão do curl, a conexão falhou (código 000). Não contornei. (2) Duas buscas na web por portaria com o título não trouxeram ato do DOU. (3) O portal do ClassInd pede login. Sem portaria, o valor vem das fontes brasileiras públicas. Todas dão 16, sem divergência.",
+    "armadilha": "A grade da Claro tv+ tem outro \"Cães de Guerra\", no Telecine Action, com \"14 anos\": é Hounds of War (2024), de Isaac Florentine, com Frank Grillo (https://www.claro.com.br/tv-por-assinatura/programacao/grade/programa/telecine-action/1-474/caes-de-guerra/1-1229194). Não se aplica.",
+    "outrasEncontradas": [
+      "Referências estrangeiras, que não se aplicam: R nos Estados Unidos (Box Office Mojo, Rotten Tomatoes, Warner Bros., Wikidata); BBFC 15 no Reino Unido."
+    ]
+  },
+  "generos": ["Comédia Sombria", "Crime", "Drama"],
+  "categoria": "Comédia Sombria",
+  "sinais": ["comédia", "crime", "drama", "indicação-da-semana"],
+  "generosNota": "Por fonte: Wikipedia en \"black comedy crime film\"; BBFC \"biographical comedy crime drama\"; Box Office Mojo Biography, Comedy, Crime, Drama, War, com a palavra-chave Dark Comedy; Wikidata cinebiografia, crime, drama, guerra e comédia; TMDB (via Letterboxd) Comedy, Crime, Drama; Rotten Tomatoes Comedy, Drama; Warner Bros. Comedy; AdoroCinema Comédia, Comédia dramática, Drama, Guerra; Omelete Comédia Dramática; Netflix Brasil Dramas e Filmes de comédia, com a etiqueta \"Humor ácido\"; Apple TV Brasil Comédia e Policial. Comédia, crime e drama aparecem em quase todas. \"Comédia Sombria\" vem da Wikipedia en, da palavra-chave do Box Office Mojo e do \"Humor ácido\" da Netflix, e já existe no vocabulário do catálogo. Categoria: recomendo \"Comédia Sombria\" (15 caracteres), que ainda não foi usada como categoria. As alternativas do vocabulário atual são \"Crime\", como em O Senhor das Armas e Pulp Fiction, e \"Comédia\", como em Manual Prático da Vingança Lucrativa. Sinal opcional: \"guerra\" (Wikidata, Box Office Mojo e AdoroCinema marcam guerra). Ficou de fora porque o filme é sobre o comércio de armas, não sobre combate. Sem \"clássico\" nem \"cult\": é de 2016.",
+  "pais": "Estados Unidos",
+  "idiomaOriginal": "Inglês",
+  "principais": [
+    {
+      "funcao": "Roteiro",
+      "nome": "Chin, Phillips & Smilovic",
+      "nomeCompleto": "Stephen Chin e Todd Phillips & Jason Smilovic",
+      "fontes": [
+        "https://www.youtube.com/watch?v=EPFcsr0gpBE",
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/",
+        "https://www.rottentomatoes.com/m/war_dogs_2016",
+        "https://letterboxd.com/film/war-dogs-2016/"
+      ],
+      "nota": "O cartão de créditos do trailer brasileiro 2 traz \"ROTEIRO STEPHEN CHIN E TODD PHILLIPS & JASON SMILOVIC\". É o formato do sindicato dos roteiristas americano: Chin escreveu à parte, Phillips e Smilovic em dupla. Wikipedia en e pt, Box Office Mojo, Rotten Tomatoes e Letterboxd dão os três na mesma ordem. O Wikidata só tem Phillips e Smilovic, e AdoroCinema e Omelete omitem Chin. O nome completo tem 45 caracteres e não cabe nos 37. Recomendo \"Chin, Phillips & Smilovic\" (25), só sobrenomes, como o precedente \"Bettinelli-Olpin & Gillett\". A alternativa com iniciais é \"S. Chin, T. Phillips & J. Smilovic\" (34). Decisão do proprietário."
+    },
+    {
+      "funcao": "Obra original",
+      "nome": "Guy Lawson",
+      "fontes": [
+        "https://www.youtube.com/watch?v=EPFcsr0gpBE",
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/"
+      ],
+      "nota": "O trailer brasileiro 2 diz \"BASEADO NO ARTIGO DA ROLLING STONE 'ARMS AND THE DUDES' DE GUY LAWSON\". O artigo é de 2011 e depois virou o livro \"Arms and the Dudes\" (2015), segundo a Wikipedia en. O Box Office Mojo lista Lawson entre os roteiristas, mas ele é o autor da reportagem, não do roteiro. Mantive \"Obra original\", o rótulo do catálogo para livros e contos; \"Artigo original\" seria mais exato, mas é rótulo novo. Com obra original, a Montagem sai, como no precedente."
+    },
+    {
+      "funcao": "Fotografia",
+      "nome": "Lawrence Sher",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://www.wikidata.org/wiki/Q19872548",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/",
+        "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://www.adorocinema.com/filmes/filme-196253/creditos/"
+      ]
+    },
+    {
+      "funcao": "Música",
+      "nome": "Cliff Martinez",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://www.wikidata.org/wiki/Q19872548",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/",
+        "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://www.adorocinema.com/filmes/filme-196253/creditos/"
+      ]
+    }
+  ],
+  "montagemForaDaLista": {
+    "funcao": "Montagem",
+    "nome": "Jeff Groth",
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+      "https://www.wikidata.org/wiki/Q19872548",
+      "https://www.boxofficemojo.com/title/tt2005151/credits/",
+      "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+      "https://letterboxd.com/film/war-dogs-2016/",
+      "https://www.adorocinema.com/filmes/filme-196253/creditos/"
+    ],
+    "nota": "Fica de fora porque a obra original ocupa a vaga."
+  },
+  "producao": [
+    {
+      "funcao": "Produção",
+      "nome": "Mark Gordon",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.wikidata.org/wiki/Q19872548",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/",
+        "https://www.rottentomatoes.com/m/war_dogs_2016",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://www.adorocinema.com/filmes/filme-196253/creditos/"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Todd Phillips",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/",
+        "https://www.rottentomatoes.com/m/war_dogs_2016",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://www.adorocinema.com/filmes/filme-196253/creditos/"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Bradley Cooper",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/",
+        "https://www.rottentomatoes.com/m/war_dogs_2016",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://www.adorocinema.com/filmes/filme-196253/creditos/"
+      ]
+    }
+  ],
+  "producaoNota": "Os três têm crédito de produtor em Wikipedia en e pt, Box Office Mojo, Rotten Tomatoes, TMDB (via Letterboxd) e AdoroCinema. O Wikidata só registra Mark Gordon. Ordem recomendada: a das duas Wikipedias e da página do filme no Rotten Tomatoes (Gordon, Phillips, Cooper). O Box Office Mojo usa ordem alfabética e o Letterboxd começa por Phillips. Não confirmei a ordem na tela. Ficaram de fora: Joseph Garner, \"Producer\" só no TMDB (via Letterboxd) e \"Produtor Executivo\" no AdoroCinema; Scott Budnick e Bryan Zuriff, que o AdoroCinema põe como \"Produtor\", mas Rotten Tomatoes e Letterboxd dão como produtores executivos (Zuriff também aparece como executivo no próprio AdoroCinema); e os outros produtores executivos, Brett Ratner, Mark O'Connor e David Siegel (Rotten Tomatoes e Letterboxd).",
+  "elenco": [
+    {
+      "personagem": "Efraim Diveroli",
+      "nome": "Jonah Hill",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/",
+        "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://tv.apple.com/br/movie/caes-de-guerra/umc.cmc.36rhtrycnyn2cbm8kx8zn2omw"
+      ],
+      "nota": "Pessoa real; o filme usa o nome dele. O AdoroCinema dá só \"Efraim\"."
+    },
+    {
+      "personagem": "David Packouz",
+      "nome": "Miles Teller",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.boxofficemojo.com/title/tt2005151/credits/",
+        "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://tv.apple.com/br/movie/caes-de-guerra/umc.cmc.36rhtrycnyn2cbm8kx8zn2omw"
+      ],
+      "nota": "Pessoa real. No trailer brasileiro 2 ele diz \"Meu nome é David Packouz\" (legenda em português na folha de storyboard). O AdoroCinema dá só \"David\"."
+    },
+    {
+      "personagem": "Iz",
+      "nome": "Ana de Armas",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://www.adorocinema.com/filmes/filme-196253/creditos/",
+        "https://tv.apple.com/br/movie/caes-de-guerra/umc.cmc.36rhtrycnyn2cbm8kx8zn2omw"
+      ]
+    },
+    {
+      "personagem": "Henry Girard",
+      "nome": "Bradley Cooper",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+        "https://letterboxd.com/film/war-dogs-2016/",
+        "https://www.adorocinema.com/filmes/filme-196253/creditos/",
+        "https://tv.apple.com/br/movie/caes-de-guerra/umc.cmc.36rhtrycnyn2cbm8kx8zn2omw"
+      ],
+      "nota": "Personagem inspirado em Heinrich Thomet (Wikipedia en)."
+    },
+    {
+      "personagem": "Ralph Slutsky",
+      "nome": "Kevin Pollak",
+      "fontes": [
+        "https://www.rottentomatoes.com/m/war_dogs_2016/cast-and-crew",
+        "https://www.adorocinema.com/filmes/filme-196253/creditos/",
+        "https://tv.apple.com/br/movie/caes-de-guerra/umc.cmc.36rhtrycnyn2cbm8kx8zn2omw",
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347"
+      ],
+      "nota": "Grafia dividida. \"Slutsky\": Rotten Tomatoes, AdoroCinema, Apple TV Brasil e o resumo do enredo da Wikipedia en. \"Slutzky\": lista de elenco da Wikipedia en, Wikipedia pt e TMDB (via Letterboxd). Não consegui ver o crédito da tela. Recomendo \"Slutsky\", das fontes alimentadas pela distribuição (Apple TV, Rotten Tomatoes, AdoroCinema). Se o proprietário preferir não arriscar, \"Ralph\" sozinho evita a dúvida."
+    },
+    {
+      "personagem": "Capitão Phillip Santos",
+      "nome": "Patrick St. Esprit",
+      "creditoOriginal": "Captain Phillip Santos",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=War_Dogs_(2016_film)&oldid=1389552347",
+        "https://pt.wikipedia.org/w/index.php?title=War_Dogs&oldid=71815675",
+        "https://letterboxd.com/film/war-dogs-2016/"
+      ],
+      "nota": "Sexta vaga pela ordem de elenco da Wikipedia en, da Wikipedia pt e do TMDB (via Letterboxd), onde St. Esprit é o 6º. Posto traduzido; a Wikipedia pt escreve só \"Phillip Santos\". Não confirmei se o filme diz o primeiro nome. A Netflix Brasil lista St. Esprit em 10º, e Apple TV, Rotten Tomatoes e AdoroCinema não o listam. Alternativa: Shaun Toub como \"Marlboro\", 6º na Netflix Brasil e no AdoroCinema, 7º nas Wikipedias e no TMDB, presente também em Apple TV e Rotten Tomatoes."
+    }
+  ],
+  "elencoNota": "Ordem: Jonah Hill antes de Miles Teller, como no bloco de créditos do cartaz (comentário da Wikipedia en, \"PER POSTER BILLING BLOCK\"), no Box Office Mojo, no Rotten Tomatoes, na Netflix Brasil e na Claro tv+. TMDB (via Letterboxd), AdoroCinema e Apple TV põem Teller primeiro. O cartaz de vídeo doméstico no fim do trailer da Warner Home Video Brasil também traz \"JONAH HILL\" à esquerda de \"MILES TELLER\".",
+  "trailer": {
+    "metodo": "Mesmo método de reference/fase2/relatorios/sessoes-2026-11/trailers.json. Sem navegador. Candidatos lidos do ytInitialData da busca do YouTube (\"Cães de Guerra trailer legendado 2016\" e \"War Dogs 2016 official trailer\") e da busca dentro dos canais @WarnerBrosPicturesBR, @warnerhvbrasil e @WarnerBros (yt-search.mjs). Para cada ID (verify.mjs, saída em raw/meta-<ID>.json): oEmbed; ytInitialPlayerResponse da página watch com Accept-Language pt-BR (status, playableInEmbed, trava de idade, availableCountries, lengthSeconds, publishDate, canal, altura máxima, legendas, faixas de áudio); e a prévia do iframe https://www.youtube-nocookie.com/embed/<ID>?enablejsapi=1&origin=http://localhost:4321 (previewPlayabilityStatus, lido no JSON escapado da página). Conteúdo conferido nas folhas de storyboard do YouTube (storyboard.mjs, imagens em frames/). Nenhum vídeo foi reproduzido: a reprodução real fica para tools/testes/trailers.mjs. Na primeira leitura, ZKNriWisoHU devolveu LOGIN_REQUIRED (\"Faça login para confirmar que você não é um bot\"); na segunda, OK. Não contornei nada.",
+    "primario": {
+      "youtube": "EPFcsr0gpBE",
+      "tituloVideo": "Cães de Guerra - Trailer Oficial 2 (leg) [HD]",
+      "canal": "Warner Bros. Pictures Brasil",
+      "canalId": "UCEOVI4AmQE01FDKNFunkV2w",
+      "canalOficial": "Warner Bros. Pictures Brasil (@WarnerBrosPicturesBR), verificado na busca. A Warner distribuiu o filme no Brasil (AdoroCinema: \"Distribuidor WARNER BROS.\"). A descrição do vídeo dá \"Estreia 8 de setembro nos cinemas\" e o site caesdeguerrafilme.com.br.",
+      "idioma": "pt-BR legendado",
+      "playableInEmbed": true,
+      "status": "watch OK; prévia do iframe youtube-nocookie OK com playableInEmbed true; sem trava de idade; isFamilySafe true",
+      "filmeCerto": "oEmbed \"Cães de Guerra - Trailer Oficial 2 (leg) [HD]\". O storyboard mostra Miles Teller (\"Meu nome é David Packouz. Eu tenho 22 anos...\"), Jonah Hill, Bradley Cooper, Ana de Armas, o cartão \"FALUJA, IRAQUE\", \"BASEADO EM UMA HISTÓRIA REAL\", \"DE TODD PHILLIPS\", \"CÃES DE GUERRA\", \"BREVE NOS CINEMAS\" e o cartão de créditos em português (Guy Lawson, roteiro, direção). Legendas em português embutidas do começo ao fim.",
+      "oembed": 200,
+      "brDisponivel": true,
+      "duracaoS": 146,
+      "alturaMax": 1080,
+      "publicado": "2016-07-19",
+      "nota": "Escolhido no lugar do trailer 1 do mesmo canal porque o trailer 1 mostra uma tarja de telejornal em francês (ver alternativos). Termina em \"BREVE NOS CINEMAS\", que é datado, como nos outros trailers de lançamento do catálogo. Países: contém BR (249). Faixas de áudio extras: nenhuma. Legendas do YouTube: nenhuma (as legendas são embutidas na imagem). Link externo: https://www.youtube.com/watch?v=EPFcsr0gpBE"
+    },
+    "alternativos": [
+      {
+        "youtube": "RqYwugvG8Po",
+        "tituloVideo": "Cães de Guerra - Trailer Oficial (leg) [HD]",
+        "canal": "Warner Bros. Pictures Brasil",
+        "canalId": "UCEOVI4AmQE01FDKNFunkV2w",
+        "idioma": "pt-BR legendado",
+        "playableInEmbed": true,
+        "status": "watch OK; prévia do iframe OK com playableInEmbed true; sem trava de idade",
+        "filmeCerto": "Storyboard com o cartão do Pentágono datado de 02/2007, a audiência no Pentágono, \"BASEADO EM UMA HISTÓRIA REAL\", \"CÃES DE GUERRA\" e \"BREVE NOS CINEMAS #CaesdeGuerra\", com legendas em português.",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 129,
+        "alturaMax": 1080,
+        "publicado": "2016-04-13",
+        "nota": "Oficial e legendado, mas um quadro mostra a tarja da CNN em francês, \"LE PENTAGONE SUR LA SELLETTE\" (conferido com ampliação da folha de storyboard, que só tem 159x90 por quadro neste vídeo). Boa reserva se o proprietário não se importar com a tarja. Link externo: https://www.youtube.com/watch?v=RqYwugvG8Po"
+      },
+      {
+        "youtube": "Rwh9c_E3dJk",
+        "tituloVideo": "War Dogs - Official Trailer [HD]",
+        "canal": "Warner Bros.",
+        "canalId": "UCjmJDM5pRKbUlVIzDYYWb6g",
+        "idioma": "en",
+        "playableInEmbed": true,
+        "status": "watch OK; prévia do iframe OK com playableInEmbed true; sem trava de idade",
+        "filmeCerto": "oEmbed \"War Dogs - Official Trailer [HD]\"; a descrição cita Todd Phillips, Jonah Hill e Miles Teller e \"In theaters August 19!\". Storyboard não conferido.",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 141,
+        "alturaMax": 1080,
+        "publicado": "2016-03-24",
+        "nota": "Trailer oficial do estúdio, em inglês, sem legenda. Link externo: https://www.youtube.com/watch?v=Rwh9c_E3dJk"
+      },
+      {
+        "youtube": "KWs5qnZnhfo",
+        "tituloVideo": "War Dogs - Find Your Hustle Trailer [HD]",
+        "canal": "Warner Bros.",
+        "canalId": "UCjmJDM5pRKbUlVIzDYYWb6g",
+        "idioma": "en",
+        "playableInEmbed": true,
+        "status": "watch OK; prévia do iframe OK com playableInEmbed true; sem trava de idade",
+        "filmeCerto": "oEmbed \"War Dogs - Find Your Hustle Trailer [HD]\"; descrição com Todd Phillips, Hill e Teller. É a versão americana do trailer 2 brasileiro.",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 144,
+        "alturaMax": 1080,
+        "publicado": "2016-07-28",
+        "nota": "Link externo: https://www.youtube.com/watch?v=KWs5qnZnhfo"
+      },
+      {
+        "youtube": "ZKNriWisoHU",
+        "tituloVideo": "Cães De Guerra - Trailer Oficial",
+        "canal": "Warner Home Video Brasil",
+        "canalId": "UCwt4rJpQG0FduQheG9D-vdQ",
+        "idioma": "pt-BR legendado",
+        "playableInEmbed": true,
+        "status": "watch OK na segunda leitura (a primeira pediu login contra bot); prévia do iframe OK com playableInEmbed true; sem trava de idade",
+        "filmeCerto": "Storyboard com legendas em português e o cartaz final \"CÃES DE GUERRA\", \"JONAH HILL / MILES TELLER\", \"DISPONÍVEL EM DVD & DIGITAL HD\".",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 59,
+        "alturaMax": 1080,
+        "publicado": "2017-05-18",
+        "nota": "Oficial da Warner no Brasil, mas é chamada de venda de DVD, curta. Sem selo de verificado na busca. Link externo: https://www.youtube.com/watch?v=ZKNriWisoHU"
+      }
+    ],
+    "rejeitados": [
+      { "youtube": "7CctZ95f7Wk", "motivo": "Warner Bros. Pictures Brasil, \"Melhor Parte (leg)\": comercial de 30 s, não é trailer." },
+      { "youtube": "rWbTXiagAg0", "motivo": "Space Trailers, canal agregador brasileiro (mesmo trailer 1, 2:10)." },
+      { "youtube": "dKYaEPdcV1g", "motivo": "Rotten Tomatoes Trailers, agregador; há opção da distribuidora." },
+      { "youtube": "wdFIkMY1SUI", "motivo": "Rotten Tomatoes Trailers, agregador." },
+      { "youtube": "DQ4mraAx23I", "motivo": "Zero Media, agregador." },
+      { "youtube": "rJhtY50-cqk", "motivo": "FilmIsNow Japan, agregador, com título em português." },
+      { "youtube": "Vx75eboWXNY", "motivo": "Roadshow Films, distribuidora da Austrália; há opção brasileira." },
+      { "youtube": "a-5g50IdQtU", "motivo": "Warner Bros. Singapore, com data de Singapura (\"In Cinemas 1 Sep 2016\")." },
+      { "youtube": "XPnyJ9KZzk4", "motivo": "WarnerBrosPortugal, \"Os Traficantes\", legendas de Portugal." },
+      { "youtube": "ZZQ9f5wR134", "motivo": "Classic Movies, trecho do início do filme em canal de terceiro." },
+      { "youtube": "Jv46lx1rOhY", "motivo": "Outro filme: Cães de Guerra (Hounds of War, 2024), canal SóTrailers." },
+      { "youtube": "M7mWb1DVkE4", "motivo": "Outro filme: Hounds of War (2024), com Frank Grillo." },
+      { "youtube": "WABIAc2dFto", "motivo": "Outro filme: \"Como Cães de Guerra\"." },
+      { "youtube": "7TuiziOzFXQ", "motivo": "Outro filme: \"Como Cães de Guerra\", Looke Filmes." },
+      { "youtube": "Vz-SiC4hfNE", "motivo": "Outro título: o jogo WARDOGS (IGN); o mesmo vale para os vídeos dos canais BULKHEAD e XBOX." },
+      { "youtube": "xEgRAjHItI4", "motivo": "\"War Dogs | ACTION | Full Movie\", longa de outro canal, não é o filme de 2016." }
+    ]
+  },
+  "fontesInacessiveis": [
+    "TMDB (themoviedb.org): todas as páginas do filme 308266 e a busca responderam 403 com uma verificação de navegador em JavaScript (\"Checking your browser\"). É detecção de robô; não contornei. Os dados do TMDB vieram pelo Letterboxd, que diz \"Film data from TMDB\" e liga para a página 308266.",
+    "IMDb: não tentado (devolve 403 para curl, segundo a regra da rodada).",
+    "Diário Oficial (in.gov.br): toda URL redirecionou para gov.br/imprensanacional; ver classificacao.detalhe.",
+    "AFI Catalog (busca): 403. Letterboxd, aba de equipe: 403 (a página principal abriu e tem a equipe). Filmow: 403. JustWatch Brasil, URL presumida /br/filme/caes-de-guerra: 404, não insisti."
+  ],
+  "divergencias": [
+    "Lançamento no Brasil: 08/09/2016 (Rolling Stone Brasil, trailers da Warner Bros. Pictures Brasil, AdoroCinema, Wikipedia pt, iTunes Brasil); 07/09/2016 no Box Office Mojo, uma quarta-feira de feriado. O ano é o mesmo.",
+    "Duração: 114 na maioria das fontes; 115 no AdoroCinema; 119 no Omelete; 124 na grade da Claro tv+. Recomendação: 114.",
+    "Roteiro: três roteiristas na tela (Stephen Chin e Todd Phillips & Jason Smilovic); Wikidata, AdoroCinema e Omelete omitem Chin; Box Office Mojo põe Guy Lawson entre os roteiristas. A forma completa não cabe no limite de 37.",
+    "Ralph: \"Slutsky\" (Rotten Tomatoes, AdoroCinema, Apple TV, enredo da Wikipedia en) ou \"Slutzky\" (elenco da Wikipedia en, Wikipedia pt, TMDB).",
+    "Ordem do elenco: Jonah Hill primeiro (cartaz, Box Office Mojo, Rotten Tomatoes, Netflix, Claro tv+) ou Miles Teller primeiro (TMDB, AdoroCinema, Apple TV).",
+    "Sexta vaga: Patrick St. Esprit (6º nas Wikipedias e no TMDB) ou Shaun Toub (6º na Netflix e no AdoroCinema).",
+    "Produtores: Joseph Garner é \"Producer\" só no TMDB e \"Produtor Executivo\" no AdoroCinema; o AdoroCinema também chama Scott Budnick e Bryan Zuriff de \"Produtor\", e Rotten Tomatoes e Letterboxd os dão como produtores executivos.",
+    "Gêneros: comédia em quase todas as fontes; crime e drama na maioria; guerra só em Wikidata, Box Office Mojo e AdoroCinema; cinebiografia em Wikidata, Box Office Mojo e BBFC."
+  ],
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/ficha.json"
+}

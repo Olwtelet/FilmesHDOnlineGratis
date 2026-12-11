@@ -1,0 +1,396 @@
+{
+  "slug": "war-dogs-2016",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/verificacao.json",
+  "dataConsulta": "2026-12-09 (data da rodada). As leituras desta verificação rodaram em 10/12/2026, por volta das 13:30 UTC.",
+  "propostaFinal": {
+    "titulo": "Cães de Guerra",
+    "tituloOriginal": "War Dogs",
+    "ano": 2016,
+    "direcao": "Todd Phillips",
+    "duracao": 114,
+    "classificacao": "16",
+    "generos": ["Crime", "Comédia Sombria", "Drama"],
+    "categoria": "Crime",
+    "sinais": ["crime", "comédia", "drama", "indicação-da-semana"],
+    "tmdb": 308266,
+    "imdb": "tt2005151",
+    "trailer": {
+      "youtube": "EPFcsr0gpBE",
+      "canal": "Warner Bros. Pictures Brasil",
+      "idioma": "pt-BR legendado",
+      "tituloVideo": "Cães de Guerra - Trailer Oficial 2 (leg) [HD]"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "S. Chin, T. Phillips & J. Smilovic" },
+        { "funcao": "Obra original", "nome": "Guy Lawson" },
+        { "funcao": "Fotografia", "nome": "Lawrence Sher" },
+        { "funcao": "Música", "nome": "Cliff Martinez" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Mark Gordon" },
+        { "funcao": "Produção", "nome": "Todd Phillips" },
+        { "funcao": "Produção", "nome": "Bradley Cooper" }
+      ],
+      "elenco": [
+        { "funcao": "Efraim Diveroli", "nome": "Jonah Hill" },
+        { "funcao": "David Packouz", "nome": "Miles Teller" },
+        { "funcao": "Iz", "nome": "Ana de Armas" },
+        { "funcao": "Henry Girard", "nome": "Bradley Cooper" },
+        { "funcao": "Ralph Slutsky", "nome": "Kevin Pollak" },
+        { "funcao": "Marlboro", "nome": "Shaun Toub" }
+      ]
+    },
+    "nota": "Sem tituloCurto (14 caracteres, limite 32) e sem direcaoCurta (13, limite 26). Decisões desta verificação: categoria Crime, com Comédia Sombria como segundo gênero; roteiro com iniciais (34 caracteres, limite 37); grafia Slutsky; sexta vaga com Shaun Toub (Marlboro); produtores na ordem Gordon, Phillips, Cooper. No JSON da sessão, o elenco usa o personagem em \"funcao\", como nas sessões publicadas. Sessão: sábado 09/01/2027, 20:30, Sala 24 (dado do proprietário, não pesquisado aqui)."
+  },
+  "resumo": "Os fatos da ficha se sustentam: título, ano, direção, duração, classificação 16, créditos, produtores e trailer foram confirmados em fontes novas (BFI, Metacritic, Papo de Cinema, HBO Max Brasil, Prime Video Brasil, JustWatch e a transcrição das legendas). Quatro mudanças na proposta, todas nos pontos que a ficha deixou em aberto: categoria Crime no lugar de Comédia Sombria (com a ordem dos gêneros e dos sinais ajustada); roteiro com iniciais; Shaun Toub (Marlboro) na sexta vaga, no lugar de Patrick St. Esprit; e Slutsky confirmado. A ordem dos produtores fica como estava, agora confirmada pelo BFI.",
+  "itens": [
+    {
+      "item": "titulo",
+      "valor": "Cães de Guerra",
+      "veredito": "confirmado",
+      "evidencia": "Fontes novas, fora da ficha: HBO Max Brasil, a plataforma da própria Warner (\"Assista Cães de Guerra\", lançado em 2016, direção de Todd Phillips); Prime Video Brasil (h1 \"Cães de Guerra\", 2016, Todd Phillips, estúdio Warner Bros.); Papo de Cinema (\"Cães de Guerra\", título original War Dogs, 2016, direção de Todd Phillips). Reabri a Netflix Brasil: \"Cães de Guerra\", 2016, com Jonah Hill, Miles Teller e Ana de Armas. Divergência nova: o JustWatch Brasil chama o filme de \"Os Traficantes\", o título de Portugal, com o mesmo TMDB 308266. É erro da base: todas as plataformas brasileiras abertas, inclusive as duas que o próprio JustWatch aponta (HBO Max e Apple TV, esta na URL /br/movie/caes-de-guerra), usam \"Cães de Guerra\".",
+      "fontes": [
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458",
+        "https://www.primevideo.com/-/pt/detail/0K62AFO19G9851SN16P81QODK6",
+        "https://www.papodecinema.com.br/filmes/caes-de-guerra/",
+        "https://www.netflix.com/br/title/80080359",
+        "https://www.justwatch.com/br/filme/arms-and-the-dudes"
+      ]
+    },
+    {
+      "item": "tituloOriginal",
+      "valor": "War Dogs",
+      "veredito": "confirmado",
+      "evidencia": "BFI (\"War Dogs (2016)\"), Metacritic e Papo de Cinema (\"Título original: War Dogs\").",
+      "fontes": [
+        "https://www.bfi.org.uk/film/df0570d4-902a-5679-b4af-85e85d3df2a3/war-dogs",
+        "https://www.metacritic.com/movie/war-dogs/",
+        "https://www.papodecinema.com.br/filmes/caes-de-guerra/"
+      ]
+    },
+    {
+      "item": "ano",
+      "valor": 2016,
+      "veredito": "confirmado",
+      "evidencia": "BFI \"2016 USA\"; Metacritic \"Release Date: Aug 19, 2016\"; Papo de Cinema \"Ano: 2016\"; HBO Max Brasil \"Lançado em 2016\"; Prime Video Brasil \"Lançado em 2016\"; JustWatch originalReleaseYear 2016. O AdoroCinema reaberto mantém a estreia brasileira em 8 de setembro de 2016. Não achei exibição pública em 2015. A premiere de Nova York em 03/08/2016 segue só com a Wikipedia en: a busca nova achou premieres em Los Angeles e Londres, sem data, e nenhuma menção à de Nova York. Isso não muda o ano.",
+      "fontes": [
+        "https://www.bfi.org.uk/film/df0570d4-902a-5679-b4af-85e85d3df2a3/war-dogs",
+        "https://www.metacritic.com/movie/war-dogs/",
+        "https://www.papodecinema.com.br/filmes/caes-de-guerra/",
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458",
+        "https://www.adorocinema.com/filmes/filme-196253/",
+        "https://wsvn.com/entertainment/war-dogs-cast-hit-the-red-carpet-for-movie-premiere/",
+        "https://www.heyuguys.com/war-dogs-premiere"
+      ]
+    },
+    {
+      "item": "direcao",
+      "valor": "Todd Phillips",
+      "veredito": "confirmado",
+      "evidencia": "BFI \"Directed by Todd Phillips\"; Metacritic \"Directed By Todd Phillips\"; Papo de Cinema; HBO Max Brasil (\"Diretores: Todd Phillips\"); Prime Video Brasil; Claro tv+ reaberta.",
+      "fontes": [
+        "https://www.bfi.org.uk/film/df0570d4-902a-5679-b4af-85e85d3df2a3/war-dogs",
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.papodecinema.com.br/filmes/caes-de-guerra/",
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458"
+      ]
+    },
+    {
+      "item": "duracao",
+      "valor": 114,
+      "veredito": "confirmado",
+      "evidencia": "BFI \"Running time 114 minutes\"; Metacritic \"1 h 54 m\"; Papo de Cinema \"114 minutos\"; Prime Video Brasil \"1 h 54 min\"; JustWatch runtime 114. A HBO Max Brasil diz \"1h 55m\", como o AdoroCinema: entra nas divergências, sem mudar a recomendação.",
+      "fontes": [
+        "https://www.bfi.org.uk/film/df0570d4-902a-5679-b4af-85e85d3df2a3/war-dogs",
+        "https://www.metacritic.com/movie/war-dogs/",
+        "https://www.papodecinema.com.br/filmes/caes-de-guerra/",
+        "https://www.primevideo.com/-/pt/detail/0K62AFO19G9851SN16P81QODK6",
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458"
+      ]
+    },
+    {
+      "item": "classificacao",
+      "valor": "16",
+      "veredito": "confirmado",
+      "evidencia": "Fonte principal reaberta: Netflix Brasil, contentRating \"16\" no JSON-LD e \"16\" na tela, sem a letra A. É o filme certo: \"Cães de Guerra\", 2016, elenco Jonah Hill, Miles Teller, Ana de Armas, Bradley Cooper, Kevin Pollak. A página continua dizendo que o título não está disponível no Brasil. Confirmação reaberta: Claro tv+, \"16 anos\", direção de Todd Phillips, elenco com Jonah Hill e Miles Teller (é o canal HBO Pop HD; o outro \"Cães de Guerra\", de 14 anos no Telecine Action, é Hounds of War, como a ficha avisa). AdoroCinema reaberto: \"Não recomendado para menos de 16 anos\". Fontes novas: HBO Max Brasil, \"Classificação: 16\", sem a letra A (\"rating\":\"16\" na página), lançado em 2016, Todd Phillips; Prime Video Brasil, selo do DJCTQ de 16 (maturity-ratings-logos/djctq/16) com os descritores \"drogas ilícitas, linguagem imprópria, violência\", estúdio Warner Bros., Todd Phillips; Papo de Cinema, \"16 ANOS\"; JustWatch Brasil, ageCertification \"16\". Nenhuma fonte brasileira diverge. O DOU continua redirecionando para gov.br/imprensanacional (testado de novo em 10/12/2026); não contornei.",
+      "fontes": [
+        "https://www.netflix.com/br/title/80080359",
+        "https://www.claro.com.br/tv-por-assinatura/programacao/grade/programa/hbo-pop-hd/1-2368/caes-de-guerra/1-569016",
+        "https://www.adorocinema.com/filmes/filme-196253/",
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458",
+        "https://www.primevideo.com/-/pt/detail/0K62AFO19G9851SN16P81QODK6",
+        "https://www.papodecinema.com.br/filmes/caes-de-guerra/"
+      ],
+      "ressalva": "Sugiro trocar a fonte principal do relatório para a HBO Max Brasil. Segundo o JustWatch, é onde o filme está hoje no Brasil (HBO Max e HBO Max Amazon Channel, por assinatura), e o selo vem sem a letra A, como no precedente de V de Vingança em classificacao-etaria.md. A Netflix avisa que o título não está disponível. O valor não muda."
+    },
+    {
+      "item": "generos e categoria",
+      "valor": "categoria Crime; generos Crime, Comédia Sombria, Drama",
+      "veredito": "corrigido",
+      "atual": "categoria \"Comédia Sombria\"; generos [\"Comédia Sombria\", \"Crime\", \"Drama\"]",
+      "evidencia": "Regra do catálogo: nas 28 sessões de src/data/sessoes, o primeiro gênero é sempre igual à categoria. \"Comédia Sombria\" aparece como gênero em 7 sessões (Bugonia, Entrevista com o Demônio, Pulp Fiction, a sessão dupla de Casamento Sangrento, O Lagosta, O Menu, O Mistério de Silver Lake) e nunca como categoria. As categorias em uso são Ficção Científica, Suspense Psicológico, Faroeste, Terror, Drama, Guerra, Crime, Ação, Comédia, Thriller, Suspense e Mistério. Escolhi Crime: (1) é a categoria de O Senhor das Armas, o filme de tema mais próximo, sobre o comércio de armas, e de Pulp Fiction, que já usa a mesma combinação Crime e Comédia Sombria; (2) crime aparece nas fontes novas: Papo de Cinema (Biografia, Comédia, Crime), Metacritic (Biography, Comedy, Crime, Drama, War), JustWatch com dados do TMDB (comedy, crime, drama, war). O tom de comédia não se perde: Comédia Sombria fica como segundo gênero e \"comédia\" fica nos sinais. A alternativa já usada é \"Comédia\", como em Manual Prático da Vingança Lucrativa: todas as fontes trazem comédia (HBO Max: \"Drama, Suspense, Comédia\"; Prime Video: \"Comédia, Drama\"; Netflix: \"Humor ácido\"). Não achei motivo forte para criar a categoria Comédia Sombria, que caberia no limite de 20 caracteres.",
+      "fontes": [
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/lord-of-war-2005.json",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/pulp-fiction-1994.json",
+        "https://www.papodecinema.com.br/filmes/caes-de-guerra/",
+        "https://www.metacritic.com/movie/war-dogs/",
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458",
+        "https://www.primevideo.com/-/pt/detail/0K62AFO19G9851SN16P81QODK6"
+      ]
+    },
+    {
+      "item": "sinais",
+      "valor": ["crime", "comédia", "drama", "indicação-da-semana"],
+      "veredito": "corrigido (só a ordem)",
+      "atual": ["comédia", "crime", "drama", "indicação-da-semana"],
+      "evidencia": "Os mesmos quatro sinais, todos do vocabulário em uso. Pus \"crime\" primeiro para seguir a categoria e a ordem dos gêneros, como em O Senhor das Armas e Pulp Fiction. Sem \"guerra\", \"clássico\" ou \"cult\", como a ficha justificou.",
+      "fontes": [
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/lord-of-war-2005.json",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/pulp-fiction-1994.json"
+      ]
+    },
+    {
+      "item": "tmdb e imdb",
+      "valor": "308266 / tt2005151",
+      "veredito": "confirmado",
+      "evidencia": "JustWatch Brasil (consulta pública por GraphQL, sem login): o item War Dogs de 2016, 114 min, direção de Todd Phillips, tem externalIds tmdbId 308266 e imdbId tt2005151. O TMDB e o IMDb não foram abertos (403).",
+      "fontes": [
+        "https://apis.justwatch.com/graphql",
+        "https://www.justwatch.com/br/filme/arms-and-the-dudes"
+      ]
+    },
+    {
+      "item": "creditos.principais: Roteiro",
+      "valor": "S. Chin, T. Phillips & J. Smilovic",
+      "veredito": "corrigido (forma)",
+      "atual": "Chin, Phillips & Smilovic",
+      "evidencia": "Os três nomes e a ordem se confirmam em fontes novas: BFI (\"Written by Stephen Chin, Todd Phillips, Jason Smilovic\") e Metacritic (Stephen Chin, Todd Phillips e Jason Smilovic, os três como \"screenplay\"). Revi o quadro do trailer brasileiro salvo pela ficha: \"ROTEIRO STEPHEN CHIN E TODD PHILLIPS & JASON SMILOVIC\". A HBO Max escreve \"Stephen C. Chin\". Forma: no catálogo, todo crédito com mais de um nome usa nome e sobrenome (\"Stanley Kubrick & Frederic Raphael\", \"Guy Busick & R. Christopher Murphy\", \"Jonathan Lemkin & Tony Gilroy\" e mais treze, 16 ao todo). Nenhum usa só sobrenomes. O precedente citado pela ficha, \"Bettinelli-Olpin & Gillett\", é o campo direcaoCurta, de 26 caracteres, e não um crédito. A forma completa tem 44 caracteres e não cabe nos 37. Com iniciais ficam 34: cada pessoa continua identificada pela inicial do nome, e o \"&\" entre Phillips e Smilovic mantém a dupla do crédito da tela.",
+      "fontes": [
+        "https://www.bfi.org.uk/film/df0570d4-902a-5679-b4af-85e85d3df2a3/war-dogs",
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/frames/creditos-zoom.png",
+        "C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/ready-or-not-double-feature-2026.json"
+      ]
+    },
+    {
+      "item": "creditos.principais: Obra original, Guy Lawson",
+      "valor": "Guy Lawson",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic: Guy Lawson, \"Rolling Stone article 'Arms and the Dudes'\". HBO Max Brasil: \"Baseado na obra original: Guy Lawson\". O rótulo \"Obra original\" segue o catálogo, como a ficha explica.",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458"
+      ]
+    },
+    {
+      "item": "creditos.principais: Fotografia, Lawrence Sher",
+      "valor": "Lawrence Sher",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic: \"Lawrence Sher, director of photography\". AFI (watch.afi.com): \"Cinematographer: Lawrence Sher\".",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://watch.afi.com/movie/war-dogs"
+      ]
+    },
+    {
+      "item": "creditos.principais: Música, Cliff Martinez",
+      "valor": "Cliff Martinez",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic, seção Music: Cliff Martinez. O Papo de Cinema também marca Cliff Martinez na página do filme.",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.papodecinema.com.br/filmes/caes-de-guerra/"
+      ]
+    },
+    {
+      "item": "creditos.producao: Mark Gordon, Todd Phillips, Bradley Cooper (ordem)",
+      "valor": "Mark Gordon; Todd Phillips; Bradley Cooper",
+      "veredito": "confirmado",
+      "evidencia": "BFI: \"Produced by Mark Gordon, Todd Phillips, Bradley Cooper\", na mesma ordem da proposta e das Wikipedias en e es. Metacritic dá os três como \"producer\", em ordem alfabética, Joseph Garner como \"co-producer\" e Budnick, O'Connor, Ratner, Siegel e Zuriff como \"executive producer\". Isso confirma quem ficou de fora. HBO Max e Prime Video misturam produtores e executivos sem ordem útil. Mantenho Gordon, Phillips, Cooper. Não vi o crédito da tela.",
+      "fontes": [
+        "https://www.bfi.org.uk/film/df0570d4-902a-5679-b4af-85e85d3df2a3/war-dogs",
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://es.wikipedia.org/wiki/War_Dogs"
+      ]
+    },
+    {
+      "item": "elenco: ordem dos cinco primeiros",
+      "valor": "Hill, Teller, de Armas, Cooper, Pollak",
+      "veredito": "confirmado",
+      "evidencia": "A HBO Max Brasil, plataforma da Warner, lista \"Estrelando: Jonah Hill, Miles Teller, Ana de Armas, Bradley Cooper, Kevin Pollak, Shaun Toub, Patrick St. Esprit\", exatamente a ordem da proposta. Prime Video Brasil e Netflix Brasil trazem os mesmos cinco nessa ordem. BFI: \"Featuring Jonah Hill, Miles Teller, Ana de Armas\".",
+      "fontes": [
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458",
+        "https://www.primevideo.com/-/pt/detail/0K62AFO19G9851SN16P81QODK6",
+        "https://www.netflix.com/br/title/80080359",
+        "https://www.bfi.org.uk/film/df0570d4-902a-5679-b4af-85e85d3df2a3/war-dogs"
+      ]
+    },
+    {
+      "item": "elenco: Jonah Hill / Efraim Diveroli",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic: \"Jonah Hill, Efraim Diveroli\". Na transcrição das legendas, o personagem se apresenta: \"Captain Santos, this is Efraim Diveroli. President of AEY\".",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ]
+    },
+    {
+      "item": "elenco: Miles Teller / David Packouz",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic: \"Miles Teller, David Packouz\". A transcrição tem \"This is David\" e \"David Packouz from AEY\".",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ]
+    },
+    {
+      "item": "elenco: Ana de Armas / Iz",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic: \"Ana de Armas, Iz\". Na transcrição, o nome é dito várias vezes (\"Me and Iz are going to rallies\").",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ]
+    },
+    {
+      "item": "elenco: Bradley Cooper / Henry Girard",
+      "veredito": "confirmado",
+      "evidencia": "Metacritic: \"Bradley Cooper, Henry Girard\". A transcrição diz o nome completo várias vezes (\"Henry Girard was a legend among arms dealers\").",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ]
+    },
+    {
+      "item": "elenco: Kevin Pollak / Ralph Slutsky",
+      "veredito": "confirmado (Slutsky, não Slutzky)",
+      "evidencia": "Duas fontes novas dão \"Slutsky\": a transcrição das legendas, na narração de David (\"Ralph Slutsky was Efraim's silent partner. He was a local businessman who owned 14 dry cleaners all across Miami\"), e o Metacritic (\"Kevin Pollak, Ralph Slutsky\"), cuja lista segue a ordem dos créditos da tela. Somam-se às da ficha: Rotten Tomatoes, AdoroCinema, Apple TV Brasil e o enredo da Wikipedia en. \"Slutzky\" só aparece em bases ligadas ao TMDB (o JustWatch repete os dados do TMDB) e nas listas de elenco das Wikipedias en, pt e fr.",
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://www.metacritic.com/movie/war-dogs/credits/"
+      ]
+    },
+    {
+      "item": "elenco: sexta vaga",
+      "valor": "Shaun Toub / Marlboro",
+      "veredito": "corrigido",
+      "atual": "Patrick St. Esprit / Capitão Phillip Santos",
+      "evidencia": "Três motivos. (1) A ordem de créditos não dá hierarquia depois dos cinco primeiros: a lista do Metacritic, na ordem dos créditos, começa por Miles Teller, Steve Lantz (Security Guard) e Gregg Weiner (Massage Client) e põe Jonah Hill em 8º. Isso indica créditos finais por ordem de entrada em cena. O 6º lugar de St. Esprit no TMDB e nas Wikipedias reflete essa ordem, não importância. (2) As fontes alimentadas pela distribuição põem Toub à frente: a HBO Max Brasil, da Warner, lista Toub em 6º e St. Esprit em 7º; a Netflix Brasil, Toub em 6º e St. Esprit em 10º; o Prime Video Brasil, Toub antes de St. Esprit; o AFI (watch.afi.com), Toub em 6º, sem St. Esprit; e Apple TV, Rotten Tomatoes e AdoroCinema listam Toub e não St. Esprit (ficha). (3) O nome \"Marlboro\" é dito no filme (\"Marlboro is the best smuggler in all of Jordan\", transcrição) e é igual em todas as fontes. O primeiro nome do capitão não é dito: o filme só diz \"Captain Santos\" (5 vezes na transcrição), e as bases divergem entre \"Phillip\" (Wikipedia, TMDB) e \"Philip\" (Metacritic). Se o proprietário preferir St. Esprit, use \"Capitão Santos\".",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458",
+        "https://www.netflix.com/br/title/80080359",
+        "https://www.primevideo.com/-/pt/detail/0K62AFO19G9851SN16P81QODK6",
+        "https://watch.afi.com/movie/war-dogs",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ]
+    },
+    {
+      "item": "trailer EPFcsr0gpBE",
+      "veredito": "confirmado",
+      "evidencia": "Refeito em 10/12/2026 às 13:34 UTC (verif/yt.mjs, saída em verif/yt-EPFcsr0gpBE.json). oEmbed 200: \"Cães de Guerra - Trailer Oficial 2 (leg) [HD]\", autor Warner Bros. Pictures Brasil (@WarnerBrosPicturesBR). Página watch (pt-BR, gl=BR): status OK, playableInEmbed true, sem trava de idade, isFamilySafe true, BR em availableCountries (249 países), 146 s, publicado em 19/07/2016, canal UCEOVI4AmQE01FDKNFunkV2w, até 1080p, sem legendas do YouTube e sem faixas de áudio extras. Prévia do iframe youtube-nocookie com origin localhost:4321: previewPlayabilityStatus OK, playableInEmbed true. Calibração na mesma rodada: vLa0FX_xi08 (Vivarium UK) deu LOGIN_REQUIRED na watch e UNPLAYABLE \"Este conteúdo tem restrição de idade\" na prévia, então o método detecta a trava. Canal oficial: a página do canal diz \"Canal oficial de trailers e outros conteúdos dos filmes da Warner Bros. Pictures\", tem selo de verificado e liga para facebook.com/WarnerBrosPicturesBrasil; o catálogo já usa esse canal. A descrição do vídeo traz \"Estreia 8 de setembro nos cinemas\", Todd Phillips, Jonah Hill e Miles Teller. Idioma pt-BR legendado: a folha de storyboard mostra legendas em português do Brasil embutidas (\"Não. Estou no hotel. Nós estamos indo tomar café.\", \"Ouça, eu entendo por que você está fazendo isso.\") e o cartão \"FALUJA, IRAQUE\". O vídeo não foi reproduzido.",
+      "fontes": [
+        "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DEPFcsr0gpBE&format=json",
+        "https://www.youtube.com/watch?v=EPFcsr0gpBE",
+        "https://www.youtube-nocookie.com/embed/EPFcsr0gpBE?enablejsapi=1&origin=http://localhost:4321",
+        "https://www.youtube.com/channel/UCEOVI4AmQE01FDKNFunkV2w/about"
+      ]
+    }
+  ],
+  "fichaCorrecoes": [
+    {
+      "campo": "principais[Roteiro].nota",
+      "atual": "Recomendo \"Chin, Phillips & Smilovic\" (25), só sobrenomes, como o precedente \"Bettinelli-Olpin & Gillett\".",
+      "correto": "\"Bettinelli-Olpin & Gillett\" é o direcaoCurta da sessão dupla de Casamento Sangrento, campo de 26 caracteres para a home. Nos créditos, o catálogo sempre usa nome e sobrenome. A forma recomendada é \"S. Chin, T. Phillips & J. Smilovic\" (34).",
+      "fontes": ["C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/ready-or-not-double-feature-2026.json"],
+      "gravidade": "decisão"
+    },
+    {
+      "campo": "generosNota (categoria)",
+      "atual": "\"Comédia Sombria\" ... já existe no vocabulário do catálogo. Categoria: recomendo \"Comédia Sombria\".",
+      "correto": "Existe só como gênero, em 7 sessões, nunca como categoria. Nas 28 sessões, o primeiro gênero é igual à categoria; por isso a ordem dos gêneros muda junto: Crime, Comédia Sombria, Drama.",
+      "fontes": ["C:/Users/Usuario/Desktop/FHDOG/src/data/sessoes/pulp-fiction-1994.json"],
+      "gravidade": "decisão"
+    },
+    {
+      "campo": "elenco[5] (Patrick St. Esprit)",
+      "atual": "\"Capitão Phillip Santos\"; \"Não confirmei se o filme diz o primeiro nome.\"",
+      "correto": "O filme diz só \"Captain Santos\" (transcrição das legendas). O primeiro nome diverge: \"Phillip\" na Wikipedia e no TMDB, \"Philip\" no Metacritic. A vaga passou para Shaun Toub (Marlboro). Se St. Esprit voltar, o personagem fica \"Capitão Santos\".",
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://www.metacritic.com/movie/war-dogs/credits/"
+      ],
+      "gravidade": "corrigido"
+    },
+    {
+      "campo": "elencoNota e divergencias (sexta vaga)",
+      "atual": "Sexta vaga pela ordem de elenco da Wikipedia en, da Wikipedia pt e do TMDB.",
+      "correto": "Os créditos da tela parecem seguir a ordem de entrada em cena (Metacritic: Teller, Steve Lantz, Gregg Weiner... Hill em 8º). Logo, o 6º lugar de St. Esprit nessas bases não é hierarquia. A HBO Max Brasil (Warner) põe Toub em 6º.",
+      "fontes": [
+        "https://www.metacritic.com/movie/war-dogs/credits/",
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458"
+      ],
+      "gravidade": "corrigido"
+    },
+    {
+      "campo": "divergencias (acréscimos)",
+      "atual": "Duração: 114 na maioria; 115 no AdoroCinema; 119 no Omelete; 124 na Claro tv+.",
+      "correto": "Acrescentar: 115 (1h 55m) também na HBO Max Brasil. Acrescentar ao título: o JustWatch Brasil usa \"Os Traficantes\", o título de Portugal, por erro de base; as plataformas brasileiras usam \"Cães de Guerra\".",
+      "fontes": [
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458",
+        "https://www.justwatch.com/br/filme/arms-and-the-dudes"
+      ],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "classificacao.fonte",
+      "atual": "Netflix Brasil, \"16\" sem a letra A, com o aviso de que o título não está disponível no Brasil.",
+      "correto": "O valor fica. Fonte principal sugerida: HBO Max Brasil (\"Classificação: 16\", sem a letra A), onde o filme está hoje, segundo o JustWatch. O Prime Video Brasil mostra o selo do DJCTQ de 16 com os mesmos descritores da Apple TV.",
+      "fontes": [
+        "https://www.hbomax.com/br/pt/movie/7c36f89c-c82f-49ed-a9f0-424af15ab458",
+        "https://www.primevideo.com/-/pt/detail/0K62AFO19G9851SN16P81QODK6"
+      ],
+      "gravidade": "detalhe"
+    },
+    {
+      "campo": "ano.ondeEstreou",
+      "atual": "Premiere em Nova York em 03/08/2016 (Wikipedia en).",
+      "correto": "Fonte única. A busca nova achou premieres em Los Angeles e Londres, sem a data, e nada sobre Nova York. O ano 2016 não muda.",
+      "fontes": [
+        "https://wsvn.com/entertainment/war-dogs-cast-hit-the-red-carpet-for-movie-premiere/",
+        "https://www.heyuguys.com/war-dogs-premiere"
+      ],
+      "gravidade": "detalhe"
+    }
+  ],
+  "fichaConfirmados": [
+    "titulo \"Cães de Guerra\" (HBO Max, Prime Video, Netflix, Papo de Cinema)",
+    "tituloOriginal \"War Dogs\" (BFI, Metacritic, Papo de Cinema)",
+    "ano 2016 (BFI, Metacritic, Papo de Cinema, HBO Max, Prime Video, JustWatch)",
+    "direcao Todd Phillips (BFI, Metacritic, Papo de Cinema, HBO Max, Prime Video, Claro tv+)",
+    "duracao 114 (BFI, Metacritic, Papo de Cinema, Prime Video, JustWatch)",
+    "classificacao 16 (Netflix e Claro tv+ reabertas; HBO Max, Prime Video com selo DJCTQ, Papo de Cinema, AdoroCinema, JustWatch)",
+    "tmdb 308266 e imdb tt2005151 (JustWatch)",
+    "Roteiro: Stephen Chin, Todd Phillips e Jason Smilovic, nessa ordem (BFI, Metacritic, quadro do trailer)",
+    "Obra original Guy Lawson (Metacritic, HBO Max)",
+    "Fotografia Lawrence Sher (Metacritic, AFI)",
+    "Música Cliff Martinez (Metacritic)",
+    "Montagem Jeff Groth fora da lista (Metacritic confirma o nome)",
+    "Produção Mark Gordon, Todd Phillips, Bradley Cooper, nessa ordem (BFI); Joseph Garner é co-produtor e os demais são produtores executivos (Metacritic)",
+    "Elenco: Hill/Efraim Diveroli, Teller/David Packouz, de Armas/Iz, Cooper/Henry Girard, Pollak/Ralph Slutsky (Metacritic, transcrição, HBO Max)",
+    "Hill antes de Teller (HBO Max, Prime Video, Netflix, BFI)",
+    "Trailer EPFcsr0gpBE: oEmbed, watch, prévia do iframe, canal oficial e idioma"
+  ],
+  "pendencias": [
+    "Classificação sem portaria: o DOU (in.gov.br) continua redirecionando para gov.br/imprensanacional, testado de novo em 10/12/2026. O 16 vem de fontes públicas brasileiras, todas iguais. Se o DOU voltar a responder, buscar \"Cães de Guerra\" e \"War Dogs\" com Todd Phillips.",
+    "A premiere de Nova York em 03/08/2016 segue só com a Wikipedia en. Não afeta o ano."
+  ],
+  "notasDeConferencia": [
+    "Fontes abertas por mim, com fetch do Node (scripts e saídas em verif/): BFI, Metacritic (página e créditos), Papo de Cinema, HBO Max Brasil, Prime Video Brasil, Netflix Brasil, Claro tv+, AdoroCinema, AFI (watch.afi.com), JustWatch Brasil (GraphQL público), a transcrição do Springfield, a página do canal Warner Bros. Pictures Brasil e o wikitext das Wikipedias en, fr e es pela API. Do YouTube: oEmbed, página watch e prévia youtube-nocookie de EPFcsr0gpBE e do controle vLa0FX_xi08.",
+    "Não abri TMDB nem IMDb (403). The Numbers deu 404. O site wardogsmovie.com no Wayback é de outro filme (War Dogs of the Pacific). O site oficial wardogsthemovie.com, arquivado em 21/08/2016, só carrega por JavaScript e não trouxe créditos.",
+    "A transcrição do Springfield vem de legendas, sem indicação de quem fala. Uso só para nomes ditos em cena.",
+    "Nenhuma página aberta tinha texto dirigido a mim.",
+    "Nada do repositório foi editado."
+  ]
+}

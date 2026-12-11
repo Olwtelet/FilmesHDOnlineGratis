@@ -1,0 +1,657 @@
+{
+  "slug": "war-dogs-2016",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/dossie.json",
+  "nota": "Consulta em 10/12/2026. Minutagens estimadas pela posição das falas na transcrição do Springfield (2.336 linhas) para 114 minutos de filme. Não publicar minuto exato. Falas citadas no original vêm da transcrição. Subslikescript pediu captcha e não foi usado. IMDb e RogerEbert.com devolveram 403 e não foram contornados.",
+  "fatos": [
+    {
+      "id": "f01",
+      "tipo": "forma",
+      "descricao": "O filme abre fora de ordem. David apanha de homens que gritam em albanês num lugar ermo e acaba olhando para o cano de uma pistola. A imagem congela e o filme volta no tempo. Congelamentos de quadro voltam ao longo do filme para apresentar personagens.",
+      "momento": "Abertura (aprox. min 0–1)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://chicago.suntimes.com/2016/8/16/18335960/jonah-hill-miles-teller-armed-and-hilarious-in-slick-war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f02",
+      "tipo": "fala",
+      "descricao": "Com a arma na cabeça, a narração de David faz ficha técnica: “That's a Jericho 941 pointed at my head. You can get one on the black market for $300.” E se apresenta: “My name is David Packouz. And I'm an international arms dealer.” Mais tarde ele dirá a Iz que não é traficante de armas (f28).",
+      "momento": "Abertura (aprox. min 0–1)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f03",
+      "tipo": "fala",
+      "descricao": "Monólogo de abertura. Onde se diria que se vê “A kid from Arkansas doing his patriotic duty”, David diz ver capacete, luvas antichama, colete e um M16: “I see $17,500. That's what it costs to outfit one American soldier.” Diz que o contribuinte americano pagava 4,5 bilhões de dólares por ano só de ar-condicionado das duas guerras. Fecha: “War is an economy. Anybody who tells you otherwise is either in on it or stupid.” E emenda: “But I didn't know that yet.”",
+      "momento": "Abertura (aprox. min 1–2)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://moviemom.com/war-dogs/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f04",
+      "tipo": "cena",
+      "descricao": "Primeira cena no presente da história: David chega adiantado a um cliente num condomínio fechado e ouve que não pode estacionar ali (“It's a gated community”) e que também não devia fumar aquilo ali. A narração resume: largou a faculdade depois de um semestre, brigou com os pais, saiu ou foi demitido de seis empregos. “I was completely lost.”",
+      "momento": "1º ato (aprox. min 2–3)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f05",
+      "tipo": "contexto-na-tela",
+      "descricao": "David tem 22 anos e faz massagem em homens ricos de Miami Beach por 75 dólares a hora (“massaging rich dudes in Miami Beach for 75 bucks an hour”).",
+      "momento": "1º ato (aprox. min 3)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://chicago.suntimes.com/2016/8/16/18335960/jonah-hill-miles-teller-armed-and-hilarious-in-slick-war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f06",
+      "tipo": "cena",
+      "descricao": "O plano de David é vender lençóis por atacado aos asilos do sul da Flórida. Na casa Hilldale, ele oferece algodão egípcio de 400 fios a 29 dólares a unidade. O gerente lembra que a média de idade ali é 82 anos e compara: seria como embrulhar um lagarto em caxemira (“it would be like wrapping a lizard in cashmere”). David pôs todas as economias em 65 caixas de lençóis e conclui na narração: “No one really cares about old people.”",
+      "momento": "1º ato (aprox. min 3–6)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://www.rollingstone.com/tv-movies/tv-movie-reviews/war-dogs-review-jonah-hill-and-miles-teller-bring-out-the-big-guns-94513/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f07",
+      "tipo": "cena",
+      "descricao": "David reencontra Efraim Diveroli num enterro. O rabino diz que o Livro da Vida não tem índice e que não sabemos se estamos no começo de um capítulo ou no fim da história. Efraim, bronzeado, admite que mal conhecia o morto e foi só para ver David. Os dois não se viam desde que Efraim foi mandado morar com o tio, no 10º ano.",
+      "momento": "1º ato (aprox. min 6–7)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f08",
+      "tipo": "fala",
+      "descricao": "Os 70 mil dólares têm duas versões. No carro, Efraim diz que o tio o passou para trás em 70 mil (“my uncle scumbagged me over 70 grand”). Num jantar, Emily, amiga de Iz, conta que foi Efraim quem roubou 70 mil do tio. David responde: “Everyone has their own version of a story.”",
+      "momento": "1º ato (aprox. min 8) e 2º ato, jantar (aprox. min 37)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f09",
+      "tipo": "cena",
+      "descricao": "Efraim e David vão comprar maconha. O vendedor fica com os 300 dólares e finge não conhecê-los. Efraim volta armado e espanta a roda. Para David, que pergunta se ele está louco, explica que tem licença federal: “I have a Class 3 Firearms license.” A transcrição não identifica a arma.",
+      "momento": "1º ato (aprox. min 9–12)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f10",
+      "tipo": "fala",
+      "descricao": "Narração de David sobre Efraim: “When life kicked me, I stayed down. But not Efraim. He kicked back.” Antes, os dois lembram a escola: “We did run yeshiva”, e Efraim diz que sente falta de não levar desaforo de ninguém.",
+      "momento": "1º ato (aprox. min 10–12)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f11",
+      "tipo": "som",
+      "descricao": "Dentro de casa, a guerra entra pelo som de TV: um militar agradece ao presidente a visita e o chama de “our wartime Commander in Chief”. Depois, um apresentador conta que Bush negou planos de atacar o Irã e completa a piada: “We didn't even have plans when we attacked Iraq.” A transcrição registra as falas; que vêm da TV da casa é dedução pela montagem.",
+      "momento": "1º ato (aprox. min 12 e 21)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f12",
+      "tipo": "cena",
+      "descricao": "A primeira imagem de Efraim no trabalho é uma imitação. Ao telefone, ele se apresenta como Lindsey Michaels, especialista em contratos do comando do Exército em Picatinny, e arranca de um concorrente o valor do lance. Encerra com “You keep supplying the guns, we'll keep killing the bad guys. God bless you.” Desliga e diz: “What a fucking tool.”",
+      "momento": "1º ato, escritório da AEY (aprox. min 15–16)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f13",
+      "tipo": "objeto",
+      "descricao": "Na parede do escritório de Efraim há uma imagem enorme de Al Pacino em Scarface, de metralhadora em punho. Variety e Little White Lies descrevem o quadro e o tratam como totem do personagem.",
+      "momento": "1º ato em diante, escritório da AEY",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://lwlies.com/review/war-dogs",
+        "https://fanfare.metafilter.com/7566/War-Dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f14",
+      "tipo": "fala",
+      "descricao": "Efraim conta que agora só vende para um maluco por armas: “The U.S. Military, motherfucker.” Na semana anterior despachou 400 máscaras de gás para forças especiais no Iraque e fez mais de 200 mil dólares em oito semanas.",
+      "momento": "1º ato (aprox. min 16–17)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f15",
+      "tipo": "fala",
+      "descricao": "Efraim mostra o FedBizOpps, site público do governo com todos os contratos militares abertos: “Think eBay, but for war.” Ele pula os itens grandes e caça o miúdo: “Everybody's fighting over the same pie. But they're ignoring the crumbs. I live on crumbs, like a rat. And when you're dealing with the Pentagon, crumbs are worth millions.”",
+      "momento": "1º ato (aprox. min 17–19)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://thefilmstage.com/reviews/review-war-dogs/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f16",
+      "tipo": "fala",
+      "descricao": "Por que o Pentágono compraria dele? “They don't want to, they have to.” Efraim explica com a liga infantil de beisebol: depois da queixa de uma mãe, todo menino passou a ganhar um troféu pequeno. Depois do escândalo dos contratos sem licitação dados à turma de Cheney, Bush abriu cada compra às pequenas empresas. Os grandes ficam com os troféus grandes, e o Pentágono tem de dar troféus pequenos aos outros. Na comparação, Efraim usa um termo ofensivo para um colega de infância; não reproduzir.",
+      "momento": "1º ato (aprox. min 19–20)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://moviemom.com/war-dogs/",
+        "https://www.salon.com/2016/08/16/bros-in-the-heart-of-darkness-jonah-hill-and-miles-tellers-war-dogs-is-a-scathing-indictment-of-dick-cheneys-america/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f17",
+      "tipo": "cena",
+      "descricao": "Iz conta a David que está grávida. Efraim pergunta como ele vai sustentar um bebê fazendo massagem e oferece emprego: “Bush opened the floodgates in Iraq. It's a fucking gold rush.”",
+      "momento": "1º ato (aprox. min 21–22)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://www.reelviews.net/reelviews/war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f18",
+      "tipo": "fala",
+      "descricao": "David resiste: é contra a guerra, e ele e Iz vão a protestos e assinam petições. Efraim também: “I'm against the war too. I fucking hate Bush. But this isn't about being pro-war. The war is happening. This is about being pro-money.”",
+      "momento": "1º ato (aprox. min 22–23)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://thefilmstage.com/reviews/review-war-dogs/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f19",
+      "tipo": "estrutura",
+      "descricao": "A primeira mentira a Iz reaproveita o fracasso: em vez de vender lençóis a asilos pão-duros, ele e Efraim venderiam lençóis aos militares, que gastam à vontade (“selling sheets to the free-spending, overfunded U.S. Military”). A narração explica: Iz odiava a guerra, tinha dois primos servindo no Iraque e odiava a montanha de lençóis que ocupava metade do apartamento. Depois, as ligações noturnas com fornecedores do Leste Europeu viram, para ela, conferências com fornecedores de lençol no Paquistão.",
+      "momento": "1º ato (aprox. min 23–25)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f20",
+      "tipo": "fala",
+      "descricao": "Lição de Efraim no curso intensivo de seis semanas: há embargo de armas contra a China desde a Praça da Paz Celestial, e “All the money is made between the lines.”",
+      "momento": "1º ato (aprox. min 24–25)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://moviemom.com/war-dogs/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f21",
+      "tipo": "fala",
+      "descricao": "O título vem da narração: “They called guys like us war dogs. Bottom feeders who make money off of war without ever stepping foot on the battlefield. It was meant to be derogatory, but we kinda liked it.”",
+      "momento": "1º ato (aprox. min 25)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f22",
+      "tipo": "cena",
+      "descricao": "Ralph Slutsky, sócio oculto e dono de 14 lavanderias em Miami, banca os negócios por 25% da empresa (“Or at least what he thought was 25%”). Ralph acredita que Efraim é judeu observante e só vende armas para proteger Israel, e os dois conversam sobre a porção da Torá. A narração: “He would figure out who someone wanted him to be and he would become that person.”",
+      "momento": "1º ato (aprox. min 26–27)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://thefilmstage.com/reviews/review-war-dogs/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f23",
+      "tipo": "cena",
+      "descricao": "Numa boate, Efraim oferece mil dólares a uma moça para “adiantar” até o terceiro encontro e apanha de um homem que estava com ela. Na mesma noite, lembra a David que o salvou de uma briga na 6ª série.",
+      "momento": "1º ato (aprox. min 28–30)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://moviemom.com/war-dogs/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f24",
+      "tipo": "cena",
+      "descricao": "O contrato das Beretta é dez vezes maior que tudo o que já fecharam: 600 mil de lucro, 180 mil para David (30%). No ultrassom, com o coração da bebê batendo no aparelho, o capitão Santos liga de Bagdá. David sai para atender (“This is work. I have to take it”) e só depois ouve de Iz que é uma menina.",
+      "momento": "1º para 2º ato (aprox. min 31–34)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f25",
+      "tipo": "fala",
+      "descricao": "A Itália proíbe embarque de armas para o Iraque. David pensa em contar a verdade ao capitão, e Efraim pergunta: “When does telling the truth ever help anybody?” A saída é a Jordânia. David entende “Jordan Goldfarb”, e Efraim explica: o país. Chama o desvio de “circumvention”. David pergunta se é legal: “It's not illegal.”",
+      "momento": "2º ato (aprox. min 35–36)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://thefilmstage.com/reviews/review-war-dogs/",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f26",
+      "tipo": "forma",
+      "descricao": "O filme é dividido em capítulos com cartelas cujo título é uma fala que o espectador ainda vai ouvir. A Variety cita “When does telling the truth ever help anybody?” (fala de Efraim, f25). A Film Stage cita um capítulo sobre migalhas e torta, ligado à fala de Efraim em f39. A lista completa das cartelas não foi conferida.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://thefilmstage.com/reviews/review-war-dogs/",
+        "https://fanfare.metafilter.com/7566/War-Dogs"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f27",
+      "tipo": "cena",
+      "descricao": "As Beretta ficam retidas na alfândega jordaniana. Santos ataca: “I'm in the ass crack of the world, defending your freedom”, chama o ramo deles de “rat-fuck profession” e cancela o contrato por justa causa. Efraim implora “from one Christian to another”, diz que tem um filho, Lucas, internado, e jura “As God as my witness”. Desliga e xinga o capitão.",
+      "momento": "2º ato (aprox. min 39–42)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f28",
+      "tipo": "fala",
+      "descricao": "Iz ouve a ligação e descobre que são armas: “You told me you guys were selling bed sheets.” “I thought you meant pillows!” David se defende: “I'm not an arms dealer. […] We're middlemen. We don't touch the guns, we don't see the guns. We never even leave the office.” Na hora, Efraim interrompe para perguntar se David tem passaporte: precisam ir à Jordânia.",
+      "momento": "2º ato (aprox. min 42–44)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f29",
+      "tipo": "som",
+      "descricao": "A trilha é feita de canções de rock e hip-hop conhecidas. “The Passenger”, de Iggy Pop, toca na chegada à Jordânia (Variety, Little White Lies). “Jump Around”, do House of Pain, toca numa cena de cocaína no escritório (Little White Lies). O Movie Mom cita também “Fortunate Son” e “Time in a Bottle”, sem dizer em que cenas.",
+      "momento": "Filme inteiro; Jordânia no 2º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://lwlies.com/review/war-dogs",
+        "https://moviemom.com/war-dogs/",
+        "https://www.salon.com/2016/08/16/bros-in-the-heart-of-darkness-jonah-hill-and-miles-tellers-war-dogs-is-a-scathing-indictment-of-dick-cheneys-america/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f30",
+      "tipo": "cena",
+      "descricao": "Em Amã, Efraim diz que não quer parecer “the ugly American” e oferece um “presente” de 1.400 dólares a um homem que teria contatos no governo. Depois pede ao tradutor, um menino de 11 anos, que ofereça cem dólares pelos óculos escuros do homem: “Tell him in gibberish.”",
+      "momento": "2º ato (aprox. min 45–47)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f31",
+      "tipo": "fala",
+      "descricao": "As armas voltam, mas sem licença para voar. A solução é Marlboro, “the best smuggler in all of Jordan”, e 800 quilômetros de estrada até Bagdá. Efraim: “David, we're gunrunners. Let's go run some fucking guns.” O motorista avalia o risco: “50-50.” Quando ouve que a gasolina é de graça no Iraque, Efraim diz que está pensando em comprar um lugar lá.",
+      "momento": "2º ato (aprox. min 48–50)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f32",
+      "tipo": "fala",
+      "descricao": "Narração no deserto: “Six months ago, I was a massage therapist in Miami Beach. And now, here I was, driving a truckload of guns through the Iraqi desert with my best friend from junior high.”",
+      "momento": "2º ato (aprox. min 51)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f33",
+      "tipo": "cena",
+      "descricao": "Num posto, David acha um corpo, e Efraim responde: “We're in a war zone, bro. There's dead bodies, relax.” Iz liga, diz que entende a pressão e que só a mentira a machuca (“It's just the lying that kills me”). David diz que está no hotel, prestes a tomar café da manhã. Em seguida vem a perseguição, e eles descobrem que pararam para abastecer em Faluja.",
+      "momento": "2º ato (aprox. min 51–55)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f34",
+      "tipo": "fala",
+      "descricao": "Na chegada à base americana, salvos, Efraim grita: “God bless Dick Cheney's America!” O Salon lê a frase como o tema do filme.",
+      "momento": "2º ato (aprox. min 55)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://www.salon.com/2016/08/16/bros-in-the-heart-of-darkness-jonah-hill-and-miles-tellers-war-dogs-is-a-scathing-indictment-of-dick-cheneys-america/",
+        "https://thefilmstage.com/reviews/review-war-dogs/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f35",
+      "tipo": "cena",
+      "descricao": "O oficial que os recebe se espanta: “You drove these? Through the Triangle of Death?” Efraim chama aquilo de “the AEY guarantee” e pede a um soldado, Kip, uma foto dos dois. Antes de posar, pergunta: “How's my hair?”",
+      "momento": "2º ato (aprox. min 56–57)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f36",
+      "tipo": "cena",
+      "descricao": "O pagamento sai de uma jaula de dinheiro: 12,2 bilhões de dólares em espécie, apreendidos “from the godfather himself”. David estranha: “You guys call Saddam Hussein the godfather?” Recebem 2,8 milhões, e a narração conta quase 3 milhões em notas enfiadas em sacolas de lona do Exército.",
+      "momento": "2º ato (aprox. min 57–58)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f37",
+      "tipo": "cena",
+      "descricao": "Com o dinheiro das Beretta, compram dois Porsches iguais e dois apartamentos no mesmo prédio, e Ralph põe mais 10 milhões na AEY. Um funcionário novo pergunta o que significa AEY. Efraim: “What do you mean? Like morally?” Depois diz que IBM não significa nada. O rapaz corrige (International Business Machines) e é demitido na hora: “AEY doesn't stand for anything.”",
+      "momento": "2º ato (aprox. min 58–61)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://moviemom.com/war-dogs/",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f38",
+      "tipo": "forma",
+      "descricao": "A risada de Efraim é um traço de atuação que a crítica destaca: o Salon fala em risada perturbadora, e o Sun-Times, numa risada-assinatura feita para provocar a plateia.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.salon.com/2016/08/16/bros-in-the-heart-of-darkness-jonah-hill-and-miles-tellers-war-dogs-is-a-scathing-indictment-of-dick-cheneys-america/",
+        "https://chicago.suntimes.com/2016/8/16/18335960/jonah-hill-miles-teller-armed-and-hilarious-in-slick-war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f39",
+      "tipo": "fala",
+      "descricao": "A lista do Afeganistão é lida em voz alta como inventário: 360 mil fuzis SVD, 1.084.000 granadas GP-30, 45 mil foguetes, 100 milhões de balas de AK-47. “The Pentagon's arming the Afghans for the next 30 years.” Efraim: “Bro, these aren't crumbs. This is the whole fucking pie.”",
+      "momento": "2º ato (aprox. min 61–62)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://thefilmstage.com/reviews/review-war-dogs/",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f40",
+      "tipo": "cena",
+      "descricao": "Em Las Vegas, na feira Vegas X, a narração a compara a “Comic-Con with grenades”. Efraim avisa que vão ver neles dois garotos e que precisam bancar os durões (“We need to be fucking thugs”). A narração admite o fiasco: “Honestly, we were out of our league.”",
+      "momento": "2º ato (aprox. min 62–64)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f41",
+      "tipo": "cena",
+      "descricao": "No cassino, David conhece Henry Girard (só no final se diz que foi numa mesa de blackjack) e o leva até Efraim. Diz-se dele que vendeu a corda com que enforcaram Saddam. Henry tem acesso a um estoque na Albânia, que entra na OTAN e precisa se livrar do arsenal soviético, e cobra 10 centavos por bala. Não pode fechar o negócio sozinho porque está numa lista de vigilância de terrorismo. Na saída, diz que não aguenta mais de 48 horas “in this dump”. Quando um dos dois concorda que Vegas é cidade de dois dias, Henry corrige: “I was talking about America.”",
+      "momento": "2º ato (aprox. min 64–68)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://variety.com/2016/film/reviews/war-dogs-review-jonah-hill-miles-teller-1201838470/",
+        "https://moviemom.com/war-dogs/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f42",
+      "tipo": "fala",
+      "descricao": "Contra o medo de David, Efraim define o ofício: “This is the job. To do business with the people in places the U.S. government can't do business with directly.”",
+      "momento": "2º ato (aprox. min 68–69)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f43",
+      "tipo": "cena",
+      "descricao": "Albânia: três voos e 22 horas de viagem. Uma faixa dá as boas-vindas à AEY. O anfitrião conta 700 depósitos no país: “We use church, hospital, school.” Dentro, a narração vê “a fucking museum”. A munição está em contêineres, 126 milhões de balas de 30 ou 40 anos. David pergunta como foram guardadas, e a resposta é que isso não importa. Efraim atira com um AK para testar, e as balas funcionam.",
+      "momento": "2º ato (aprox. min 70–74)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f44",
+      "tipo": "estrutura",
+      "descricao": "Cinco meses de espera, e a AEY ganha. Para passar na auditoria, forjam três anos de contabilidade: livros, extratos, pedidos falsos. Antes da entrevista em Rock Island, Illinois, fumam maconha no estacionamento (“Does it sound like we're more than two people right now?”). O Movie Mom nota que os oficiais da reunião aparecem duplicados na tela.",
+      "momento": "2º ato (aprox. min 74–78)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://moviemom.com/war-dogs/"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f45",
+      "tipo": "fala",
+      "descricao": "Na reunião, um oficial deixa escapar que o lance deles veio 53 milhões de dólares abaixo do concorrente mais próximo. Depois, um dos dois tenta ver o lado bom: “For once, the American taxpayer is getting a good deal on a defense contract.” A resposta: “Man, fuck the American taxpayer.” A transcrição não marca quem fala; pela montagem, a resposta parece de Efraim.",
+      "momento": "2º ato (aprox. min 78–79)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f46",
+      "tipo": "objeto",
+      "descricao": "Antes de mandar David à Albânia por oito semanas, Efraim lhe dá um presente com a dedicatória “To my partner, David. The world is yours.” e lembra: “It's from Scarface.” Em seguida mostra um acordo de sociedade, 70 para 30, “to make it official”.",
+      "momento": "2º ato (aprox. min 82–83)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://lwlies.com/review/war-dogs"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f47",
+      "tipo": "cena",
+      "descricao": "Virada. Procurando o telefone do encanador no computador, Iz acha as fotos do Iraque (a de f35) e, embaixo da pia, dinheiro escondido. Pergunta “At what point do you just admit you're a liar?” e vai com Ella para a casa da mãe.",
+      "momento": "2º ato, perto do fim (aprox. min 80–82)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f48",
+      "tipo": "cena",
+      "descricao": "Virada. Na Albânia, David descobre que a munição é chinesa, proibida pelo embargo. Henry rebate: “learn the difference between ‘We have a problem’ and ‘You have a problem.’” Efraim vem com a ideia de reembalar tudo e mostra uma toalha turca: “Now it's an Albanian towel. It's only Chinese if the packaging says it's Chinese.” Enver, amigo do motorista Bashkim, troca 68.520 caixotes por caixas de papelão por 100 mil dólares. A carga fica 180 toneladas mais leve.",
+      "momento": "3º ato (aprox. min 85–95)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)",
+        "https://www.salon.com/2016/08/16/bros-in-the-heart-of-darkness-jonah-hill-and-miles-tellers-war-dogs-is-a-scathing-indictment-of-dick-cheneys-america/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f49",
+      "tipo": "cena",
+      "descricao": "Virada. Efraim descobre que Henry paga dois centavos e meio por bala (“a 400% markup”) e, apesar de prometer o contrário a David, tenta tirá-lo do negócio. A cena da abertura volta com o sentido completo: é a resposta de Henry. Enver diz a David que nunca foi pago. Bashkim desaparece (“They never found a note, they never found a body”).",
+      "momento": "3º ato (aprox. min 95–99)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f50",
+      "tipo": "cena",
+      "descricao": "Desfecho. David conta a verdade a Iz e volta à massagem. Sai da AEY, e Efraim nega qualquer pagamento (a comparação da meia casa). Ralph media o encontro, e Efraim oferece 50 mil por ano durante quatro anos. David ameaça com as provas e revela a Ralph a reembalagem; a mediação era uma armação. C. J. Chivers, do New York Times, liga. Efraim diz que viu Scarface na TV na noite anterior, e David responde “Are you ever not acting, man?” e “Scarface wasn't even on TV last night.” Enver denuncia ao Pentágono porque Efraim nunca o pagou, e os dois são presos. Na lista de tarefas de Efraim estava escrito “Repackage Chinese ammo”. Efraim pega quatro anos de prisão, David sete meses de prisão domiciliar, e a AEY volta a poder concorrer em 2022.",
+      "momento": "3º ato (aprox. min 99–110)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f51",
+      "tipo": "cena",
+      "descricao": "Última cena. Henry recebe David: “If I wanted you dead, you'd already be dead.” Pede desculpas pela Albânia, agradece por David não citá-lo no depoimento e diz: “I'm not a bad man, but in certain situations, I have to ask myself, what would a bad man do?” David pergunta se o encontro no blackjack foi coincidência e o que houve com o motorista. Henry entrega uma maleta com parte do lucro do Afeganistão: “No more questions.”",
+      "momento": "Final (aprox. min 110–114)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=war-dogs",
+        "https://en.wikipedia.org/wiki/War_Dogs_(2016_film)"
+      ],
+      "confianca": "alta"
+    }
+  ],
+  "mitosAEvitar": [
+    "Não confundir com O Senhor das Armas (Lord of War, 2005), que já está no catálogo (src/data/sessoes/lord-of-war-2005.json). Lá o narrador é Yuri Orlov, e o texto do catálogo já usa o ângulo do narrador que vende para a plateia. Aqui o ângulo precisa ser outro.",
+    "“War is an economy” é da narração de David, não de Efraim. A fala de Efraim é outra: “this isn't about being pro-war [...] This is about being pro-money”. Não resumir como “não sou a favor da guerra, sou a favor do dinheiro” nem atribuir a David.",
+    "Iz não é esposa de David na tela. Wikipedia, Rolling Stone e Reelviews dizem namorada; a Variety diz noiva; o Salon diz esposa. A transcrição não mostra casamento: ela fala em “the man I'm having a baby with”. Usar Iz, companheira ou namorada.",
+    "Não fixar o ano em que a história começa. A Wikipedia abre o resumo em 2005, o Movie Mom fala em 2008, e a única data dita no filme é 8 de dezembro de 2007, a da primeira entrega ao Afeganistão (spoiler, f48).",
+    "A viagem de caminhão pela Jordânia e pelo Iraque é inventada ou adaptada de experiências do roteirista (Wikipedia, Salon). Henry Girard é personagem baseado em Heinrich Thomet (Wikipedia). Um terceiro sócio real foi fundido a David (só um comentário no MetaFilter). Tudo isso é bastidor e não entra no texto, nem para dizer que algo “aconteceu de verdade”.",
+    "O telejornal do final fala em munição “outdated, defective”, mas na tela o teste da Albânia mostra as balas funcionando (f43). Não afirmar que a munição era defeituosa. De todo modo, é final.",
+    "AEY não significa nada na tela (f37). Não inventar o significado da sigla.",
+    "O sobrenome do sócio aparece como Slutsky na transcrição e como Slutzky no elenco da Wikipedia. Conferir na ficha antes de citar; o texto pode dizer só Ralph.",
+    "As cartelas de capítulo estão confirmadas como recurso (Variety, Film Stage), mas só uma tem texto citado literalmente numa fonte (“When does telling the truth ever help anybody?”, Variety). Um resumo de busca atribuiu ao Movie Mom as cartelas “God bless Dick Cheney's America” e “That sounds illegal”, mas a frase não está na página baixada. Não usar essas duas como cartela.",
+    "A arma que Efraim usa na cena da maconha não aparece em nenhuma fonte consultada. Não dizer que é um AK.",
+    "A participação do David Packouz real como cantor no asilo (Wikipedia, sem crédito), a indicação de Jonah Hill ao Globo de Ouro, a bilheteria e o cartaz que imita o de Scarface são bastidor, prêmio ou divulgação. Não entram. O que está na tela é o quadro de Scarface no escritório (f13) e o presente com “The world is yours” (f46).",
+    "Os oficiais duplicados em Rock Island (f44) têm uma fonte só, o Movie Mom. A transcrição só sugere o efeito pela fala. Conferir no filme antes de usar.",
+    "Não reproduzir o termo ofensivo da comparação com a liga infantil (f16), nem as falas racistas da cena da maconha."
+  ],
+  "finalNaoRevelar": "A partir do embarque de David para a Albânia, nada pode ser revelado. Iz achar as fotos do Iraque e o dinheiro sob a pia e ir embora com Ella (f47). A munição ser chinesa, a reembalagem e a toalha (f48). A margem de 400% de Henry, Efraim tentar tirá-lo do negócio e de quem é a arma da abertura (f49). O sumiço de Bashkim, Enver sem pagamento, a saída de David, a mediação de Ralph como armação, a ligação do New York Times, “Are you ever not acting?”, as prisões e as penas (f50). A maleta de Henry e o blackjack que talvez não fosse acaso (f51). A abertura pode ser descrita como imagem (David espancado, arma na cabeça, quadro congelado), sem dizer quem manda bater nem por quê. O acordo de 70 para 30 (f46) pode ser citado como gesto, sem dizer o que acontece com ele depois.",
+  "pistasDeTese": [
+    "O vendedor é o mesmo, o comprador mudou. David abre o filme com um produto honesto que ninguém compra: o asilo acha 29 dólares demais para pele de 82 anos, e a narração conclui que ninguém liga para velhos. O Pentágono é o comprador oposto: “They don't want to, they have to”, e põe até as migalhas num site. A mentira a Iz só troca o cliente (lençóis para os militares). A comédia é a do vendedor fracassado que acha o único freguês que não pode dizer não. Fatos: f05, f06, f15, f16, f19, f39.",
+    "A guerra como inventário. A abertura recusa o soldado do Arkansas e vê 17.500 dólares de equipamento. A lista do Afeganistão é lida como estoque, a feira é Comic-Con com granadas, e a Albânia guarda munição em igreja, hospital e escola. A única vez que a guerra aparece em carne, um corpo num posto, Efraim pede calma. O filme quase nunca mostra quem recebe as armas (a polícia iraquiana e os afegãos são só nomes) e assim adota o ponto de vista de quem só vê planilha. Fatos: f03, f33, f39, f40, f43.",
+    "Todo mundo interpreta um filme de gângster. Efraim é quem o cliente quer: oficial do Exército ao telefone, cristão com filho doente para Santos, judeu observante para Ralph, durão em Vegas. Tem Scarface na parede, dá “The world is yours” de presente, e até o militar da jaula de dinheiro chama Saddam de padrinho. O próprio filme veste o figurino com congelamentos, rock e cartelas com as máximas de Efraim. A pergunta “Are you ever not acting?” fecha esse arco, mas é final; no texto, usar só a primeira metade. Fatos: f12, f13, f22, f27, f29, f31, f36, f46, f26, f50 (spoiler).",
+    "O contribuinte é a plateia. A abertura fala de quem paga (17.500 por soldado, 4,5 bilhões de ar-condicionado). A reforma pensada para nivelar o jogo dá troféu aos “war dogs”, e o lance 53 milhões abaixo faz o contribuinte, “for once”, fechar um bom negócio, consolo que a dupla responde mandando o contribuinte àquele lugar. A comédia faz torcer pelos dois contra o próprio bolso de quem assiste. Fatos: f03, f16, f21, f34, f45.",
+    "Mentir é o método da empresa, e a narração é uma versão. Efraim pergunta quando a verdade ajudou alguém, e o filme faz disso título de capítulo. David aplica o método em casa: lençóis, “nunca saímos do escritório”, café da manhã no hotel enquanto está num posto no Iraque. A própria narração se apresenta como traficante de armas e depois nega ser. “Everyone has their own version of a story” vale para o narrador também. Na ida de Iz embora, as fotos que o desmentem são as que ele mesmo posou (spoiler). Fatos: f02, f08, f19, f25, f26, f28, f33, f35, f47 (spoiler)."
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "slug": "the-devils-advocate-1997",
+  "titulo": "Advogado do Diabo",
+  "categoria": "Terror",
+  "linhasTitulo": 2,
+  "sessao": {
+    "data": "2026-12-19",
+    "hora": "20:30",
+    "sala": "Sala 24",
+    "salaUrl": "https://discord.gg/B5DKdJuuWc"
+  },
+  "filmes": [
+    {
+      "titulo": "Advogado do Diabo",
+      "tituloOriginal": "The Devil's Advocate",
+      "ano": 1997,
+      "direcao": "Taylor Hackford",
+      "duracao": 144,
+      "classificacao": "18",
+      "generos": [
+        "Terror",
+        "Suspense",
+        "Drama"
+      ],
+      "trailer": {
+        "youtube": "etrZJJC4ox8",
+        "canal": "Warner Bros. Rewind",
+        "idioma": "en",
+        "tituloVideo": "The Devil's Advocate - Trailer #1"
+      },
+      "tmdb": 1813,
+      "imdb": "tt0118971"
+    }
+  ],
+  "sinais": [
+    "terror",
+    "suspense",
+    "drama",
+    "perturbador",
+    "clássico",
+    "indicação-da-semana"
+  ],
+  "texto": {
+    "manchete": "O diabo paga o aluguel",
+    "leitura": "Kevin Lomax já ouvia júris por um furo na parede do banheiro antes de conhecer John Milton. No filme de Taylor Hackford, o diabo paga comida, aquecimento e aluguel, e ainda manda Kevin largar o caso Cullen para cuidar da mulher. Quem recusa a saída é o advogado.",
+    "descricao": "Um advogado da Flórida que nunca perdeu um caso vai trabalhar em Nova York para John Milton. O diabo paga as contas, e as escolhas ficam com Kevin.",
+    "notasHome": [
+      {
+        "rotulo": "Furo na parede",
+        "frase": "Kevin ouvia júris antes de ouvir o diabo"
+      },
+      {
+        "rotulo": "Quarto do bebê",
+        "frase": "Mary Ann agora pensa numa biblioteca"
+      },
+      {
+        "rotulo": "Caso Cullen",
+        "frase": "Milton oferece a saída, e Kevin fica"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Quinze minutos de recesso",
+        "frase": "Kevin entende quem é o cliente e ganha quinze minutos de recesso. Volta com o bilhete do porco gigante. Milton ainda nem apareceu."
+      },
+      {
+        "rotulo": "Cinco anos de escuta",
+        "frase": "No fórum de Duval, Kevin passou cinco anos ouvindo júris por um furo na parede do banheiro. Milton adora. O talento veio pronto."
+      },
+      {
+        "rotulo": "Pintado de branco",
+        "frase": "A firma mata com gentileza, diz Milton. O apartamento vem todo branco, para Mary Ann ver as paredes nuas antes de escolher a cor."
+      },
+      {
+        "rotulo": "Uma cabra no tribunal",
+        "frase": "Kevin livra Moyez comparando a cabra à circuncisão e ao vinho que vira sangue. A fé vira costume. O promotor não consegue falar."
+      },
+      {
+        "rotulo": "Verde institucional",
+        "frase": "O verde das paredes foi vetado por institucional demais. O quarto do bebê pode virar biblioteca jurídica, e Kevin chega tarde."
+      },
+      {
+        "rotulo": "A saída do caso Cullen",
+        "frase": "Milton manda Kevin largar o caso e cuidar da mulher doente. Kevin recusa: tem medo de odiá-la se ela melhorar. A escolha é dele."
+      }
+    ]
+  },
+  "creditos": {
+    "principais": [
+      {
+        "funcao": "Roteiro",
+        "nome": "Jonathan Lemkin & Tony Gilroy"
+      },
+      {
+        "funcao": "Obra original",
+        "nome": "Andrew Neiderman"
+      },
+      {
+        "funcao": "Fotografia",
+        "nome": "Andrzej Bartkowiak"
+      },
+      {
+        "funcao": "Música",
+        "nome": "James Newton Howard"
+      }
+    ],
+    "producao": [
+      {
+        "funcao": "Produção",
+        "nome": "Arnon Milchan"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Arnold Kopelson"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Anne Kopelson"
+      }
+    ],
+    "elenco": [
+      {
+        "funcao": "Kevin Lomax",
+        "nome": "Keanu Reeves"
+      },
+      {
+        "funcao": "John Milton",
+        "nome": "Al Pacino"
+      },
+      {
+        "funcao": "Mary Ann Lomax",
+        "nome": "Charlize Theron"
+      },
+      {
+        "funcao": "Eddie Barzoon",
+        "nome": "Jeffrey Jones"
+      },
+      {
+        "funcao": "Alice Lomax",
+        "nome": "Judith Ivey"
+      },
+      {
+        "funcao": "Christabella",
+        "nome": "Connie Nielsen"
+      }
+    ]
+  },
+  "imagens": {
+    "hero": {
+      "tmdb": "bHjrGR0Fzn4QEBhvjiwdyMPaYVH.jpg"
+    },
+    "cartaz": {
+      "tmdb": "u6gFTFI22YAnjoUCUyRveN48S06.jpg"
+    },
+    "direcao": {
+      "tmdb": "pBU2NhLupLmuqaKp3JfcFCrF7q5.jpg",
+      "recorte": {
+        "x": 0.12,
+        "y": 0,
+        "largura": 0.5,
+        "altura": 1
+      }
+    },
+    "cenas": [
+      {
+        "tmdb": "bHjrGR0Fzn4QEBhvjiwdyMPaYVH.jpg"
+      },
+      {
+        "tmdb": "pBU2NhLupLmuqaKp3JfcFCrF7q5.jpg"
+      },
+      {
+        "tmdb": "tfu9nWT1VpxF4lN8eLfKGNS51aa.jpg"
+      },
+      {
+        "tmdb": "1xnmUMFBQz3QQf0I67NVgkWBOYb.jpg"
+      },
+      {
+        "tmdb": "5qJ1TXmaEW2AZs2WGXbplg6auwC.jpg"
+      },
+      {
+        "tmdb": "uEQGNoXSostlkVqQp3ueusI4jtv.jpg"
+      },
+      {
+        "tmdb": "5qJ1TXmaEW2AZs2WGXbplg6auwC.jpg",
+        "recorte": {
+          "x": 0,
+          "y": 0.28,
+          "largura": 0.62,
+          "altura": 0.72
+        }
+      },
+      {
+        "tmdb": "uEQGNoXSostlkVqQp3ueusI4jtv.jpg",
+        "recorte": {
+          "x": 0,
+          "y": 0,
+          "largura": 0.5,
+          "altura": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "texto": {
+    "manchete": "Lençóis para os militares",
+    "leitura": "David começa vendendo lençóis de 400 fios a asilos, e o gerente acha 29 dólares demais para pele de 82 anos. O Pentágono não pode recusar e põe até migalhas num site. A Iz, ele diz que agora vende lençóis aos militares. Mente no produto e acerta o resto: só trocou de freguês.",
+    "descricao": "Dois amigos de Miami vendem armas pelo site de licitações do governo. A comédia faz do Pentágono o freguês que não pode dizer não.",
+    "notasHome": [
+      {
+        "rotulo": "Lençol de 400 fios",
+        "frase": "O asilo pode recusar, o Pentágono não"
+      },
+      {
+        "rotulo": "eBay da guerra",
+        "frase": "Até as migalhas valem milhões"
+      },
+      {
+        "rotulo": "Scarface na parede",
+        "frase": "Efraim vira quem cada um quer ver"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Soldado de 17.500 dólares",
+        "frase": "Onde se veria um rapaz do Arkansas cumprindo o dever, David vê capacete, colete e M16. Vê o preço: 17.500 dólares por soldado."
+      },
+      {
+        "rotulo": "Lagarto em caxemira",
+        "frase": "O asilo recusa lençol de 29 dólares: em pele de 82 anos, seria embrulhar lagarto em caxemira. Ninguém liga para velho, diz David."
+      },
+      {
+        "rotulo": "Troféu para todo mundo",
+        "frase": "O Pentágono não quer comprar de Efraim, tem de comprar: a regra nova dá troféu pequeno a todo mundo, como na liga infantil."
+      },
+      {
+        "rotulo": "Fornecedor no Paquistão",
+        "frase": "Iz é contra a guerra e tem dois primos no Iraque. Para ela, David vende lençóis aos militares e liga à noite para o Paquistão."
+      },
+      {
+        "rotulo": "Nem saímos do escritório",
+        "frase": "Pego na mentira, David garante que não tocam nem veem as armas e nem saem do escritório. Efraim interrompe: ele tem passaporte?"
+      },
+      {
+        "rotulo": "53 milhões abaixo",
+        "frase": "O lance sai 53 milhões abaixo do rival. Um se consola: o contribuinte enfim faz bom negócio. O outro responde com um palavrão."
+      }
+    ]
+  },
+  "mudancas": [
+    {
+      "campo": "descricao",
+      "antes": "Dois amigos de Miami vendem armas ao Pentágono pelo site de licitações. A comédia trata a guerra como o freguês que não pode dizer não.",
+      "depois": "Dois amigos de Miami vendem armas pelo site de licitações do governo. A comédia faz do Pentágono o freguês que não pode dizer não.",
+      "motivo": "Quem não pode recusar é o Pentágono (“They don't want to, they have to”, f16), não a guerra. E “trata a guerra como” repetia a forma de uma frase de O Senhor das Armas (“A montagem trata guerra como abertura de mercado”). Tinha 135 caracteres; ficou com 130. “Do governo” segue a fala: “The government had a public website”."
+    },
+    {
+      "campo": "notasHome[2].frase",
+      "antes": "Efraim vira quem o cliente quer ver",
+      "depois": "Efraim vira quem cada um quer ver",
+      "motivo": "A narração diz “who someone wanted him to be” (f22), e o exemplo da cena é Ralph, sócio e financiador, não cliente. Dos fatos de apoio, só Santos (f27) é cliente; em f12 Efraim engana um concorrente. “Cada um” cobre os três. Também tira um “cliente” a mais, palavra-chave do texto de O Senhor das Armas (“Você é o cliente”). Tinha 35 caracteres; ficou com 33, soma das notas 99."
+    },
+    {
+      "campo": "leituras[0].frase",
+      "antes": "Onde se veria um rapaz do Arkansas cumprindo o dever, David vê capacete, colete e M16. Soma tudo: 17.500 dólares por soldado.",
+      "depois": "Onde se veria um rapaz do Arkansas cumprindo o dever, David vê capacete, colete e M16. Vê o preço: 17.500 dólares por soldado.",
+      "motivo": "A narração não soma: repete “I see” e diz “I see $17,500. That's what it costs to outfit one American soldier”. “Soma tudo” também ecoava a primeira leitura de O Senhor das Armas (“Yuri abre o filme fazendo contas para você”). O “Vê o preço” segue a anáfora da fala. Tinha 125 caracteres; ficou com 126."
+    },
+    {
+      "campo": "leituras[4].frase",
+      "antes": "Pego na mentira, David jura que não tocam nem veem as armas e nem saem do escritório. Na mesma hora, Efraim pede o passaporte.",
+      "depois": "Pego na mentira, David garante que não tocam nem veem as armas e nem saem do escritório. Efraim interrompe: ele tem passaporte?",
+      "motivo": "Efraim não pede o passaporte: pergunta se David tem um (“David, do you have a passport?”), logo depois de “Hey, sorry to interrupt”. “Jura” virou “garante”, porque David afirma (“What we do is perfectly legal”), não jura. A interrupção mantém o efeito de “na mesma hora”. Tinha 126 caracteres; ficou com 127."
+    },
+    {
+      "campo": "leituras[5].frase",
+      "antes": "O lance sai 53 milhões abaixo do rival, e o contribuinte enfim faz bom negócio na guerra. A dupla responde com um palavrão.",
+      "depois": "O lance sai 53 milhões abaixo do rival. Um se consola: o contribuinte enfim faz bom negócio. O outro responde com um palavrão.",
+      "motivo": "Quem diz que o contribuinte “for once” faz bom negócio é um dos dois (“Look at the bright side”), e o palavrão contra o contribuinte vem do outro. “A dupla responde” punha o consolo na boca de um terceiro. A transcrição não marca quem fala cada linha, e a frase nova não atribui. “Na guerra” saiu: a fala diz “on a defense contract”. Tinha 123 caracteres; ficou com 126."
+    }
+  ],
+  "conferidos": [
+    {
+      "campo": "manchete",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “we'd now be selling sheets to the free-spending, overfunded U.S. Military”. Wikipedia en (lençóis para asilos). f19."
+    },
+    {
+      "campo": "leitura",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “Egyptian cotton, 400 thread count”, “at $29 per unit”, “It seems excessive”, “the skin on an 82-year-old man”; “They don't want to, they have to”; “a public website containing every military contract”, “crumbs are worth millions”; a mentira a Iz troca “penny-pinching retirement homes” por “the free-spending, overfunded U.S. Military”. Wikipedia en: elenco com “Hilldale Home Manager” (o gerente). f06, f15, f16, f19. Nenhum termo para a relação de Iz com David."
+    },
+    {
+      "campo": "descricao",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): FedBizOpps, “The government had a public website containing every military contract currently up for bidding”; “They don't want to, they have to”. Wikipedia en: Miami; Variety (amigo de yeshiva). f05, f15, f16."
+    },
+    {
+      "campo": "notasHome[0]",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): o gerente recusa os lençóis (“Would you wrap a lizard in cashmere?”); “They don't want to, they have to”. f06, f16."
+    },
+    {
+      "campo": "notasHome[1]",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “Think eBay, but for war.”; “when you're dealing with the Pentagon, crumbs are worth millions”. Variety, Wikipedia en, Film Stage. f15."
+    },
+    {
+      "campo": "notasHome[2]",
+      "fonte": "Variety: “a poster on his office wall of Al Pacino in ‘Scarface’”; Little White Lies. Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “He would figure out who someone wanted him to be and he would become that person” (cena de Ralph); Lindsey Michaels ao telefone; “from one Christian to another” para Santos. f12, f13, f22, f27."
+    },
+    {
+      "campo": "leituras[0]",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “A kid from Arkansas doing his patriotic duty”, “I see a helmet, fire-retardant gloves, body armor, and an M16. I see $17,500. That's what it costs to outfit one American soldier.” Movie Mom. f03."
+    },
+    {
+      "campo": "leituras[1]",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “$29 per unit”, “82-year-old man”, “like wrapping a lizard in cashmere”, “No one really cares about old people.” Wikipedia en, Variety. f06."
+    },
+    {
+      "campo": "leituras[2]",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “They don't want to, they have to”; a liga infantil e o troféu pequeno para todos; “Bush started this initiative to level the playing field”. Variety, Movie Mom, Salon. f16. O termo ofensivo da fala não foi reproduzido."
+    },
+    {
+      "campo": "leituras[3]",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “Iz hated the war. She had two cousins serving in Iraq.”; “in the middle of the night we'd be back in the office”; “I told Iz we were doing conference calls with sheet suppliers in Pakistan.” Wikipedia en. f18, f19."
+    },
+    {
+      "campo": "leituras[4]",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “You told me you guys were selling bed sheets”; “We don't touch the guns, we don't see the guns. We never even leave the office.”; “Hey, sorry to interrupt [...] David, do you have a passport?” Wikipedia en. f28. Sem spoiler: é a ida à Jordânia, no meio do 2º ato."
+    },
+    {
+      "campo": "leituras[5]",
+      "fonte": "Transcrição springfieldspringfield (cópia em textos-fontes/ss.txt): “You guys came in $53 million lower than the nearest competition”; “Look at the bright side. For once, the American taxpayer is getting a good deal on a defense contract.”; “Man, fuck the American taxpayer.” Wikipedia en. f45. Nada dos oficiais duplicados (f44)."
+    },
+    {
+      "campo": "nomes",
+      "fonte": "verificacao.json, propostaFinal (gravado às 10:38 de 10/12/2026): Efraim Diveroli, David Packouz e Iz confirmados (Metacritic e transcrição). O texto usa só David, Efraim e Iz. Ella, Ralph, Henry Girard, Santos, Marlboro, Bashkim e Enver não aparecem no texto. A relação de Iz com David não é nomeada em nenhum campo."
+    }
+  ]
+}

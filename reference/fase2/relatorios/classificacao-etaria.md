@@ -1,6 +1,6 @@
-# Classificação etária dos 26 filmes
+# Classificação etária dos 33 filmes
 
-Consulta feita em 08/11/2026. O campo `classificacao` de cada filme em `src/data/sessoes/<slug>.json` é a idade recomendada (L, 10, 12, 14, 16 ou 18) e aparece na ficha da sessão como "Classificação etária: 16 anos". Não é nota, estrela nem avaliação crítica. Desde esta rodada o campo é obrigatório, e nenhum dos 26 filmes está sem valor.
+Consulta feita em 08/11/2026 para os 26 primeiros filmes e em 09 e 10/12/2026 para os sete cadastrados em 10/12/2026 (linhas 27 a 33). O campo `classificacao` de cada filme em `src/data/sessoes/<slug>.json` é a idade recomendada (L, 10, 12, 14, 16 ou 18) e aparece na ficha da sessão como "Classificação etária: 16 anos". Não é nota, estrela nem avaliação crítica. Desde esta rodada o campo é obrigatório, e nenhum dos 33 filmes está sem valor.
 
 ## Critério
 
@@ -11,14 +11,14 @@ Consulta feita em 08/11/2026. O campo `classificacao` de cada filme em `src/data
 5. Selo com a letra A na frente (A14, A16, A18) é autoclassificação da plataforma. O número sem a letra vem do Ministério da Justiça, como explica a central de ajuda da HBO Max: [Classificações de conteúdo na HBO Max](https://help.hbomax.com/br/Answer/Detail/000002586). Esses selos aparecem aqui como indicação da plataforma.
 
 Como foi feito:
-- O IMDb (seção Certificações do guia dos pais, entrada Brazil) foi lido no navegador para os 26 filmes.
+- O IMDb (seção Certificações do guia dos pais, entrada Brazil) foi lido no navegador para os 26 filmes de 08/11/2026. Nos sete de 10/12/2026 ele devolveu 403 à pesquisa sem navegador e não entra nas linhas.
 - As outras fontes foram procuradas por agentes independentes. Cada página foi aberta e conferida por um segundo verificador, que tentou refutar o valor e a identidade do filme.
 - As fontes das quatro mudanças foram abertas de novo antes da troca.
 - O DOU não pôde ser consultado nesta rodada: o navegador do app recusa o in.gov.br, e o Chrome estava desconectado. As portarias já registradas foram mantidas e não foram reabertas.
 
 ## Valores e fontes
 
-País: Brasil em todas as linhas. Consulta: 08/11/2026 em todas as linhas. O IMDb de cada filme está em `https://www.imdb.com/title/<id>/parentalguide/`, seção Certificações.
+País: Brasil em todas as linhas. Consulta: 08/11/2026 nas linhas 1 a 26 e 09 ou 10/12/2026 nas linhas 27 a 33. O IMDb de cada filme está em `https://www.imdb.com/title/<id>/parentalguide/`, seção Certificações.
 
 | # | Filme | Valor | Fonte principal | Modalidade | Confirmam | Divergem |
 |---:|---|---|---|---|---|---|
@@ -48,6 +48,13 @@ País: Brasil em todas as linhas. Consulta: 08/11/2026 em todas as linhas. O IMD
 | 24 | Eles Vivem (1988) | **14**, era vazio | [Instituto Moreira Salles](https://ims.com.br/filme/eles-vivem/) | Exibição em DCP | Apple TV (A14), JustWatch, TMDB (cinema, 1989), IMDb | |
 | 25 | Entrevista com o Demônio (2023) | 16 | Portaria 1.096/2024 (DOU, 05/06/2024; no DOU, a página leva o título da 1.083, primeira do bloco): [DOU](https://www.in.gov.br/web/dou/-/portaria-cpcind/senajus/mjsp-n-1.083-de-4-de-junho-de-2024-563694657) | Cinema, Diamond Films | Netflix, Apple TV, AdoroCinema, IMDb | |
 | 26 | Rocky: Um Lutador (1976) | **12**, era vazio | [Apple TV](https://tv.apple.com/br/movie/rocky/umc.cmc.s32qp1txtrpzqz861on1fjot), "12" sem a letra A | Loja digital | [Claro tv+](https://www.claro.com.br/tv-por-assinatura/programacao/grade/programa/amc-hd/1-1619/rocky-um-lutador/1-807573) (canal AMC), JustWatch, TMDB (cinema, 1977), IMDb | |
+| 27 | Advogado do Diabo (1997) | 18 | [Prime Video](https://www.primevideo.com/-/pt/detail/0U43X4HH2Q1YGFIM6H9S4YEMBU), "18" sem a letra A | Loja digital | HBO Max (18, sem a letra A) | JustWatch 16, sem dizer a origem. Apple TV "AL", autoclassificação, com os avisos de violência e conteúdo sexual na mesma linha. Ficou 18, o valor das fontes sem a letra A |
+| 28 | Sisu: Uma História de Determinação (2022) | 16 | [Netflix](https://www.netflix.com/br/title/81680788), selo A16 | Streaming; indicação da plataforma, sem estreia em cinema no Brasil achada | Apple TV (A16), JustWatch | Um blog de 12/12/2025 fala em 18 no Prime Video; a página brasileira do Prime Video não foi achada para conferir o selo |
+| 29 | A Origem (2010) | 14 | [Prime Video](https://www.primevideo.com/-/pt/detail/0FFJSDLK6HUWC5T8XJUQODMFJ3), "14" sem a letra A | Loja digital | Apple TV (A14), TMDB (cinema, 2010), JustWatch | |
+| 30 | Cães de Guerra (2016) | 16 | [Netflix](https://www.netflix.com/br/title/80080359), "16" sem a letra A | Streaming | AdoroCinema (cinema, 2016), Claro tv+, Apple TV (A16), Omelete | |
+| 31 | Efeito Borboleta (2004) | 16 | [Apple TV](https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo), "16" sem a letra A | Loja digital, versão de cinema (113 min) | Netflix, AdoroCinema (cinema, 2004), JustWatch | A versão do diretor, com outro final, não tem idade publicada |
+| 32 | Onde os Fracos Não Têm Vez (2007) | 16 | [Netflix](https://www.netflix.com/br/title/70071613), "16" sem a letra A | Streaming | Prime Video (16, sem a letra A), AdoroCinema (cinema), Apple TV (A16), Papo de Cinema, JustWatch | |
+| 33 | Demolição (2015) | 16 | [HBO Max](https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760), "16" sem a letra A | Streaming e loja digital; sem estreia em cinema no Brasil (DVD em 2016) | Prime Video (16, sem a letra A), Netflix, Apple TV (A16), JustWatch | |
 
 Na sessão dupla, cada filme guarda a própria classificação no dado. A ficha mostra uma linha só quando as duas idades são iguais, como agora (18 e 18), e uma linha por filme quando forem diferentes.
 
@@ -77,6 +84,10 @@ O 18 do Centro Cultural São Paulo é uma corroboração fraca: a mesma mostra d
 **Decisão.** O catálogo não diz qual cópia a sessão vai exibir, e nenhuma portaria do DOU pôde ser consultada nesta rodada. O único 16 ligado a uma versão é o do relançamento de 2013, informado pela imprensa, e o TMDB põe em dúvida se essa cópia era completa. Sem determinar a versão, vale a indicação mais restritiva entre as fontes brasileiras confiáveis.
 
 O valor é **18**, como indicação da Apple TV Brasil (selo A18, autoclassificação da plataforma). Não é classificação oficial do Ministério da Justiça. Se a sessão usar a cópia restaurada e aparecer uma portaria dessa versão com 16, basta trocar o valor no JSON.
+
+## Filmes cadastrados em 10/12/2026
+
+Nenhum dos sete tem portaria vista. Em 09 e 10/12/2026 o in.gov.br redirecionou toda busca do DOU para a página inicial da Imprensa Nacional, inclusive a página de uma portaria já conhecida, usada como controle. Por isso não dá para dizer que as portarias não existem. Os valores vêm de plataformas brasileiras, com pelo menos duas fontes do filme certo em cada linha, e são indicação dessas plataformas, não classificação oficial. Seis valores saem de selos sem a letra A; o de Sisu é o selo A16 das duas plataformas que mostram o filme. Se o DOU voltar a responder, buscar cada título em português e em inglês com o nome da direção. Fichas completas em `sessoes-2026-12/`, nesta pasta.
 
 ## Fontes que não serviram
 

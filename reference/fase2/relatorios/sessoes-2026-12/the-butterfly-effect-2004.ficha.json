@@ -1,0 +1,413 @@
+{
+  "proposta": {
+    "titulo": "Efeito Borboleta",
+    "tituloOriginal": "The Butterfly Effect",
+    "ano": 2004,
+    "direcao": "Eric Bress & J. Mackye Gruber",
+    "direcaoCurta": "Bress & Gruber",
+    "duracao": 113,
+    "classificacao": "16",
+    "generos": ["Ficção Científica", "Suspense", "Drama"],
+    "categoria": "Ficção Científica",
+    "sinais": ["ficção-científica", "suspense", "drama", "perturbador", "indicação-da-semana"],
+    "tmdb": 1954,
+    "imdb": "tt0289879",
+    "trailer": {
+      "youtube": "kkWQLjI2rAU",
+      "canal": "Rotten Tomatoes Classic Trailers",
+      "idioma": "en",
+      "tituloVideo": "The Butterfly Effect (2004) Trailer #1"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Eric Bress & J. Mackye Gruber" },
+        { "funcao": "Fotografia", "nome": "Matthew F. Leonetti" },
+        { "funcao": "Música", "nome": "Michael Suby" },
+        { "funcao": "Montagem", "nome": "Peter Amundson" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Chris Bender" },
+        { "funcao": "Produção", "nome": "A.J. Dix" },
+        { "funcao": "Produção", "nome": "Anthony Rhulen" },
+        { "funcao": "Produção", "nome": "J.C. Spink" }
+      ],
+      "elenco": [
+        { "funcao": "Evan Treborn", "nome": "Ashton Kutcher" },
+        { "funcao": "Kayleigh Miller", "nome": "Amy Smart" },
+        { "funcao": "George Miller", "nome": "Eric Stoltz" },
+        { "funcao": "Tommy Miller", "nome": "William Lee Scott" },
+        { "funcao": "Lenny Kagan", "nome": "Elden Henson" },
+        { "funcao": "Andrea Treborn", "nome": "Melora Walters" }
+      ]
+    }
+  },
+  "propostaAvisos": [
+    "TRAILER PROVISÓRIO. Nenhum trailer de canal da distribuidora brasileira (Europa Filmes, 2004), do dono atual (Warner Bros./New Line) ou das plataformas que têm o filme no Brasil foi achado. O vídeo da proposta é do Rotten Tomatoes Classic Trailers, canal verificado da Fandango, que o papel classifica como agregador e manda deixar fora. Ficou na proposta só para o JSON não quebrar o build (o campo trailer é obrigatório). Depende do proprietário: aceitar a exceção ou indicar outro caminho. Detalhes em trailer.",
+    "Duração e classificação valem para a versão de cinema (113 min). Existe a versão do diretor, de cerca de 120 min e com outro final; se a sessão usar essa cópia, a duração muda e a classificação 16 não foi conferida para ela.",
+    "direcaoCurta: \"Eric Bress & J. Mackye Gruber\" tem 29 caracteres, acima de 26. A proposta segue o precedente \"Bettinelli-Olpin & Gillett\", só com sobrenomes.",
+    "O TMDB recusou todas as páginas com o desafio \"Just a moment... Checking your browser\" (403), que não foi contornado. O id 1954 vem do Wikidata (P4947) e não foi conferido na página do TMDB.",
+    "No elenco, a proposta usa o campo funcao para o personagem, como nos JSON de sessão já publicados; no corpo desta ficha o campo se chama personagem, como na ficha de Rocky."
+  ],
+  "slug": "the-butterfly-effect-2004",
+  "sessao": {
+    "data": "2027-01-16",
+    "diaDaSemana": "sábado",
+    "hora": "20:30",
+    "sala": "Sala 24",
+    "nota": "Data informada pelo coordenador. 16/01/2027 cai num sábado."
+  },
+  "consulta": "Pesquisa sem navegador, por curl e fetch do Node, entre 09 e 10/12/2026 (data de referência da tarefa: 09/12/2026). O IMDb não foi consultado (devolve 403 para curl). O TMDB devolveu 403 com desafio de navegador em todas as tentativas e não foi contornado.",
+  "tituloBrasil": {
+    "valor": "Efeito Borboleta",
+    "confere": true,
+    "fontes": [
+      "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+      "https://www.wikidata.org/wiki/Q221109",
+      "https://www.adorocinema.com/filmes/filme-44449/",
+      "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo",
+      "https://www.netflix.com/br/title/60033299",
+      "https://www.justwatch.com/br/filme/efeito-borboleta"
+    ],
+    "nota": "É o título de lançamento no Brasil: título-br da Wikipedia pt, rótulo pt-br do Wikidata, AdoroCinema (distribuidora Europa Filmes), Apple TV Brasil e JustWatch BR. A Netflix Brasil escreve \"Efeito borboleta\", com b minúsculo; recomendo a forma com maiúscula, que é a das demais fontes. Portugal usa o mesmo título (Wikipedia pt, título-pt). São 16 caracteres, então não precisa de tituloCurto."
+  },
+  "tituloOriginal": "The Butterfly Effect",
+  "tmdb": {
+    "valor": 1954,
+    "fontes": ["https://www.wikidata.org/wiki/Q221109"],
+    "nota": "Fonte única: Wikidata P4947, com duas referências. A página https://www.themoviedb.org/movie/1954 devolveu 403 (\"Just a moment... Checking your browser\") em 09 e 10/12/2026. Conferir no TMDB quando a página abrir; o papel de imagens vai precisar do TMDB de qualquer forma."
+  },
+  "imdb": {
+    "valor": "tt0289879",
+    "fontes": [
+      "https://www.wikidata.org/wiki/Q221109",
+      "https://www.boxofficemojo.com/title/tt0289879/",
+      "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738"
+    ],
+    "nota": "Wikidata P345, a URL do Box Office Mojo (que usa o id do IMDb) e o modelo {{IMDb title|0289879}} da Wikipedia en."
+  },
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Butterfly_Effect",
+  "pais": "Estados Unidos",
+  "paisFontes": [
+    "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+    "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+    "https://www.wikidata.org/wiki/Q221109",
+    "https://www.adorocinema.com/filmes/filme-44449/",
+    "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+  ],
+  "idiomaOriginal": "Inglês",
+  "idiomaFontes": [
+    "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+    "https://www.wikidata.org/wiki/Q221109",
+    "https://www.adorocinema.com/filmes/filme-44449/",
+    "https://www.netflix.com/br/title/60033299",
+    "https://www.bbfc.co.uk/release/the-butterfly-effect-q29sbgvjdglvbjpwwc0zndgymzy"
+  ],
+  "ano": {
+    "recomendado": 2004,
+    "estreiaMundial": "2004-01-17",
+    "ondeEstreou": "Festival de Sundance de 2004 (Park City, Utah).",
+    "lancamentoComercial": "2004-01-23, lançamento amplo nos Estados Unidos pela New Line Cinema",
+    "lancamentoBrasil": "2004-07-23 segundo o AdoroCinema (\"23 de julho de 2004, No cinema\"), distribuidora Europa Filmes; o Box Office Mojo dá 23/07/2005",
+    "anoTmdb": null,
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+      "https://www.wikidata.org/wiki/Q221109",
+      "https://www.indiewire.com/news/general-news/ipop-at-the-sundance-film-festival-volume-7-79191/",
+      "https://www.boxofficemojo.com/title/tt0289879/",
+      "https://www.adorocinema.com/filmes/filme-44449/",
+      "https://www.bbfc.co.uk/release/the-butterfly-effect-q29sbgvjdglvbjpwwc0zndgymzy"
+    ],
+    "nota": "Pelo critério do catálogo, vale a primeira exibição pública, festival incluído: Sundance, 17/01/2004. A data está na Wikipedia en (seção Release, citando a IndieWire) e no Wikidata (P577 com qualificador \"2004 Sundance Film Festival\", sem referência). A IndieWire de 22/01/2004 confirma que o filme e o elenco estavam em Sundance, mas não dá o dia da sessão; o dia 17 tem, na prática, uma fonte só. O ano não muda por nenhum caminho: o festival de 2004 aconteceu em janeiro de 2004, e o lançamento amplo nos EUA foi em 23/01/2004 (Wikipedia en, Wikidata, Box Office Mojo). O Box Office Mojo dá como data mais antiga 22/01/2004. O Brasil recebeu o filme em julho de 2004. Atenção: o BBFC classificou a cópia de cinema em 20/08/2003 (Icon Film Distribution) e registra \"Production year 2003\". Não achei nenhuma exibição pública em 2003; classificação prévia não é exibição. O ano do TMDB não foi lido (página bloqueada). Recomendo 2004, o ano do slug."
+  },
+  "direcao": {
+    "valor": "Eric Bress & J. Mackye Gruber",
+    "direcaoCurta": "Bress & Gruber",
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+      "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+      "https://www.wikidata.org/wiki/Q221109",
+      "https://www.boxofficemojo.com/title/tt0289879/credits/",
+      "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+      "https://www.netflix.com/br/title/60033299",
+      "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo",
+      "https://www.bbfc.co.uk/release/the-butterfly-effect-q29sbgvjdglvbjpwwc0zndgymzy"
+    ],
+    "nota": "Todas as fontes trazem os dois diretores, nesta ordem: Eric Bress primeiro. A única exceção é a página da versão do diretor no BBFC, que lista só Eric Bress. \"Eric Bress & J. Mackye Gruber\" tem 29 caracteres, acima do limite de 26, então precisa de direcaoCurta. Recomendo \"Bress & Gruber\" (14), pelo precedente \"Bettinelli-Olpin & Gillett\": sobrenomes diferentes, só os sobrenomes. A forma \"Cameron & Colin Cairnes\" só funciona com sobrenome comum. Alternativa: \"Eric Bress & Mackye Gruber\" (26, no limite), mas tira o \"J.\", que faz parte do nome creditado; não recomendo."
+  },
+  "duracao": {
+    "recomendado": 113,
+    "porFonte": [
+      { "fonte": "Wikipedia en (infobox, citando o Box Office Mojo)", "minutos": 113, "url": "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738" },
+      { "fonte": "Wikipedia pt", "minutos": 113, "url": "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910" },
+      { "fonte": "Wikidata P2047", "minutos": 113, "url": "https://www.wikidata.org/wiki/Q221109" },
+      { "fonte": "Box Office Mojo (1 hr 53 min)", "minutos": 113, "url": "https://www.boxofficemojo.com/title/tt0289879/" },
+      { "fonte": "AdoroCinema (1h 53min)", "minutos": 113, "url": "https://www.adorocinema.com/filmes/filme-44449/" },
+      { "fonte": "Apple TV Brasil (1h53min)", "minutos": 113, "url": "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo" },
+      { "fonte": "JustWatch BR (1h 53min)", "minutos": 113, "url": "https://www.justwatch.com/br/filme/efeito-borboleta" },
+      { "fonte": "BBFC, cópia de cinema classificada em 20/08/2003 (Icon Film Distribution): 113m 28s", "minutos": 113, "url": "https://www.bbfc.co.uk/release/the-butterfly-effect-q29sbgvjdglvbjpwwc0zndgymzy" },
+      { "fonte": "BBFC, streaming HBO Max classificado em 10/09/2026: 108m 55s (aceleração PAL; o cabeçalho da página dá \"Approx. running minutes 109m\")", "minutos": 109, "url": "https://www.bbfc.co.uk/release/the-butterfly-effect-q29sbgvjdglvbjpwwc0zndgymzy" },
+      { "fonte": "BBFC, versão do diretor em mídia física e streaming, 04/08/2004: 114m 58s em PAL; em 24 quadros dá cerca de 119m 47s (cálculo meu)", "minutos": 120, "url": "https://www.bbfc.co.uk/release/the-butterfly-effect-directors-cut-q29sbgvjdglvbjpwwc0xmdi3mzu2" }
+    ],
+    "nota": "Recomendo 113, a versão de cinema. É o valor de Wikipedia en e pt, Wikidata, Box Office Mojo, AdoroCinema, Apple TV Brasil e JustWatch BR, e a medição do BBFC da cópia de cinema (113m 28s). Os 108m 55s e 108m 56s do BBFC são cópias de vídeo com aceleração PAL (113m 28s × 24/25 = 108m 55s) e não se aplicam. A versão do diretor é outra montagem, com outro final (Wikipedia en, seção Alternative endings): 114m 58s em PAL no BBFC, cerca de 120 min em 24 quadros. A Netflix Brasil não mostra a duração na página pública, então não sei qual versão ela exibe."
+  },
+  "classificacao": {
+    "valor": "16",
+    "fontePrincipal": "Apple TV Brasil, https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo",
+    "modalidade": "Loja digital. A página mostra \"Classificação 16\", sem a letra A (selo rating--br_movies_16), com os avisos \"Violência Extrema, Violência, Conteúdo Sexual, Drogas\". A página indica o filme pelo canal Prime Video.",
+    "dataConsulta": "10/12/2026",
+    "confirmam": [
+      "Netflix Brasil, https://www.netflix.com/br/title/60033299: \"Efeito borboleta 2004 16 Suspense\", certificationValue \"16\"; elenco Ashton Kutcher, Amy Smart, Eric Stoltz; direção Eric Bress e J. Mackye Gruber. Filme certo.",
+      "AdoroCinema, https://www.adorocinema.com/filmes/filme-44449/: \"Não recomendado para menos de 16 anos\"; página do lançamento em cinema de 23/07/2004, distribuidora Europa Filmes. Filme certo (direção, elenco, título original).",
+      "JustWatch BR, https://www.justwatch.com/br/filme/efeito-borboleta: \"Classificação de idade 16\". Agregador; só reforça."
+    ],
+    "divergem": [],
+    "dou": "Tentativa em 10/12/2026 pela busca do in.gov.br (https://www.in.gov.br/consulta/-/buscar/dou?q=...&s=todos&exactDate=all) com \"Efeito Borboleta\", \"The Butterfly Effect\", \"Mackye Gruber\" e o controle \"Late Night With The Devil\". Todas as buscas, e também a URL conhecida da Portaria 1.083/2024 (Entrevista com o Demônio), responderam 302 para https://www.gov.br/imprensanacional/pt-br, a página inicial da Imprensa Nacional. Repeti uma vez com user agent de navegador: mesmo resultado. Como nem o controle abriu, não houve consulta ao DOU; não dá para afirmar que não existe portaria. O portal do ClassInd não foi tentado: em novembro, a API de consulta já respondia com o login do SSO.",
+    "naoSeAplicam": "R nos Estados Unidos (Box Office Mojo). As classificações do BBFC para o Reino Unido.",
+    "nota": "Sem portaria consultável, vale a classificação publicada para o Brasil em fonte pública sem login. As três fontes brasileiras que mostram o filme certo dão 16, e nenhuma dá outro valor. O 16 da Apple TV não tem a letra A, então não é autoclassificação da plataforma. Ressalva: as fontes não dizem de qual versão é o 16. A duração da Apple TV (1h53min) indica a versão de cinema."
+  },
+  "generos": ["Ficção Científica", "Suspense", "Drama"],
+  "categoria": "Ficção Científica",
+  "sinais": ["ficção-científica", "suspense", "drama", "perturbador", "indicação-da-semana"],
+  "generosNota": "Por fonte: Wikipedia en, \"science fiction thriller\"; Wikipedia pt, suspense, drama e ficção científica; Wikidata, ficção científica, fantasia, thriller policial, drama e thriller psicológico; Box Office Mojo, Drama, Sci-Fi e Thriller; BBFC, Drama, Science Fiction e Thriller; AdoroCinema, Drama e Fantasia; Netflix Brasil, ficção científica e suspense; Apple TV Brasil, Suspense e Ficção científica; JustWatch BR, Drama, Mistério & Thriller e Ficção Científica. Recomendo Ficção Científica, Suspense e Drama, todos do vocabulário do catálogo: \"Suspense\" é a palavra que as plataformas brasileiras usam para thriller. Categoria Ficção Científica, o gênero principal da Wikipedia en, da Netflix e da Apple TV. Sinais: ficção-científica, suspense e drama seguem os gêneros. \"perturbador\" se apoia nos avisos do BBFC (abuso sexual infantil, violência forte, \"psychological horror\" na cópia de cinema) e nas etiquetas da Netflix Brasil (\"Sinistro, Psicológico\"). Alternativas: o gênero \"Suspense Psicológico\", que já existe no catálogo (Wikidata e categorias da Wikipedia en usam \"psychological thriller\"), e o sinal \"cult\", que não pesquisei e por isso não proponho.",
+  "principais": [
+    {
+      "funcao": "Roteiro",
+      "nome": "Eric Bress & J. Mackye Gruber",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+        "https://www.wikidata.org/wiki/Q221109",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ],
+      "nota": "Roteiro original. Os dois escreveram o roteiro em 1998 com o título The Blackouts (Wikipedia en, seção Development). O romance de James Swallow (Black Flame) é uma novelização posterior ao roteiro, não obra de origem. Por isso não há Obra original e a vaga de Montagem fica. São 29 caracteres, dentro do limite de 37. Não vi a cartela da tela; a ordem Bress, Gruber é a de todas as fontes."
+    },
+    {
+      "funcao": "Fotografia",
+      "nome": "Matthew F. Leonetti",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+        "https://www.wikidata.org/wiki/Q221109",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/"
+      ]
+    },
+    {
+      "funcao": "Música",
+      "nome": "Michael Suby",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+        "https://www.wikidata.org/wiki/Q221109",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ]
+    },
+    {
+      "funcao": "Montagem",
+      "nome": "Peter Amundson",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+        "https://www.wikidata.org/wiki/Q221109",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/"
+      ],
+      "nota": "A página de créditos do AdoroCinema não lista montagem."
+    }
+  ],
+  "producao": [
+    {
+      "funcao": "Produção",
+      "nome": "Chris Bender",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/",
+        "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "A.J. Dix",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/",
+        "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ],
+      "nota": "O AdoroCinema não lista A.J. Dix."
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Anthony Rhulen",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/",
+        "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "J.C. Spink",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/",
+        "https://pt.wikipedia.org/w/index.php?title=Efeito_Borboleta_(filme)&oldid=72818910",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ],
+      "nota": "Grafia: \"J.C. Spink\" no Box Office Mojo, no AdoroCinema e no link da Wikipedia en; \"JC Spink\" no texto do infobox da Wikipedia en; \"J. C. Spink\" na Apple TV. Recomendo \"J.C. Spink\", a forma de A.J. Dix na mesma lista."
+    }
+  ],
+  "elenco": [
+    {
+      "personagem": "Evan Treborn",
+      "nome": "Ashton Kutcher",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/"
+      ]
+    },
+    {
+      "personagem": "Kayleigh Miller",
+      "nome": "Amy Smart",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/"
+      ]
+    },
+    {
+      "personagem": "George Miller",
+      "nome": "Eric Stoltz",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ]
+    },
+    {
+      "personagem": "Tommy Miller",
+      "nome": "William Lee Scott",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo"
+      ]
+    },
+    {
+      "personagem": "Lenny Kagan",
+      "nome": "Elden Henson",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/"
+      ],
+      "nota": "A Apple TV Brasil escreve \"Lenny Treborn\", que é erro: Treborn é a família de Evan. Wikipedia en e AdoroCinema dão Lenny Kagan, e os créditos têm \"Mrs. Kagan\" (Kendall Cross, no AdoroCinema). O Box Office Mojo dá só \"Lenny\"."
+    },
+    {
+      "personagem": "Andrea Treborn",
+      "nome": "Melora Walters",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=The_Butterfly_Effect&oldid=1387432738",
+        "https://www.adorocinema.com/filmes/filme-44449/creditos/",
+        "https://tv.apple.com/br/movie/efeito-borboleta/umc.cmc.57prt63j08dzisbu7t8t1vkmo",
+        "https://www.boxofficemojo.com/title/tt0289879/credits/"
+      ],
+      "nota": "Mãe de Evan."
+    }
+  ],
+  "elencoNota": "Nomes dos personagens: a lista de elenco da Wikipedia en traz um comentário no código, \"Cast and order per closing tombstone credits, roles per closing credits scroll\", ou seja, os nomes completos vêm do rolo final do filme. AdoroCinema e Apple TV Brasil trazem os mesmos nomes completos (com o erro \"Lenny Treborn\" da Apple). O Box Office Mojo usa só o primeiro nome (Evan, Kayleigh, Andrea, Lenny). Não vi o rolo final, então a fonte do \"como o filme diz\" é a Wikipedia en, apoiada por AdoroCinema e Apple TV. Ordem: as cinco primeiras vagas seguem a ordem do cartaz, que é a do infobox da Wikipedia en (Kutcher, Smart, Stoltz, Scott, Henson, Lerman, Suplee, Walters) e a da Netflix Brasil para os cinco primeiros. A sexta vaga é de Melora Walters, que é a segunda no rolo final (Wikipedia en) e a sexta no AdoroCinema. As crianças ficam fora; a alternativa mais conhecida é Logan Lerman, o Evan aos 7 anos (Wikipedia en e AdoroCinema dizem 7, a Apple TV diz 8, então a idade diverge). Se o proprietário preferir a ordem do rolo final: Kutcher, Walters, Smart, Henson, Scott, Stoltz. Ethan Suplee (Thumper) é a outra alternativa adulta.",
+  "trailer": {
+    "metodo": "Mesmo método de reference/fase2/relatorios/sessoes-2026-11/trailers.json, sem navegador. Busca do YouTube (ytInitialData via fetch do Node, scripts/yt-busca.mjs) com \"Efeito Borboleta trailer 2004\", \"The Butterfly Effect 2004 official trailer\", \"The Butterfly Effect trailer Warner Bros\", \"The Butterfly Effect Ashton Kutcher trailer New Line Cinema\", \"Efeito Borboleta trailer oficial\" e \"Europa Filmes Efeito Borboleta\". Busca dentro dos canais (/@canal/search) de Europa Filmes (@europafilmes), Warner Bros. Pictures Brasil (@WarnerBrosPicturesBR), HBO Max Brasil (@HBOMaxBR), Netflix Brasil, Prime Video Brasil, Telecine, Warner Bros. Entertainment (@warnerbrosentertainment), @warnerbros e @NewLineCinema. Checagem de cada candidato (scripts/yt-verifica.mjs, saída em dl/yt-verifica-1.json): oEmbed; ytInitialPlayerResponse da página watch com pt-BR (status, playableInEmbed, isFamilySafe, availableCountries, duração, canal, maior altura, legendas e áudios); prévia do iframe youtube-nocookie com origin http://localhost:4321 (previewPlayabilityStatus). Storyboard não conferido. Nenhum vídeo foi reproduzido.",
+    "nota": "Não achei trailer oficial. A distribuidora brasileira de 2004 foi a Europa Filmes (AdoroCinema; Wikipedia pt, que cita uma página da Europa Filmes hoje em 404). O canal da Europa Filmes não tem o trailer. O dono atual é a Warner Bros., que absorveu a New Line: nenhum dos canais da Warner devolveu o filme. HBO Max Brasil e Netflix Brasil têm o filme no catálogo, mas não têm trailer: a HBO Max Brasil só tem um vídeo curto de 25 s, \"Efeito Borboleta. 🥺💔\". O AdoroCinema mostra um \"Trailer Original\" de 2:24 no próprio player, fora do YouTube, que o site não pode usar. Todos os uploads achados são de agregadores, reuploads ou canais de fã. Pela regra do papel, nenhum serve. A proposta leva o melhor deles só como provisório.",
+    "primario": {
+      "situacao": "PROVISÓRIO, fora da regra do papel: agregador. Depende do proprietário.",
+      "youtube": "kkWQLjI2rAU",
+      "tituloVideo": "The Butterfly Effect (2004) Trailer #1",
+      "canal": "Rotten Tomatoes Classic Trailers",
+      "canalId": "UCTCjFFoX1un-j7ni4B6HJ3Q",
+      "canalOficial": "Não é canal do dono dos direitos. É o canal de trailers antigos do Rotten Tomatoes (Fandango), com selo de verificado na busca. Em novembro foi rejeitado para Rocky como \"agregador\", porque havia opção do estúdio; aqui não há.",
+      "idioma": "en",
+      "playableInEmbed": true,
+      "status": "watch OK; prévia do iframe youtube-nocookie OK; sem trava de idade (isFamilySafe true)",
+      "filmeCerto": "oEmbed \"The Butterfly Effect (2004) Trailer #1\"; a descrição diz \"Check out the official The Butterfly Effect (2004) trailer starring Ashton Kutcher!\", elenco Ashton Kutcher, Amy Smart, Eric Stoltz e direção de Eric Bress. Não é Efeito Borboleta 2 nem 3.",
+      "oembed": 200,
+      "brDisponivel": true,
+      "duracaoS": 153,
+      "alturaMax": 1080,
+      "publicado": "2023-01-03",
+      "legendas": "en(asr)",
+      "audios": "nenhuma extra",
+      "link": "https://www.youtube.com/watch?v=kkWQLjI2rAU"
+    },
+    "alternativos": [
+      {
+        "youtube": "KctopagSGJE",
+        "tituloVideo": "The Butterfly Effect (2004) Original Trailer [FHD]",
+        "canal": "HD Retro Trailers",
+        "canalId": "UC3cs9UJtR6GXwoGcMHhSFYA",
+        "situacao": "Também agregador (verificado na busca). Em novembro foi rejeitado para Rocky pelo mesmo motivo.",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; playableInEmbed true; prévia do iframe OK; isFamilySafe true; contém BR (249)",
+        "duracaoS": 154,
+        "alturaMax": 1080,
+        "publicado": "2022-12-28",
+        "filmeCerto": "Descrição: \"Directed by Eric Bress and J. Mackye Gruber. Starring Ashton Kutcher, Amy Smart and Melora Walters.\" Mesma duração do primário; deve ser o mesmo trailer de cinema.",
+        "link": "https://www.youtube.com/watch?v=KctopagSGJE"
+      }
+    ],
+    "rejeitados": [
+      { "youtube": "0aKkqQnj71g", "motivo": "HBO Max Brasil, canal oficial da plataforma que tem o filme no Brasil, mas é um vídeo curto de 25 s (\"Efeito Borboleta. 🥺💔\"), não trailer. oEmbed 200 e prévia do iframe OK; a página watch pediu \"Faça login para confirmar que você não é um bot\" e não foi lida." },
+      { "youtube": "kDs9g6aVrJw", "motivo": "TVCine, canal de TV paga de Portugal: chamada de 2:18, não é distribuidora brasileira e deve estar em português de Portugal. oEmbed 200 e prévia do iframe OK; a página watch pediu confirmação de que não é bot e não foi lida." },
+      { "youtube": "uy_v2VtblAo", "motivo": "Jardins de Sofia, canal de terceiro com legenda própria (\"trailer legendado pt br\"). Não testado." },
+      { "youtube": "k_Q1hA1VxDo", "motivo": "SóTrailers, reupload de terceiro (\"Trailer Oficial Legendado\"). Não testado." },
+      { "youtube": "Zn9FvJA4l5Q", "motivo": "Canal NETMIX, reupload de terceiro. Não testado." },
+      { "youtube": "5s_W70KV6FQ", "motivo": "TRAILER ONLINE OFICIAL, reupload de terceiro; o título diz 2007, ano que não é deste filme. Não testado." },
+      { "youtube": "g5FFh8PH0mY", "motivo": "The Trailer Guy, reupload de terceiro. Não testado." },
+      { "youtube": "LOS5YgJkjZ0", "motivo": "MegaEngineTX, reupload de terceiro (1:53). Não testado." },
+      { "youtube": "B8_dgqfPXFg", "motivo": "AdsNTrailers, reupload de terceiro. Não testado." },
+      { "youtube": "jWK0zJ4OKog", "motivo": "DVD Movie Menus - Trailers, trailer tirado de DVD por terceiro. Não testado." },
+      { "youtube": "SJoszywv9sA", "motivo": "Canal pessoal, trailer de DVD ampliado para 4K. Não testado." },
+      { "youtube": "OgWM57lrVbg", "motivo": "Fragman's TV, agregador turco. Não testado." },
+      { "youtube": "VgkatOnVS_w", "motivo": "Member Movies, reupload em francês. Não testado." },
+      { "youtube": "9sAU7RkGHAk", "motivo": "TERRORLAND, reupload em espanhol. Não testado." },
+      { "youtube": "TICnHbhp8n0", "motivo": "TV Spot Movie Fan, comercial de TV de 2003 postado por fã. Não testado." },
+      { "youtube": "isRkGgWrecU", "motivo": "Grigor B. 2.5, comercial de TV postado por terceiro. Não testado." },
+      { "youtube": "ixYWkDAPPzA", "motivo": "Movieclips, cena do final da versão do diretor: não é trailer e revela o final." },
+      { "youtube": "vuMbYby9fvk", "motivo": "Outro filme: Efeito Borboleta 3: Revelação (2009), da Imagem Filmes." },
+      { "youtube": "kMxLX25-yX0", "motivo": "Outro filme: Efeito Borboleta 2." }
+    ]
+  },
+  "divergencias": [
+    "Primeira exibição: o dia 17/01/2004 em Sundance está na Wikipedia en e no Wikidata (sem referência). A IndieWire citada só confirma a presença em Sundance 2004. O ano é o mesmo em qualquer caso.",
+    "BBFC: cópia de cinema classificada em 20/08/2003, com \"Production year 2003\". Não achei exibição pública em 2003.",
+    "Lançamento no Brasil: 23/07/2004 no AdoroCinema; 23/07/2005 (um sábado) no Box Office Mojo. Não achei fonte primária para desempatar. O dado não aparece no site.",
+    "Data mais antiga no Box Office Mojo: 22/01/2004, contra 23/01/2004 do lançamento nos EUA. Diferença sem efeito no ano.",
+    "Duração: 113 na versão de cinema em todas as fontes; 108m 55s e 108m 56s no BBFC para cópias PAL; versão do diretor com 114m 58s em PAL (cerca de 120 min). Recomendação: 113.",
+    "Produtores: Wikipedia en, Box Office Mojo e Apple TV (nos quatro primeiros nomes) dão Chris Bender, A.J. Dix, Anthony Rhulen e J.C. Spink. A Wikipedia pt põe Ashton Kutcher entre os produtores. O Wikidata (P162) lista só Toby Emmerich, Jason Goldberg e Ashton Kutcher. A Apple TV junta em \"Produção\" também William Shively, Jason Goldberg, Cale Boyter, Richard Brener, Toby Emmerich, David Krintzman e Ashton Kutcher. O AdoroCinema dá Bender, Spink e Rhulen como produtores e Kutcher como \"Produtor de set\". Kutcher foi produtor executivo: a IndieWire de 22/01/2004 diz \"Ashton Kutcher, who executive produced\", e a Wikipedia en cita os extras do DVD com \"Ashton Kutcher (Executive Producer)\". Por isso ele e os outros nomes da Apple ficaram fora, como no padrão do catálogo. Não conferi a função de cada um dos outros nomes da Apple TV.",
+    "Personagens: \"Lenny Treborn\" na Apple TV contra \"Lenny Kagan\" na Wikipedia en e no AdoroCinema; Evan criança \"at 7\" (Wikipedia en, AdoroCinema) contra \"at 8\" (Apple TV); o Box Office Mojo só dá primeiros nomes.",
+    "Ordem do elenco: cartaz e infobox da Wikipedia en (Kutcher, Smart, Stoltz, Scott, Henson, Lerman, Suplee, Walters); Netflix Brasil (Kutcher, Smart, Stoltz, Scott, Henson, Lerman, Amedori, Walters); rolo final segundo a Wikipedia en (Kutcher, Walters, Smart, Henson, Scott, Stoltz); AdoroCinema (Kutcher, Smart, Henson, Scott, Stoltz, Walters); Apple TV (Kutcher, Smart, Walters, Stoltz, Scott, Henson).",
+    "Direção: a página da versão do diretor no BBFC só lista Eric Bress; todas as outras fontes dão os dois.",
+    "Gêneros: o AdoroCinema dá Drama e Fantasia; o Wikidata acrescenta fantasia e thriller policial. As demais fontes ficam em ficção científica, suspense/thriller e drama.",
+    "Título: \"Efeito borboleta\" com b minúsculo só na Netflix Brasil.",
+    "Distribuição no Brasil: Europa Filmes (AdoroCinema e Wikipedia pt). A página da Europa Filmes citada pela Wikipedia pt (europafilmes.com.br/v2/videos/efeito-borboleta/645/) devolveu 404 em 09/12/2026. Hoje o filme está na Netflix e na HBO Max no Brasil (JustWatch BR) e na Apple TV pelo canal Prime Video."
+  ],
+  "fontesQueNaoAbriram": [
+    "TMDB (themoviedb.org): 403 com desafio de navegador (\"Just a moment... Checking your browser\") nas páginas do filme, de lançamentos, de elenco e de títulos, em 09 e 10/12/2026. Não foi contornado.",
+    "DOU (in.gov.br): 302 para a página inicial da Imprensa Nacional, inclusive no controle. Ver classificacao.dou.",
+    "IMDb: não consultado; devolve 403 para curl.",
+    "YouTube, página watch de 0aKkqQnj71g e kDs9g6aVrJw: \"Faça login para confirmar que você não é um bot\". Não foi contornado; os dois já estavam fora por outros motivos.",
+    "AFI Catalog e BFI: não consultados. O AFI cobre sobretudo filmes até 1993, e o BBFC já deu a duração da cópia de cinema."
+  ],
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/the-butterfly-effect-2004/ficha.json"
+}

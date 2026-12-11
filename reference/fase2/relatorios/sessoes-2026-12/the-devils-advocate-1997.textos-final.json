@@ -1,0 +1,121 @@
+{
+  "texto": {
+    "manchete": "O diabo paga o aluguel",
+    "leitura": "Kevin Lomax já ouvia júris por um furo na parede do banheiro antes de conhecer John Milton. No filme de Taylor Hackford, o diabo paga comida, aquecimento e aluguel, e ainda manda Kevin largar o caso Cullen para cuidar da mulher. Quem recusa a saída é o advogado.",
+    "descricao": "Um advogado da Flórida que nunca perdeu um caso vai trabalhar em Nova York para John Milton. O diabo paga as contas, e as escolhas ficam com Kevin.",
+    "notasHome": [
+      {
+        "rotulo": "Furo na parede",
+        "frase": "Kevin ouvia júris antes de ouvir o diabo"
+      },
+      {
+        "rotulo": "Quarto do bebê",
+        "frase": "Mary Ann agora pensa numa biblioteca"
+      },
+      {
+        "rotulo": "Caso Cullen",
+        "frase": "Milton oferece a saída, e Kevin fica"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Quinze minutos de recesso",
+        "frase": "Kevin entende quem é o cliente e ganha quinze minutos de recesso. Volta com o bilhete do porco gigante. Milton ainda nem apareceu."
+      },
+      {
+        "rotulo": "Cinco anos de escuta",
+        "frase": "No fórum de Duval, Kevin passou cinco anos ouvindo júris por um furo na parede do banheiro. Milton adora. O talento veio pronto."
+      },
+      {
+        "rotulo": "Pintado de branco",
+        "frase": "A firma mata com gentileza, diz Milton. O apartamento vem todo branco, para Mary Ann ver as paredes nuas antes de escolher a cor."
+      },
+      {
+        "rotulo": "Uma cabra no tribunal",
+        "frase": "Kevin livra Moyez comparando a cabra à circuncisão e ao vinho que vira sangue. A fé vira costume. O promotor não consegue falar."
+      },
+      {
+        "rotulo": "Verde institucional",
+        "frase": "O verde das paredes foi vetado por institucional demais. O quarto do bebê pode virar biblioteca jurídica, e Kevin chega tarde."
+      },
+      {
+        "rotulo": "A saída do caso Cullen",
+        "frase": "Milton manda Kevin largar o caso e cuidar da mulher doente. Kevin recusa: tem medo de odiá-la se ela melhorar. A escolha é dele."
+      }
+    ]
+  },
+  "mudancas": [
+    {
+      "campo": "leitura",
+      "antes": "e ainda sugere que Kevin largue o caso Cullen para cuidar da mulher",
+      "depois": "e ainda manda Kevin largar o caso Cullen para cuidar da mulher",
+      "motivo": "Não é sugestão. Na transcrição, Milton diz \"I'm taking you off the case\" e \"I want you to drop this case\". O verbo agora é o mesmo de leituras[5], que já dizia \"manda\"."
+    },
+    {
+      "campo": "leituras[0].frase",
+      "antes": "Kevin entende quem é o cliente e pede quinze minutos de recesso. Volta com o bilhete do porco gigante. O diabo nem apareceu.",
+      "depois": "Kevin entende quem é o cliente e ganha quinze minutos de recesso. Volta com o bilhete do porco gigante. Milton ainda nem apareceu.",
+      "motivo": "1) Kevin pede \"a short recess\", e quem dá os 15 minutos é o juiz (\"This court will be in recess for 15 minutes\"). 2) \"O diabo nem apareceu\" é desmentido pelo próprio filme: no clímax, Milton repete as falas da abertura (\"It was a nice run, Kev\") e diz \"Awfully hot in that courtroom, wasn't it?\", e no desfecho o repórter Larry vira Milton. O que se vê é só que Milton ainda não entrou em cena. A frase nova fica no que se vê e não revela nada."
+    },
+    {
+      "campo": "leituras[3].frase",
+      "antes": "Kevin livra Moyez comparando a cabra à circuncisão e ao vinho que vira sangue. Toda fé vira costume, e o promotor perde a voz.",
+      "depois": "Kevin livra Moyez comparando a cabra à circuncisão e ao vinho que vira sangue. A fé vira costume. O promotor não consegue falar.",
+      "motivo": "\"Perde a voz\" sugere um mal físico, que é a leitura do feitiço (o NCRegister diz \"implied\"), e o \"e\" ligava o silêncio ao argumento de Kevin. O que se vê e se ouve: chamado pelo juiz, Merto diz \"Your Honor...\" e não continua (\"Mr. Merto. For God's sake, man...\"). Agora é uma frase separada, só com o que se vê, como permite o dossiê (\"pode-se dizer que ele não consegue falar\"). \"Toda fé\" virou \"A fé\" para caber em 130 caracteres."
+    }
+  ],
+  "conferidos": [
+    {
+      "campo": "manchete",
+      "fonte": "f38. Transcrição Springfield, fala de Kevin: \"This guy pays our bills. The food, the heat, the rent on that enormous apartment we live in.\" Tratar Milton como o diabo é permitido (título e cartaz; mitosAEvitar)."
+    },
+    {
+      "campo": "leitura",
+      "fonte": "f13: transcrição, \"There's a hole in the wall to the next room. I spent five years listening to juries deliberate\", dita no primeiro encontro com Milton. f38: \"The food, the heat, the rent\". f40: transcrição, \"I'm taking you off the case\", \"I want you to drop this case\", \"She's sick, she needs you\", e a recusa de Kevin; Wikipedia, Christianity Today e NCRegister no dossiê. Não diz que Milton depois usa a recusa contra Kevin."
+    },
+    {
+      "campo": "descricao",
+      "fonte": "f12: transcrição, Heath diz \"You've never lost a case\"; e a reportagem de TV na abertura fala na \"unblemished string of victories\". f11: trabalhar para Milton em Nova York. f38: as contas. \"As escolhas ficam com Kevin\" é tese, apoiada em f02 e f40, e não cita o clímax."
+    },
+    {
+      "campo": "notasHome[0]",
+      "fonte": "f13, transcrição (fórum do condado de Duval, cinco anos ouvindo júris). Ele conta isso a Milton no primeiro encontro, então é anterior."
+    },
+    {
+      "campo": "notasHome[1]",
+      "fonte": "f27: transcrição, \"It was going to be a nursery... So now I'm thinking of building a law library\". Fala clara de Mary Ann; o roteiro do IMSDb dá a mesma fala a ela."
+    },
+    {
+      "campo": "notasHome[2]",
+      "fonte": "f40, transcrição: \"Everyone will understand. I'll understand... We find somebody new. You consult\", e Kevin fica no caso. Não usa o que acontece depois."
+    },
+    {
+      "campo": "leituras[0]",
+      "fonte": "f01 e f02: transcrição, \"Any chance, Your Honor, for a short recess?\", \"This court will be in recess for 15 minutes\", \"You definitely had me fooled\". f05: \"Defense Exhibit A\", \"He's a huge hog beast\" (transcrição; Variety e NCRegister no dossiê). Não descreve o abuso nem diz como Kevin descobriu a culpa (f03 tem confiança baixa e não foi usado). Na abertura, Milton não está em cena: o dossiê só o traz em Nova York (f11, f43)."
+    },
+    {
+      "campo": "leituras[1]",
+      "fonte": "f13: transcrição, \"Upstairs men's room in the Duval County courthouse... I spent five years listening to juries deliberate\", e Milton responde \"I love it\"."
+    },
+    {
+      "campo": "leituras[2]",
+      "fonte": "f11: transcrição, Milton, \"That's our secret: Kill you with kindness\". f17: transcrição, \"We had them paint it white. Let you see it naked before you pick your palette\"; no roteiro do IMSDb a fala é de Jackie e a pergunta seguinte (\"What am I picking?\") é de Mary Ann. A frase não depende de quem fala."
+    },
+    {
+      "campo": "leituras[3]",
+      "fonte": "f22: transcrição, \"Philippe Moyez killed a goat\", \"It's not as common as, say... circumcision\", \"the belief that... wine transforms into blood\", o pedido de dismissal e o silêncio de Merto. Resultado: Variety (\"successfully defends\") e NCRegister (\"gets his obviously guilty client off\"), além de \"Bravo!\" e \"satisfied? Always\" na transcrição. O feitiço não é afirmado."
+    },
+    {
+      "campo": "leituras[4]",
+      "fonte": "f25: transcrição, \"A cooler green. Ugh, too institutional\". Deep Focus atribui o \"institutional\" a Jackie; a frase usa a voz passiva e não depende do falante. Depois Kevin chega: \"What happened to the green? I loved the green\", e Mary Ann diz \"Honey, you're late\". f27: a biblioteca jurídica no lugar do quarto do bebê."
+    },
+    {
+      "campo": "leituras[5]",
+      "fonte": "f40: transcrição, \"I want you to drop this case\", \"She's sick\", e a resposta de Kevin, \"I quit the case, she gets better... and I hate her for it\". Não diz que a fala volta no fim (f52)."
+    },
+    {
+      "campo": "nomes",
+      "fonte": "Conferido contra a propostaFinal de verificacao.json, igual à proposta de ficha.json: Kevin Lomax, John Milton e Mary Ann (Mary Ann Lomax) batem com o elenco proposto. Cullen (Alexander Cullen) está na nota do elenco da ficha. Moyez (Philippe Moyez) e o fórum do condado de Duval vêm da transcrição. Taylor Hackford é a direção da ficha."
+    }
+  ]
+}

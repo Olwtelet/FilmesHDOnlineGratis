@@ -1,0 +1,362 @@
+{
+  "proposta": {
+    "titulo": "Onde os Fracos Não Têm Vez",
+    "tituloOriginal": "No Country for Old Men",
+    "ano": 2007,
+    "direcao": "Joel Coen & Ethan Coen",
+    "duracao": 122,
+    "classificacao": "16",
+    "generos": ["Suspense", "Crime", "Faroeste"],
+    "categoria": "Suspense",
+    "sinais": ["suspense", "crime", "faroeste", "perturbador", "clássico", "indicação-da-semana"],
+    "tmdb": 6977,
+    "imdb": "tt0477348",
+    "trailer": {
+      "youtube": "A0oNrgumrlE",
+      "canal": "Miramax",
+      "idioma": "en",
+      "tituloVideo": "No Country for Old Men | Official Trailer (HD) - Josh Brolin, Tommy Lee Jones | MIRAMAX"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Joel Coen & Ethan Coen" },
+        { "funcao": "Obra original", "nome": "Cormac McCarthy" },
+        { "funcao": "Fotografia", "nome": "Roger Deakins" },
+        { "funcao": "Música", "nome": "Carter Burwell" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Scott Rudin" },
+        { "funcao": "Produção", "nome": "Ethan Coen" },
+        { "funcao": "Produção", "nome": "Joel Coen" }
+      ],
+      "elenco": [
+        { "funcao": "Ed Tom Bell", "nome": "Tommy Lee Jones" },
+        { "funcao": "Anton Chigurh", "nome": "Javier Bardem" },
+        { "funcao": "Llewelyn Moss", "nome": "Josh Brolin" },
+        { "funcao": "Carson Wells", "nome": "Woody Harrelson" },
+        { "funcao": "Carla Jean Moss", "nome": "Kelly Macdonald" },
+        { "funcao": "Wendell", "nome": "Garret Dillahunt" }
+      ]
+    },
+    "nota": "Sessão de sábado, 23/01/2027, às 20:30, na Sala 24. Título com 26 caracteres e direção com 22: não precisam de tituloCurto nem de direcaoCurta. No JSON da sessão, o elenco usa o campo funcao para o personagem, como em they-live-1988.json."
+  },
+  "slug": "no-country-for-old-men-2007",
+  "consulta": "09/12/2026, a data fixada para esta rodada. Parte das páginas foi lida já em 10/12/2026, depois de uma pausa por limite de uso.",
+  "fontesBloqueadas": [
+    "TMDB (themoviedb.org): todas as páginas públicas devolveram 403 com a tela \"Just a moment...\" do Cloudflare, por fetch do Node e por curl. É verificação contra robôs e não foi contornada. O id 6977 vem do Wikidata (P4947) e do Letterboxd (data-tmdb-id=\"6977\" e link para themoviedb.org/movie/6977). Sem a página do TMDB ficam sem conferência: ano, duração, datas e classificação do TMDB.",
+    "AFI Catalog (catalog.afi.com): 403 com a mesma tela do Cloudflare, na busca e na ficha 55174 (id do Wikidata, P3593); a URL 72178 tentada antes também deu 403. Não contornado.",
+    "BFI Collections: a busca devolveu 404. Não insisti.",
+    "IMDb: não consultado, porque devolve 403 para curl (regra da rodada).",
+    "Diário Oficial da União (in.gov.br): toda consulta foi redirecionada (302) para https://www.gov.br/imprensanacional/pt-br, inclusive a página de controle da Portaria 1.083/2024 de Entrevista com o Demônio. Ver classificacao.detalhe."
+  ],
+  "tituloBrasil": {
+    "valor": "Onde os Fracos Não Têm Vez",
+    "confere": true,
+    "fontes": [
+      "https://www.adorocinema.com/filmes/filme-110096/",
+      "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177",
+      "https://www.wikidata.org/wiki/Q183081",
+      "https://www.netflix.com/br/title/70071613",
+      "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5",
+      "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1"
+    ],
+    "nota": "É o título de lançamento no Brasil e confere com o pedido. Só a caixa das letras varia: AdoroCinema, Wikipedia pt (título-bra) e rótulo pt-br do Wikidata usam \"Onde os Fracos Não Têm Vez\"; Apple TV e Prime Video, \"Onde os Fracos não Têm Vez\"; Netflix, \"Onde os fracos não têm vez\". Recomendo a forma do AdoroCinema, da Wikipedia e do pedido. Em Portugal o filme é \"Este País Não É para Velhos\" (Wikipedia pt, título-prt; rótulo pt do Wikidata), que não se aplica. São 26 caracteres: não precisa de tituloCurto."
+  },
+  "tituloOriginal": "No Country for Old Men",
+  "tmdb": 6977,
+  "imdb": "tt0477348",
+  "identidadeFontes": {
+    "tmdb": ["https://www.wikidata.org/wiki/Q183081 (P4947 = 6977)", "https://letterboxd.com/film/no-country-for-old-men/ (data-tmdb-id 6977)"],
+    "imdb": ["https://www.wikidata.org/wiki/Q183081 (P345 = tt0477348)", "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177 (código-IMDB 0477348)", "https://letterboxd.com/film/no-country-for-old-men/", "https://www.boxofficemojo.com/title/tt0477348/ (a página do id é este filme, dos Coen)"]
+  },
+  "wikipedia": "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+  "ano": {
+    "recomendado": 2007,
+    "estreiaMundial": "2007-05-19",
+    "ondeEstreou": "Festival de Cannes de 2007, na competição.",
+    "lancamentoComercial": "2007-11-09, Estados Unidos, pela Miramax",
+    "lancamentoBrasil": "2008-02-01, cinema, Paramount Pictures International (Box Office Mojo); a mesma data no AdoroCinema e na Wikipedia pt",
+    "anoTmdb": "não conferido: TMDB bloqueado",
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+      "https://www.wikidata.org/wiki/Q183081",
+      "https://www.boxofficemojo.com/title/tt0477348/",
+      "https://www.boxofficemojo.com/releasegroup/gr1657098757/",
+      "https://www.boxofficemojo.com/release/rl3824518913/",
+      "https://www.adorocinema.com/filmes/filme-110096/",
+      "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177",
+      "https://www.bbfc.co.uk/release/no-country-for-old-men-q29sbgvjdglvbjpwwc00mtczodu"
+    ],
+    "nota": "Pelo critério do catálogo vale a primeira exibição pública, festival incluído. Ela foi em Cannes, em 19/05/2007: Wikipedia en (infobox e texto, citando a Variety de 24/05/2007) e Wikidata (P577 2007-05-19, com local \"2007 Cannes Film Festival\"). O trailer oficial da Miramax também abre com o cartão \"Cannes Film Festival, Official Selection 2007\" (storyboard). O lançamento comercial nos Estados Unidos foi em 09/11/2007 (Wikipedia en, Wikidata, Box Office Mojo \"Earliest Release Date Fri Nov 9, 2007\"). O BBFC classificou a cópia de cinema em 06/09/2007. O Brasil recebeu o filme em 01/02/2008, o que não muda o ano. O ano 2007 confere com o slug, com o AdoroCinema (\"Filme 2007\", \"Ano de produção 2007\") e com a Wikipedia pt. Só o Prime Video mostra 2008, o ano da estreia brasileira."
+  },
+  "direcao": {
+    "valor": "Joel Coen & Ethan Coen",
+    "fontes": [
+      "https://www.bbfc.co.uk/release/no-country-for-old-men-q29sbgvjdglvbjpwwc00mtczodu",
+      "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+      "https://www.adorocinema.com/filmes/filme-110096/creditos/",
+      "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5",
+      "https://www.boxofficemojo.com/title/tt0477348/credits/",
+      "https://www.wikidata.org/wiki/Q183081",
+      "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177",
+      "https://www.netflix.com/br/title/70071613"
+    ],
+    "nota": "O BBFC escreve exatamente \"Joel Coen & Ethan Coen\". Wikipedia en, AdoroCinema e Apple TV também põem Joel primeiro. Box Office Mojo, Wikidata, Wikipedia pt e Netflix põem Ethan primeiro, aparentemente por ordem alfabética. Recomendo Joel primeiro, como no pedido. Não vi o cartão da tela. São 22 caracteres: não precisa de direcaoCurta."
+  },
+  "duracao": {
+    "recomendado": 122,
+    "porFonte": [
+      { "fonte": "BBFC, cópia de cinema classificada em 06/09/2007 (Paramount Pictures UK): 122m 3s", "minutos": 122, "url": "https://www.bbfc.co.uk/release/no-country-for-old-men-q29sbgvjdglvbjpwwc00mtczodu" },
+      { "fonte": "Wikipedia en (infobox)", "minutos": 122, "url": "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182" },
+      { "fonte": "Wikipedia pt (infobox)", "minutos": 122, "url": "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177" },
+      { "fonte": "Wikidata P2047", "minutos": 122, "url": "https://www.wikidata.org/wiki/Q183081" },
+      { "fonte": "Box Office Mojo (2 hr 2 min)", "minutos": 122, "url": "https://www.boxofficemojo.com/title/tt0477348/" },
+      { "fonte": "AdoroCinema (2h 02min; PT02H02M00S)", "minutos": 122, "url": "https://www.adorocinema.com/filmes/filme-110096/" },
+      { "fonte": "Apple TV Brasil (2h2min)", "minutos": 122, "url": "https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5" },
+      { "fonte": "Letterboxd (122 mins)", "minutos": 122, "url": "https://letterboxd.com/film/no-country-for-old-men/" },
+      { "fonte": "BBFC, vídeo doméstico classificado em 20/05/2008: 117m 7s", "minutos": 117, "url": "https://www.bbfc.co.uk/release/no-country-for-old-men-q29sbgvjdglvbjpwwc00mtczodu" },
+      { "fonte": "Prime Video Brasil (1 h 57 min)", "minutos": 117, "url": "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1" }
+    ],
+    "nota": "Recomendo 122. É a cópia de cinema medida pelo BBFC (122m 3s) e o valor de todas as outras fontes de filme. Os 117 do vídeo doméstico britânico e do Prime Video batem com a aceleração do PAL (122 x 24/25 = 117), o mesmo caso das fitas de Rocky e Eles Vivem. O TMDB não pôde ser conferido."
+  },
+  "classificacao": {
+    "valor": "16",
+    "fontePrincipal": "Netflix Brasil: https://www.netflix.com/br/title/70071613",
+    "modalidade": "Streaming. O número aparece sem a letra A (contentAdvisory.certificationValue \"16\" na página pública, título \"Onde os fracos não têm vez\", direção Ethan Coen e Joel Coen, disponível desde 22/05/2026).",
+    "dataConsulta": "09/12/2026 (lido em 10/12/2026)",
+    "confirmam": [
+      "Prime Video Brasil: selo do Ministério da Justiça \"16\", sem a letra A (countryCode BR, logo djctq/16.png, \"Não recomendado para menores de 16 anos\"), na página de \"Onde os Fracos não Têm Vez\", aluguel: https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1 . A página tem também um selo A16 (adjctq_a16), mas ele pertence a outro título da lista de sugestões.",
+      "AdoroCinema: \"Não recomendado para menos de 16 anos\", na página que registra o cinema em 01/02/2008, sem dizer a origem: https://www.adorocinema.com/filmes/filme-110096/",
+      "Apple TV Brasil: A16, autoclassificação da plataforma, com os descritores Assassinato; Atos criminosos; Banalização da violência; Exposição de cadáver. É indicação da plataforma e confirma o número: https://tv.apple.com/br/movie/onde-os-fracos-nao-tem-vez/umc.cmc.1nrcu9h8nypvl4v3bxohft1j5"
+    ],
+    "divergem": [],
+    "detalhe": "Critério de reference/fase2/relatorios/classificacao-etaria.md. (1) Portaria no DOU: não consultada. O in.gov.br redirecionou (302) as buscas por \"Onde os Fracos\", \"No Country for Old Men\" e \"Coen\" para https://www.gov.br/imprensanacional/pt-br, com user agent de navegador e com user agent próprio. A página de controle, a Portaria 1.083/2024 de Entrevista com o Demônio, sofreu o mesmo redirecionamento, então o bloqueio é do site, não falta de resultado. Não contornei. O filme estreou no Brasil em 2008; uma portaria dessa época pode existir e não foi vista. (2) Sem portaria, valem as fontes brasileiras públicas. As três que trazem o número sem a letra A (Netflix, Prime Video e AdoroCinema) dão 16, e a Apple TV dá A16. Nenhuma fonte brasileira diverge, e todas as páginas são do filme certo (título, ano 2007 ou estreia de 2008, direção dos Coen). Classificações de fora, que não se aplicam: R nos Estados Unidos (Box Office Mojo) e 15 no Reino Unido (BBFC, 2007 e 2008). TMDB e IMDb não foram lidos.",
+    "fonte": "https://www.netflix.com/br/title/70071613"
+  },
+  "generos": ["Suspense", "Crime", "Faroeste"],
+  "categoria": "Suspense",
+  "sinais": ["suspense", "crime", "faroeste", "perturbador", "clássico", "indicação-da-semana"],
+  "generosNota": "Gêneros por fonte: Wikipedia en, \"neo-Western crime thriller\"; Wikipedia pt, Drama e Suspense; AdoroCinema, Drama, Faroeste, Policial e Suspense (no JSON-LD, Suspense vem primeiro e a página fica em \"Filmes de Suspense\"); Box Office Mojo, Crime, Drama e Thriller; Prime Video, Suspense e Faroeste; Wikidata, thriller, faroeste, faroeste contemporâneo, drama policial, neo-noir e outros; BBFC, Adventure. Suspense (ou thriller) aparece em seis fontes, Crime ou Policial em quatro e Faroeste em quatro. Por isso a categoria Suspense e os gêneros Suspense, Crime e Faroeste, todos do vocabulário atual do catálogo. Alternativas: categoria Crime (Wikipedia en, Box Office Mojo) ou Faroeste (precedente de Os Oito Odiados e Django Livre). Drama ficou fora por ser o mais genérico. Sinais: perturbador pela violência (o BBFC fala em \"strong bloody violence\" e num assassino \"ruthless and sadistic\"); clássico segue o precedente de filmes de 2009 a 2012 marcados assim (Bastardos Inglórios, Django Livre). Os dois são escolha editorial e dependem do proprietário.",
+  "pais": "Estados Unidos",
+  "idiomaOriginal": "Inglês, com falas em espanhol",
+  "paisIdiomaFontes": "País: Estados Unidos (Wikipedia en e pt, Wikidata P495, AdoroCinema \"EUA\"). Idioma: inglês e espanhol (Wikipedia en, Wikidata P364, AdoroCinema \"Inglês, Espanhol\"); a Wikipedia pt dá só inglês.",
+  "principais": [
+    {
+      "funcao": "Roteiro",
+      "nome": "Joel Coen & Ethan Coen",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177"
+      ],
+      "nota": "Wikipedia en (screenplay), AdoroCinema e Box Office Mojo põem Joel primeiro; Wikipedia pt e Wikidata, Ethan. Box Office Mojo e Wikidata listam também Cormac McCarthy como roteirista, mas ele é o autor do romance (based_on na Wikipedia en; \"Autor da obra original\" no AdoroCinema). 22 caracteres."
+    },
+    {
+      "funcao": "Obra original",
+      "nome": "Cormac McCarthy",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ],
+      "nota": "Romance No Country for Old Men, de 2005 (Wikipedia en; Wikidata P144, Q611689). Na Wikipedia pt o romance tem artigo próprio com o título original. Não verifiquei o título da edição brasileira do livro."
+    },
+    {
+      "funcao": "Fotografia",
+      "nome": "Roger Deakins",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ]
+    },
+    {
+      "funcao": "Música",
+      "nome": "Carter Burwell",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ],
+      "nota": "Montagem ficou fora pelo precedente do catálogo: com obra original, a Montagem sai. Ela é assinada por Roderick Jaynes, pseudônimo comum dos dois irmãos (Wikipedia en, com nota; Wikipedia pt liga Roderick Jaynes ao artigo dos irmãos Coen; Wikidata P1040 Coen brothers com o qualificador de pseudônimo Roderick Jaynes). Box Office Mojo e AdoroCinema dão Ethan Coen e Joel Coen como montadores. Se o proprietário quiser a Montagem, \"Joel Coen & Ethan Coen (como Roderick Jaynes)\" tem 43 caracteres e não cabe nos 37; as opções que cabem são \"Roderick Jaynes\" (o nome da tela) ou \"Irmãos Coen (como Roderick Jaynes)\" (34)."
+    }
+  ],
+  "producao": [
+    {
+      "funcao": "Produção",
+      "nome": "Scott Rudin",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Ethan Coen",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Joel Coen",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://pt.wikipedia.org/w/index.php?title=No_Country_for_Old_Men_(filme)&oldid=72367177"
+      ]
+    }
+  ],
+  "elenco": [
+    {
+      "personagem": "Ed Tom Bell",
+      "nome": "Tommy Lee Jones",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ],
+      "nota": "O AdoroCinema escreve só \"Bell\"; as demais fontes, \"Ed Tom Bell\". A Wikipedia pt o descreve como xerife."
+    },
+    {
+      "personagem": "Anton Chigurh",
+      "nome": "Javier Bardem",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ]
+    },
+    {
+      "personagem": "Llewelyn Moss",
+      "nome": "Josh Brolin",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ]
+    },
+    {
+      "personagem": "Carson Wells",
+      "nome": "Woody Harrelson",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.boxofficemojo.com/title/tt0477348/credits/",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ]
+    },
+    {
+      "personagem": "Carla Jean Moss",
+      "nome": "Kelly Macdonald",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ]
+    },
+    {
+      "personagem": "Wendell",
+      "nome": "Garret Dillahunt",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=No_Country_for_Old_Men&oldid=1388031182",
+        "https://www.wikidata.org/wiki/Q183081",
+        "https://www.adorocinema.com/filmes/filme-110096/creditos/"
+      ],
+      "nota": "Assistente do xerife Bell (Wikipedia en, seção de elenco)."
+    }
+  ],
+  "elencoNota": "A lista de elenco da Wikipedia en tem no código a nota \"Names are in credits order and named as credited\". Os seis nomes de personagem são, portanto, os do crédito da tela, e Wikidata, AdoroCinema e Box Office Mojo (este só para os quatro primeiros) dizem o mesmo. A seleção segue a ordem dos créditos: Jones, Bardem, Brolin, Harrelson, Macdonald, Dillahunt. No bloco de créditos do cartaz a ordem é outra (Jones, Bardem, Brolin, Macdonald e só então Harrelson, segundo o infobox da Wikipedia en, \"Per billing block\"). Alternativas para a sexta vaga, na ordem dos créditos: Tess Harper (Loretta Bell) e Barry Corbin (Ellis). Não conferi em transcrição se o primeiro nome \"Anton\" é dito em cena; ele está no crédito da tela.",
+  "divergencias": [
+    "Título brasileiro: só muda a caixa das letras (\"Onde os Fracos Não Têm Vez\" no AdoroCinema, na Wikipedia pt e no Wikidata; \"Onde os Fracos não Têm Vez\" na Apple TV e no Prime Video; \"Onde os fracos não têm vez\" na Netflix). Recomendado: \"Onde os Fracos Não Têm Vez\".",
+    "Estreia nos Estados Unidos: 09/11/2007 na Wikipedia en, no Wikidata e no Box Office Mojo; 21/11/2007 na Wikipedia pt, sem fonte. Não muda o ano.",
+    "Ordem dos diretores e roteiristas: Joel primeiro no BBFC, na Wikipedia en, no AdoroCinema e na Apple TV; Ethan primeiro na Wikipedia pt, no Wikidata, na Netflix e no Box Office Mojo. Recomendado: Joel Coen & Ethan Coen. Não vi o cartão da tela.",
+    "Ordem dos produtores: Scott Rudin, Ethan Coen, Joel Coen na Wikipedia en e no AdoroCinema; Scott Rudin, Joel Coen, Ethan Coen no Wikidata; Ethan Coen, Joel Coen, Scott Rudin no Box Office Mojo e na Wikipedia pt. Recomendado: a ordem da Wikipedia en e do AdoroCinema. Não vi o cartão da tela.",
+    "Produção executiva e outros: o AdoroCinema lista Robert Graf e Mark Roybal como \"Produtor de set\". Nenhuma outra fonte consultada os dá como \"Produced by\", então ficaram fora. Não confirmei a função exata deles.",
+    "Roteiro: Box Office Mojo e Wikidata incluem Cormac McCarthy entre os roteiristas; ele é o autor do romance.",
+    "Montagem: \"Roderick Jaynes\" (Wikipedia en e pt, Wikidata como pseudônimo) contra \"Ethan Coen, Joel Coen\" (Box Office Mojo, AdoroCinema). É o pseudônimo dos dois. A Montagem ficou fora pelo precedente da obra original.",
+    "Duração: 122 em todas as fontes de cinema; 117 no vídeo doméstico do BBFC (117m 7s) e no Prime Video (1 h 57 min), pela aceleração do PAL. Recomendado: 122.",
+    "Ano: o Prime Video mostra 2008, ano da estreia no Brasil; as demais fontes dão 2007.",
+    "Gêneros: ver generosNota. O BBFC classifica como Adventure, isolado.",
+    "Orçamento, só para registro e fora do site: 25 milhões de dólares na Wikipedia en e na pt; 30 milhões no AdoroCinema.",
+    "Personagem de Beth Grant, só para registro: \"Carla Jean's Mother\" na Wikipedia en e no Wikidata; \"Agnès\" no AdoroCinema. Ela não entra no elenco proposto."
+  ],
+  "trailer": {
+    "metodo": "Método de reference/fase2/relatorios/sessoes-2026-11/trailers.json, sem navegador. Candidatos pela busca do YouTube (\"Onde os Fracos Não Têm Vez trailer\" e \"No Country for Old Men official trailer\", hl=pt-BR, gl=BR) e pela busca dentro dos canais @ParamountBrasil (\"Onde os Fracos\" e \"No Country\"), @ParamountMovies e @miramax, lidas do ytInitialData por fetch do Node (scripts/yt-search.mjs). Para cada ID (scripts/verify.mjs, saída em raw/meta-<ID>.json): oEmbed; ytInitialPlayerResponse da página watch (playabilityStatus, playableInEmbed, isFamilySafe, availableCountries, duração, data, canal, altura máxima, legendas e faixas de áudio); e a página do iframe https://www.youtube-nocookie.com/embed/<ID>?enablejsapi=1&origin=http://localhost:4321, de onde sai o previewPlayabilityStatus. Calibração: giAMydh9_4I (Bugonia) deu prévia OK, como em novembro; a página watch dele, a sexta lida em sequência, devolveu LOGIN_REQUIRED (\"Faça login para confirmar que você não é um bot\"), sinal de limite de requisições, e por isso parei as leituras. Conteúdo do primário conferido nas folhas de storyboard do YouTube (L2, folhas M0 e M3, em raw/). Nenhum vídeo foi reproduzido: a reprodução real fica para tools/testes/trailers.mjs.",
+    "nota": "Distribuição: Miramax nos Estados Unidos e Paramount Pictures fora deles (Wikipedia en; Box Office Mojo dá Paramount Pictures International no Brasil). Segundo nota da Wikipedia en, desde 2020 a Paramount detém os direitos mundiais. Não achei trailer brasileiro oficial: a busca no canal Paramount Brasil (@ParamountBrasil, verificado) por \"Onde os Fracos\" e \"No Country\" não trouxe o filme, e os uploads em português achados são de terceiros ou do canal de TV Telecine. O AdoroCinema hospeda dois trailers \"Original\" no próprio player, fora do YouTube. Ausência na busca não prova que não exista.",
+    "primario": {
+      "youtube": "A0oNrgumrlE",
+      "tituloVideo": "No Country for Old Men | Official Trailer (HD) - Josh Brolin, Tommy Lee Jones | MIRAMAX",
+      "canal": "Miramax",
+      "canalId": "UCFPRJAk5PTylG45BpLI5Xqw",
+      "canalOficial": "Miramax (@miramax), selo de verificado na busca; é a produtora e a distribuidora americana do filme (Wikipedia en, Wikidata, Box Office Mojo \"Domestic Distributor: Miramax\"). O canal tem também dez cenas oficiais do filme.",
+      "idioma": "en",
+      "playableInEmbed": true,
+      "status": "watch OK; prévia do iframe youtube-nocookie OK; isFamilySafe true, sem trava de idade",
+      "filmeCerto": "oEmbed \"No Country for Old Men | Official Trailer (HD) - Josh Brolin, Tommy Lee Jones | MIRAMAX\", autor Miramax; a descrição cita Llewelyn Moss, o assassino da moeda e o xerife Bell. O storyboard abre com o logo da Miramax e o cartão \"Cannes Film Festival, Official Selection 2007\", mostra o posto Texaco, Bardem e o dono do posto no balcão, Brolin no deserto com as picapes, e tem os letreiros \"In the open country you can find anything / But every fortune / Leaves a trail\".",
+      "oembed": 200,
+      "brDisponivel": true,
+      "duracaoS": 165,
+      "alturaMax": 1080,
+      "publicado": "2014-11-26",
+      "nota": "Trailer de cinema em inglês, sem legenda embutida, 1080p. Os últimos cerca de 18 s são a tela final da Miramax (\"SUBSCRIBE\", \"GET THE MOVIE\", \"EXPLORE PLAYLISTS\") com quadros de sugestão; no player incorporado podem ficar vazios, como no trailer de Rocky. Países: contém BR (249). Faixas de áudio extras: nenhuma. Legendas: en(asr). Link externo: https://www.youtube.com/watch?v=A0oNrgumrlE"
+    },
+    "alternativos": [
+      {
+        "youtube": "38A__WT3-o0",
+        "tituloVideo": "No Country For Old Men (2007) Official Trailer - Tommy Lee Jones, Javier Bardem Movie HD",
+        "canal": "Rotten Tomatoes Classic Trailers",
+        "canalId": "UCTCjFFoX1un-j7ni4B6HJ3Q",
+        "canalOficial": "Verificado, mas é agregador, não dono dos direitos. Só como reserva de último caso; não atende a regra de canal oficial.",
+        "idioma": "en",
+        "playableInEmbed": true,
+        "status": "watch OK; prévia do iframe youtube-nocookie OK; isFamilySafe true",
+        "oembed": 200,
+        "brDisponivel": true,
+        "duracaoS": 151,
+        "alturaMax": 720,
+        "publicado": "2014-05-09",
+        "nota": "Conteúdo não conferido no storyboard. Link externo: https://www.youtube.com/watch?v=38A__WT3-o0"
+      }
+    ],
+    "rejeitados": [
+      { "youtube": "Cc0mZzu6R_4", "motivo": "Telecine (verificado), canal de TV por assinatura: chamada de programação de 55 s, publicada em 2012, 480p, com link para as próximas exibições. Não é trailer da distribuidora. Toca incorporado (OK)." },
+      { "youtube": "y0hR8HC7xfo", "motivo": "Paramount Pictures France, oficial, mas legendado em francês (VOST) e só 256p. Toca incorporado (OK)." },
+      { "youtube": "HUWbmT6m7-g", "motivo": "Paramount Pictures France, oficial, mas dublado em francês (VF) e só 182p. Toca incorporado (OK)." },
+      { "youtube": "mLGXybfTk6k", "motivo": "brunobenedet, upload pessoal com legenda de terceiro. Não testado." },
+      { "youtube": "p4w9vax3nR8", "motivo": "Casa dos Trailers, republicação de terceiro. Não testado." },
+      { "youtube": "Oz86ebnkMIo", "motivo": "Manuel Ayosa, upload pessoal legendado. Não testado." },
+      { "youtube": "2L4kepUgB5o", "motivo": "TrailersPlaygroundHD, republicação de terceiro. Não testado." },
+      { "youtube": "1BFDdxMk-JQ", "motivo": "Bill Gnk, upload pessoal. Não testado." },
+      { "youtube": "zJ9CxL3m5QI", "motivo": "Enhanced Trailer Experience, trailer \"4K\" reprocessado por terceiro. Não testado." },
+      { "youtube": "KDoSLFSDs1w", "motivo": "Trailer de fã \"(One Battle After Another Style)\"." },
+      { "youtube": "ZY0DG8rUnCA", "motivo": "HBO Max, cena da moeda (4:38), não trailer." },
+      { "youtube": "opbi7d42s8E", "motivo": "Miramax, cena \"Coin Toss\", não trailer; o canal tem outras nove cenas do filme." },
+      { "youtube": "ZxlrfwdP1kQ", "motivo": "Boxoffice | Grandes Momentos dos Filmes, cena da moeda dublada, não trailer." }
+    ]
+  },
+  "observacoes": [
+    "Spoiler: a seção de enredo da Wikipedia en conta o filme até a última cena. Os textos da sessão não devem usar o desfecho. Os rótulos do elenco são só nomes.",
+    "Os scripts e as páginas baixadas estão em scripts/ e raw/ nesta pasta."
+  ],
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/ficha.json"
+}

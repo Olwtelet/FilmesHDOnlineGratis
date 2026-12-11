@@ -1,0 +1,201 @@
+{
+  "slug": "the-butterfly-effect-2004",
+  "titulo": "Efeito Borboleta",
+  "categoria": "Ficção Científica",
+  "direcaoCurta": "Bress & Gruber",
+  "linhasTitulo": 2,
+  "sessao": {
+    "data": "2027-01-16",
+    "hora": "20:30",
+    "sala": "Sala 24",
+    "salaUrl": "https://discord.gg/B5DKdJuuWc"
+  },
+  "filmes": [
+    {
+      "titulo": "Efeito Borboleta",
+      "tituloOriginal": "The Butterfly Effect",
+      "ano": 2004,
+      "direcao": "Eric Bress & J. Mackye Gruber",
+      "duracao": 113,
+      "classificacao": "16",
+      "generos": [
+        "Ficção Científica",
+        "Suspense",
+        "Drama"
+      ],
+      "trailer": {
+        "youtube": "kkWQLjI2rAU",
+        "canal": "Rotten Tomatoes Classic Trailers",
+        "idioma": "en",
+        "tituloVideo": "The Butterfly Effect (2004) Trailer #1"
+      },
+      "tmdb": 1954,
+      "imdb": "tt0289879"
+    }
+  ],
+  "sinais": [
+    "ficção-científica",
+    "suspense",
+    "drama",
+    "perturbador",
+    "indicação-da-semana"
+  ],
+  "texto": {
+    "manchete": "Quem esquece segura a caneta",
+    "leitura": "Evan apaga trechos da infância, e a montagem salta esses trechos junto com ele, deixando quem assiste com os mesmos buracos. Aos 20 anos, o diário que o médico receitou para lembrar vira passagem de volta, e a caneta fica com quem menos sabe o que houve.",
+    "descricao": "Um universitário que apagou trechos da infância descobre que os diários o levam de volta a eles. O poder de mudar o passado fica justo com quem não lembra.",
+    "notasHome": [
+      {
+        "rotulo": "Trecho pulado",
+        "frase": "A montagem esquece junto com Evan"
+      },
+      {
+        "rotulo": "Sem desculpa",
+        "frase": "A mãe não aceita o apagão como álibi"
+      },
+      {
+        "rotulo": "Diário receitado",
+        "frase": "O remédio da memória vira passagem"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Um desenho sem lembrança",
+        "frase": "A professora mostra à mãe um desenho de Evan, aos 7 anos, e ele não se lembra de ter feito. A infância começa por um buraco."
+      },
+      {
+        "rotulo": "Dois minutos de pavio",
+        "frase": "Tommy calcula que o pavio curto dá dois minutos, pelo menos. Evan tapa os ouvidos de Kayleigh, e a montagem salta o resto."
+      },
+      {
+        "rotulo": "Pausar, voltar, desacelerar",
+        "frase": "Na hipnose, o médico manda Evan ver a memória como filme, com pausa e volta. Logo avisa que o filme na cabeça dele quebrou."
+      },
+      {
+        "rotulo": "Sorte de quem não lembra",
+        "frase": "Tommy proíbe falar da caixa de correio. Kayleigh pergunta se Evan não lembra mesmo de nada e diz que ele tem sorte."
+      },
+      {
+        "rotulo": "Memória de verme",
+        "frase": "Sete anos sem apagão: Evan estuda memória em vermes e guarda sob a cama os cadernos que escreve desde os 7. A cobaia é ele."
+      },
+      {
+        "rotulo": "Por que nunca ligou",
+        "frase": "Aos 13, Evan encosta no vidro do caminhão a promessa de voltar. Volta aos 20, e Kayleigh pergunta por que ele nunca ligou."
+      }
+    ]
+  },
+  "creditos": {
+    "principais": [
+      {
+        "funcao": "Roteiro",
+        "nome": "Eric Bress & J. Mackye Gruber"
+      },
+      {
+        "funcao": "Fotografia",
+        "nome": "Matthew F. Leonetti"
+      },
+      {
+        "funcao": "Música",
+        "nome": "Michael Suby"
+      },
+      {
+        "funcao": "Montagem",
+        "nome": "Peter Amundson"
+      }
+    ],
+    "producao": [
+      {
+        "funcao": "Produção",
+        "nome": "Chris Bender"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "A.J. Dix"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Anthony Rhulen"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "J.C. Spink"
+      }
+    ],
+    "elenco": [
+      {
+        "funcao": "Evan Treborn",
+        "nome": "Ashton Kutcher"
+      },
+      {
+        "funcao": "Kayleigh Miller",
+        "nome": "Amy Smart"
+      },
+      {
+        "funcao": "George Miller",
+        "nome": "Eric Stoltz"
+      },
+      {
+        "funcao": "Tommy Miller",
+        "nome": "William Lee Scott"
+      },
+      {
+        "funcao": "Lenny Kagan",
+        "nome": "Elden Henson"
+      },
+      {
+        "funcao": "Andrea Treborn",
+        "nome": "Melora Walters"
+      }
+    ]
+  },
+  "imagens": {
+    "hero": {
+      "tmdb": "lfb0yLlwIBYa7N0jnvkULJCKrBZ.jpg"
+    },
+    "cartaz": {
+      "tmdb": "aELQvlpzMBaMqv6dCwGnwV2FrTy.jpg"
+    },
+    "direcao": {
+      "tmdb": "qu62CF2eCp0kKJCcVixYIXpuUep.jpg"
+    },
+    "cenas": [
+      {
+        "tmdb": "lfb0yLlwIBYa7N0jnvkULJCKrBZ.jpg"
+      },
+      {
+        "tmdb": "qu62CF2eCp0kKJCcVixYIXpuUep.jpg"
+      },
+      {
+        "tmdb": "dbMWroKWRJ5OsfqTcNcZIpB9TGx.jpg"
+      },
+      {
+        "tmdb": "7n7WUnyqraEQVKt3eVUfYX3Nmn7.jpg"
+      },
+      {
+        "tmdb": "fhxsC4r82rx3z7F3Turhjduejv2.jpg"
+      },
+      {
+        "tmdb": "oM7bUgCi92bKKbG4TlQJPybc2nd.jpg"
+      },
+      {
+        "tmdb": "wXYfUvmu28ORT4pQcpSnFHJKRy6.jpg"
+      },
+      {
+        "tmdb": "Aj2gjpdDwJlAxuMB5tiOOXmCipr.jpg"
+      },
+      {
+        "tmdb": "6EZL8EaGE2ii7PULGeJRKOcocyU.jpg"
+      },
+      {
+        "tmdb": "wXYfUvmu28ORT4pQcpSnFHJKRy6.jpg",
+        "recorte": {
+          "x": 0.52,
+          "y": 0.05,
+          "largura": 0.45,
+          "altura": 0.8
+        }
+      }
+    ]
+  }
+}

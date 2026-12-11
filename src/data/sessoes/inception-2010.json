@@ -1,0 +1,198 @@
+{
+  "slug": "inception-2010",
+  "titulo": "A Origem",
+  "categoria": "Ficção Científica",
+  "linhasTitulo": 1,
+  "sessao": {
+    "data": "2027-01-02",
+    "hora": "20:30",
+    "sala": "Sala 24",
+    "salaUrl": "https://discord.gg/B5DKdJuuWc"
+  },
+  "filmes": [
+    {
+      "titulo": "A Origem",
+      "tituloOriginal": "Inception",
+      "ano": 2010,
+      "direcao": "Christopher Nolan",
+      "duracao": 148,
+      "classificacao": "14",
+      "generos": [
+        "Ficção Científica",
+        "Ação",
+        "Suspense"
+      ],
+      "trailer": {
+        "youtube": "HiixbtN-O24",
+        "canal": "Warner Bros. Pictures Brasil",
+        "idioma": "pt-BR legendado",
+        "tituloVideo": "A Origem - Trailer Final (legendado) [HD]"
+      },
+      "tmdb": 27205,
+      "imdb": "tt1375666"
+    }
+  ],
+  "sinais": [
+    "ficção-científica",
+    "ação",
+    "suspense",
+    "clássico",
+    "indicação-da-semana"
+  ],
+  "texto": {
+    "manchete": "Catarse sob encomenda",
+    "leitura": "Saito quer desmontar um concorrente, e a equipe se pergunta como traduzir estratégia de negócio em emoção. A reunião responde: reconciliar pai e filho. Torcemos pelo serviço porque Cobb quer rever o rosto dos filhos. O despertador é Piaf cantando que não se arrepende de nada.",
+    "descricao": "Um ladrão que invade sonhos aceita plantar uma ideia no herdeiro de um rival. Christopher Nolan filma a catarse como serviço contratado.",
+    "notasHome": [
+      {
+        "rotulo": "Tapete de lã",
+        "frase": "Saito percebe o sonho pelo fio do tapete"
+      },
+      {
+        "rotulo": "Pião de Mal",
+        "frase": "O teste de realidade de Cobb era dela"
+      },
+      {
+        "rotulo": "Piaf no fone",
+        "frase": "Acordar ao som de quem não se arrepende"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Não pense em elefantes",
+        "frase": "Arthur pede a Saito que não pense em elefantes: quem recebe uma ideia sabe de onde ela veio. O golpe será esconder o autor."
+      },
+      {
+        "rotulo": "Labirinto em círculos",
+        "frase": "Cobb resolve dois labirintos de Ariadne e pede mais. No terceiro, ela desenha círculos e ele aprova. É contratada por desorientar."
+      },
+      {
+        "rotulo": "Estratégia vira emoção",
+        "frase": "Cobb receita reconciliação como técnica: emoção positiva vence a negativa, todos querem catarse. O drama familiar entra na pauta."
+      },
+      {
+        "rotulo": "Mais limpo assim",
+        "frase": "Para ter dez horas de cabine fechada, Saito compra a companhia aérea: parece mais limpo. O obstáculo vira linha de orçamento."
+      },
+      {
+        "rotulo": "O elevador do porão",
+        "frase": "Cobb proíbe construir com memórias e guarda as dele num elevador, andar por andar. Diz que são momentos de que se arrepende."
+      },
+      {
+        "rotulo": "Uma palavra no leito",
+        "frase": "Fischer conta ao padrinho, que é Eames disfarçado, a última palavra do pai: decepcionado. A ferida dele vira material de trabalho."
+      }
+    ]
+  },
+  "creditos": {
+    "principais": [
+      {
+        "funcao": "Roteiro",
+        "nome": "Christopher Nolan"
+      },
+      {
+        "funcao": "Fotografia",
+        "nome": "Wally Pfister"
+      },
+      {
+        "funcao": "Música",
+        "nome": "Hans Zimmer"
+      },
+      {
+        "funcao": "Montagem",
+        "nome": "Lee Smith"
+      }
+    ],
+    "producao": [
+      {
+        "funcao": "Produção",
+        "nome": "Emma Thomas"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Christopher Nolan"
+      }
+    ],
+    "elenco": [
+      {
+        "funcao": "Dom Cobb",
+        "nome": "Leonardo DiCaprio"
+      },
+      {
+        "funcao": "Saito",
+        "nome": "Ken Watanabe"
+      },
+      {
+        "funcao": "Arthur",
+        "nome": "Joseph Gordon-Levitt"
+      },
+      {
+        "funcao": "Mal",
+        "nome": "Marion Cotillard"
+      },
+      {
+        "funcao": "Ariadne",
+        "nome": "Elliot Page"
+      },
+      {
+        "funcao": "Eames",
+        "nome": "Tom Hardy"
+      }
+    ]
+  },
+  "imagens": {
+    "hero": {
+      "tmdb": "5JFAjVMRqv7dPl2BvTHujSPBlbY.jpg"
+    },
+    "cartaz": {
+      "tmdb": "lqkIBuRyD9mFF5tQ0gKZLfBY54a.jpg"
+    },
+    "direcao": {
+      "tmdb": "5uVQ9ERsssMfoqG0q5L2NtzWBl3.jpg"
+    },
+    "cenas": [
+      {
+        "tmdb": "5JFAjVMRqv7dPl2BvTHujSPBlbY.jpg"
+      },
+      {
+        "tmdb": "5uVQ9ERsssMfoqG0q5L2NtzWBl3.jpg"
+      },
+      {
+        "tmdb": "cPeny1AFySfq4BL9CKmY99wpRaO.jpg"
+      },
+      {
+        "tmdb": "3M8kzUZZ7GimX9dcHBaNTyeZxHV.jpg"
+      },
+      {
+        "tmdb": "3MTIDItGNK437vGYBCFzoNl3MxR.jpg"
+      },
+      {
+        "tmdb": "hIzqodx5HF91TM1p8Nsm5eZO27D.jpg"
+      },
+      {
+        "tmdb": "9vXCbwKnvnfarmm10OqlvC3SIoA.jpg"
+      },
+      {
+        "tmdb": "wjyfimg1kyvpPxtHmfo723gnNdu.jpg"
+      },
+      {
+        "tmdb": "18RLhk7J2aE1tGYNMOYroCMpIEd.jpg"
+      },
+      {
+        "tmdb": "uCVN4Ae0JlB4Jt3hSt8WEC0MhFm.jpg"
+      },
+      {
+        "tmdb": "nsnENNp7hdLYeNGwO3DE0gSg4Um.jpg"
+      },
+      {
+        "tmdb": "zPZ4virixj8Rq8WqhxcarroDutk.jpg"
+      },
+      {
+        "tmdb": "koYANShm411GCCBwhm5lN96RfBs.jpg"
+      },
+      {
+        "tmdb": "delDni9pF5UG7tSmyXjcGGgUTCZ.jpg"
+      }
+    ]
+  }
+}

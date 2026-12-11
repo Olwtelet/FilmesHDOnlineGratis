@@ -1,0 +1,135 @@
+{
+  "slug": "inception-2010",
+  "revisao": "Revisão independente dos textos de textos.json. Consulta: 10/12/2026. As fontes foram relidas nas cópias que o autor salvou em fontes-textos/ (transcrição Springfield, roteiro de filmagem do IMSDb, filmsite, Shmoop, Wikipedia en, Variety, Slant). Nomes conferidos contra a proposta de ficha.json: verificacao.json ainda não existia quando a revisão chegou aos nomes.",
+  "texto": {
+    "manchete": "Catarse sob encomenda",
+    "leitura": "Saito quer desmontar um concorrente, e a equipe se pergunta como traduzir estratégia de negócio em emoção. A reunião responde: reconciliar pai e filho. Torcemos pelo serviço porque Cobb quer rever o rosto dos filhos. O despertador é Piaf cantando que não se arrepende de nada.",
+    "descricao": "Um ladrão que invade sonhos aceita plantar uma ideia no herdeiro de um rival. Christopher Nolan filma a catarse como serviço contratado.",
+    "notasHome": [
+      {
+        "rotulo": "Tapete de lã",
+        "frase": "Saito percebe o sonho pelo fio do tapete"
+      },
+      {
+        "rotulo": "Pião de Mal",
+        "frase": "O teste de realidade de Cobb era dela"
+      },
+      {
+        "rotulo": "Piaf no fone",
+        "frase": "Acordar ao som de quem não se arrepende"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Não pense em elefantes",
+        "frase": "Arthur pede a Saito que não pense em elefantes: quem recebe uma ideia sabe de onde ela veio. O golpe será esconder o autor."
+      },
+      {
+        "rotulo": "Labirinto em círculos",
+        "frase": "Cobb resolve dois labirintos de Ariadne e pede mais. No terceiro, ela desenha círculos e ele aprova. É contratada por desorientar."
+      },
+      {
+        "rotulo": "Estratégia vira emoção",
+        "frase": "Cobb receita reconciliação como técnica: emoção positiva vence a negativa, todos querem catarse. O drama familiar entra na pauta."
+      },
+      {
+        "rotulo": "Mais limpo assim",
+        "frase": "Para ter dez horas de cabine fechada, Saito compra a companhia aérea: parece mais limpo. O obstáculo vira linha de orçamento."
+      },
+      {
+        "rotulo": "O elevador do porão",
+        "frase": "Cobb proíbe construir com memórias e guarda as dele num elevador, andar por andar. Diz que são momentos de que se arrepende."
+      },
+      {
+        "rotulo": "Uma palavra no leito",
+        "frase": "Fischer conta ao padrinho, que é Eames disfarçado, a última palavra do pai: decepcionado. A ferida dele vira material de trabalho."
+      }
+    ]
+  },
+  "mudancas": [
+    {
+      "campo": "leituras[1].frase (Labirinto em círculos)",
+      "antes": "Cobb resolve dois labirintos de Ariadne num relance. No terceiro, ela desenha círculos e ele empaca. É contratada por desorientar.",
+      "depois": "Cobb resolve dois labirintos de Ariadne e pede mais. No terceiro, ela desenha círculos e ele aprova. É contratada por desorientar.",
+      "motivo": "Fonte única. Que Cobb empaca no terceiro labirinto e que resolve os dois primeiros num relance só está nas rubricas do roteiro de filmagem do IMSDb (\"This time he gets stuck\"; \"He glances at the pad\"), que pode diferir do corte. Na tela, a transcrição tem \"Again\" e \"You have to do better than that\" depois dos dois primeiros e \"That's more like it\" depois do terceiro; o Shmoop (cena 12) diz que o labirinto circular agrada a Cobb. A nova versão fica só com o que tem duas fontes: os círculos (roteiro e Shmoop) e a aprovação (transcrição, roteiro e Shmoop). O detalhe de virar a folha continua fora."
+    },
+    {
+      "campo": "leituras[3].frase (Mais limpo assim)",
+      "antes": "Para ter dez horas de cabine vazia, Saito compra a companhia aérea: parece mais limpo. O impossível vira linha de orçamento.",
+      "depois": "Para ter dez horas de cabine fechada, Saito compra a companhia aérea: parece mais limpo. O obstáculo vira linha de orçamento.",
+      "motivo": "Fato inexato e exagero. A cabine não fica vazia: a equipe ocupa a primeira classe com Fischer, e o que se quer é que ninguém atravesse a cabine (\"nobody walks through the cabin\") por dez horas sem interrupção (roteiro; a transcrição tem \"we have our ten hours\"). E ninguém chama o problema de impossível: Arthur diz que seria preciso comprar a cabine inteira e a comissária. \"Obstáculo\" diz o que a cena mostra."
+    },
+    {
+      "campo": "leituras[4].frase (O elevador do porão)",
+      "antes": "Cobb proíbe sonhar com memórias e guarda as dele num elevador, andar por andar. Chama cada uma de momento de que se arrepende.",
+      "depois": "Cobb proíbe construir com memórias e guarda as dele num elevador, andar por andar. Diz que são momentos de que se arrepende.",
+      "motivo": "Fato inexato e exagero. A regra de Cobb é não recriar lugares da memória ao construir o sonho (\"Never recreate places from your memory\"; Ariadne: \"you said never to use memories\"), não deixar de sonhar com elas. E ele fala das lembranças em conjunto (\"These are moments that I regret and memories that I have to change\"; roteiro: \"These are moments I regret\"), não de cada uma."
+    }
+  ],
+  "conferidos": [
+    {
+      "campo": "manchete",
+      "fonte": "Tese sobre f31 e f25. \"A catharsis\" e \"reconciliation\" na reunião de planejamento: transcrição https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception e roteiro https://imsdb.com/scripts/Inception.html (\"We yearn for people to be reconciled, for catharsis\")."
+    },
+    {
+      "campo": "leitura, frase 1 (Saito quer desmontar um concorrente; como traduzir estratégia de negócio em emoção)",
+      "fonte": "Transcrição: \"My main competitor is an old man in poor health... I need him to decide to break up his father's empire\" e \"How do you translate a business strategy to an emotion?\" seguido de \"That's what we're here to figure out\". Roteiro: \"How do you translate a business strategy into an emotion?\", fala de Arthur. Wikipedia en: \"an alternate will to dissolve the company\"."
+    },
+    {
+      "campo": "leitura, frase 2 (reconciliar pai e filho)",
+      "fonte": "Transcrição e roteiro: Cobb recusa a raiva contra o pai, \"positive emotion trumps negative emotion\", \"reconciliation\", \"catharsis\"; Eames propõe \"My father accepts that I want to create for myself\". Plano do 2º ato, liberado pelo finalNaoRevelar (f31)."
+    },
+    {
+      "campo": "leitura, frase 3 (Cobb quer rever o rosto dos filhos)",
+      "fonte": "Transcrição: \"If I'm ever gonna see their faces again, I've gotta get back home. The real world.\" Roteiro: \"If I'm going to see their faces again\". filmsite: mesma fala e as crianças que correm sem mostrar o rosto. Liberado pelo finalNaoRevelar (f10, f35). \"Torcemos\" é a tese, não fato."
+    },
+    {
+      "campo": "leitura, frase 4 (Piaf como despertador)",
+      "fonte": "Roteiro: fones em Nash com \"Non, je ne regrette rien\" de Edith Piaf; Wikipedia en: \"Non, je ne regrette rien\" (\"No, I Regret Nothing\") usada para marcar o tempo dos sonhos; Variety. Só o título e a tradução do título, sem letra."
+    },
+    {
+      "campo": "descricao",
+      "fonte": "Wikipedia en: \"a professional thief who steals information by infiltrating his targets' subconscious\"; filmsite: \"thief (extractor)\". Alvo herdeiro do concorrente de Saito: transcrição (\"My main competitor... His son will soon inherit\") e f25. \"Catarse como serviço contratado\" é a tese."
+    },
+    {
+      "campo": "notasHome[0] Tapete de lã",
+      "fonte": "Roteiro, fala de Saito: \"I've always hated this carpet... very definitely made of wool. Right now I'm lying on polyester.\" Transcrição: a mesma fala e \"I'm still dreaming\" (f07). O Shmoop da cena 6 diz só que Saito ainda sonha, sem o tapete."
+    },
+    {
+      "campo": "notasHome[1] Pião de Mal",
+      "fonte": "Transcrição: \"it's Mal's, actually. This one was hers.\" Roteiro: \"No. Mal's... This one was hers.\" filmsite (f29). Não toca no plano final."
+    },
+    {
+      "campo": "notasHome[2] Piaf no fone",
+      "fonte": "Roteiro (HEADPHONES em Nash, Arthur e Eames com a canção de Piaf); Wikipedia en (tradução do título); Variety (f08)."
+    },
+    {
+      "campo": "leituras[0] Não pense em elefantes",
+      "fonte": "Roteiro, fala de Arthur: \"I say to you, 'Don't think about elephants.'... it's not your idea because you know I gave it to you... The subject's mind can always trace the genesis of the idea.\" Transcrição: as mesmas falas e, no planejamento, \"He has to see himself generate it\" (f11, f27)."
+    },
+    {
+      "campo": "leituras[1] Labirinto em círculos",
+      "fonte": "Transcrição: \"Two minutes, design a maze that it takes one minute to solve. Stop. Again. Stop. You have to do better than that. That's more like it.\" Roteiro: labirinto de anéis concêntricos e \"More like it\". Shmoop cena 12: \"she ends up making a circular one, which pleases him\". Que ele empaca e que ela vira a folha está só no roteiro: ficou fora."
+    },
+    {
+      "campo": "leituras[2] Estratégia vira emoção",
+      "fonte": "Roteiro: \"Positive emotion trumps negative emotion every time. We yearn for people to be reconciled, for catharsis.\" Transcrição: \"We're all [yearning] for a reconciliation. A catharsis.\" Shmoop cena 18 (f31)."
+    },
+    {
+      "campo": "leituras[3] Mais limpo assim",
+      "fonte": "Roteiro: \"nobody walks through the cabin. We'd have to buyout the whole cabin, and the first class flight attendant\" / \"We bought the airline\" / \"It seemed... neater\" / \"ten uninterrupted hours\". Transcrição: \"We need at least a good ten hours\", \"I bought the airline\", \"we have our ten hours\" (a transcrição ouve \"It seemed little\"; vale o roteiro). Wikipedia en: Saito compra a companhia aérea. Divergência registrada: a Wikipedia põe a compra depois da morte de Maurice; na transcrição e no roteiro a fala vem antes, no planejamento. O presente \"compra\" não toma partido."
+    },
+    {
+      "campo": "leituras[4] O elevador do porão",
+      "fonte": "Transcrição: \"Never recreate places from your memory\"; \"you said never to use memories\"; \"These are moments that I regret and memories that I have to change\"; \"prison of memories\". Roteiro: elevador de grade, botão BASEMENT, andares passando. filmsite: o \"basement\" da mente de Cobb. Slant: o elevador. Shmoop cena 19: prisão de memórias (f18, f35)."
+    },
+    {
+      "campo": "leituras[5] Uma palavra no leito",
+      "fonte": "Roteiro e transcrição, fala de Fischer ao falso Browning: \"At the end he called me to his deathbed... say one last thing to me... one word. 'Disappointed.'\" Roteiro: \"Browning (Eames)\". Padrinho: transcrição (\"Fischer Jr's godfather\"), Wikipedia en, Shmoop cena 17. Liberado pelo finalNaoRevelar (f40)."
+    },
+    {
+      "campo": "nomes",
+      "fonte": "Proposta de ficha.json (verificacao.json ainda não existia): Cobb (crédito Dom Cobb; o filme diz \"Cobb\" na maioria das vezes), Saito, Arthur, Mal, Ariadne e Eames batem. Fischer não está entre os seis do elenco da ficha; a ficha registra que o filme diz \"Robert Fischer\" e que o AdoroCinema credita \"Fischer\". Piaf é a cantora, não personagem. Christopher Nolan bate com a direção."
+    }
+  ]
+}

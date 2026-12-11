@@ -1,0 +1,180 @@
+{
+  "slug": "sisu-2022",
+  "titulo": "Sisu: Uma História de Determinação",
+  "tituloCurto": "Sisu",
+  "categoria": "Ação",
+  "linhasTitulo": 3,
+  "sessao": {
+    "data": "2026-12-26",
+    "hora": "20:30",
+    "sala": "Sala 24",
+    "salaUrl": "https://discord.gg/B5DKdJuuWc"
+  },
+  "filmes": [
+    {
+      "titulo": "Sisu: Uma História de Determinação",
+      "tituloOriginal": "Sisu",
+      "ano": 2022,
+      "direcao": "Jalmari Helander",
+      "duracao": 91,
+      "classificacao": "16",
+      "generos": [
+        "Ação",
+        "Guerra",
+        "Thriller"
+      ],
+      "trailer": {
+        "youtube": "OGbr-aAnKTo",
+        "canal": "Sony Pictures Releasing UK",
+        "idioma": "en",
+        "tituloVideo": "SISU - Official Trailer - Only In Cinemas Now"
+      },
+      "tmdb": 840326,
+      "imdb": "tt14846026"
+    }
+  ],
+  "sinais": [
+    "ação",
+    "guerra",
+    "sobrevivência",
+    "thriller",
+    "indicação-da-semana"
+  ],
+  "texto": {
+    "manchete": "A lenda vem pelo rádio alemão",
+    "leitura": "Aatami quase não fala. Quem diz quem ele é são os outros: um narrador que não o nomeia, o rádio alemão citando um general, os russos que o chamam de Imortal. Helander monta o mito com a voz do inimigo, e o herói luta com o que é do inimigo: as minas, os corpos, o ar dos pulmões.",
+    "descricao": "No fim da guerra, um garimpeiro calado cruza a Lapônia arrasada com ouro nos alforjes e a SS atrás dele. A lenda dele chega pela voz do inimigo.",
+    "notasHome": [
+      {
+        "rotulo": "Rádio alemão",
+        "frase": "O inimigo lê a ficha do herói"
+      },
+      {
+        "rotulo": "Campo minado",
+        "frase": "Ele devolve as minas a quem as enterrou"
+      },
+      {
+        "rotulo": "Fôlego alheio",
+        "frase": "Submerso, respira o ar dos inimigos"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Para sempre, diz o narrador",
+        "frase": "O narrador jura que Aatami deixou a guerra para sempre. Ela segue passando no alto, em aviões, e ele não tira os olhos do garimpo."
+      },
+      {
+        "rotulo": "Nada lá adiante",
+        "frase": "Há enforcados nos postes, e um soldado avisa que não sobrou nada adiante: eles garantiram. A terra arrasada da narração tem autor."
+      },
+      {
+        "rotulo": "Todas as minas",
+        "frase": "O cavalo morre numa mina e Aatami cata o ouro diante da tropa. As minas que os alemães enterraram passam a explodir os alemães."
+      },
+      {
+        "rotulo": "Relatos não confirmados",
+        "frase": "O nome sai de uma placa de soldado e a fama, pelo rádio: mais de 300 russos mortos e um apelido dado por eles. Boato de inimigo."
+      },
+      {
+        "rotulo": "A saída é o ouro",
+        "frase": "Bruno admite que a guerra está perdida e que a forca os espera em casa. Como Aatami, quer sair da guerra, e pelo mesmo ouro."
+      },
+      {
+        "rotulo": "Impossível de traduzir",
+        "frase": "Uma prisioneira enfim conta a lenda em voz finlandesa. Ri dos soldados e traduz, em inglês, a palavra que diz não ter tradução."
+      }
+    ]
+  },
+  "creditos": {
+    "principais": [
+      {
+        "funcao": "Roteiro",
+        "nome": "Jalmari Helander"
+      },
+      {
+        "funcao": "Fotografia",
+        "nome": "Kjell Lagerroos"
+      },
+      {
+        "funcao": "Música",
+        "nome": "Juri Seppä & Tuomas Wäinölä"
+      },
+      {
+        "funcao": "Montagem",
+        "nome": "Juho Virolainen"
+      }
+    ],
+    "producao": [
+      {
+        "funcao": "Produção",
+        "nome": "Petri Jokiranta"
+      }
+    ],
+    "elenco": [
+      {
+        "funcao": "Aatami Korpi",
+        "nome": "Jorma Tommila"
+      },
+      {
+        "funcao": "Bruno",
+        "nome": "Aksel Hennie"
+      },
+      {
+        "funcao": "Wolf",
+        "nome": "Jack Doolan"
+      },
+      {
+        "funcao": "Aino",
+        "nome": "Mimosa Willamo"
+      },
+      {
+        "funcao": "Schütze",
+        "nome": "Onni Tommila"
+      },
+      {
+        "funcao": "Soldado da SS",
+        "nome": "Tatu Sinisalo"
+      }
+    ]
+  },
+  "imagens": {
+    "hero": {
+      "tmdb": "jxa7sQTcPgJVKScjKUELavMlY6X.jpg"
+    },
+    "cartaz": {
+      "tmdb": "z47Fl4WYfKBg1n1hfqxq05OVMdR.jpg"
+    },
+    "direcao": {
+      "tmdb": "8ZS8J5e2qmluhX6Y7mNta7hekOJ.jpg"
+    },
+    "cenas": [
+      {
+        "tmdb": "jxa7sQTcPgJVKScjKUELavMlY6X.jpg"
+      },
+      {
+        "tmdb": "8ZS8J5e2qmluhX6Y7mNta7hekOJ.jpg"
+      },
+      {
+        "tmdb": "zLWbf4JagbUfue0PWVOVzAQD1JA.jpg"
+      },
+      {
+        "tmdb": "jxln5KBolQBIzPIYXAot5RoGCVB.jpg"
+      },
+      {
+        "tmdb": "t3dFVUyZVXx4deX7hVPCUIEVzLo.jpg"
+      },
+      {
+        "tmdb": "fdjFnzzi1us4dqbdrnk1IwzF0OZ.jpg"
+      },
+      {
+        "tmdb": "7wGbeXTCW83nQAOw1sbAhA7oKiS.jpg"
+      },
+      {
+        "tmdb": "xoZXVMpRsPUaOy74P7c76IwacaS.jpg"
+      },
+      {
+        "tmdb": "7oUi1ZTn0Kiruykr3qLMgLOwsKx.jpg"
+      }
+    ]
+  }
+}

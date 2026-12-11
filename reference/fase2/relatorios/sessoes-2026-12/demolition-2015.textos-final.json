@@ -1,0 +1,115 @@
+{
+  "texto": {
+    "manchete": "Desmontar para prestar atenção",
+    "leitura": "No carro, Julia cobra a geladeira que vaza há duas semanas e acusa Davis de repetir frases para parecer atento. Viúvo, ele conta a vida numa queixa sobre cinco moedas e desmonta a porta que rangia havia tempo. Jean-Marc Vallée filma o luto como atenção atrasada.",
+    "descricao": "Um viúvo escreve queixas a uma empresa de máquinas de doce e desmonta tudo o que nunca tinha notado. O luto filmado como atenção que chega tarde.",
+    "notasHome": [
+      {
+        "rotulo": "Máquina 714",
+        "frase": "Cinco moedas e uma vida inteira na queixa"
+      },
+      {
+        "rotulo": "Seis bilhões",
+        "frase": "Muito dinheiro e nada para pegar na mão"
+      },
+      {
+        "rotulo": "Tiro no colete",
+        "frase": "Chris atira, e Davis fala em dor boa"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Ferramentas de dois Natais",
+        "frase": "Julia lembra que as ferramentas foram presente de dois Natais atrás. Davis nem sabia que as tinha. A batida corta a conversa."
+      },
+      {
+        "rotulo": "O botão B2",
+        "frase": "Dez minutos depois da morte, Davis põe cinco moedas na máquina 714 e aperta B2. Na carta, o pedido de reembolso vira biografia."
+      },
+      {
+        "rotulo": "A árvore arrancada",
+        "frase": "Davis escreve que tudo virou metáfora: a árvore arrancada, a tempestade, a frente fria. Ele mesmo se interrompe: exagerou."
+      },
+      {
+        "rotulo": "O atendimento inteiro",
+        "frase": "Karen liga às duas da manhã e diz ser o atendimento inteiro. Davis duvida que seja profissão, e ela admite que ele pode ter razão."
+      },
+      {
+        "rotulo": "A porta que rangia",
+        "frase": "A Phil, Davis explica a porta desmontada: rangia havia tempo, e ele nunca notou. Agora quer abrir o relógio da bisavó do sogro."
+      },
+      {
+        "rotulo": "Desmontar o casamento",
+        "frase": "De marreta, Davis e Chris quebram vidros e paredes. Chris pergunta o que fazem ali, e Davis diz: desmontam o casamento dele."
+      }
+    ]
+  },
+  "mudancas": [
+    {
+      "campo": "leituras[0].frase",
+      "antes": "Julia lembra que as ferramentas foram presente de dois Natais atrás. Davis nem sabia que as tinha. A batida corta a frase dela.",
+      "depois": "Julia lembra que as ferramentas foram presente de dois Natais atrás. Davis nem sabia que as tinha. A batida corta a conversa.",
+      "motivo": "A batida não corta uma frase de Julia. Na transcrição, a última fala dela é uma pergunta completa (“Not my chair, not my problem.” Is that what you say?), e a batida vem depois. Entre as ferramentas e a batida ainda há essa troca. A Variety diz que o carro atinge o casal “mid-thought”, isto é, no meio da conversa dos dois. “Corta a conversa” fica fiel às duas fontes."
+    },
+    {
+      "campo": "leituras[3].frase",
+      "antes": "Karen liga às duas da manhã e diz que é o atendimento inteiro. Davis duvida que aquilo seja profissão, e ela acaba concordando.",
+      "depois": "Karen liga às duas da manhã e diz ser o atendimento inteiro. Davis duvida que seja profissão, e ela admite que ele pode ter razão.",
+      "motivo": "“Acaba concordando” exagera a fala. Na ligação seguinte ela diz “I concluded that you might be right”: ele talvez tenha razão, não que ela concorda. A nova redação segue a fala. Para caber em 130 caracteres, “diz que é” virou “diz ser” e saiu “aquilo”; o sentido da primeira parte não muda."
+    }
+  ],
+  "conferidos": [
+    {
+      "campo": "manchete",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “The door was squeaking... I just never noticed. And now, I'm noticing all different kinds of things, Phil, and I wanna see how they work”; “I'm starting to notice things I never saw before... I just wasn't paying attention”. THR (“pull apart anything that bugs him”), Plugged In (“dismantle the damaged doodad”). f18, f20, f28. É a tese, sem fato além desses."
+    },
+    {
+      "campo": "leitura",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “It's leaking... it's been leaking for two weeks”; “Please don't do that thing where you repeat part of what I said so I'll think you're paying attention”; “I put five quarters in the machine”; “Maybe I should start from the beginning”; “The door was squeaking. And it had probably been that way for quite some time”. Plugged In: Julia ao volante cobra a geladeira (“argue about the fact that he hasn't fixed their leaking refrigerator”) e Davis desmonta “a squeaky bathroom stall door at work”. THR: “a creaky bathroom door”. Variety, THR: Julia é a mulher de Davis. f02, f05, f06, f28. Diretor conforme a ficha."
+    },
+    {
+      "campo": "descricao",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “your complaint letters... There's been four so far”; “The refrigerator's leaking, I didn't notice”; “I just never noticed”. Variety: “candy-withholding vending machines”; THR: “confessional refund letters to the vending machine company” e “pull apart anything that bugs him”. f05, f06, f20, f21, f28."
+    },
+    {
+      "campo": "notasHome[0] Máquina 714",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “vending machine number 714”; “I put five quarters in the machine”; “Maybe I should start from the beginning”; “I think you deserve the whole story”. THR: “confessional refund letters”; Variety: “long, brutally candid letter... under the pretext of asking a refund”. f05, f06."
+    },
+    {
+      "campo": "notasHome[1] Seis bilhões",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “Okay, it's $6 billion”; “But none of it's real. Nothing to hold in my hands”. Fala de Davis na carta, em voz over. f09."
+    },
+    {
+      "campo": "notasHome[2] Tiro no colete",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “It hurt, but in like a... It's like a good kinda hurt”. Plugged In: Davis veste o colete, “invites Chris to shoot at him. The boy does so, twice, with Davis exclaiming each time how great the horrible pain feels”, o que confirma quem fala da dor. THR: “live ammunition and a bullet-proof vest”; Common Sense: “a teen fires the weapon”. f42. Não usa a troca “fucked-up kid/adult”, de atribuição incerta. Sem idade e sem nada além do que a cena mostra."
+    },
+    {
+      "campo": "leituras[0] Ferramentas de dois Natais",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “Your father gave you those tools. I have tools? Yes. From two Christmases ago.”; depois, “Not my chair, not my problem.” Is that what you say?, e a batida. Variety: “a car blindsides them mid-thought”. Plugged In: Julia dirige e cobra a geladeira. f02, f03."
+    },
+    {
+      "campo": "leituras[1] O botão B2",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “I put five quarters in the machine, and proceeded to push b2”; “vending machine number 714”; “my wife had died 10 minutes earlier”; “Perhaps you'll find this information irrelevant in your deliberation of my refund, but I think you deserve the whole story”. Variety (“under the pretext of asking a refund”), THR (“confessional refund letters”). “Dez minutos” é tempo da história, dito na carta, não minutagem. f04, f05, f06."
+    },
+    {
+      "campo": "leituras[2] A árvore arrancada",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “For some reason, everything has become a metaphor... I am the uprooted tree. No, wait... I am the storm that uprooted the tree. I am the cold front that collided with the low-pressure system. Too much.” IndieWire: Davis “comments early on after Julia's death that suddenly everything he encounters is a metaphor”. f19."
+    },
+    {
+      "campo": "leituras[3] O atendimento inteiro",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “I am the customer service department. It's just me”; “Do you usually make service calls at 2:00 in the morning?”; “This is so unprofessional. Customer service is a profession?”; na ligação seguinte, “you implied that my job wasn't a profession... I concluded that you might be right”. Variety: Karen liga “at 2 a.m.”. f21."
+    },
+    {
+      "campo": "leituras[4] A porta que rangia",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “I assume you're responsible for the washroom stall. That was my work, yes”; “The door was squeaking... I just never noticed”; “That belonged to my great-grandmother. 1890s”, e Davis responde “no offense to your great-grandmother”, o que fixa que a bisavó é de Phil; “I wanna know what it looks like inside”. Wikipedia en: “an urge to dismantle a 120-year-old grandmother clock in Phil's office” (grandmother clock é tipo de relógio, não parentesco). Plugged In e THR: a porta do banheiro desmontada. f28."
+    },
+    {
+      "campo": "leituras[5] Desmontar o casamento",
+      "fonte": "Transcrição springfieldspringfield (cópia em fontes-textos/springfield.txt): “What are we doing again? We're taking apart my marriage.” Plugged In: “Chris asks Davis, ‘What are we doing again?’ To which Davis replies, ‘We're taking apart my marriage.’” e “They gleefully shatter virtually everything that's glass in the residence, then begin to tear down walls”. Common Sense: “walls, and windows are smashed with sledgehammers”. f46, não marcado spoiler; a frase para antes do ultrassom (f48)."
+    },
+    {
+      "campo": "nomes",
+      "fonte": "verificacao.json ainda não existia; conferido com ficha.json (proposta): Davis Mitchell, Karen Moreno, Phil, Chris Moreno. Julia: elencoNota da ficha (Apple TV, AdoroCinema, Wikipedia fr dizem só “Julia”), Variety e THR. Os textos usam só os prenomes; nenhum sobrenome."
+    }
+  ]
+}

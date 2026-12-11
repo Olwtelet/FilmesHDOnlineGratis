@@ -1,0 +1,765 @@
+{
+  "slug": "inception-2010",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/dossie.json",
+  "notaDeFontes": "Transcrição de legendas (Springfield) tem erros de audição; as falas foram conferidas no roteiro de filmagem publicado no IMSDb (Shooting Script de Christopher Nolan). O roteiro de filmagem pode diferir do corte final: detalhe que só está nele vem marcado como “roteiro”. Shmoop tem resumos por cena com erros pontuais (ver mitosAEvitar) e serve como fonte de apoio. Consulta em 09 e 10/12/2026. Minutagens são estimativas pela posição das falas na transcrição, para cerca de 148 minutos de filme.",
+  "fatos": [
+    {
+      "id": "f01",
+      "tipo": "forma",
+      "descricao": "Abertura: as ondas jogam um homem barbado numa praia. Ele vê um menino e uma menina loiros, de costas, diante de um castelo de areia que a maré desmancha, e os dois correm sem mostrar o rosto. Um guarda armado o leva a um castelo japonês no alto do penhasco, onde um japonês idoso recebe o que ele trazia: uma arma e um pequeno pião de metal. O velho gira o pião na mesa e diz já ter visto um igual num sonho meio lembrado.",
+      "momento": "Abertura (aprox. min 0–3)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-1-summary.html",
+        "https://www.shmoop.com/study-guides/inception/scene-2-summary.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f02",
+      "tipo": "estrutura",
+      "descricao": "O velho da abertura é Saito, envelhecido no limbo, e o homem da praia é Cobb. A abertura é um trecho do fim posto no começo: a cena volta no 3º ato e se completa.",
+      "momento": "Abertura e final",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-32-summary.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f03",
+      "tipo": "fala",
+      "descricao": "No jantar do castelo, Cobb abre a venda a Saito com uma charada: qual é o parasita mais resistente? Bactéria, vírus, verme intestinal. A resposta é “an idea”: resistente, muito contagiosa, quase impossível de erradicar depois que se instala. Ele toca a testa para dizer onde ela fica (roteiro e filmsite).",
+      "momento": "1º ato (aprox. min 2–4)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f04",
+      "tipo": "estrutura",
+      "descricao": "O primeiro golpe tem três camadas, reveladas aos poucos. O jantar no castelo é um sonho de Arthur. Esse sonho está dentro de outro, num apartamento de Saito com tumulto e explosões na rua (roteiro; o Shmoop descreve uma cidade em revolta). Os corpos dormem num trem-bala no Japão, vigiados por um rapaz. Saito, ao perceber, comenta que é um sonho dentro de um sonho e se diz impressionado.",
+      "momento": "1º ato (aprox. min 2–14)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-4-summary.html",
+        "https://www.shmoop.com/study-guides/inception/scene-7-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f05",
+      "tipo": "cena",
+      "descricao": "No castelo, Mal aparece diante do mar e pergunta se sobreviveria a um salto. Cobb responde que, com um mergulho limpo, talvez. Depois ela rende Arthur com a arma. Diz que matá-lo só o acordaria, mas que a dor está na mente, e atira na perna dele. Cobb mata Arthur com um tiro para acordá-lo. A pergunta do salto ganha outro sentido mais tarde (f41, spoiler).",
+      "momento": "1º ato (aprox. min 4–8)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-5-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f06",
+      "tipo": "forma",
+      "descricao": "O primeiro chute (“kick”): Cobb dorme numa cadeira na beira de uma banheira cheia, e a cadeira é derrubada para trás. Ele cai na água. No sonho, a água arrebenta as janelas do castelo e o invade.",
+      "momento": "1º ato (aprox. min 8–10)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f07",
+      "tipo": "fala",
+      "descricao": "No apartamento, com o rosto no chão, Saito diz que sempre odiou aquele carpete, que é de lã, e que está deitado em poliéster. Conclui que ainda sonha. Depois Arthur cobra o arquiteto Nash pelo erro, e Nash se defende: não tinha como saber que Saito ia esfregar o rosto nele.",
+      "momento": "1º ato (aprox. min 9–11)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-6-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f08",
+      "tipo": "som",
+      "descricao": "O sinal para acordar é uma canção. Antes do chute, alguém põe fones no sonhador e toca “Non, je ne regrette rien”, na voz de Édith Piaf. O título quer dizer “não, não me arrependo de nada” (a Wikipedia traduz “No, I Regret Nothing”). No 1º ato, o rapaz do trem põe os fones em Nash. No planejamento, Yusuf explica que o sedativo poupa o ouvido interno, para que quem dorme ainda sinta a queda, e Arthur propõe usar a contagem musical para sincronizar os chutes (roteiro).",
+      "momento": "1º ato (aprox. min 10–12); planejamento no 2º ato (aprox. min 58–60)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://variety.com/2010/film/reviews/inception-christopher-nolan-1117943114/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f09",
+      "tipo": "fala",
+      "descricao": "Cobb pergunta a Saito por que deixou a equipe entrar se sabia do golpe. Saito responde que era uma audição (“An audition”) e que eles foram reprovados. O roubo do começo era um teste do cliente.",
+      "momento": "1º ato (aprox. min 9–10)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f10",
+      "tipo": "cena",
+      "descricao": "Num quarto em Tóquio, Cobb fala com os filhos ao telefone. A filha diz que a avó afirma que ele nunca vai voltar. O menino pergunta pela mãe, e Cobb responde que a mãe não está mais aqui. Um inserto mostra as crianças correndo pelo jardim, de costas, sem mostrar o rosto (roteiro e Shmoop).",
+      "momento": "1º ato (aprox. min 11–13)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-8-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f11",
+      "tipo": "cena",
+      "descricao": "No heliponto, Saito entrega Nash, que tentou vendê-lo, e diz que não fará nada com ele, mas não responde pela Cobol Engineering. Em seguida pede “Inception”. Arthur diz que é impossível e dá o exemplo: pede a Saito que não pense em elefantes. Saito pensa, mas sabe que a ideia veio de Arthur; a mente do alvo sempre rastreia a origem da ideia. Cobb discorda e diz que já fez.",
+      "momento": "1º ato (aprox. min 14–17)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-9-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f12",
+      "tipo": "fala",
+      "descricao": "A oferta de Saito vem como escolha: dar um salto de fé (“a leap of faith”) ou virar um velho cheio de arrependimento, esperando para morrer sozinho. Em troca, ele promete limpar a situação de Cobb e devolvê-lo aos filhos nos Estados Unidos.",
+      "momento": "1º ato (aprox. min 17–18)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f13",
+      "tipo": "estrutura",
+      "descricao": "As duas fórmulas da oferta voltam. Quando Saito, baleado, começa a morrer no primeiro nível, Cobb lhe devolve a imagem do velho cheio de arrependimento que morre sozinho. No relato de Cobb, Mal usa “leap of faith” no parapeito do hotel. E a cena final com Saito retoma as duas.",
+      "momento": "1º ato; 2º ato (aprox. min 80 e 90); final",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f14",
+      "tipo": "cena",
+      "descricao": "Em Paris, Cobb procura o sogro, Miles, professor numa escola de arquitetura, que lhe ensinou a navegar mentes. Entrega bichos de pelúcia para os filhos, e Miles responde que será preciso mais que um bicho de pelúcia de vez em quando para convencer as crianças de que ainda têm pai. Para atrair um aluno, Cobb promete a chance de construir catedrais, cidades inteiras, coisas que não existiriam no mundo real. Miles pede que ele volte à realidade.",
+      "momento": "1º ato (aprox. min 19–23)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-11-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f15",
+      "tipo": "cena",
+      "descricao": "O teste de Ariadne: dois minutos para desenhar um labirinto que Cobb leve um minuto para resolver. Ele resolve os dois primeiros na hora. Na terceira tentativa ela desenha um labirinto circular, de anéis concêntricos, e ele empaca. O roteiro diz que ela vira a folha e desenha no verso; esse detalhe só está no roteiro.",
+      "momento": "1º ato (aprox. min 23–25)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.shmoop.com/study-guides/inception/scene-12-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f16",
+      "tipo": "forma",
+      "descricao": "No café, Cobb pergunta a Ariadne como os dois chegaram ali. Ela não lembra: num sonho, diz ele, nunca se lembra do começo, a gente já está no meio. Quando ela percebe que sonha, o café explode em pedaços ao redor dos dois, sentados, e ela acorda na oficina. Cinco minutos no mundo real dão uma hora no sonho.",
+      "momento": "1º ato (aprox. min 25–29)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-13-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f17",
+      "tipo": "forma",
+      "descricao": "No segundo passeio, Ariadne dobra a rua de Paris sobre si mesma até formar um cubo de cidade, com a gravidade valendo nas paredes. As pessoas passam a encará-la. Cobb explica que são projeções do subconsciente dele: sentem um estranho mexendo no mundo e convergem como glóbulos brancos contra uma infecção.",
+      "momento": "1º ato (aprox. min 29–31)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.filmsite.org/inception.html",
+        "https://www.theguardian.com/film/2010/jul/15/inception-review",
+        "https://variety.com/2010/film/reviews/inception-christopher-nolan-1117943114/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f18",
+      "tipo": "cena",
+      "descricao": "Ariadne põe espelhos frente a frente sob uma ponte sobre o Sena, num corredor infinito de reflexos (a Wikipedia identifica a ponte de Bir-Hakeim). Cobb reconhece o lugar: é real, e ela passa ali todo dia a caminho da escola. Ele a repreende: nunca recriar lugares da memória, só usar detalhes, como um poste ou uma cabine telefônica, porque construir com memória é o jeito mais fácil de perder a noção do que é real. Ela pergunta se foi isso que aconteceu com ele. Logo depois, Mal surge na multidão e a apunhala.",
+      "momento": "1º ato (aprox. min 30–33)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-13-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f19",
+      "tipo": "cena",
+      "descricao": "Arthur explica o totem: um objeto pequeno, que só o dono conhece por dentro. Moeda é comum demais. O dele é um dado viciado (vermelho, segundo o filmsite), que ele não deixa Ariadne tocar, porque ninguém mais pode saber o peso e o equilíbrio dele. Assim o dono sabe que não está no sonho de outra pessoa.",
+      "momento": "1º ato (aprox. min 33–35)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f20",
+      "tipo": "cena",
+      "descricao": "Em Mombasa, Cobb encontra Eames, falsificador que assume a aparência de outras pessoas nos sonhos, numa mesa de jogo. Eames diz que inception é possível, só muito difícil, que a ideia precisa ser a versão mais simples e que o ponto de partida é a relação do filho com o pai. Homens da Cobol Engineering perseguem Cobb pelas vielas; no roteiro, a viela se estreita até ele ficar entalado entre dois muros. Saito o resgata de carro e diz que está protegendo o investimento dele.",
+      "momento": "1º ato (aprox. min 35–40)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-14-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f21",
+      "tipo": "forma",
+      "descricao": "Arthur ensina Ariadne a trapacear a arquitetura com laços fechados, como a escada de Penrose, que sobe sem fim e volta ao começo. No sonho, o paradoxo disfarça os limites do mundo construído. Um nível pode ir de um andar de prédio a uma cidade inteira, desde que seja um labirinto onde se esconder das projeções.",
+      "momento": "1º ato (aprox. min 40–42)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-15-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f22",
+      "tipo": "fala",
+      "descricao": "Arthur conta a Ariadne que Cobb não constrói mais porque acha mais seguro não conhecer os labirintos, e que o motivo é Mal. Ela não é ex-mulher: morreu, e o que aparece nos sonhos é a projeção dele.",
+      "momento": "1º ato (aprox. min 41–43)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f23",
+      "tipo": "cena",
+      "descricao": "O químico Yusuf mostra um porão onde homens dormem ligados uns aos outros, todo dia, três ou quatro horas, o que dá cerca de quarenta horas de sonho com o composto dele. Cobb explica que, depois de um tempo, essa vira a única maneira de sonhar, e Yusuf pergunta se Cobb ainda sonha. Um velho que cuida deles diz que não vêm para dormir, vêm para ser acordados (“They come to be woken up”): o sonho virou a realidade deles, e quem é Cobb para dizer o contrário?",
+      "momento": "1º ato (aprox. min 43–46)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-16-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f24",
+      "tipo": "cena",
+      "descricao": "Saito exige entrar no sonho como sexto membro: só assim saberá se o trabalho foi feito. Cobb diz que não há lugar para turistas num trabalho desses, e Saito responde que desta vez há.",
+      "momento": "1º ato (aprox. min 44)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f25",
+      "tipo": "contexto-na-tela",
+      "descricao": "O motivo de Saito é de mercado. Numa laje em Mombasa, ele apresenta o alvo: Robert Fischer, herdeiro do conglomerado de energia Fischer-Morrow. Diz que a empresa dele é a última que ainda compete, que os Fischer vão controlar a energia de metade do mundo e virar uma nova superpotência, e que o mundo precisa que Robert Fischer mude de ideia. A Cobb, que pergunta qual é o problema dele com Fischer, responde que isso não é da conta dele.",
+      "momento": "Fim do 1º ato (aprox. min 46–47)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f26",
+      "tipo": "cena",
+      "descricao": "Em Sydney, Maurice Fischer, acamado, se irrita com o filho e derruba coisas da mesa de cabeceira. Robert recolhe um porta-retrato de vidro quebrado: ele menino, com um cata-vento feito à mão, e o pai soprando. Browning supõe que seja uma lembrança querida de Maurice. Robert diz que ele mesmo pôs a foto ali e que o pai nem notou. Logo depois, Browning insiste na procuração, e Robert o corta. O cata-vento volta no fim (f50, spoiler).",
+      "momento": "2º ato (aprox. min 48–50)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-17-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f27",
+      "tipo": "cena",
+      "descricao": "Eames estuda Browning, braço direito de Maurice e padrinho de Robert, para imitá-lo no primeiro nível. A ideia é que a projeção de Browning no nível seguinte devolva a sugestão ao próprio Fischer: ele precisa se ver gerando a ideia, senão ela não pega.",
+      "momento": "2º ato (aprox. min 50)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-17-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f28",
+      "tipo": "cena",
+      "descricao": "Ariadne faz o próprio totem com uma peça de xadrez de metal; no roteiro, ela fura a base para mudar o ponto em que a peça tomba. Quando Cobb estende a mão para vê-la, ela a afasta, e ele diz que ela está aprendendo.",
+      "momento": "2º ato (aprox. min 51–52)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.slantmagazine.com/film/inception/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f29",
+      "tipo": "fala",
+      "descricao": "Na mesma noite, Ariadne pergunta se o pião foi ideia dele. Cobb diz que não, era de Mal (“This one was hers”): ela o girava num sonho e ele nunca tombava. O objeto com que Cobb confere a realidade pertencia à mulher, e a regra que Arthur acabou de dar é que ninguém mais conheça o peso do totem (f19).",
+      "momento": "2º ato (aprox. min 52)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f30",
+      "tipo": "fala",
+      "descricao": "Cobb conta a Ariadne que não pode voltar para casa porque acham que ele matou Mal, e agradece por ela não perguntar se matou.",
+      "momento": "2º ato (aprox. min 53–54)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f31",
+      "tipo": "fala",
+      "descricao": "No planejamento, Cobb diz que o subconsciente se move por emoção, não por razão. Arthur pergunta como se traduz uma estratégia de negócio em emoção. Eames sugere usar a raiva do filho contra o pai; Cobb recusa: emoção positiva vence a negativa (“Positive emotion trumps negative emotion every time”), e todos querem reconciliação e catarse. As frases a plantar, nível a nível: não vou seguir os passos do meu pai; vou criar algo meu; meu pai não quer que eu seja ele.",
+      "momento": "2º ato (aprox. min 54–57)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-18-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f32",
+      "tipo": "estrutura",
+      "descricao": "O composto de Yusuf acelera o cérebro cerca de vinte vezes, e o efeito se multiplica a cada camada: as horas de voo viram uma semana no primeiro nível, seis meses no segundo e dez anos no terceiro. Alguém pergunta quem ia querer ficar dez anos num sonho; a resposta é que depende do sonho.",
+      "momento": "2º ato (aprox. min 57–58)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-18-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f33",
+      "tipo": "cena",
+      "descricao": "Para explicar o chute, Eames enfia o pé sob a cadeira de Arthur e a inclina para trás: a sensação de cair acorda.",
+      "momento": "2º ato (aprox. min 58–59)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.filmsite.org/inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f34",
+      "tipo": "cena",
+      "descricao": "Fischer faz Sydney–Los Angeles a cada duas semanas: dez horas, um dos voos mais longos do mundo. No 747, a primeira classe fica no nariz e ninguém atravessa a cabine; Arthur diz que seria preciso comprar a cabine inteira e a comissária. Saito responde que comprou a companhia aérea, porque parecia mais limpo (“It seemed... neater”).",
+      "momento": "2º ato (aprox. min 59–61)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-20-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f35",
+      "tipo": "cena",
+      "descricao": "À noite, Ariadne entra no sonho particular de Cobb. Um elevador de grade desce andar por andar por lembranças: a cozinha da casa dos dois, o jardim com as crianças de costas, um quarto de hotel no subsolo. Cobb diz que são momentos de que se arrepende e lembranças que precisa mudar, e que, para ver de novo o rosto dos filhos, precisa voltar ao mundo real. No subsolo, o quarto tem cama revirada, janela aberta e taça de champanhe quebrada, e Mal ataca Ariadne. Ariadne pergunta se ele acha que uma prisão de memórias vai conter Mal.",
+      "momento": "2º ato (aprox. min 61–66)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.slantmagazine.com/film/inception/",
+        "https://www.shmoop.com/study-guides/inception/scene-19-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f36",
+      "tipo": "fala",
+      "descricao": "No quarto do subsolo, Mal propõe a Ariadne uma charada: alguém espera um trem que vai levá-lo para longe, sem saber ao certo para onde, e não se importa, porque estarão juntos. A charada volta mais tarde com outro sentido (f41 e f49, spoiler).",
+      "momento": "2º ato (aprox. min 64–65)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f37",
+      "tipo": "cena",
+      "descricao": "Maurice morre em Sydney, e o enterro será em Los Angeles. Cobb lembra que, se embarcar e Saito não cumprir o acordo, será preso ao pousar; Saito promete um telefonema do avião que o fará passar pela imigração. Ariadne exige ir junto, por causa de Mal.",
+      "momento": "2º ato (aprox. min 66–68)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-19-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f38",
+      "tipo": "cena",
+      "descricao": "O primeiro nível é o sonho de Yusuf: uma cidade sob chuva forte. Eames, encharcado, pergunta se Yusuf não tomou champanhe grátis demais antes da decolagem. Na emboscada a Fischer, um trem de carga atravessa uma avenida do centro, e Ariadne diz que aquilo não estava no projeto dela.",
+      "momento": "2º ato (aprox. min 69–73)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.slantmagazine.com/film/inception/",
+        "https://www.shmoop.com/study-guides/inception/scene-21-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f39",
+      "tipo": "cena",
+      "descricao": "As projeções de Fischer chegam armadas: um extrator o treinou para defender o subconsciente, que está militarizado. Arthur se desculpa por não ter visto isso na pesquisa. Saito leva um tiro no peito. Cobb revela que, sedados tão fundo, quem morrer não acorda: cai no limbo, sonho bruto e sem construção, por décadas ou para sempre. Eames diz que os cérebros virariam ovo mexido. Cobb decide descer mais: para baixo é o único caminho para a frente.",
+      "momento": "2º ato (aprox. min 72–78)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-22-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f40",
+      "tipo": "fala",
+      "descricao": "Amarrado ao lado do falso Browning (Eames), Fischer conta que, quando a mãe morreu, foi ao pai e ouviu que não havia nada a dizer. Tinha onze anos. No leito de morte, o pai o puxou para perto e só conseguiu dizer uma palavra: “Disappointed”. Eames, no papel do padrinho, fala de um testamento alternativo no cofre do pai, que desmancharia o império, e diz que Maurice o amava a seu modo.",
+      "momento": "2º ato (aprox. min 80–85)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-22-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f41",
+      "tipo": "cena",
+      "descricao": "Cobb conta a Ariadne que ele e Mal passaram cerca de cinquenta anos no limbo, construindo um mundo. Ao acordar, Mal achava que ainda sonhava. No aniversário de casamento, sentou-se no parapeito de um quarto de hotel e pediu que ele pulasse com ela. Tinha deixado uma carta ao advogado dizendo temer por sua vida, e três psiquiatras a declararam sã. Ela pulou; Cobb fugiu do país e deixou os filhos. Ariadne diz que a culpa dele é o que alimenta a projeção de Mal.",
+      "momento": "2º ato (aprox. min 85–94)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-23-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f42",
+      "tipo": "cena",
+      "descricao": "No interrogatório, Cobb exige de Fischer os seis primeiros números que lhe vierem à cabeça: 5, 2, 8, 4, 9, 1. No hotel do segundo nível, Eames, disfarçado de loira, deixa com Fischer um telefone de seis dígitos, 528-491, e a equipe usa os quartos 528 e 491. A senha do cofre nasce de um palpite arrancado sob ameaça.",
+      "momento": "2º ato (aprox. min 94–106)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-24-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f43",
+      "tipo": "fala",
+      "descricao": "Num tiroteio no primeiro nível, Arthur reclama, e Eames saca um lança-granadas e diz que ele não deve ter medo de sonhar um pouco mais alto (“dream a little bigger, darling”).",
+      "momento": "2º ato (aprox. min 95–96)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f44",
+      "tipo": "cena",
+      "descricao": "No segundo nível, sonho de Arthur num hotel, Cobb se apresenta a Fischer como Mr. Charles, chefe da segurança do subconsciente dele, e diz que ele está sonhando: um truque para pôr Fischer contra as próprias projeções. Arthur desaprova, porque contar ao alvo que ele sonha atrai atenção. Ariadne lembra que Cobb disse para nunca fazer isso, e Arthur diz que ela já deve ter notado quanto tempo Cobb passa fazendo o que manda nunca fazer. Cobb convence Fischer de que Browning está por trás do sequestro e o leva a um sonho mais fundo dizendo que é o de Browning, quando é o dele.",
+      "momento": "2º ato (aprox. min 97–106)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-24-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f45",
+      "tipo": "estrutura",
+      "descricao": "Cobb dita regras e as quebra. Proíbe construir com memória e guarda as suas num elevador (f18, f35). Pela regra de Arthur, o totem é pessoal, e o de Cobb era de Mal (f19, f29). Proíbe contar ao alvo que ele sonha e faz isso como Mr. Charles, o que Arthur comenta em voz alta (f44).",
+      "momento": "1º e 2º atos",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-19-summary.html",
+        "https://www.shmoop.com/study-guides/inception/scene-24-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f46",
+      "tipo": "forma",
+      "descricao": "O que acontece aos corpos adormecidos passa para o sonho. A água da banheira invade o castelo (f06), a chuva do primeiro nível vem do champanhe de Yusuf (f38), e no hotel a gravidade oscila porque a van derrapa no nível de cima. Cobb explica isso a Fischer: ele está na traseira de uma van. Arthur luta com um segurança num corredor que gira.",
+      "momento": "2º ato (aprox. min 100–105)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.theguardian.com/film/2010/jul/15/inception-review",
+        "https://www.slantmagazine.com/film/inception/",
+        "https://variety.com/2010/film/reviews/inception-christopher-nolan-1117943114/",
+        "https://en.wikipedia.org/wiki/Inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f47",
+      "tipo": "forma",
+      "descricao": "No 3º ato, a montagem alterna quatro linhas: a van caindo da ponte em câmera muito lenta no primeiro nível, Arthur sem gravidade no hotel, o ataque a uma fortaleza na neve (sonho de Eames) e o limbo. O chute de Yusuf vem cedo demais e é perdido. Arthur improvisa outro com o elevador, e Eames com a explosão da fortaleza. A música de Piaf chega aos níveis mais fundos.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://imsdb.com/scripts/Inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.filmsite.org/inception.html",
+        "https://variety.com/2010/film/reviews/inception-christopher-nolan-1117943114/",
+        "https://www.shmoop.com/study-guides/inception/scene-25-summary.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f48",
+      "tipo": "cena",
+      "descricao": "Na fortaleza, a projeção de Mal mata Fischer, e Cobb hesita em atirar nela. Cobb e Ariadne descem ao limbo, a cidade que ele e Mal construíram com memórias. Mal mantém Fischer na varanda como moeda de troca e pede que Cobb fique. Ele diz que ela é só uma sombra da mulher real. Mal o esfaqueia, e Ariadne atira nela.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-25-summary.html",
+        "https://www.shmoop.com/study-guides/inception/scene-27-summary.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f49",
+      "tipo": "cena",
+      "descricao": "No limbo, Cobb admite que foi ele quem plantou em Mal a ideia de que o mundo dela não era real. Para saírem, deitaram a cabeça nos trilhos à espera de um trem. A ideia continuou depois do despertar e a levou à morte. É por isso que ele sabia que inception era possível.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.shmoop.com/study-guides/inception/scene-27-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f50",
+      "tipo": "cena",
+      "descricao": "No cofre, Fischer encontra o pai no leito. Diz saber que o pai se decepcionou por ele não ser como ele; o pai corrige: a decepção era por ele ter tentado. No cofre estão o testamento e o cata-vento feito à mão da foto (f26). Depois, Fischer diz ao falso Browning que o pai queria que ele fosse o próprio homem.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.filmsite.org/inception.html",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-28-summary.html",
+        "https://www.shmoop.com/study-guides/inception/scene-31-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f51",
+      "tipo": "cena",
+      "descricao": "Cobb encontra Saito velho e o lembra do acordo e do salto de fé. Todos acordam no avião, vinte minutos antes do pouso. Saito faz um telefonema, e na imigração Cobb é recebido de volta ao país. Miles o leva para casa. Cobb gira o pião na mesa e vai ao encontro dos filhos, que agora mostram o rosto. A câmera volta ao pião, que ainda gira com leve oscilação, e o filme corta para o preto.",
+      "momento": "Final",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.filmsite.org/inception.html",
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=inception",
+        "https://imsdb.com/scripts/Inception.html",
+        "https://www.shmoop.com/study-guides/inception/scene-33-summary.html",
+        "https://www.shmoop.com/study-guides/inception/scene-34-summary.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f52",
+      "tipo": "som",
+      "descricao": "A trilha é de Hans Zimmer. Segundo a Wikipedia, ele retrabalhou trechos da canção de Piaf em temas da partitura; a Variety chama a canção de motivo irônico. A derivação é informação de bastidor e não é dita na tela.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Inception",
+        "https://variety.com/2010/film/reviews/inception-christopher-nolan-1117943114/"
+      ],
+      "confianca": "media"
+    }
+  ],
+  "mitosAEvitar": [
+    "O desfecho do pião não está na tela: o filme corta para o preto com o pião ainda girando, com leve oscilação. Nolan disse que a ambiguidade é deliberada (Wikipedia). Não afirmar que cai, que não cai, nem que tudo é sonho.",
+    "A teoria da aliança (Cobb só usaria aliança nos sonhos) é leitura de fãs. O filmsite a registra como nota, mas Nolan não a confirmou. Não usar como prova de nada.",
+    "Michael Caine contou que Nolan lhe disse que as cenas em que ele aparece são realidade. É bastidor de entrevista, não está na tela (Wikipedia).",
+    "O pião não é um objeto de Cobb desde sempre: na tela, ele diz que era de Mal (f29). Pode-se chamá-lo de totem de Cobb, sem apagar de quem era.",
+    "As crianças do final são interpretadas por outros atores, mais velhos (filmsite). A conversa sobre serem as mesmas roupas é de fãs; não usar.",
+    "A ideia de que Zimmer construiu a trilha desacelerando Piaf é bastidor (f52). O som “BRAAAM” associado ao filme também é assunto de bastidor e de trailer. Não usar como argumento.",
+    "A Variety vê na canção de Piaf uma piada interna com Marion Cotillard, que interpretou Piaf em outro filme. É bastidor; não usar.",
+    "Na tela, a cidade é Mombasa. A Variety fala em bazares de Tânger, onde as cenas foram filmadas. Não trocar uma pela outra.",
+    "A fortaleza na neve como homenagem a 007 é leitura de crítico (Variety). A leitura do filme como metáfora de uma equipe de cinema circula entre críticos (Wikipedia). Nenhuma das duas entra como argumento.",
+    "O mito de Ariadne e o fio do labirinto não são citados no filme; a ligação é interpretação (Wikipedia).",
+    "O filme diz “escada de Penrose”. Escher não é citado na tela.",
+    "As proporções de tempo não se contradizem: cinco minutos para uma hora é o sonho comum (f16); vinte vezes é o efeito do composto de Yusuf (f32).",
+    "O plano tem três níveis; o limbo é outro espaço. Não falar em “quatro níveis do plano”.",
+    "A transcrição da Springfield tem erros de audição (por exemplo, “It seemed little” no lugar de “It seemed... neater”). Conferir sempre no roteiro.",
+    "O roteiro de filmagem do IMSDb difere do corte em pontos: envelope falso com folhas em branco, o som de trem quando Cobb gira o pião em Tóquio e o sonho com os trilhos no porão de Yusuf não estão confirmados na tela. Não usar detalhe que só esteja no roteiro sem marcá-lo.",
+    "O Shmoop erra em pontos: diz que Ariadne construiu a fortaleza na neve, que é sonho de Eames; trata Miles como pai ou sogro sem saber, mas no filme ele é o sogro (“your grandchildren”); e diz que Mal entregou Cobb a Saito. Usar só como apoio.",
+    "Ellen Page é o nome no crédito de 2010; hoje o ator usa o nome Elliot Page. Questão da ficha; nos textos, usar o nome da personagem, Ariadne.",
+    "Quantos dormem no porão de Yusuf não está confirmado. Não dar número.",
+    "As minutagens são estimativas pela posição das falas na transcrição, para cerca de 148 minutos. Não publicar minuto exato.",
+    "Não reproduzir a letra de “Non, je ne regrette rien”. Só o título e a tradução do título."
+  ],
+  "finalNaoRevelar": "Não revelar: que o velho da abertura é Saito e que a cena volta no fim; a história de Mal contada no 2º ato (os cinquenta anos no limbo, o parapeito no aniversário, a carta ao advogado que incrimina Cobb, os psiquiatras, o salto); que foi Cobb quem plantou em Mal a ideia de que o mundo não era real e que é por isso que sabe que inception é possível; nada do 3º ato: o chute cedo demais, a van em câmera lenta, Arthur sem gravidade e o elevador, a fortaleza na neve e a explosão, Mal matando Fischer, a descida ao limbo, Ariadne atirando em Mal, Cobb deixando Mal ir; o que Fischer encontra no cofre (o pai, a frase sobre a decepção, o testamento, o cata-vento) e se a ideia pega; o reencontro com Saito velho; o pouso, a imigração, os rostos dos filhos e o pião girando no corte final, nem palpite sobre ele. Também não dizer se o plano dá certo, nem que Cobb volta para casa. Pode-se usar: o plano tal como é discutido no 2º ato (f31), a oferta de Saito (f12), o motivo de mercado (f25), a compra da companhia aérea (f34), a ferida de Fischer contada no primeiro nível (f40), a foto com o cata-vento em Sydney (f26) sem ligá-la ao cofre, e o desejo de Cobb de ver o rosto dos filhos (f10, f35). Que Mal está morta e que Cobb é acusado de matá-la é dito cedo (f22, f30) e pode aparecer, sem o modo.",
+  "pistasDeTese": [
+    "Catarse por encomenda. Saito quer desmontar um concorrente e compra até a companhia aérea. A equipe se pergunta como traduzir estratégia de negócio em emoção e escolhe a reconciliação, porque emoção positiva vence. A matéria-prima é uma ferida real de Fischer, contada a um falsário com o rosto do padrinho. O filme fabrica um sentimento sob contrato e pede à plateia que torça pelo serviço. Fatos: f12, f25, f26, f27, f31, f34, f40.",
+    "Arrependimento e a canção sem remorso. A oferta de Saito ameaça Cobb com um velho cheio de arrependimento; Cobb guarda num elevador os momentos de que se arrepende; e o sinal de acordar é uma canção chamada “não me arrependo de nada”. O despertador nega o que move o herói. Fatos: f08, f12, f35, f13 (spoiler).",
+    "O corpo manda no sonho. A água da banheira invade o castelo, o champanhe de Yusuf vira chuva, a van que derrapa entorta o hotel, e o sedativo poupa o ouvido para que a queda acorde. O sonho de construir catedrais obedece à bexiga e a uma cadeira inclinada. Fatos: f06, f08, f14, f33, f38, f46.",
+    "O legislador infrator. Cobb dita as regras (nada de memória, totem pessoal, só o sonhador conhece o labirinto, nunca contar ao alvo) e quebra todas. As regras medem a culpa dele mais do que protegem a equipe. Fatos: f18, f19, f22, f29, f35, f44, f45.",
+    "Rostos de costas. Desde a praia, os filhos correm sem mostrar o rosto. O objetivo declarado de Cobb é ver os rostos de novo, e o teste de realidade que ele usa é um objeto da mulher. A cena final responde com rostos (spoiler); nos textos, usar só a ausência. Fatos: f01, f10, f29, f35, f51 (spoiler).",
+    "Autoria escondida. Arthur prova com elefantes que quem recebe uma ideia sabe de onde ela veio. Por isso o plano exige que Fischer se veja gerando a ideia, e Eames empresta o rosto do padrinho. A plateia conhece o plano desde a reunião, Fischer não: assistimos ao golpe do lado de quem planta. Fatos: f11, f27, f31, f40, f44."
+  ]
+}

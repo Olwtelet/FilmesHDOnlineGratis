@@ -1,0 +1,109 @@
+{
+  "slug": "no-country-for-old-men-2007",
+  "revisao": "Revisão independente dos textos de textos.json. Consulta: 10/12/2026. As fontes foram relidas nas cópias que o autor salvou em textos-fontes/bruto/ (transcrição Springfield, roteiro do IMSDb, Wikipedia en, New Yorker de Anthony Lane, Salon). Nomes conferidos contra a propostaFinal de verificacao.json, que já existia quando a revisão chegou aos nomes: Ed Tom Bell, Anton Chigurh, Llewelyn Moss, Carla Jean Moss e Wendell batem. A transcrição não traz nomes; a atribuição das falas vem do roteiro e da Wikipedia, e em duas cenas a própria transcrição confirma quem fala (\"Sheriff?\" / \"Still sweating.\"; \"These people will kill him, Carla Jean\" / \"Why you telling me that, Sheriff?\"). Nada da morte de Wells em diante entra, nem minutagem.",
+  "texto": {
+    "manchete": "O caçador vira rastro",
+    "leitura": "Moss lê o deserto como caçador e adivinha que o último homem parou na sombra. Logo é ele quem vira rastro, pela placa da caminhonete e por um transmissor no meio do dinheiro. Quase sem música, a sala escuta como presa. E o xerife que narra chega depois, ao leite ainda suado.",
+    "descricao": "Um caçador acha dois milhões no deserto do Texas e passa a ser caçado. Os Coen filmam rastros: quem os lê, quem os deixa e o xerife que chega depois.",
+    "notasHome": [
+      { "rotulo": "Transmissor", "frase": "Moss carrega o próprio rastro na pasta" },
+      { "rotulo": "Leite suado", "frase": "O xerife chega a tempo de beber o resto" },
+      { "rotulo": "Quase sem música", "frase": "A gente escuta como quem é caçado" }
+    ],
+    "leituras": [
+      { "rotulo": "Fique parado, por favor", "frase": "Chigurh pede ao motorista que fique parado e atira. Na cena seguinte, Moss diz o mesmo ao antílope. Crime e caça falam igual." },
+      { "rotulo": "Água para quem pediu", "frase": "De madrugada, Moss volta ao deserto com água para o ferido e chama a ideia de burra. A bondade é o que abre a caçada." },
+      { "rotulo": "A moeda de 22 anos", "frase": "A moeda viajou 22 anos até o balcão, diz Chigurh, e não seria justo escolher pelo dono do posto. Quem joga é ele." },
+      { "rotulo": "Ainda suando", "frase": "No trailer, Bell acha o leite ainda suado, serve um copo e senta onde o assassino sentou. Perdeu o homem por minutos." },
+      { "rotulo": "Bipe no meio do dinheiro", "frase": "No Hotel Eagle, Moss acha o transmissor escondido na pasta. Logo um bipe vem pelo corredor, e é ele que dá o aviso." },
+      { "rotulo": "Um boi que acorda", "frase": "Para Carla Jean, Bell fala da arma de ar do abate: o boi nunca sabe o que o atingiu. É a de Chigurh, e o xerife diz que divagou." }
+    ]
+  },
+  "mudancas": [
+    {
+      "campo": "leituras[1].rotulo",
+      "antes": "Uma jarra d'água",
+      "depois": "Água para quem pediu",
+      "motivo": "Fonte única. O recipiente só aparece na rubrica do roteiro (\"a gallon jug\"), e \"jarra\" nem traduz bem um galão. A água tem três fontes: a transcrição (\"Agua... Por Dios\", \"I ain't got no water\"), a Wikipedia (\"a wounded Mexican man begging for water\"; \"he returns with water that night\") e a New Yorker (\"he whispers for water\"). O novo rótulo fica só com isso e não repete a frase."
+    },
+    {
+      "campo": "leituras[4].frase (Bipe no meio do dinheiro)",
+      "antes": "No Hotel Eagle, Moss acha o transmissor num maço de notas. Logo um bipe vem pelo corredor, e é ele que dá o aviso.",
+      "depois": "No Hotel Eagle, Moss acha o transmissor escondido na pasta. Logo um bipe vem pelo corredor, e é ele que dá o aviso.",
+      "motivo": "Fonte única. O maço de notas oco (\"hundreds on the outside but ones inside with the centers cut out\") só está no roteiro. A Wikipedia (\"a tracking device hidden in the case\"; \"Moss discovers the tracking device\") e a Salon (\"a suitcase full of cash that also contains a hidden transponder\") sustentam a pasta. O resto da frase tem duas fontes e fica."
+    },
+    {
+      "campo": "leituras[5].frase (Um boi que acorda)",
+      "antes": "Para Carla Jean, Bell fala da arma de ar que mata o boi sem que ele sinta. É a de Chigurh, e o xerife diz que só divagou.",
+      "depois": "Para Carla Jean, Bell fala da arma de ar do abate: o boi nunca sabe o que o atingiu. É a de Chigurh, e o xerife diz que divagou.",
+      "motivo": "Fato torcido. A fala é \"Animal never knows what hit him\" (transcrição e roteiro): o boi não sabe o que o atingiu, o que é diferente de não sentir. \"Só\" saiu para caber em 130 caracteres. Os outros fatos estão certos e passam a ter duas fontes: a cena também está no roteiro, que o dossiê não listava para n42."
+    }
+  ],
+  "conferidos": [
+    {
+      "campo": "manchete",
+      "fonte": "Tese sobre fatos com duas fontes ou mais. Moss caçador: Wikipedia (\"hunting pronghorns\") e New Yorker (\"a hunter named Llewelyn Moss\"). Vira rastro: placa (transcrição: \"someone's gonna be callin' in the vehicle number on the inspection plate\" e \"Somebodies pried the inspection plate off the door\"; roteiro) e transmissor (Wikipedia: \"a tracking device hidden in the case\"; Salon: \"a hidden transponder that alerts the villain to his every move\")."
+    },
+    {
+      "campo": "leitura, frase 1 (o último homem parou na sombra)",
+      "fonte": "Transcrição: \"If you stopped and watch your backtrack, you're gonna shoot my dumb ass. But if you stopped, you stopped in the shade.\" Roteiro: a mesma fala, de Moss. Pasta com o dinheiro: Wikipedia e New Yorker."
+    },
+    {
+      "campo": "leitura, frase 2 (placa e transmissor)",
+      "fonte": "Placa: transcrição (Moss a Carla Jean e Bell diante da caminhonete, citados acima) e roteiro. Transmissor no dinheiro: Wikipedia (\"tracking device hidden in the case\"), Salon (\"a suitcase full of cash that also contains a hidden transponder\") e roteiro."
+    },
+    {
+      "campo": "leitura, frase 3 (quase sem música)",
+      "fonte": "Wikipedia: \"The movie contains a 'mere' 16 minutes of music, with several of those in the end credits.\" New Yorker: \"There is barely any music\" e a partitura é \"little more than a fitful murmur\". \"A sala escuta como presa\" é leitura, não fato."
+    },
+    {
+      "campo": "leitura, frase 4 (o xerife que narra, o leite ainda suado)",
+      "fonte": "Bell narra a abertura: transcrição e Wikipedia (De Boever: \"the sheriff's voice at the beginning of the film\"). Leite suando: transcrição (\"Still sweating.\" / \"Oh, Sheriff, we just missed him!\"), New Yorker (\"a cold bottle of milk still sweating from the fridge\"), Wikipedia (De Boever) e roteiro."
+    },
+    {
+      "campo": "descricao",
+      "fonte": "Caçador: Wikipedia e New Yorker. Dois milhões: transcrição (\"your two million dollars\"), Wikipedia (\"$2 million in cash\") e New Yorker (\"two million dollars\"). Texas: Wikipedia e New Yorker. Passa a ser caçado: Wikipedia (Chigurh contratado para reaver o dinheiro, segue o transmissor). A segunda frase é leitura sobre fatos já conferidos. Premissa seguida de leitura, como as outras descrições do catálogo."
+    },
+    {
+      "campo": "notasHome[0] (Transmissor)",
+      "fonte": "Wikipedia (\"a tracking device hidden in the case\") e Salon (\"hidden transponder\")."
+    },
+    {
+      "campo": "notasHome[1] (Leite suado)",
+      "fonte": "Bell se serve do leite: roteiro (\"He pours milk into the glass\" e \"takes a sip\") e Wikipedia, De Boever descrevendo o filme (\"the sheriff pours himself a glass of milk from the bottle that stands sweating\"). A transcrição confirma o diálogo em volta (\"Still sweating\"; \"Lookin for a man who has recently drunk milk?\")."
+    },
+    {
+      "campo": "notasHome[2] (Quase sem música)",
+      "fonte": "Wikipedia (16 minutos de música) e New Yorker (\"barely any music\"). O resto é leitura. Não diz que o filme não tem música."
+    },
+    {
+      "campo": "leituras[0] (Fique parado, por favor)",
+      "fonte": "Transcrição: \"Would you hold still please, sir.\" e, na linha seguinte, \"Hold still.\" Roteiro: a primeira é de Chigurh ao motorista, segue-se o corte direto para o deserto (EXT. ARID PLAIN) e Moss murmura \"Hold still\" com um antílope na mira. Wikipedia: o motorista é morto com uma \"captive bolt pistol\"."
+    },
+    {
+      "campo": "leituras[1] (Água para quem pediu)",
+      "fonte": "Água: transcrição, Wikipedia e New Yorker (ver mudanças). De madrugada: roteiro (relógio em 1:06) e Wikipedia (\"returns with water that night\"; \"the dawn chase scene after Moss returns with water\"). Ideia burra: transcrição (\"I'm fixing to do something dumber\") e roteiro (\"dumber than hell\"). A caçada que vem depois: Wikipedia (\"two armed men who pursue him\"), roteiro e New Yorker (n09). \"Bondade\" é leitura do gesto; a Wikipedia fala em culpa como motivo, e a frase não nega isso."
+    },
+    {
+      "campo": "leituras[2] (A moeda de 22 anos)",
+      "fonte": "Transcrição: \"I can't call it for you. It wouldn't be fair.\" e \"It's been traveling twenty-two years to get here.\" Roteiro: falas de Chigurh. Balcão: Wikipedia, Jay Ellis (\"Chigurh uncovers the coin on the counter\"; \"when Chigurh flips the coin\"), e roteiro. Sem o ano da moeda."
+    },
+    {
+      "campo": "leituras[3] (Ainda suando)",
+      "fonte": "Mantida. A transcrição só tem falas e não pode mostrar gestos, mas confirma o diálogo da cena: \"Sheriff?\" / \"Still sweating.\" / \"Oh, Sheriff, we just missed him!\" / \"Lookin for a man who has recently drunk milk?\". Os dois gestos têm duas fontes independentes. Servir o copo: roteiro (\"He pours milk into the glass\") e De Boever na Wikipedia (\"the sheriff pours himself a glass of milk\"). Sentar onde o assassino sentou: roteiro (Chigurh \"goes to the main room sofa and sits\"; Bell \"sits on the sofa\") e De Boever (\"the Coen brothers have the sheriff sit down in the same exact spot where Chigurh had been sitting\"). De Boever descreve o filme, não o roteiro, e entra pelo que descreve, não pela tese dele. Por minutos: De Boever (\"Chigurh has visited the trailer only minutes before\") e transcrição (\"we just missed him\")."
+    },
+    {
+      "campo": "leituras[4] (Bipe no meio do dinheiro)",
+      "fonte": "Hotel Eagle: transcrição (\"At the Hotel Eagle\") e roteiro. Transmissor na pasta: Wikipedia e Salon (ver mudanças). Bipe que se aproxima: roteiro (\"a faint high-frequency beeping\"; \"The beeps approach\") e Wikipedia, Jeffrey Overstreet (\"The blip-blip-blip of a transponder\"; \"footsteps on the hardwood floors of a hotel hallway\")."
+    },
+    {
+      "campo": "leituras[5] (Um boi que acorda)",
+      "fonte": "Transcrição e roteiro: a história de Charlie Walser e do boi que acorda (\"the beef comes to\"), \"Use a air gun\", \"Animal never knows what hit him\", \"Why you telling me that, Sheriff?\" e \"My mind wanders\". Carla Jean é chamada pelo nome na cena. A arma de Chigurh é do mesmo tipo: Wikipedia (\"captive bolt pistol\"; Ryan P. Doom: \"a bloody cattle gun\"), New Yorker (\"a stun gun, powered by compressed gas, of the type normally used in the slaughter of cattle\") e roteiro (tanque de ar). A cena vem antes da morte de Wells (na transcrição, \"My mind wanders\" é seguido de \"Hello, Carson\")."
+    }
+  ],
+  "pendencias": [
+    "Ainda suando e Leite suado: mantidos com roteiro mais a descrição de De Boever citada pela Wikipedia. Se o proprietário quiser fonte de tela além do roteiro para gestos, troque por: leituras[3] \"No trailer, Bell vê o leite ainda suado e ironiza: procurar um homem que bebeu leite há pouco? Perderam o assassino por pouco.\" (126 caracteres, tudo na transcrição) e notasHome[1] \"O xerife chega com o leite ainda suando\" (39).",
+    "O dossiê lista só a transcrição para n42 (Bell e Carla Jean). O roteiro tem a mesma cena; a fonte deve ser acrescentada ao dossiê.",
+    "O rascunho src/data/sessoes/no-country-for-old-men-2007.json já está no repositório com o texto de textos.json. A revisão não o editou; ele precisa receber as três mudanças acima."
+  ]
+}

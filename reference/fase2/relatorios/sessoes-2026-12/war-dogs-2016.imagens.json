@@ -1,0 +1,230 @@
+{
+  "slug": "war-dogs-2016",
+  "tmdbId": 308266,
+  "identidade": {
+    "tmdb": "https://www.themoviedb.org/movie/308266-war-dogs?language=pt-BR",
+    "tituloTmdbPtBR": "Cães de Guerra (2016)",
+    "tituloOriginalTmdb": "War Dogs",
+    "direcaoTmdb": "Todd Phillips",
+    "estreiaBrasilTmdb": "08/09/2016 (BR)",
+    "estreiaBrasilAdoroCinema": "8 de setembro de 2016 (https://www.adorocinema.com/filmes/filme-196253/)",
+    "duracaoTmdb": "1h 55m",
+    "duracaoAdoroCinema": "1h 55min"
+  },
+  "hero": {
+    "numeroNaFolha": "b10",
+    "tmdb": "dTFJlBGWSqW6rMiawQidMPxleTd.jpg",
+    "largura": 3840,
+    "altura": 2160,
+    "idioma": "xx",
+    "tipo": "still",
+    "travadaNoTmdb": true,
+    "enviadoPor": "ChrisB88",
+    "recorte": null,
+    "motivo": "Efraim (Jonah Hill) e David (Miles Teller) à noite, diante de um notebook, numa sala com as luzes da cidade na janela. Combina com o começo da sociedade: pela sinopse da Wikipedia, Efraim mostra que os contratos militares ficam num site público. Sem arma, sem letreiro. 3840x2160. Centro médio-escuro (a camiseta cinza-escura de David), bom para o rótulo e o título do cartão da home no celular. Desktop 16:10 (1440x900, centro): os dois rostos inteiros. Celular 390x844 (centro): o rosto de David inteiro e metade do de Efraim. Corte 720x1200 attention: David e o notebook; Efraim sai quase todo. Miniatura 160x110 attention: os dois. Não precisa de recorte: os rostos estão a um quarto da largura um do outro, e nenhum recorte de celular pega os dois inteiros. Prévias feitas a partir da w1280; o script usa o original, com a mesma composição."
+  },
+  "cartaz": {
+    "numeroNaFolha": "pt02",
+    "tmdb": "uv9g0yF3z10tWWq24OQewQf6r5e.jpg",
+    "largura": 2000,
+    "altura": 3000,
+    "idioma": "pt-BR",
+    "tipo": "arte",
+    "travadaNoTmdb": false,
+    "enviadoPor": "luancabj",
+    "recorte": null,
+    "motivo": "Único pôster pt-BR do TMDB e o que a página pt-BR usa (og:image). Título escrito certo: \"CÃES DE GUERRA\", com til, conferido na w780. É a arte principal do filme (os dois andando na pista com o avião de rotor basculante ao fundo), a mesma do pôster en-US en01 (\"WAR DOGS\"), sem outro texto. A tipografia rosa condensada é a mesma do cartaz teaser brasileiro da Warner que o AdoroCinema mostra. Sem arma, sangue ou nudez. w780 real 780x1170."
+  },
+  "direcao": {
+    "numeroNaFolha": "b14",
+    "tmdb": "sozaX8UpFqDcHi8JAoYMC7kkev3.jpg",
+    "largura": 1280,
+    "altura": 720,
+    "idioma": "xx",
+    "tipo": "still",
+    "travadaNoTmdb": true,
+    "enviadoPor": "rogerius",
+    "recorte": null,
+    "motivo": "Efraim e David de terno escuro, óculos escuros e crachá no peito, numa escada rolante sob um teto de vidro: combina com a feira em que conhecem o traficante Henry Girard (Wikipedia: \"At a convention\"), no meio do filme. Original 1280x720, igual à w1280 que o script usa. No corte 720x1200 attention, Efraim fica inteiro e centrado, do cabelo ao crachá. Na base fica o terno escuro, onde o nome do diretor cai sobre o degradê do painel. No celular 390x844 o painel ainda mantém Efraim. O teto de vidro claro fica no alto. Os crachás são texto de cena e não se leem. Outras testadas para esse corte e recusadas: b11 (o corte pega Efraim, mas a base é o chão claro do corredor), b01 (o fuzil domina o quadro), b02 (o rosto sai cortado), b18 (o rosto sai cortado) e b07 (momento do filme não confirmado)."
+  },
+  "cenas": [
+    {
+      "numeroNaFolha": "b10",
+      "tmdb": "dTFJlBGWSqW6rMiawQidMPxleTd.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "motivo": "Cena 01 = hero (convenção das sessões: cenas[0] é o hero). Efraim e David à noite diante do notebook."
+    },
+    {
+      "numeroNaFolha": "b14",
+      "tmdb": "sozaX8UpFqDcHi8JAoYMC7kkev3.jpg",
+      "largura": 1280,
+      "altura": 720,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "motivo": "Cena 02 = direcao (convenção: cenas[1] é a imagem da direção). Os dois de terno e crachá na escada rolante da feira. 1280 de largura, no limite mínimo para cena."
+    },
+    {
+      "numeroNaFolha": "b01",
+      "tmdb": "oNoprEND25zXR6Fns8cIZUkuoMc.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "travadaNoTmdb": true,
+      "enviadoPor": "annabel82",
+      "recorte": null,
+      "motivo": "Efraim, de óculos escuros e casaco de couro, dispara um fuzil AK-47 rindo, num campo de árvores sem folhas; David, de jaqueta azul acolchoada, tapa um ouvido e fala ao celular. A sinopse da Wikipedia registra que, na Albânia, Efraim dispara um AK-47 para testar a munição: meio do filme. O disparo não mira ninguém; sem ferido nem sangue. É o backdrop que a página pt-BR do TMDB usa (og:image) e a foto do cartaz teaser americano (en06). b16 e b17 são o mesmo quadro."
+    },
+    {
+      "numeroNaFolha": "b18",
+      "tmdb": "hI902UtUVh4T31cM0X8uw0F3bWp.jpg",
+      "largura": 1921,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "travadaNoTmdb": false,
+      "enviadoPor": "FunkyDude05 (Shaun)",
+      "recorte": null,
+      "motivo": "Iz (Ana de Armas), de regata azul-clara, sorrindo num corredor com placa de saída verde ao fundo. A única imagem da namorada de David no TMDB. Momento exato não identificado; nada no quadro remete ao desfecho."
+    },
+    {
+      "numeroNaFolha": "b11",
+      "tmdb": "dlywzqjNsPPdnbYumRCeESfAynl.jpg",
+      "largura": 2560,
+      "altura": 1440,
+      "idioma": "xx",
+      "tipo": "still",
+      "travadaNoTmdb": true,
+      "enviadoPor": "ChrisB88",
+      "recorte": null,
+      "motivo": "Efraim e David de terno, com crachá vermelho de visitante, andando lado a lado num corredor de repartição sob luz fluorescente; Efraim leva uma maleta de alumínio. Plano simétrico, tom esverdeado. Momento não confirmado em vídeo (ver alertas): pela sinopse, os dois só andam juntos a trabalho antes de David sair da AEY."
+    },
+    {
+      "numeroNaFolha": "b02",
+      "tmdb": "em8yjUcpQth3v8EodMAWn3f19Cz.jpg",
+      "largura": 2048,
+      "altura": 1152,
+      "idioma": "xx",
+      "tipo": "still",
+      "travadaNoTmdb": true,
+      "enviadoPor": "rogerius",
+      "recorte": null,
+      "motivo": "Efraim de óculos escuros no banco de trás de um carro claro, mão na boca, visto pelo vidro molhado de chuva; estrada cinzenta e um carro atrás. Cena exata não identificada; não há nada no quadro além da viagem."
+    },
+    {
+      "numeroNaFolha": "b07",
+      "tmdb": "asUOcllKn4zgRZL5gxeXjQDNI6u.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "travadaNoTmdb": false,
+      "enviadoPor": "eg005",
+      "recorte": null,
+      "motivo": "Efraim de terno, com broche da bandeira americana na lapela, aperta o alto do nariz de olhos fechados, numa sala de paredes de madeira com um retrato oficial ao fundo. Mesmo terno, gravata vermelha estampada e broche de b11: parece a mesma visita. Momento não confirmado em vídeo (ver alertas)."
+    }
+  ],
+  "cenasOpcionaisComRecorte": [
+    {
+      "numeroNaFolha": "b10",
+      "tmdb": "dTFJlBGWSqW6rMiawQidMPxleTd.jpg",
+      "recorte": { "x": 0.1, "y": 0.2, "largura": 0.42, "altura": 0.8 },
+      "pixelsNoOriginal": "1613x1728",
+      "motivo": "Efraim olhando a tela do notebook, com a luz azul da cidade atrás. Recorte do hero, não é still distinto; só se o lead quiser completar a galeria, como em late-night-with-the-devil-2023. O recorte equivalente de David foi testado e recusado: a cabeça dele já encosta no alto do quadro original e sai cortada."
+    }
+  ],
+  "descartadas": [
+    { "numeroNaFolha": "b03", "tmdb": "dYL0ioVEiaNcHk6mpsukjZyXbpX.jpg", "motivo": "Arte: a foto posada da campanha (os dois andando na pista, avião ao fundo, fundo branco estourado), a mesma dos pôsteres. Não é quadro do filme. 3840x2160." },
+    { "numeroNaFolha": "b08", "tmdb": "8pJ69rVtgNYQt8CvR8irUe9WOe.jpg", "motivo": "Arte: variante da foto posada da campanha." },
+    { "numeroNaFolha": "b09", "tmdb": "3Mnbw4gOYz5BNZB9PhZ2cyBSQum.jpg", "motivo": "Arte: variante da foto posada da campanha, 3840." },
+    { "numeroNaFolha": "b13", "tmdb": "3KX3V6G4XP7kYvM4AWHmVtNldij.jpg", "motivo": "Arte: a foto posada da campanha mais fechada, 1280x720." },
+    { "numeroNaFolha": "b04", "tmdb": "cCsr6bogJZ8r48lRiSgqMcNgQB.jpg", "motivo": "Arte gráfica rosa e preta (os dois rostos sobre fundo preto e branco), sem cena." },
+    { "numeroNaFolha": "b05", "tmdb": "9vsPM4V1IJQHO5n9VPLiGjNNZ1G.jpg", "motivo": "Arte gráfica rosa sobre fundo preto." },
+    { "numeroNaFolha": "b06", "tmdb": "xMWssQFdW5F5b2OtgZx9YotbWa6.jpg", "motivo": "Arte gráfica do cartaz teaser, com a mão segurando uma arma." },
+    { "numeroNaFolha": "b12", "tmdb": "4pll5CDYNAKregnrt2FNBfJcXOd.jpg", "motivo": "Arte gráfica do cartaz teaser, rostos rosa." },
+    { "numeroNaFolha": "b15", "tmdb": "lQmkPqBQWgD2Ui0osAzpqa5hZ86.jpg", "motivo": "Arte gráfica do cartaz teaser, 3840." },
+    { "numeroNaFolha": "b16", "tmdb": "1S39K2jyBQsAPdhmhY4vQV9DTRa.jpg", "motivo": "Duplicata de b01 (disparo do AK-47), 1920x1080, sem trava." },
+    { "numeroNaFolha": "b17", "tmdb": "fy4C6ow20wnorOvg1isfGxTBDM0.jpg", "motivo": "Mesmo quadro de b01 em 3840x2160, sem trava, contraste mais forte; pode ser ampliação. Fica como reserva." },
+    { "numeroNaFolha": "en-b01", "tmdb": "uj94xWCK9LrUM09dzBX9HxmGlpN.jpg", "motivo": "Letreiro WAR DOGS sobre os dois de abafador no estande de tiro; 1280x720." },
+    { "numeroNaFolha": "en-b02", "tmdb": "gnNPJs7HmIE3qr0BLfJ79wiQMbs.jpg", "motivo": "Letreiro WAR DOGS; 1280x720." },
+    { "numeroNaFolha": "en-b03", "tmdb": "y7BWUaDrOcMaVmDZv4H69z6waUD.jpg", "motivo": "Foto posada da campanha com letreiro e nomes do elenco." },
+    { "numeroNaFolha": "en-b04", "tmdb": "eWj3jTt7e8gmGea9rSbdaUIlXjv.jpg", "motivo": "Foto posada da campanha com letreiro." },
+    { "numeroNaFolha": "en-b05", "tmdb": "sjVpdCk84JH9dqAXQjkxQurAPC5.jpg", "motivo": "Os dois com bolsas no deserto, com letreiro WAR DOGS no meio; 1280x720, sem margem para recortar o letreiro acima de 1280." },
+    { "numeroNaFolha": "es-b01", "tmdb": "7SiZaU2Lefp5DRDh42g3X7CVuZ2.jpg", "motivo": "Letreiro JUEGO DE ARMAS sobre a foto posada." },
+    { "numeroNaFolha": "es-b02", "tmdb": "uNWgmRc5EKbWyaUqxxxcxFgXZDL.jpg", "motivo": "Letreiro AMIGOS DE ARMAS sobre a foto posada." },
+    { "numeroNaFolha": "es-b03", "tmdb": "jr6HxnHiOUbmsUNxVq8QbenMwp6.jpg", "motivo": "Letreiro AMIGOS DE ARMAS e nomes do elenco." },
+    { "numeroNaFolha": "de-b01", "tmdb": "niVAX4sWn67abdjah4RcJnphDUx.jpg", "motivo": "Arte gráfica com letreiro WAR DOGS." },
+    { "numeroNaFolha": "it-b01", "tmdb": "cKGJoZ7lD9miOaGFCRWiZsmWlU0.jpg", "motivo": "Letreiro TRAFFICANTI sobre a foto posada." },
+    { "numeroNaFolha": "pt01", "tmdb": "39Wqg43QEm1DYptJoZPCK1R7OWJ.jpg", "motivo": "Cartaz pt-PT com o título português OS TRAFICANTES; não é o título brasileiro." },
+    { "numeroNaFolha": "pt03", "tmdb": "jNOEDHnLaicLrEPzrCHoCG62C73.jpg", "motivo": "Cartaz pt-PT, OS TRAFICANTES, com bloco de créditos." },
+    { "numeroNaFolha": "xx01", "tmdb": "wjw3726XLiqbF3Sn3ECJpYohNOx.jpg", "motivo": "Pôster sem texto com a foto do disparo do AK-47; sem título brasileiro." },
+    { "numeroNaFolha": "xx02", "tmdb": "rNU0QjQm7JgPGIUaE6CWD2jIzkY.jpg", "motivo": "Pôster sem texto com a foto posada; sem título brasileiro." },
+    { "numeroNaFolha": "en01-en24", "tmdb": "24 pôsteres en-US", "motivo": "Todos com o título em inglês (WAR DOGS). en01 (mDcPRjZC1bb6LavFU3gwsWdVfCM.jpg, 2000x3000, travado) é a mesma arte do cartaz escolhido com o título original. en07, en17 e en18 são artes de fã ou alternativas; en16 traz o estande de tiro com bloco de créditos." },
+    { "numeroNaFolha": "AdoroCinema", "tmdb": "fora do TMDB: https://br.web.img3.acsta.net/pictures/16/04/16/00/25/503456.jpg", "motivo": "Cartaz teaser brasileiro da Warner (CÃES DE GUERRA, \"Baseado em uma história real\", \"Breve nos cinemas\", logo da Warner). Fora do TMDB, só 675x1000 (abaixo dos 780 do cartaz), com frase de lançamento, hashtag e arma na mão. Serve de prova da tipografia brasileira, não de cartaz." }
+  ],
+  "reservas": [
+    {
+      "numeroNaFolha": "b17",
+      "tmdb": "fy4C6ow20wnorOvg1isfGxTBDM0.jpg",
+      "tamanho": "3840x2160",
+      "nota": "Mesmo quadro de b01; só faz diferença se alguém quiser recortar o disparo. As cenas usam a w1280, igual nos dois."
+    }
+  ],
+  "alertas": [
+    "Poucas cenas: o TMDB tem 28 backdrops (sem idioma 18, inglês 5, espanhol 3, alemão 1, italiano 1). Os 10 com idioma têm letreiro. Dos 18 sem idioma, 7 são stills distintos; 9 são arte de campanha (4 da foto posada na pista, 5 da arte gráfica rosa) e 2 repetem b01. A galeria vai com 7 cenas, acima do mínimo de 6 de docs/FASE2.md; o site repete até 14. Há um recorte opcional do hero em cenasOpcionaisComRecorte.",
+    "Momento de b11 e b07 não conferido em vídeo. Os dois quadros mostram o mesmo terno, a mesma gravata e o mesmo broche de Efraim, então parecem da mesma visita a uma repartição. Pela sinopse da Wikipedia, depois da Albânia David sai da AEY, e os dois só voltam a se ver na conversa mediada por Ralph e na prisão. Por isso tratei os dois de terno, a trabalho, como cena do meio do filme. O gesto de Efraim em b07 pode ser a notícia de que deram um lance 53 milhões abaixo dos concorrentes, mas isso é dedução. Se o proprietário quiser zero dúvida, tirar as duas deixa 5 cenas, abaixo do mínimo de 6; aí entra o recorte opcional e ainda falta uma.",
+    "Cena 3 (b01) mostra um disparo de fuzil AK-47 sem alvo humano, sem ferido e sem sangue. Pela Wikipedia, é o teste da munição na Albânia, no meio do filme. Armas são o assunto do filme; fica anotado para o proprietário.",
+    "Momento exato de b18 (Iz sorrindo) e de b02 (Efraim no carro na chuva) não identificado. Nada nos dois quadros remete ao desfecho.",
+    "Hero: no corte de celular só o rosto de David fica inteiro; Efraim aparece pela metade (390x844) ou quase some (720x1200 attention). Não há still de 1920 px ou mais com os dois rostos próximos e centro escuro. A outra cena grande dos dois, o disparo (b01/b17), tem o clarão branco no centro-direita e foi recusada para o hero por isso.",
+    "Uma cena tem menos de 1920 px: b14, a direção, com 1280x720, exatamente o mínimo de cena. Só existe nesse tamanho no TMDB. O script usa a w1280 para a direção, que é o próprio original.",
+    "Cartaz: o pôster pt-BR escolhido (uv9g0yF3z10tWWq24OQewQf6r5e.jpg) foi enviado ao TMDB por um usuário (luancabj) e não está travado. Não confirmei se é arte de distribuidora ou de streaming. O título está certo e a tipografia bate com a do cartaz teaser brasileiro da Warner no AdoroCinema. É o único pôster pt-BR do TMDB; os outros dois em português são de Portugal (OS TRAFICANTES).",
+    "A foto posada da campanha (b03, b08, b09, b13) é a mesma arte do cartaz; nenhuma cena a repete.",
+    "Identidade conferida no TMDB: id 308266, \"Cães de Guerra (2016)\", título original War Dogs, direção Todd Phillips, 1h 55m, estreia no Brasil 08/09/2016. O AdoroCinema dá 8 de setembro de 2016 e 1h 55min. Nada diverge do pedido.",
+    "As páginas do TMDB responderam com HTTP 200 por curl. Por fetch do Node, responderam 403 com um desafio de navegador; não contornei, usei o curl.",
+    "A checagem de nudez, sangue e insígnia foi feita nas miniaturas w300 dos 28 backdrops, nas w185 dos 29 pôsteres e na w780 das 8 finalistas e do cartaz. Os originais não foram abertos em tamanho cheio.",
+    "Não revisei os termos de uso e de atribuição do TMDB. Para cada imagem escolhida ficam o arquivo, a página de origem e o usuário que a enviou."
+  ],
+  "totais": {
+    "backdropsSemIdioma": 18,
+    "backdropsComIdioma": 10,
+    "postersPtBR": 1,
+    "postersPtPT": 2,
+    "postersSemIdioma": 2,
+    "postersEn": 24,
+    "postersOutrosIdiomasNaoBaixados": 50,
+    "notaPostersOutros": "O TMDB lista 79 pôsteres em 26 idiomas; baixei pt (3), sem idioma (2) e en (24).",
+    "imagensVistas": 58,
+    "notaImagensVistas": "28 backdrops e 29 pôsteres do TMDB, mais o cartaz teaser do AdoroCinema."
+  },
+  "folhasDeContato": [
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/img/folhas/folha-backdrops.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/img/folhas/folha-posters.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/img/folhas/folha-finalistas.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/img/folhas/folha-cartaz-ptbr.jpg"
+  ],
+  "previasDeRecorte": [
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/img/folhas/previa-candidatas-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/img/folhas/previa-candidatas-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/img/folhas/previa-recortes.jpg"
+  ],
+  "notaPrevias": "Cada linha das prévias: 16:10 (1440x900, centro) | celular 390x844 (centro) | 720x1200 attention | miniatura 160x110 attention. Feitas com o sharp do projeto e os parâmetros de tools/imagens-sessoes.mjs, a partir da w1280 (recortes a partir do original).",
+  "verificacaoTamanhos": "Em 10/12/2026: HEAD 200 image/jpeg no original e na versão usada (w1280 para cenas e direção, w780 para o cartaz) das 8 escolhidas. Tamanho real lido do cabeçalho JPEG por GET parcial, igual ao da página do TMDB em todas. Detalhe em img/tamanhos.txt.",
+  "fontes": {
+    "filme": "https://www.themoviedb.org/movie/308266-war-dogs?language=pt-BR",
+    "backdropsSemIdioma": "https://www.themoviedb.org/movie/308266-war-dogs/images/backdrops?image_language=xx",
+    "backdropsOutros": "https://www.themoviedb.org/movie/308266-war-dogs/images/backdrops?image_language={en|es|de|it}",
+    "postersPt": "https://www.themoviedb.org/movie/308266-war-dogs/images/posters?image_language=pt",
+    "postersEn": "https://www.themoviedb.org/movie/308266-war-dogs/images/posters?image_language=en",
+    "postersXx": "https://www.themoviedb.org/movie/308266-war-dogs/images/posters?image_language=xx",
+    "cdn": "https://image.tmdb.org/t/p/{original|w1280|w780}/<arquivo>",
+    "sinopse": "https://en.wikipedia.org/wiki/War_Dogs_(2016_film) (seção Plot, lida pela API em 10/12/2026)",
+    "adorocinema": "https://www.adorocinema.com/filmes/filme-196253/"
+  },
+  "dataDaConsulta": "09/12/2026 a 10/12/2026",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/war-dogs-2016/imagens.json"
+}

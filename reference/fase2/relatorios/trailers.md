@@ -313,3 +313,28 @@ Both projects stayed read-only, no server was started or stopped, and every brow
 | rocky-1976 | Rocky: Um Lutador | `-Hk-LYcavrw` | Amazon MGM Studios | en |
 
 Candidates, alternates, rejections and the checks made without a browser (oEmbed, `playableInEmbed`, BR in `availableCountries`, age gate, resolution) are in `sessoes-2026-11/trailers.json` and summarised in `sessoes-2026-11.md`. Real playback by click and the external YouTube link were tested on the built site with `tools/testes/trailers.mjs`; results are in `docs/FASE2.md`, section 7. No official Brazilian trailer was found for the three older films.
+
+## Added 2026-12-10: seven sessions from 19/12/2026 to 30/01/2027
+
+| slug | feature | videoId | channel | language |
+|---|---|---|---|---|
+| the-devils-advocate-1997 | Advogado do Diabo | `etrZJJC4ox8` | Warner Bros. Rewind | en |
+| sisu-2022 | Sisu: Uma História de Determinação | `OGbr-aAnKTo` | Sony Pictures Releasing UK | en |
+| inception-2010 | A Origem | `HiixbtN-O24` | Warner Bros. Pictures Brasil | pt-BR legendado |
+| war-dogs-2016 | Cães de Guerra | `EPFcsr0gpBE` | Warner Bros. Pictures Brasil | pt-BR legendado |
+| the-butterfly-effect-2004 | Efeito Borboleta | `kkWQLjI2rAU` | Rotten Tomatoes Classic Trailers | en |
+| no-country-for-old-men-2007 | Onde os Fracos Não Têm Vez | `A0oNrgumrlE` | Miramax | en |
+| demolition-2015 | Demolição | `3UnSXelOJo0` | SearchlightPictures | en |
+
+Candidates, alternates and rejections are in each `sessoes-2026-12/<slug>.ficha.json` and `.verificacao.json`, summarised in `sessoes-2026-12.md`.
+
+Decisions:
+
+1. **Efeito Borboleta** is the second exception to the official-channel rule, after O Senhor das Armas, for the same reason: no studio or distributor upload was found (Warner Bros., Warner Bros. Entertainment, Warner Bros. Rewind, New Line Cinema, Europa Filmes, Warner Bros. Pictures Brasil and the Brazilian streaming channels were searched). The video is 1080p and plays embedded.
+2. **Sisu.** The only official pt-BR trailer (`LkNCDW3R0Kg`, HBO Max Brasil) carries the platform logo on almost every frame and a title card with a dated platform premiere and a subscription call. No trailer in the catalogue has that, so the Sony UK trailer was used.
+3. **Advogado do Diabo.** The official Warner Bros. Rewind upload is 270p. The 720p alternate is `40hHA9n4C2o` (Rotten Tomatoes Classic Trailers), if picture quality matters more than the channel.
+
+**Checks without a browser changed.** The youtube-nocookie iframe preview now returns an error for every video unless the request carries a `Referer` header from a site. With `Referer: http://localhost:4321/` the controls behave as before: a trailer that plays on the site returns OK, and an age-gated one returns the age restriction.
+
+**Audio track picked by the player.** `tools/testes/trailers.mjs` now reports the audio track the player picked (`getAudioTrack()`), with no pass or fail. For `HiixbtN-O24` (A Origem), `oM4Jp05zI7E` (Doutor Sono) and `T54uZPI4Z8A` (Laranja Mecânica), which list YouTube auto-dub tracks, the player picked the English original. The other six new trailers report only a default track with no language (`und`).
+

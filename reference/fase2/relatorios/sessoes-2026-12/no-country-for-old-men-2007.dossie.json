@@ -1,0 +1,725 @@
+{
+  "slug": "no-country-for-old-men-2007",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/no-country-for-old-men-2007/dossie.json",
+  "consulta": "09/12/2026 a 10/12/2026",
+  "notaDeFontes": "Falas: transcrição de legendas do Springfield (sem nomes de quem fala; a atribuição vem do roteiro e da Wikipedia). Imagem e ação: roteiro publicado dos Coen no IMSDb, que é muito próximo do filme mas difere em alguns pontos (ver mitosAEvitar); detalhe visual que só o roteiro sustenta está marcado como tal e fica com confiança media. NYT, Guardian e RogerEbert.com devolveram 403 e subslikescript pediu desafio anti-robô: não foram contornados. Trechos de críticos citados pela Wikipedia aparecem como fonte de fato, nunca como argumento.",
+  "fatos": [
+    {
+      "id": "n01",
+      "tipo": "forma",
+      "descricao": "Abertura: a voz de Bell fala sobre paisagens do oeste do Texas vazias de gente. Conta que foi xerife aos 25, que o avô e o pai também foram, e que alguns xerifes antigos nem andavam armados (“Some of the old-time sheriffs never even wore a gun”). Lembra o rapaz que mandou para a cadeira elétrica, que disse não ter havido paixão no crime. Fecha dizendo que não quer “push my chips forward and go out and meet something I don't understand”. A voz continua sobre a prisão de Chigurh por um auxiliar de xerife.",
+      "momento": "Abertura (aprox. min 0–4)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n02",
+      "tipo": "cena",
+      "descricao": "Na delegacia, o auxiliar fala ao telefone de costas para o preso: “Yessir, I got it under control”. Chigurh passa as mãos algemadas para a frente, se aproxima fora de foco, com a cabeça saindo pelo alto do quadro, e o estrangula com a corrente das algemas sem olhar o rosto da vítima. Depois lava os pulsos na pia.",
+      "momento": "1º ato (aprox. min 3–5)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.npr.org/2007/11/09/16143451/violence-overwhelms-no-country"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n03",
+      "tipo": "cena",
+      "descricao": "Com a viatura roubada, Chigurh para um motorista na estrada. Leva no ombro um tanque de ar com uma mangueira. Diz “Step out of the car please, sir” e, encostando o bocal na testa do homem, “Would you hold still please, sir”. A arma é uma pistola pneumática de abate de gado (captive bolt pistol, na Wikipedia; a New Yorker descreve uma arma de gás comprimido usada no abate). Ele fica com o carro.",
+      "momento": "1º ato (aprox. min 4–5)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n04",
+      "tipo": "forma",
+      "descricao": "Corte para Moss, agachado no deserto, mirando antílopes pela luneta. Antes de atirar ele murmura “Hold still”, as mesmas palavras que Chigurh acabou de dizer ao motorista. O tiro não abate o animal. Divergência: o roteiro diz que o antílope é ferido e foge mancando, e Moss segue um rastro de sangue; a New Yorker diz que o tiro erra. A transcrição registra o “Hold still” logo depois da fala de Chigurh.",
+      "momento": "1º ato (aprox. min 5–6)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n05",
+      "tipo": "cena",
+      "descricao": "Moss segue um rastro de sangue e acha outro, de um cão ferido. Chega a caminhonetes crivadas de bala, homens mortos, um cão morto e uma carga de droga sob a lona. Um ferido ainda vivo pede água (“Agua... Por Dios”). Moss responde que não tem água, leva a metralhadora dele e pergunta pelo último homem. O ferido avisa “Hay lobos”, e Moss: “Ain't no lobos”. A Salon nota que a câmera volta mais de uma vez ao cão morto.",
+      "momento": "1º ato (aprox. min 6–9)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds",
+        "https://www.salon.com/2007/10/05/no_country/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n06",
+      "tipo": "fala",
+      "descricao": "Moss raciocina como caçador para achar o último homem: “If you stopped and watch your backtrack, you're gonna shoot my dumb ass. But if you stopped, you stopped in the shade.” Acha o homem morto na sombra de uma rocha, com uma pasta de couro cheia de dinheiro. Mais tarde ele mesmo diz a Carla Jean que são dois milhões de dólares.",
+      "momento": "1º ato (aprox. min 8–10)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n07",
+      "tipo": "fala",
+      "descricao": "No trailer, Carla Jean vê TV. “What's in the satchel?” “It's full of money.” “That'll be the day.” Pergunta da pistola, e Moss: “At the gettin' place.” Quando ela insiste, ele diz que ela não precisa saber de tudo. O roteiro situa o trailer num parque de trailers de Sanderson, Texas, e mostra Moss escondendo a metralhadora sob o piso.",
+      "momento": "1º ato (aprox. min 9–11)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n08",
+      "tipo": "fala",
+      "descricao": "De madrugada, sem conseguir dormir, Moss enche uma jarra d'água para o ferido. “I'm fixing to do something dumber than hell but I'm going anyways. If I don't come back tell Mother I love her.” Carla Jean: “Your mother's dead, Llewelyn.” Ele: “Well then. I'll tell her myself.” A Wikipedia resume: por culpa, ele volta com água e encontra o homem morto.",
+      "momento": "1º ato (aprox. min 11–12)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n09",
+      "tipo": "cena",
+      "descricao": "No local, o ferido está morto e a carga sumiu. Uma caminhonete com holofote aparece ao lado da de Moss e os pneus dela são cortados. Dois homens armados o perseguem no escuro. Um tiro de espingarda o pega no ombro, ele se joga no rio e um cão enorme nada atrás dele até a outra margem, onde Moss o mata a tiros. A New Yorker compara o cão a um cão do inferno. No roteiro, as botas que ele prendeu no cinto descem o rio.",
+      "momento": "1º ato (aprox. min 12–16)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n10",
+      "tipo": "fala",
+      "descricao": "Num posto isolado, Chigurh paga castanhas de 69 centavos e a gasolina. O dono puxa conversa sobre chuva porque viu que ele vinha de Dallas. Chigurh: “What business is it of yours where I'm from, friendo?” Depois pergunta a que horas o posto fecha (“Now is not a time”), a que horas o homem dorme, e repete duas vezes que ele “married into it”, porque o posto era do sogro. O homem conta que viveu em Temple e veio para lá há uns quatro anos.",
+      "momento": "1º ato (aprox. min 16–20)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n11",
+      "tipo": "som",
+      "descricao": "A cena do posto abre num plano geral com o rangido da placa da Texaco no vento. No balcão, Chigurh amassa a embalagem das castanhas e ela se desamassa sozinha, fazendo barulho; o roteiro diz que os olhos do dono seguem a embalagem enquanto Chigurh não tira os olhos dele (análise de James Roman citada pela Wikipedia, e roteiro).",
+      "momento": "1º ato (aprox. min 16–20)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n12",
+      "tipo": "fala",
+      "descricao": "Cara ou coroa: “What's the most you've ever lost in a coin toss?” e “Call it”. O dono diz que não apostou nada (“I didn't put nothing up”). Chigurh: “Yes, you did. You've been putting it up your whole life. You just didn't know it.” Diz que não pode escolher por ele porque não seria justo, que a moeda viajou 22 anos até ali e que o homem pode ganhar “everything”. O dono pede cara e acerta. Chigurh manda não pôr a moeda no bolso, senão ela se mistura às outras “and become just a coin. Which it is.”",
+      "momento": "1º ato (aprox. min 18–20)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n13",
+      "tipo": "som",
+      "descricao": "Durante o cara ou coroa do posto, segundo o pesquisador Jay Ellis (citado pela Wikipedia), entram em volume quase imperceptível alguns tons de teclado quando Chigurh joga a moeda, e eles param quando ele a descobre. Fonte única para o detalhe; o dado sobre afinar o zumbido na frequência de uma geladeira é bastidor e não entra.",
+      "momento": "1º ato (aprox. min 19–20)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "n14",
+      "tipo": "som",
+      "descricao": "O filme quase não tem música: cerca de 16 minutos da partitura de Carter Burwell, vários deles nos créditos finais, com tigelas tibetanas em vez de orquestra. Longos trechos não têm fala. O som trabalha com tiros secos e ruído de ambiente (motor, vento). A New Yorker chama a trilha de pouco mais que um murmúrio intermitente.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n15",
+      "tipo": "fala",
+      "descricao": "Ferido, Moss manda Carla Jean para a casa da mãe dela em Odessa. Explica o prazo: é meia-noite de domingo, o fórum abre em nove horas e alguém vai rastrear o número da placa de inspeção da caminhonete abandonada. “Baby, at what point would you quit bothering to look for your two million dollars?” E, diante da queixa dela: “Baby, things happened. I can't take 'em back.”",
+      "momento": "1º ato (aprox. min 20–22)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n16",
+      "tipo": "cena",
+      "descricao": "À noite, Chigurh vai ao deserto com dois homens de terno. Pede uma chave de fenda (“Got a screwgie?”) e arranca a placa de inspeção da porta da caminhonete de Moss. Pergunta pelo receptor do transmissor; o outro responde “Not a bleep”. Segundo o roteiro, ele pede que um segure a lanterna e mata os dois. A transcrição tem as falas; a execução dos dois vem só do roteiro.",
+      "momento": "1º ato (aprox. min 22–23)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "n17",
+      "tipo": "fala",
+      "descricao": "Manhã no rancho: Bell põe dois cavalos no reboque. Loretta: “When is the county gonna start paying a rental on my horse?” Bell: “I love you more and more everyday.” Ela: “That's very nice.” Depois, em sequência: “Be careful.” “Always am.” “Don't get hurt.” “Never do.” “Don't hurt no one.” “If you say so.”",
+      "momento": "1º ato (aprox. min 23–24)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n18",
+      "tipo": "fala",
+      "descricao": "Diante do carro em chamas, Bell: “Wouldn't think a car would burn like that.” Wendell: “We should've brought weenies.” Bell reconstrói a sequência em voz alta: o homem matou o auxiliar de Lamar, levou a viatura, matou um motorista, trocou de carro e agora trocou de novo. Wendell: “That's very linear, Sheriff.” Bell: “Well. Old age flattens a man.”",
+      "momento": "1º ato (aprox. min 24–25)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n19",
+      "tipo": "cena",
+      "descricao": "Bell e Wendell vão a cavalo ao local do tiroteio; Bell brinca que não quer ser quem estiver montado no cavalo de Loretta se algo acontecer com ele. Bell lê os sulcos dos pneus (“You can see the sipes real clear”) e reconhece a caminhonete de Moss. Wendell: “they even shot the dog”. Diante da confusão, Bell: “If it ain't, it'll do till a mess gets here.” A New Yorker observa que, tirando carros e drogas, a cena podia ser em 1880.",
+      "momento": "1º ato (aprox. min 25–28)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n20",
+      "tipo": "cena",
+      "descricao": "Chigurh arromba o trailer de Moss com a pistola de ar: o cilindro da fechadura voa e amassa a parede. Leva do balcão a conta de telefone. Tira uma garrafa de leite da geladeira, senta no sofá, bebe e vê o próprio reflexo na tela apagada da TV.",
+      "momento": "1º ato (aprox. min 28–30)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n21",
+      "tipo": "cena",
+      "descricao": "No escritório do parque de trailers, a funcionária se recusa a dizer onde Moss trabalha. Chigurh repete a mesma pergunta três vezes (“Where does he work?”), e ela responde que não pode dar informação sobre moradores. No roteiro, uma descarga soa nos fundos e ele vai embora. As falas estão na transcrição; a descarga, só no roteiro.",
+      "momento": "1º ato (aprox. min 30)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "n22",
+      "tipo": "cena",
+      "descricao": "Bell e Wendell chegam ao trailer. “Gun out and up.” “What about yours?” “I'm hidin behind you.” Bell acha o cilindro da fechadura no chão. A garrafa de leite está “Still sweating”, e Wendell: “we just missed him!” Bell pega um copo, serve-se do mesmo leite e senta no mesmo lugar do sofá, refletido na mesma TV apagada (Arne De Boever, citado pela Wikipedia). Ironiza: vão procurar “a man who has recently drunk milk?”.",
+      "momento": "2º ato (aprox. min 32–34)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n23",
+      "tipo": "fala",
+      "descricao": "Ainda no trailer, Wendell pergunta se Moss tem ideia de quem o caça. Bell: “He seen the same things I've seen, and it certainly made an impression on me.”",
+      "momento": "2º ato (aprox. min 34)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n24",
+      "tipo": "fala",
+      "descricao": "No ônibus, Carla Jean: “I got a bad feeling, Llewelyn.” Moss: “Well I got a good one. So, they ought to even out.” Ela diz que está acostumada com muita coisa porque trabalha no Wal-Mart. Ele: “Not any more, Carla Jean. You're retired.” Na despedida: “I shall return.”",
+      "momento": "2º ato (aprox. min 30–31)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n25",
+      "tipo": "cena",
+      "descricao": "Motel em Del Rio. A recepcionista entrega a tabela de preços: “You pick the option goes with the applicable rate.” Moss: “I'm just one person. So, don't matter the size of the bed.” Ele esconde a pasta no duto de ar do quarto, amarrada a um cordão de cortina, e sai. À noite, pelo táxi, vê que as cortinas mudaram de posição e entende que o acharam.",
+      "momento": "2º ato (aprox. min 35–38)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n26",
+      "tipo": "fala",
+      "descricao": "Moss compra botas novas (Larry Mahan) numa loja. “You sell socks?” “Just white.” “White is all I wear.” Pede o banheiro: no roteiro, ali ele trata os pés, que sangram desde a fuga descalço.",
+      "momento": "2º ato (aprox. min 37)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n27",
+      "tipo": "fala",
+      "descricao": "No táxi, Moss manda passar devagar diante dos quartos sem parar. O motorista não quer “get into some kind of a jackpot” e propõe “Let's just call it square”. Moss: “Look, you're already in a jackpot. I'm trying to get you out of it.” E manda seguir para outro motel.",
+      "momento": "2º ato (aprox. min 38)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n28",
+      "tipo": "fala",
+      "descricao": "No café, o laudo de Austin: não há bala no homem morto na estrada. Bell: “Are you telling he shot this boy in the head and then went digging around in there with a pocket knife?” Wendell: “Sir, I don't want to picture that.” Bell: “I don't either!” Os Rangers e a DEA voltam ao deserto; Bell pergunta se apareceram corpos novos, e como não apareceram: “Well then, I guess I can skip it.”",
+      "momento": "2º ato (aprox. min 39–40)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://www.npr.org/2007/11/09/16143451/violence-overwhelms-no-country"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n29",
+      "tipo": "cena",
+      "descricao": "Moss compra uma espingarda calibre 12 com cartuchos “Double ought” e uma barraca, “The kind with the most poles”. Serra o cano da espingarda. Aluga um segundo quarto no motel de Del Rio, ligado ao mesmo duto, e monta com varetas da barraca, fita e cabides um gancho para puxar a pasta pelo duto.",
+      "momento": "2º ato (aprox. min 41–46)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n30",
+      "tipo": "cena",
+      "descricao": "Guiado pelo receptor, Chigurh entra no primeiro quarto de Moss e mata os três mexicanos que esperavam por ele. Moss puxa a pasta pelo duto a partir do quarto vizinho. Chigurh abre a grade e acha o duto vazio, só com a marca do arrasto na poeira. No roteiro, antes ele tira as meias encharcadas de sangue.",
+      "momento": "2º ato (aprox. min 45–48)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n31",
+      "tipo": "fala",
+      "descricao": "Moss foge de carona com um senhor. Depois de um silêncio, o motorista diz: “Shouldn't be doin' that. Even a young man like you.” “Doin what?” “Hitchhiking.” E, por fim: “Dangerous.” Moss leva no colo a pasta de dois milhões.",
+      "momento": "2º ato (aprox. min 48)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n32",
+      "tipo": "cena",
+      "descricao": "Num escritório alto em Houston, um executivo contrata Carson Wells. “Did I ask you to sit?” Wells: “you struck me as a man who wouldn't want to waste a chair.” Diz que lembra datas, nomes e números. Recebe um cartão que libera 1.200 dólares por dia (“up from a thousand”). Sobre Chigurh: “Compared to what? The bubonic plague?” Na saída pede validação do estacionamento e conta que contou os andares do prédio da rua: “There's one missing.”",
+      "momento": "2º ato (aprox. min 48–51)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n33",
+      "tipo": "cena",
+      "descricao": "No Hotel Eagle, em Eagle Pass, Moss paga o recepcionista da noite para avisar se alguém mais se hospedar: “By anyone, I mean any swinging dude.” No quarto, sem dormir: “There just ain't no way.” Esvazia a pasta e acha, dentro de um maço de notas, o transmissor que vinha guiando Chigurh.",
+      "momento": "2º ato (aprox. min 51–54)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.salon.com/2007/10/05/no_country/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n34",
+      "tipo": "som",
+      "descricao": "No Hotel Eagle o perigo chega pelo som. Moss liga para a recepção e ouve o telefone tocar sem resposta lá embaixo. Um bipe baixo se aproxima e para diante da porta. Jeffrey Overstreet, citado pela Wikipedia, destaca o bipe do transponder, os passos no assoalho do hotel e o telefone tocando ao longe no saguão.",
+      "momento": "2º ato (aprox. min 54–56)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n35",
+      "tipo": "forma",
+      "descricao": "Na mesma cena, segundo o roteiro: a sombra de dois pés para na fresta de luz sob a porta, o bipe cessa, a sombra se afasta e a luz do corredor se apaga. Em seguida o cilindro da fechadura é disparado para dentro e bate no peito de Moss. Só o roteiro descreve sombra e luz; conferir no filme antes de usar.",
+      "momento": "2º ato (aprox. min 55–56)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "n36",
+      "tipo": "cena",
+      "descricao": "O tiroteio passa do hotel para as ruas de Eagle Pass e fere os dois. Moss faz parar uma caminhonete, e o motorista leva um tiro na cabeça (análise de Ryan P. Doom citada pela Wikipedia; roteiro). O recepcionista da noite morre fora de cena: no roteiro, Moss só vê uma bota saindo de trás do balcão.",
+      "momento": "2º ato (aprox. min 56–60)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n37",
+      "tipo": "cena",
+      "descricao": "Na ponte para o México, sangrando, Moss compra o casaco de um rapaz por 500 dólares (“Were you in a car accident?” “Yeah.”) e joga a pasta no capim da margem do Rio Grande. Acorda num banco de praça mexicana diante de mariachis (roteiro) e estende uma nota ensanguentada: “Medico. Por favor.”",
+      "momento": "2º ato (aprox. min 60–63)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n38",
+      "tipo": "cena",
+      "descricao": "Chigurh trata sozinho o ferimento na perna com remédios roubados: limpa, tira fiapos de tecido e costura (Wikipedia; a New Yorker descreve a câmera perto da perna enquanto ele limpa e sutura). No roteiro, para roubar a farmácia ele explode um carro na rua como distração; esse detalhe vem só do roteiro.",
+      "momento": "2º ato (aprox. min 63–66)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n39",
+      "tipo": "fala",
+      "descricao": "Na delegacia, a secretária informa que os veículos do deserto estão registrados em nome de gente morta; o dono do Bronco morreu há vinte anos. Ela oferece investigar os mexicanos, e Bell: “No. Lord no.” Ele pede que ela só avise a mulher quando ele tiver saído do prédio, para não mentir sem necessidade. Lembra o lema “we dedicate ourselves daily anew” e diz que vai passar a se dedicar duas vezes por dia, talvez três.",
+      "momento": "2º ato (aprox. min 66–68)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n40",
+      "tipo": "fala",
+      "descricao": "Na estrada, Bell para um caminhão de carroceria com lona solta: “Have you looked at your load lately?” Debaixo dela estão os corpos do deserto. “How many bodies did you leave with?” “I ain't lost none of 'em, Sheriff.” “Couldn't you all of took a van out there?” “Didn't have no van with four-wheel drive.” O motorista ainda pergunta se vai levar multa por carga mal presa.",
+      "momento": "2º ato (aprox. min 68–69)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n41",
+      "tipo": "fala",
+      "descricao": "No hospital mexicano, Wells visita Moss: “I'm guessin' this isn't the future you had pictured for yourself when you first clapped eyes on that money.” Descreve Chigurh: “he doesn't have a sense of humor.” Moss: “Sugar?” Moss diz que é aposentado, que era soldador e que esteve no Vietnã; Wells também. “So what does that make me, your buddy?” Moss mente que gastou o dinheiro “on whores and whiskey”. Wells: Chigurh “has principles”. Moss: “He don't talk as much as you, I give him points for that.”",
+      "momento": "2º ato (aprox. min 69–73)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://imsdb.com/scripts/No-Country-for-Old-Men.html",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n42",
+      "tipo": "fala",
+      "descricao": "Em Odessa, Bell conversa com Carla Jean. Ela diz que Moss não vai desistir: “He can take all comers.” Bell conta a história de Charlie Walser e de um boi que acordou na hora do abate: “even in the contest between man and steer, the issue is not certain.” Acrescenta que hoje se abate com “a air gun”, que dispara uma pedrinha no cérebro e a recolhe: “Animal never knows what hit him.” Carla Jean pergunta por que ele conta aquilo: “I don't know. My mind wanders.”",
+      "momento": "2º ato (aprox. min 73–77)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n43",
+      "tipo": "fala",
+      "descricao": "Bell e Wendell falam dos três mortos no motel de Del Rio: Bell diz que parecem ter morrido de causas naturais, “Natural to the line of work they was in.” Depois lê no jornal o caso de um casal da Califórnia que alugava quartos a idosos, os matava e descontava os cheques da previdência. Os vizinhos só perceberam quando um homem saiu correndo só de coleira de cachorro: “Diggin graves in the back yard didn't bring any [attention].” Wendell ri, e Bell: “That's all right. I laugh myself sometimes.”",
+      "momento": "2º ato (aprox. min 82–86)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n44",
+      "tipo": "fala",
+      "descricao": "Na volta aos Estados Unidos, sem roupa por baixo do sobretudo, Moss ouve do guarda da fronteira: “Who do you think gets through this gate into the United States of America?” O guarda explica que faz perguntas e só passa quem dá respostas sensatas. Moss passa ao dizer que é veterano do Vietnã, com duas missões.",
+      "momento": "2º ato (aprox. min 86–88)",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n45",
+      "tipo": "forma",
+      "descricao": "Bell, Moss e Chigurh quase nunca aparecem juntos no quadro, embora os destinos se cruzem cada vez mais (observação de A. O. Scott citada pela Wikipedia). A montagem alterna os três em linhas paralelas.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "n46",
+      "tipo": "contexto-na-tela",
+      "descricao": "A história se passa no oeste do Texas em 1980 (Wikipedia, New Yorker, BBC). Bell é xerife do condado de Terrell, nome dito por Carla Jean ao telefone. A data bate com a moeda de Chigurh, que “viajou 22 anos”: o roteiro diz que ela é de 1958.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds",
+        "https://www.bbc.co.uk/films/2008/01/14/no_country_for_old_men_2008_review.shtml",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n47",
+      "tipo": "cena",
+      "descricao": "Wells acha a pasta na margem do rio mas não a leva. No quarto dele, Chigurh o espera. Wells oferece o cartão do caixa eletrônico e diz que sabe onde está a pasta. Chigurh: “If the rule you followed brought you to this, of what use was the rule?” Atira nele, e o telefone toca: é Moss. “Is Carson Wells there?” “Not in the sense that you mean.” Enquanto fala, Chigurh ergue as botas para o sangue não tocá-las e ameaça matar Carla Jean se Moss não entregar o dinheiro.",
+      "momento": "Fim do 2º ato (aprox. min 77–82)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.salon.com/2007/10/05/no_country/",
+        "https://www.npr.org/2007/11/09/16143451/violence-overwhelms-no-country"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n48",
+      "tipo": "cena",
+      "descricao": "Chigurh aparece no escritório do executivo de Houston. Um homem que se apresenta como “Nobody. Accounting.” explica que o chefe deu um receptor aos mexicanos, e Chigurh: “That's foolish. You pick the one right tool.” Quando o homem pergunta se vai levar um tiro: “That depends. Do you see me?”",
+      "momento": "3º ato (aprox. min 90–92)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n49",
+      "tipo": "cena",
+      "descricao": "A mãe de Carla Jean, sem saber, conta a um mexicano de terno que as ajuda com as malas na rodoviária que estão indo para El Paso (“thank god there is one gentleman left in West Texas”). É por aí que os mexicanos chegam a Moss.",
+      "momento": "3º ato (aprox. min 92–94)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n50",
+      "tipo": "cena",
+      "descricao": "No motel Desert Sands, em El Paso, uma mulher na piscina oferece cerveja; Moss diz que está olhando “for what's comin'”, e ela responde que ninguém nunca vê isso. Moss é morto pelos mexicanos fora de cena. Bell chega depois e encontra o corpo; Carla Jean chega e chora quando ele tira o chapéu.",
+      "momento": "3º ato (aprox. min 98–102)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n51",
+      "tipo": "cena",
+      "descricao": "À noite, Bell volta ao quarto do motel. A fechadura foi arrancada, Chigurh parece estar atrás da porta, Bell entra e acha o quarto vazio e a grade do duto aberta. Antes, o xerife de El Paso fala de garotos de cabelo verde e osso no nariz (“It's the dismal tide”), e Bell diz que às vezes acha que o assassino é “pretty much a ghost”.",
+      "momento": "3º ato (aprox. min 102–106)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "https://www.newyorker.com/magazine/2007/11/12/hunting-grounds"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n52",
+      "tipo": "fala",
+      "descricao": "Bell visita Ellis, parente e ex-policial, que vive cercado de gatos. Diz que vai se aposentar porque se sente “overmatched” e que achava que Deus entraria na vida dele com a idade. Ellis conta a morte do tio Mac, em 1909, baleado na porta de casa, e responde: “You can't stop what's comin'. Ain't all waitin' on you. That's vanity.”",
+      "momento": "3º ato (aprox. min 106–110)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n53",
+      "tipo": "cena",
+      "descricao": "Depois do enterro da mãe, Carla Jean encontra Chigurh no quarto. Ele diz que deu a palavra ao marido dela e oferece a moeda. Ela se recusa: “The coin don't have no say. It's just you.” Ele: “I got here the same way the coin did.” A morte dela não é mostrada; ao sair, Chigurh confere a sola das botas.",
+      "momento": "Final (aprox. min 110–114)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n54",
+      "tipo": "cena",
+      "descricao": "Um carro bate no de Chigurh num cruzamento. Com um osso saindo do braço, ele paga a um garoto pela camisa para fazer uma tipoia e vai embora mancando.",
+      "momento": "Final (aprox. min 114–116)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "n55",
+      "tipo": "fala",
+      "descricao": "Aposentado, Bell conta a Loretta dois sonhos com o pai: no primeiro, perde um dinheiro que o pai lhe dera; no segundo, o pai passa a cavalo levando fogo num chifre, para acender uma fogueira mais adiante no escuro e no frio. “Then, I woke up.” O filme acaba aí.",
+      "momento": "Final (aprox. min 116–118)",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=no-country-for-old-men",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)"
+      ],
+      "confianca": "alta"
+    }
+  ],
+  "mitosAEvitar": [
+    "Moss não é morto por Chigurh. Morre fora de cena, pelas mãos dos mexicanos, no motel de El Paso (Wikipedia). E isso é spoiler: não entra no texto de forma nenhuma.",
+    "A morte de Carla Jean não aparece na tela. O filme só mostra Chigurh saindo e conferindo as botas. Não afirmar o que acontece com ela.",
+    "Não dizer que o filme “não tem trilha” ou “não tem música”. Tem cerca de 16 minutos de partitura de Carter Burwell, boa parte nos créditos, e há mariachis em cena no México. O certo é “quase sem música”.",
+    "A arma de Chigurh é uma pistola pneumática de abate de gado, ligada a um tanque de ar. Não é pistola de pressão nem “arma de choque”. O auxiliar a confunde com um tanque de oxigênio para enfisema.",
+    "No filme, o rapaz da abertura foi para a cadeira elétrica (transcrição). O roteiro publicado diz câmara de gás. Usar a versão do filme ou não usar.",
+    "No filme, Moss diz que vai pegar um carro emprestado com Roberto; o roteiro diz Eldon. O veículo de dono morto há vinte anos é um Bronco no filme e um Blazer no roteiro. Não citar o roteiro como se fosse o filme.",
+    "O ano da moeda (1958) só está no roteiro; a transcrição de legendas não traz o número. Pode-se dizer que a moeda “viajou 22 anos”, que está na transcrição. Não publicar 1958 sem conferir no filme.",
+    "O tiro de Moss no antílope: o roteiro diz que fere o animal, a New Yorker diz que erra. Não afirmar nenhum dos dois; “não abate” serve para ambos.",
+    "“Call it, friendo” é mistura de duas falas da mesma cena. “Friendo” vem antes, na pergunta sobre Dallas. Não citar junto.",
+    "A pergunta exata do posto, na transcrição, é “What's the most you've ever lost in a coin toss?”; o roteiro diz “on a coin toss”. Se citar, usar a da transcrição.",
+    "O verso de Yeats que dá título ao livro e ao filme não aparece na tela. Não tratar como fala ou letreiro do filme.",
+    "O filme não é baseado em fatos reais. É adaptação do romance de Cormac McCarthy (2005).",
+    "Os números dos quartos do motel de Del Rio não são claros na transcrição e diferem do roteiro. Não usar números de quarto.",
+    "O que se diz do penteado de Chigurh, da escolha de Bardem, do estudo que o chama de psicopata mais realista e das filmagens em Marfa é bastidor e não entra no texto.",
+    "Detalhes visuais marcados como “só do roteiro” (sombra dos pés sob a porta e luz do corredor apagando, descarga no escritório do parque de trailers, carro explodido na farmácia, execução dos dois homens de terno, botas descendo o rio) precisam de conferência no filme antes de virar frase.",
+    "As minutagens são estimativas pela posição das falas na transcrição, para um filme de 122 minutos com créditos. Trechos longos sem fala (deserto, Del Rio, Eagle Pass) deslocam as contas. Não publicar minuto exato.",
+    "O nome de Chigurh é dito como “Anton Chigurh” por Wells; Moss entende “Sugar”. Não inventar pronúncia em português."
+  ],
+  "finalNaoRevelar": "O texto não pode tocar em nada a partir da morte de Wells. Não dizer que Chigurh mata Wells, que o telefone toca enquanto o sangue se espalha, nem que ele ameaça Carla Jean ao telefone (n47). Não falar do contador de Houston (n48), da mãe de Carla Jean entregando o destino a um mexicano de terno (n49), da conversa na piscina e da morte de Moss fora de cena, que é a grande virada (n50). Também ficam fora a volta de Bell ao quarto do motel com Chigurh talvez atrás da porta (n51), a visita a Ellis e a decisão de se aposentar (n52), o encontro de Carla Jean com Chigurh e a recusa da moeda (n53), o acidente de carro (n54) e os sonhos do final (n55). Não dizer que Moss “perde”, “morre”, “não chega a El Paso”, que Bell “desiste” ou “se aposenta”, nem que Chigurh “escapa” ou “some”. Não sugerir quem fica com o dinheiro. Pode-se usar tudo até a conversa de Bell com Carla Jean em Odessa (n42), mais as conversas de Bell e Wendell sobre Del Rio e o casal da Califórnia (n43) e a passagem de Moss pela fronteira (n44), que não revelam a virada.",
+  "pistasDeTese": [
+    "O caçador que vira rastro. Moss abre o filme lendo o chão como caçador: sangue, pegada, “you stopped in the shade”. A partir da jarra d'água, passa a deixar rastros: a placa da caminhonete, a conta de telefone no trailer, as cortinas fora do lugar e, no fim das contas, um transmissor dentro do próprio dinheiro. O filme troca o lugar de quem lê e de quem é lido. Fatos: n04, n05, n06, n08, n15, n16, n20, n25, n33.",
+    "O xerife chega depois. Bell abre o filme narrando, mas só alcança o que já passou: o carro em chamas, o leite ainda suado no trailer, os corpos soltos na carroceria, os mortos de Del Rio. Ele mesmo prefere não ir ao deserto se não houver corpos novos. A voz que começa a história chega atrasada a ela, e ainda assim senta no mesmo sofá do assassino. Fatos: n01, n18, n22, n23, n28, n39, n40, n43, n45; n51 e n52 são spoiler.",
+    "A moeda e a mão. Chigurh diz que não pode escolher pelo dono do posto, porque não seria justo, e trata a moeda como destino que viajou 22 anos. Mas o lance, a pergunta e o prêmio são dele. O filme deixa a sala sentir acaso onde há uma decisão. Na véspera do final, outra pessoa diz isso a ele em voz alta, mas isso é spoiler; no texto, usar só a cena do posto. Fatos: n10, n11, n12, n13; n53 é spoiler.",
+    "Ouvir como presa. Quase sem música, o suspense fica nos objetos: a placa da Texaco rangendo, a embalagem de castanhas se desamassando, o bipe do transmissor, o telefone que toca sem resposta no saguão. A sala aprende a escutar como Moss, sem a trilha que diria o que vem. Fatos: n11, n13, n14, n34, n35 (só roteiro).",
+    "Lugar nenhum para velhos. O título pode ser lido ao pé da letra: os velhos do filme ficam no caminho. O dono do posto que “married into it” joga a vida numa moeda; o senhor da carona avisa que pedir carona é perigoso a um homem com dois milhões no colo; o recepcionista do hotel morre fora de cena; Bell diz que a velhice achata um homem e escuta histórias de xerifes antigos que nem usavam arma. Fatos: n01, n10, n18, n31, n36, n42.",
+    "A firma por trás do faroeste. O dinheiro tem dono de escritório: os mortos do deserto parecem gerentes, os carros estão em nome de defuntos, o executivo de Houston libera 1.200 dólares por dia num cartão e falta um andar no prédio. Nem o abate escapa da modernização: Bell conta que hoje o boi morre de arma de ar sem saber o que o atingiu, sem perceber que descreve Chigurh. Fatos: n19, n32, n39, n40, n42."
+  ]
+}

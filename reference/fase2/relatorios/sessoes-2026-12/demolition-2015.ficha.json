@@ -1,0 +1,415 @@
+{
+  "proposta": {
+    "titulo": "Demolição",
+    "tituloOriginal": "Demolition",
+    "ano": 2015,
+    "direcao": "Jean-Marc Vallée",
+    "duracao": 101,
+    "classificacao": "16",
+    "generos": ["Drama", "Comédia Sombria"],
+    "categoria": "Drama",
+    "sinais": ["drama", "comédia", "indicação-da-semana"],
+    "tmdb": 303991,
+    "imdb": "tt1172049",
+    "trailer": {
+      "youtube": "3UnSXelOJo0",
+      "canal": "SearchlightPictures",
+      "idioma": "en",
+      "tituloVideo": "DEMOLITION: Official HD Trailer"
+    },
+    "creditos": {
+      "principais": [
+        { "funcao": "Roteiro", "nome": "Bryan Sipe" },
+        { "funcao": "Fotografia", "nome": "Yves Bélanger" },
+        { "funcao": "Montagem", "nome": "Jean-Marc Vallée (como Jay M. Glen)" },
+        { "funcao": "Design de produção", "nome": "John Paino" }
+      ],
+      "producao": [
+        { "funcao": "Produção", "nome": "Lianne Halfon" },
+        { "funcao": "Produção", "nome": "Russ Smith" },
+        { "funcao": "Produção", "nome": "Molly Smith" },
+        { "funcao": "Produção", "nome": "Trent Luckinbill" }
+      ],
+      "elenco": [
+        { "funcao": "Davis Mitchell", "nome": "Jake Gyllenhaal" },
+        { "funcao": "Karen Moreno", "nome": "Naomi Watts" },
+        { "funcao": "Phil", "nome": "Chris Cooper" },
+        { "funcao": "Chris Moreno", "nome": "Judah Lewis" },
+        { "funcao": "Carl", "nome": "C.J. Wilson" },
+        { "funcao": "Margot", "nome": "Polly Draper" }
+      ]
+    },
+    "sessao": "sábado, 30/01/2027, 20:30, Sala 24",
+    "nota": "Sem tituloCurto: 'Demolição' tem 9 caracteres (limite 32). Sem direcaoCurta: 'Jean-Marc Vallée' tem 16 (limite 26). Todos os créditos cabem: maior função 18 caracteres (limite 34), maior nome 35 (limite 37)."
+  },
+  "slug": "demolition-2015",
+  "consulta": "09/12/2026. A rodada começou em 09/12 e terminou em 10/12/2026, depois de uma pausa por limite de uso.",
+  "tituloBrasil": {
+    "valor": "Demolição",
+    "confere": true,
+    "fontes": [
+      "https://www.adorocinema.com/filmes/filme-224661/",
+      "https://tv.apple.com/br/movie/demolicao/umc.cmc.71grcy39gioxxv391tt1x9q05",
+      "https://www.netflix.com/br/title/80083754",
+      "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.c65aafe7-a3cc-49dd-a815-b68d1fd36473",
+      "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760",
+      "https://www.justwatch.com/br/filme/demolicao"
+    ],
+    "nota": "É o filme pedido. Seis fontes brasileiras dão 'Demolição', todas com o filme certo: Jean-Marc Vallée na direção (AdoroCinema, Apple TV, Prime Video, HBO Max) e Jake Gyllenhaal, Naomi Watts e Chris Cooper no elenco (todas). Nenhuma variante brasileira encontrada. Portugal usa o mesmo título (trailer da Castello Lopes Cinemas, 'Demolição Trailer PT'); o Québec usa 'Démolition' (Wikipedia fr). Não há artigo na Wikipedia em português nem rótulo pt-br no Wikidata. A página de títulos do TMDB não abriu (ver naoConsultados)."
+  },
+  "tituloOriginal": "Demolition",
+  "tmdb": 303991,
+  "tmdbNota": "Fonte única: Wikidata P4947. O TMDB agora responde com uma checagem anti-robô ('Checking your browser... We couldn't verify your browser') a todas as páginas, inclusive a busca. Não foi contornada. Conferir o id no navegador antes de cadastrar.",
+  "imdb": "tt1172049",
+  "imdbNota": "Wikidata P345; o JustWatch BR traz o mesmo tt1172049 e o mesmo Wikidata Q18149188 nos ids externos; a Wikipedia fr cita a página de datas do IMDb com id 1172049; a URL do Box Office Mojo com esse id abre 'Demolition (2015)'. O IMDb não foi aberto (403 nas rodadas anteriores; regra do projeto).",
+  "wikipedia": "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+  "wikidata": "https://www.wikidata.org/wiki/Q18149188",
+  "ano": {
+    "recomendado": 2015,
+    "estreiaMundial": "2015-09-10",
+    "ondeEstreou": "Festival Internacional de Cinema de Toronto (TIFF) 2015, como filme de abertura.",
+    "lancamentoComercial": "Bélgica e França em 06/04/2016 (Box Office Mojo, 'Earliest Release Date Wed Apr 6, 2016 (EMEA)'; Wikipedia fr para a França). Estados Unidos e Canadá em 08/04/2016, pela Fox Searchlight (Wikipedia en, Box Office Mojo, Wikipedia fr).",
+    "lancamentoBrasil": "03/11/2016, direto em DVD, pela Sony Pictures, segundo o AdoroCinema ('3 de novembro de 2016 para DVD'; 'Distribuidor SONY PICTURES'). Fonte única. Não achei estreia em cinema no Brasil.",
+    "anoTmdb": null,
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+      "https://en.wikipedia.org/w/index.php?title=Jean-Marc_Vall%C3%A9e&oldid=1388472332",
+      "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346",
+      "https://www.wikidata.org/wiki/Q18149188",
+      "https://www.boxofficemojo.com/title/tt1172049/",
+      "https://www.adorocinema.com/filmes/filme-224661/",
+      "https://www.bbfc.co.uk/release/demolition-q29sbgvjdglvbjpwwc00mdaymju",
+      "https://www.netflix.com/br/title/80083754"
+    ],
+    "nota": "O ano do slug (2015) está certo. Pelo critério do catálogo, vale a primeira exibição pública: a abertura do TIFF em 10/09/2015. Confirmam: Wikipedia en (infobox 'Film date 2015-09-10 TIFF' e 'The film opened the 2015 Toronto International Film Festival', citando a BBC); artigo de Jean-Marc Vallée na Wikipedia en ('opened the Toronto International Film Festival in September 2015', citando tiff.net); Wikipedia fr ('Canada : 10 septembre 2015 (Festival international du film de Toronto 2015)'); Wikidata P577 2015-09-10. Também dão 2015: AdoroCinema ('Filme 2015', 'Ano de produção 2015'), BBFC ('Production year 2015'), Netflix BR ('Demolição 2015') e Box Office Mojo ('Demolition (2015)'). Apple TV, Prime Video e HBO Max mostram 2016, o ano do lançamento comercial; não muda o ano. Mesmo caso de Entrevista com o Demônio (festival em 2023, cinema em 2024). O TMDB não pôde ser lido."
+  },
+  "direcao": {
+    "valor": "Jean-Marc Vallée",
+    "fontes": [
+      "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+      "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346",
+      "https://www.wikidata.org/wiki/Q18149188",
+      "https://www.boxofficemojo.com/title/tt1172049/credits/",
+      "https://www.adorocinema.com/filmes/filme-224661/creditos/",
+      "https://tv.apple.com/br/movie/demolicao/umc.cmc.71grcy39gioxxv391tt1x9q05",
+      "https://www.bbfc.co.uk/release/demolition-q29sbgvjdglvbjpwwc00mdaymju"
+    ],
+    "nota": "Com acento, como em Wikipedia en e fr, Wikidata, Box Office Mojo, AdoroCinema e Apple TV. BBFC, Prime Video e HBO Max escrevem 'Vallee', sem acento. Vallée morreu em 25/12/2021 (Wikipedia fr)."
+  },
+  "duracao": {
+    "recomendado": 101,
+    "porFonte": [
+      { "fonte": "Wikipedia en (infobox: 101 minutes)", "minutos": 101, "url": "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679" },
+      { "fonte": "Box Office Mojo (1 hr 41 min)", "minutos": 101, "url": "https://www.boxofficemojo.com/title/tt1172049/" },
+      { "fonte": "BBFC, cópia de cinema classificada em 25/01/2016 (20th Century Fox): 100m 45s", "minutos": 101, "url": "https://www.bbfc.co.uk/release/demolition-q29sbgvjdglvbjpwwc00mdaymju" },
+      { "fonte": "AdoroCinema (1h 41min)", "minutos": 101, "url": "https://www.adorocinema.com/filmes/filme-224661/" },
+      { "fonte": "Apple TV Brasil (1h41min)", "minutos": 101, "url": "https://tv.apple.com/br/movie/demolicao/umc.cmc.71grcy39gioxxv391tt1x9q05" },
+      { "fonte": "HBO Max Brasil (1h 41m)", "minutos": 101, "url": "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760" },
+      { "fonte": "Wikidata P2047", "minutos": 100, "url": "https://www.wikidata.org/wiki/Q18149188" },
+      { "fonte": "Wikipedia fr (100 minutes)", "minutos": 100, "url": "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346" },
+      { "fonte": "JustWatch BR (1h 40min)", "minutos": 100, "url": "https://www.justwatch.com/br/filme/demolicao" },
+      { "fonte": "BBFC, versão para VOD/streaming classificada em 22/04/2016: 96m 42s", "minutos": 97, "url": "https://www.bbfc.co.uk/release/demolition-q29sbgvjdglvbjpwwc00mdaymju" },
+      { "fonte": "Prime Video Brasil (1 h 36 min)", "minutos": 96, "url": "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.c65aafe7-a3cc-49dd-a815-b68d1fd36473" }
+    ],
+    "nota": "Recomendo 101. É a cópia de cinema medida pelo BBFC (100m 45s, arredondado) e o valor de Wikipedia en, Box Office Mojo, AdoroCinema, Apple TV e HBO Max. O 100 de Wikidata, Wikipedia fr e JustWatch deve vir de truncar os 100m 45s. O 96-97 é a versão de vídeo: 100m 45s a 25 quadros por segundo dá 96m 43s, o que bate com o BBFC de VOD (96m 42s) e o Prime Video (1h36). O TMDB não pôde ser lido."
+  },
+  "classificacao": {
+    "valor": "16",
+    "fontePrincipal": "HBO Max Brasil, 'Classificação: 16', selo sem a letra A: https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760",
+    "modalidade": "Streaming e loja digital. O filme não estreou em cinema no Brasil, segundo o AdoroCinema (DVD em 2016).",
+    "dataConsulta": "09/12/2026 (páginas baixadas em 10/12/2026)",
+    "confirmam": [
+      "Prime Video Brasil: selo do arquivo djctq/16 ('Não recomendado para menores de 16 anos'), countryCode BR, sem a letra A. Página do filme certo: direção Jean-Marc Vallee, produtores e elenco conferem. https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.c65aafe7-a3cc-49dd-a815-b68d1fd36473",
+      "Netflix Brasil: 'Demolição 2015 16'; contentRating '16' nos dados estruturados; elenco Gyllenhaal, Watts, Cooper. https://www.netflix.com/br/title/80083754",
+      "Apple TV Brasil: 'A16', autoclassificação da plataforma, com os descritores drogas, linguagem imprópria e violência. Direção Jean-Marc Vallée, 1h41min. https://tv.apple.com/br/movie/demolicao/umc.cmc.71grcy39gioxxv391tt1x9q05",
+      "JustWatch BR: 'Classificação de idade 16'. Agregador, só indício. https://www.justwatch.com/br/filme/demolicao"
+    ],
+    "divergem": [],
+    "detalhe": "Valor 16, sem divergência entre as fontes brasileiras. (1) Portaria no DOU: não consultada. A busca do DOU (https://www.in.gov.br/consulta/-/buscar/dou?q=%22Demoli%C3%A7%C3%A3o%22+Vall%C3%A9e&s=todos&exactDate=all&sortType=0 e a forma curta ?q=Demoli%C3%A7%C3%A3o+Vall%C3%A9e) redirecionou o fetch para a página inicial https://www.gov.br/imprensanacional/pt-br, sem resultados. Não foi contornado. (2) Sem portaria, vale a classificação publicada para o Brasil. HBO Max (16), Prime Video (selo 16) e Netflix (16) dão o número sem a letra A, que vem do Ministério da Justiça segundo a central de ajuda da HBO Max citada em classificacao-etaria.md. A Apple TV dá A16, autoclassificação no mesmo nível. Todas as páginas mostram o filme certo. O AdoroCinema não mostra classificação. O IMDb não foi aberto. Referência estrangeira, que não se aplica: R nos Estados Unidos (Box Office Mojo; cartão verde da MPA no trailer); no Reino Unido, BBFC 15 por linguagem forte, referências sexuais e ferimento.",
+    "nota": "A página da HBO Max mostra 'This title currently isn't available to watch in your country' para o acesso automatizado, mas exibe a classificação e a ficha do filme. Se o proprietário preferir uma fonte principal com o filme disponível agora, use o Prime Video (selo 16 sem A)."
+  },
+  "generos": ["Drama", "Comédia Sombria"],
+  "categoria": "Drama",
+  "sinais": ["drama", "comédia", "indicação-da-semana"],
+  "generosNota": "Gêneros por fonte: Wikipedia en 'comedy-drama'; Box Office Mojo 'Comedy, Drama', com as palavras-chave 'Dark Comedy' e 'Psychological Drama'; AdoroCinema 'Drama'; BBFC 'Drama'; Wikipedia fr 'Drame'; Wikidata comédia, drama e cinema LGBT; Apple TV 'Drama, Comédia'; Netflix 'Dramas, Filmes de comédia', com as etiquetas 'Comédia dramática' e 'Humor ácido'; HBO Max 'Comédia, Humor Ácido'; JustWatch 'Comédia, Drama, Comédia Dramática'. Recomendo Drama e Comédia Sombria, termos que o catálogo já usa: Drama está em todas as bases; Comédia Sombria corresponde a 'Dark Comedy' (Box Office Mojo) e 'Humor ácido' (Netflix, HBO Max). Categoria Drama, a mais citada. Alternativa mais neutra: Drama e Comédia. Sinais só do vocabulário atual; nenhum de 'clássico' ou 'cult' tem base para um filme de 2015. Sinal novo possível, se o proprietário quiser: 'luto'.",
+  "pais": "Estados Unidos",
+  "paisFontes": ["Wikipedia en", "Wikidata P495", "AdoroCinema 'EUA'", "Apple TV 'Região de origem Estados Unidos'", "JustWatch 'País de produção Estados Unidos'", "Wikipedia fr"],
+  "idiomaOriginal": "Inglês",
+  "idiomaFontes": ["Wikipedia en", "Wikidata P364", "AdoroCinema", "BBFC 'Language English'", "Netflix BR 'Inglês [original]'"],
+  "principais": [
+    {
+      "funcao": "Roteiro",
+      "nome": "Bryan Sipe",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+        "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346",
+        "https://www.boxofficemojo.com/title/tt1172049/credits/",
+        "https://www.adorocinema.com/filmes/filme-224661/creditos/",
+        "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760"
+      ],
+      "nota": "Roteiro original, sem obra de origem: o infobox da Wikipedia en não tem based_on, e nenhuma fonte cita livro ou conto. Sipe também tem crédito de coprodutor (AdoroCinema)."
+    },
+    {
+      "funcao": "Fotografia",
+      "nome": "Yves Bélanger",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+        "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346",
+        "https://www.wikidata.org/wiki/Q18149188",
+        "https://www.boxofficemojo.com/title/tt1172049/credits/",
+        "https://www.adorocinema.com/filmes/filme-224661/creditos/"
+      ]
+    },
+    {
+      "funcao": "Montagem",
+      "nome": "Jean-Marc Vallée (como Jay M. Glen)",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+        "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346",
+        "https://fr.wikipedia.org/w/index.php?title=Jean-Marc_Vall%C3%A9e&oldid=240867262",
+        "https://en.wikipedia.org/w/index.php?title=Jean-Marc_Vall%C3%A9e&oldid=1388472332",
+        "https://www.boxofficemojo.com/title/tt1172049/credits/"
+      ],
+      "nota": "Pseudônimo. O crédito do filme é 'Jay M. Glen' (Wikipedia en, infobox 'editing'; Wikipedia fr, 'Montage : Jay M. Glen'). O artigo de Vallée na Wikipedia fr diz que ele montou a maioria dos filmes 'sous les pseudonymes Jai M. Vee, John Mac McMurphy, Jay M. Glen et Jim Vega' (citando o notreCinema). O Box Office Mojo dá 'Editor: Jean-Marc Vallée', e a filmografia da Wikipedia en marca Vallée como montador de Demolition. Formato igual ao precedente de Eles Vivem ('John Carpenter (como Frank Armitage)'). São 35 caracteres, dentro de 37. Sem Música, a Montagem entra pela ordem do papel."
+    },
+    {
+      "funcao": "Design de produção",
+      "nome": "John Paino",
+      "fontes": [
+        "https://www.boxofficemojo.com/title/tt1172049/credits/",
+        "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346"
+      ],
+      "nota": "Quarta vaga, livre porque o filme não tem compositor. Box Office Mojo: 'Production Designer John Paino'; Wikipedia fr: 'Direction artistique : John Paino'. Mesmo crédito usado como quarto item em Entrevista com o Demônio. O AdoroCinema dá Javiera Varas como 'Diretor de Arte', outro cargo (abaixo do design de produção)."
+    }
+  ],
+  "musica": {
+    "compositor": null,
+    "nota": "Não há compositor creditado. O campo music do infobox da Wikipedia en está vazio; a Wikipedia fr deixa 'Musique' comentado; o Box Office Mojo não lista compositor; o AdoroCinema traz só 'Trilha Sonora: Susan Jacobs, Supervisor musical'. A trilha é de canções; a Wikipedia fr diz que a música, muitas vezes diegética, move a narração. Por isso não há item 'Música'. Alternativa para a quarta vaga: 'Supervisão musical: Susan Jacobs', com uma fonte só (AdoroCinema)."
+  },
+  "producao": [
+    {
+      "funcao": "Produção",
+      "nome": "Lianne Halfon",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+        "https://www.boxofficemojo.com/title/tt1172049/credits/",
+        "https://www.wikidata.org/wiki/Q18149188",
+        "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.c65aafe7-a3cc-49dd-a815-b68d1fd36473",
+        "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760",
+        "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346"
+      ],
+      "nota": "Única produtora no Wikidata (P162). O AdoroCinema não a lista."
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Russ Smith",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+        "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.c65aafe7-a3cc-49dd-a815-b68d1fd36473",
+        "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760",
+        "https://www.boxofficemojo.com/title/tt1172049/credits/",
+        "https://www.adorocinema.com/filmes/filme-224661/creditos/"
+      ],
+      "nota": "Mesma pessoa, duas grafias. 'Russ Smith' na Wikipedia en, no Prime Video e na HBO Max; 'Russell Smith' no Box Office Mojo, no AdoroCinema e na Wikipedia fr. Recomendo 'Russ Smith', a forma das duas plataformas e da Wikipedia en. Não confirmei o crédito na tela; se o proprietário preferir o nome completo, use 'Russell Smith'."
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Molly Smith",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+        "https://www.boxofficemojo.com/title/tt1172049/credits/",
+        "https://www.adorocinema.com/filmes/filme-224661/creditos/",
+        "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.c65aafe7-a3cc-49dd-a815-b68d1fd36473",
+        "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760"
+      ]
+    },
+    {
+      "funcao": "Produção",
+      "nome": "Trent Luckinbill",
+      "fontes": [
+        "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+        "https://www.boxofficemojo.com/title/tt1172049/credits/",
+        "https://www.adorocinema.com/filmes/filme-224661/creditos/",
+        "https://www.primevideo.com/-/pt/detail/amzn1.dv.gti.c65aafe7-a3cc-49dd-a815-b68d1fd36473",
+        "https://www.hbomax.com/br/pt/movie/90533752-ae6d-47da-b0ff-423f72474760"
+      ]
+    }
+  ],
+  "producaoNota": "Seis pessoas têm crédito de produtor: Lianne Halfon, Russ (Russell) Smith, Molly Smith, Trent Luckinbill, Sidney Kimmel e Jean-Marc Vallée (Wikipedia en, Box Office Mojo, HBO Max; o Prime Video lista os cinco primeiros, sem Vallée). O limite é 4. Entram os quatro primeiros na ordem da Wikipedia en, do Prime Video e da HBO Max, que coincidem. Ficam fora Sidney Kimmel (Wikipedia en, Box Office Mojo, AdoroCinema, Prime Video, HBO Max) e Vallée. Sobre Vallée há divergência: produtor no Box Office Mojo, no AdoroCinema, na HBO Max e no infobox da Wikipedia en; produtor executivo na filmografia do artigo de Vallée na Wikipedia en. Produção executiva, fora pelo padrão do catálogo: Thad Luckinbill, Ellen H. Schwartz, Carla Hacken, Nathan Ross, John Malkovich, Jason Reitman e Helen Estabrook (AdoroCinema 'Produtor Executivo'; a HBO Max acrescenta Bruce Toll). A Wikipedia fr põe Thad Luckinbill e John Malkovich entre os produtores, sem separar a produção executiva.",
+  "elenco": [
+    {
+      "personagem": "Davis Mitchell",
+      "nome": "Jake Gyllenhaal",
+      "fontes": ["Apple TV BR", "AdoroCinema", "Wikipedia en", "Wikipedia fr", "Box Office Mojo ('Davis')"]
+    },
+    {
+      "personagem": "Karen Moreno",
+      "nome": "Naomi Watts",
+      "fontes": ["Apple TV BR", "AdoroCinema", "Wikipedia en", "Wikipedia fr", "Box Office Mojo ('Karen')"]
+    },
+    {
+      "personagem": "Phil",
+      "nome": "Chris Cooper",
+      "fontes": ["Apple TV BR", "AdoroCinema", "Wikipedia fr", "Box Office Mojo"],
+      "nota": "Só a Wikipedia en dá o sobrenome Eastwood. Não confirmei que o filme o diga; fica só 'Phil', como na Apple TV, no AdoroCinema, na Wikipedia fr e no Box Office Mojo. Mesmo critério de Rocky."
+    },
+    {
+      "personagem": "Chris Moreno",
+      "nome": "Judah Lewis",
+      "fontes": ["Apple TV BR", "AdoroCinema", "Wikipedia en", "Box Office Mojo ('Chris')"]
+    },
+    {
+      "personagem": "Carl",
+      "nome": "C.J. Wilson",
+      "fontes": ["Apple TV BR", "AdoroCinema", "Wikipedia en", "Wikipedia fr"],
+      "nota": "Grafia 'C.J. Wilson' (Apple TV, AdoroCinema, Wikipedia en); a Wikipedia fr escreve 'C. J. Wilson'."
+    },
+    {
+      "personagem": "Margot",
+      "nome": "Polly Draper",
+      "fontes": ["Apple TV BR", "AdoroCinema", "Wikipedia fr", "Wikipedia en ('Margot Eastwood')"],
+      "nota": "Sobrenome Eastwood só na Wikipedia en. Fica só 'Margot'."
+    }
+  ],
+  "elencoUrls": [
+    "https://tv.apple.com/br/movie/demolicao/umc.cmc.71grcy39gioxxv391tt1x9q05",
+    "https://www.adorocinema.com/filmes/filme-224661/creditos/",
+    "https://en.wikipedia.org/w/index.php?title=Demolition_(2015_film)&oldid=1371995679",
+    "https://fr.wikipedia.org/w/index.php?title=Demolition_(film)&oldid=234965346",
+    "https://www.boxofficemojo.com/title/tt1172049/credits/",
+    "https://www.bbfc.co.uk/release/demolition-q29sbgvjdglvbjpwwc00mdaymju"
+  ],
+  "elencoNota": "A ordem segue a maioria: Apple TV BR, Wikipedia en e Wikipedia fr trazem Gyllenhaal, Watts, Cooper, Lewis, Wilson e Draper nos seis primeiros. O AdoroCinema põe Draper e Heather Lind em 5º e 6º e C.J. Wilson bem depois; o BBFC lista Gyllenhaal, Watts, Cooper, Heather Lind, Polly Draper e Brendan Dooling. Alternativa para a 6ª vaga: Heather Lind como 'Julia', a mulher de Davis (Apple TV, AdoroCinema e Wikipedia fr dizem só 'Julia'). Ela pesa mais na história que Margot; se os textos falarem de Julia, vale trocar.",
+  "trailer": {
+    "metodo": "O mesmo de reference/fase2/relatorios/sessoes-2026-11/trailers.json, sem navegador. Busca do YouTube (três consultas) e busca dentro dos canais Searchlight Pictures, Sony Pictures Brasil, 20th Century Studios Brasil e Claro video Brasil, lidas do ytInitialData (scripts/yt-search.mjs). Para cada ID (scripts/yt-verify.mjs): oEmbed, ytInitialPlayerResponse da página watch e prévia do iframe youtube-nocookie. Mudança no método: sem o cabeçalho Referer, a prévia do iframe agora dá 'ERROR, Erro de configuração do player de vídeo' para todos, inclusive o controle positivo giAMydh9_4I (Bugonia). Com Referer http://localhost:4321/, que é o que o iframe do site manda, a calibração volta a funcionar: Bugonia OK e vLa0FX_xi08 (Vivarium UK) UNPLAYABLE, 'Este conteúdo tem restrição de idade'. Conteúdo do escolhido conferido nas folhas de storyboard do YouTube (scripts/yt-storyboard.mjs, raw/sb-3UnSXelOJo0-M*.jpg). Nenhum vídeo foi reproduzido.",
+    "nota": "Não achei trailer brasileiro oficial. O filme saiu no Brasil direto em DVD, pela Sony Pictures (AdoroCinema). Busca por 'Demolição' nos canais Sony Pictures Brasil e 20th Century Studios Brasil (antiga Fox Film do Brasil) não trouxe o filme. O único vídeo brasileiro achado é da Claro video, loja de aluguel. Ausência na busca não prova que não exista. Fica o trailer oficial da distribuidora original nos Estados Unidos, a Fox Searchlight, hoje Searchlight Pictures.",
+    "escolhido": {
+      "youtube": "3UnSXelOJo0",
+      "tituloVideo": "DEMOLITION: Official HD Trailer",
+      "canal": "SearchlightPictures",
+      "canalId": "UCor9rW6PgxSQ9vUPWQdnaYQ",
+      "canalOficial": "SearchlightPictures (@searchlightpictures), com selo de verificado na busca; canal da Searchlight Pictures, ex-Fox Searchlight, distribuidora do filme nos Estados Unidos (Wikipedia en, Box Office Mojo). O nome do canal se escreve sem espaço; se preferir o nome da empresa, use 'Searchlight Pictures'.",
+      "idioma": "en",
+      "oembed": 200,
+      "status": "watch OK; playableInEmbed true; sem trava de idade (isFamilySafe true); prévia do iframe youtube-nocookie OK",
+      "brDisponivel": true,
+      "paises": 249,
+      "duracaoS": 147,
+      "alturaMax": 1080,
+      "publicado": "2016-02-04",
+      "filmeCerto": "Descrição: 'Davis (Jake Gyllenhaal), a successful investment banker, struggles after losing his wife in a tragic car crash... his father in law Phil (Chris Cooper)'. O storyboard abre com o cartão verde da MPA, mostra o logo da Fox Searchlight, Davis no hospital com a máquina de doces, o casamento, Phil no escritório, a loja de ferragens com Chris, a casa moderna e Davis com Chris de óculos de proteção.",
+      "nota": "Trailer principal americano, 2 min 27 s, 1080p. Abre com o cartão verde da MPA (classificação americana, não a brasileira). Fecha com cerca de 15 s de tela 'DEMOLITION-THEMOVIE.COM' e 'FOLLOW US ON #DEMOLITIONMOVIE'. Áudio em inglês, sem legenda embutida nem faixa de legenda. Link externo: https://www.youtube.com/watch?v=3UnSXelOJo0"
+    },
+    "alternativos": [
+      {
+        "youtube": "eTJ1qS7KOm4",
+        "tituloVideo": "DEMOLITION: Official HD Teaser Trailer",
+        "canal": "SearchlightPictures",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; incorporável; sem trava de idade; BR; prévia do iframe OK",
+        "duracaoS": 133,
+        "alturaMax": 1080,
+        "publicado": "2015-09-08",
+        "nota": "Primeiro trailer, publicado dois dias antes da estreia no TIFF. Mesmo canal oficial."
+      },
+      {
+        "youtube": "2P17II7JcN8",
+        "tituloVideo": "Demolition | Official HD Trailer #2 | 2016",
+        "canal": "Searchlight Pictures UK",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; incorporável; sem trava de idade; BR; prévia do iframe OK",
+        "duracaoS": 147,
+        "alturaMax": 1080,
+        "publicado": "2016-02-18",
+        "nota": "Mesma duração do escolhido; provavelmente o mesmo corte, com chamada do lançamento britânico na descrição. Canal sem selo de verificado na busca."
+      },
+      {
+        "youtube": "8Js1oHlxuMw",
+        "tituloVideo": "Demolition | Official HD Trailer #1 | 2016",
+        "canal": "Searchlight Pictures UK",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK na primeira leitura e LOGIN_REQUIRED na segunda (oscilação do YouTube para acesso automatizado); incorporável; BR; prévia do iframe OK",
+        "duracaoS": 121,
+        "alturaMax": 1080,
+        "publicado": "2016-01-18",
+        "nota": "Corte britânico de 2 min 1 s."
+      },
+      {
+        "youtube": "xSz5QIVsSEw",
+        "tituloVideo": "Demolition - Trailer",
+        "canal": "FoxConnect",
+        "idioma": "en",
+        "status": "oEmbed 200; watch OK; incorporável; sem trava de idade; BR; prévia do iframe OK",
+        "duracaoS": 136,
+        "alturaMax": 1080,
+        "publicado": "2016-04-07",
+        "nota": "Canal de vídeo doméstico da Fox, sem selo de verificado na busca; oficialidade não confirmada."
+      }
+    ],
+    "rejeitados": [
+      { "youtube": "9gUG3jhqHNo", "motivo": "Claro video Brasil, 'Aluga| Demolição': loja de aluguel, não distribuidora nem dona dos direitos (como o ingresso.com em novembro). Descrição em português com palavras em espanhol ('suegro', 'desentrañar'). Toca incorporado (prévia OK)." },
+      { "youtube": "T9lSkwkle4I", "motivo": "CINEVISÃO, canal português de terceiro, 'Trailer legendado português PT'." },
+      { "youtube": "_6AkhIlvBE8", "motivo": "Castello Lopes Cinemas, 'Demolição Trailer PT': lançamento em Portugal, legenda em português europeu. Não é a distribuidora brasileira." },
+      { "youtube": "fny1Xp-ixgs", "motivo": "Rotten Tomatoes Trailers, agregador." },
+      { "youtube": "a80Hmk7vGSQ", "motivo": "Rotten Tomatoes Trailers, agregador." },
+      { "youtube": "AaNTSK6yTdA", "motivo": "Rotten Tomatoes Coming Soon, agregador." },
+      { "youtube": "tXo52-_Zv04", "motivo": "Rotten Tomatoes Coming Soon, cena, não trailer." },
+      { "youtube": "qDnV8LGDILE", "motivo": "Zero Media, agregador." },
+      { "youtube": "8q8kVQcMV9o", "motivo": "FilmIsNow Movies, agregador." },
+      { "youtube": "ciQIudBbYEc", "motivo": "Moviefone, imprensa/agregador." },
+      { "youtube": "Aok2V_MrgDw", "motivo": "KinoCheck.com, agregador." },
+      { "youtube": "erK-hk0ANmc", "motivo": "KinoCheck, dublado em alemão." },
+      { "youtube": "m7FecTqC5Ss", "motivo": "KinoCheck, dublado em alemão." },
+      { "youtube": "OMp_WomfiFY", "motivo": "20th Century Studios FR, oficial na França, mas legendado em francês (VOST)." },
+      { "youtube": "1J-oqoIyLco", "motivo": "20th Century Studios FR, dublado em francês (VF)." },
+      { "youtube": "X2gy2korBKk", "motivo": "AuCiné, francês (VF), terceiro." },
+      { "youtube": "hh26aA6m4BA", "motivo": "Au Café Des Loisirs, francês (VOST), terceiro." },
+      { "youtube": "98AF139iC14", "motivo": "Coming Soon (Itália), em italiano." },
+      { "youtube": "Imbck2PbRDM", "motivo": "Eagle Films, distribuidora do Oriente Médio; sem ligação com o Brasil." },
+      { "youtube": "UOQJkiOo4T0", "motivo": "PVR Pictures, distribuidora da Índia; sem ligação com o Brasil." },
+      { "youtube": "RElD0XDHpvc", "motivo": "Movi Trailers, 14 s, terceiro." },
+      { "youtube": "m9smnJbS5mI", "motivo": "Movi Trailers, 15 s, terceiro." },
+      { "youtube": "xKxOYFq9AKY", "motivo": "SearchlightPictures, cena 'I'm Just Swinging Through', não trailer." },
+      { "youtube": "R7Bsldi9HOg", "motivo": "SearchlightPictures, conversa com Gyllenhaal e Vallée, não trailer." },
+      { "youtube": "eGebT2ymYHg", "motivo": "SearchlightPictures, comercial de TV de 33 s." },
+      { "youtube": "3L6JwHYOOL0", "motivo": "SearchlightPictures, chamada de venda digital de 31 s." },
+      { "youtube": "IdCXwpMQj94", "motivo": "SearchlightPictures, chamada de venda digital ('Look for it on Digital HD')." },
+      { "youtube": "tIHOV65pON0", "motivo": "Searchlight Pictures UK, featurette 'Letters', não trailer." },
+      { "youtube": "cN5P7JA6pbU", "motivo": "Filme completo postado por terceiro (1h40m54s)." },
+      { "youtube": "Q3KI4_xKv_4", "motivo": "Filme completo postado por terceiro (1h40m54s)." },
+      { "youtube": "kzi-CTrs2g8", "motivo": "Outro filme: Velvet Buzzsaw (2019)." },
+      { "youtube": "mtSFij0-SCI", "motivo": "Outra obra: Bruna Louise: Demolição (Netflix)." },
+      { "youtube": "9DHLb2f--jA", "motivo": "Outro filme: Rampage: Destruição Total." },
+      { "youtube": "_4xwqj7G6tc", "motivo": "Outra obra: modo de jogo de PUBG." },
+      { "youtube": "7pK9M7orU10", "motivo": "Outra obra: LEGO Marvel Vingadores: Missão Demolição." }
+    ]
+  },
+  "divergencias": [
+    "Montagem: 'Jay M. Glen' no crédito (Wikipedia en e fr) e 'Jean-Marc Vallée' no Box Office Mojo e na filmografia da Wikipedia en. Explicação: Jay M. Glen é pseudônimo de Vallée (Wikipedia fr, artigo de Vallée). Recomendado: 'Jean-Marc Vallée (como Jay M. Glen)'. Se o proprietário não quiser repetir o diretor, como fez em Entrevista com o Demônio, tire a Montagem e use só Roteiro, Fotografia e Design de produção, ou acrescente 'Supervisão musical: Susan Jacobs' (fonte única).",
+    "Produtor Russell Smith: 'Russ Smith' na Wikipedia en, no Prime Video e na HBO Max; 'Russell Smith' no Box Office Mojo, no AdoroCinema e na Wikipedia fr.",
+    "Jean-Marc Vallée como produtor (Box Office Mojo, AdoroCinema, HBO Max, infobox da Wikipedia en) ou produtor executivo (filmografia no artigo de Vallée na Wikipedia en). Fica fora de qualquer jeito, pelo limite de 4.",
+    "Lianne Halfon: produtora em Wikipedia en e fr, Wikidata, Box Office Mojo, Prime Video e HBO Max; ausente no AdoroCinema.",
+    "Sobrenome Eastwood de Phil e Margot: só na Wikipedia en. As outras fontes dizem 'Phil' e 'Margot'.",
+    "Duração: 101 (Wikipedia en, Box Office Mojo, AdoroCinema, Apple TV, HBO Max, BBFC cinema 100m 45s); 100 (Wikidata, Wikipedia fr, JustWatch); 96-97 (Prime Video e BBFC VOD, versão de vídeo a 25 quadros). Recomendado: 101.",
+    "Ano: 2015 pela estreia no TIFF (Wikipedia en e fr, Wikidata, AdoroCinema, BBFC, Netflix); Apple TV, Prime Video e HBO Max mostram 2016, o ano do lançamento comercial.",
+    "Ordem do elenco: Apple TV, Wikipedia en e fr põem C.J. Wilson em 5º e Polly Draper em 6º; o AdoroCinema põe Draper e Heather Lind em 5º e 6º; o BBFC lista Heather Lind em 4º e não lista Judah Lewis.",
+    "Distribuidora no Brasil: 'SONY PICTURES' no AdoroCinema, com lançamento em DVD em 03/11/2016. Fonte única. Na França e no Reino Unido a distribuição foi da 20th Century Fox (Wikipedia fr, BBFC)."
+  ],
+  "observacoes": [
+    "Tema para quem escreve os textos: a Wikipedia en (Plot) revela o desfecho, incluindo a gravidez de Julia, o caso dela e o espancamento de Chris. Não usar esses fatos nos textos.",
+    "O BBFC descreve linguagem forte frequente, referências sexuais, uso de maconha e um personagem muito ferido após uma surra (rosto ensanguentado na chegada ao hospital). Útil para o papel de imagens: evitar esse quadro.",
+    "Prêmios e bilheteria (Rotten Tomatoes 54%, Metacritic 49, US$ 4,4 milhões no mundo segundo o Box Office Mojo) ficam fora do site, pela regra editorial.",
+    "Produtoras: Black Label Media, SKE (Sidney Kimmel Entertainment) e Mr. Mudd (Wikipedia en, Wikidata). A Apple TV dá 'Estúdio Mr. Mudd' e '© 2015 Twentieth Century Fox'."
+  ],
+  "naoConsultados": [
+    "TMDB: todas as páginas (filme, elenco, datas, títulos e busca) responderam 403 com uma checagem anti-robô do próprio site. Não contornei. Ficam sem conferência: o id 303991, o ano exibido no TMDB, as datas brasileiras e os títulos alternativos.",
+    "DOU (in.gov.br): a busca redirecionou para a página inicial da Imprensa Nacional. Não contornei.",
+    "IMDb: não aberto, pela regra do projeto (403).",
+    "AFI Catalog: 403 na busca. Não houve segunda tentativa.",
+    "BFI Collections: a URL de busca deu 404.",
+    "Arquivo da página do TIFF 2015 no web.archive.org: 429 (limite de acesso). A estreia no TIFF tem outras quatro fontes.",
+    "Wikipedia em português: não há artigo do filme."
+  ],
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/demolition-2015/ficha.json",
+  "dadosBrutos": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/demolition-2015/raw/ (páginas e respostas salvas); scripts em .../demolition-2015/scripts/"
+}

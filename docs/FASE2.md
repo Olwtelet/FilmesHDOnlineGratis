@@ -155,7 +155,7 @@ Não copiado do site antigo: `:contentReference[oaicite:0]`, visível na sessão
 
 ## 6. Catálogo publicado
 
-25 sessões, 26 filmes. A sessão dupla é uma página com dois trailers: 19:30 e 21:30. Em 06/11/2026 entraram quatro sessões de sábado às 20:30 (linhas 22 a 25), e a home deixou de abrir no aviso: destaca Laranja Mecânica e avança sozinha à meia-noite de São Paulo depois de cada sessão, para Eles Vivem em 15/11, Entrevista com o Demônio em 22/11 e Rocky: Um Lutador em 06/12. Não há sessão em 07/11 nem em 28/11; nesses sábados segue em destaque a próxima. A partir de 13/12/2026 às 00:00, se nenhuma outra for cadastrada, a home volta ao aviso "Sem sinal".
+32 sessões, 33 filmes. A sessão dupla é uma página com dois trailers: 19:30 e 21:30. Em 06/11/2026 entraram quatro sessões de sábado às 20:30 (linhas 22 a 25), e a home deixou de abrir no aviso: destaca Laranja Mecânica e avança sozinha à meia-noite de São Paulo depois de cada sessão, para Eles Vivem em 15/11, Entrevista com o Demônio em 22/11 e Rocky: Um Lutador em 06/12. Não há sessão em 07/11 nem em 28/11; nesses sábados segue em destaque a próxima. Em 10/12/2026 entraram mais sete sessões de sábado às 20:30 (linhas 26 a 32), uma por sábado de 19/12/2026 a 30/01/2027, sem sábado vago: a home passa a Advogado do Diabo na virada de 13/12 e segue avançando a cada domingo. A partir de 31/01/2027 às 00:00, se nenhuma outra for cadastrada, a home volta ao aviso "Sem sinal".
 
 | # | Data | Hora | Sessão | Direção | Min | Idade | Slug |
 |---:|---|---|---|---|---:|---|---|
@@ -184,6 +184,13 @@ Não copiado do site antigo: `:contentReference[oaicite:0]`, visível na sessão
 | 23 | 21/11/2026 sáb | 20:30 | Eles Vivem (1988) | John Carpenter | 94 | 14 | `they-live-1988` |
 | 24 | 05/12/2026 sáb | 20:30 | Entrevista com o Demônio (2023) | Cameron Cairnes & Colin Cairnes | 93 | 16 | `late-night-with-the-devil-2023` |
 | 25 | 12/12/2026 sáb | 20:30 | Rocky: Um Lutador (1976) | John G. Avildsen | 119 | 12 | `rocky-1976` |
+| 26 | 19/12/2026 sáb | 20:30 | Advogado do Diabo (1997) | Taylor Hackford | 144 | 18 | `the-devils-advocate-1997` |
+| 27 | 26/12/2026 sáb | 20:30 | Sisu: Uma História de Determinação (2022) | Jalmari Helander | 91 | 16 | `sisu-2022` |
+| 28 | 02/01/2027 sáb | 20:30 | A Origem (2010) | Christopher Nolan | 148 | 14 | `inception-2010` |
+| 29 | 09/01/2027 sáb | 20:30 | Cães de Guerra (2016) | Todd Phillips | 114 | 16 | `war-dogs-2016` |
+| 30 | 16/01/2027 sáb | 20:30 | Efeito Borboleta (2004) | Eric Bress & J. Mackye Gruber | 113 | 16 | `the-butterfly-effect-2004` |
+| 31 | 23/01/2027 sáb | 20:30 | Onde os Fracos Não Têm Vez (2007) | Joel Coen & Ethan Coen | 122 | 16 | `no-country-for-old-men-2007` |
+| 32 | 30/01/2027 sáb | 20:30 | Demolição (2015) | Jean-Marc Vallée | 101 | 16 | `demolition-2015` |
 
 Exceções ao sábado às 20:30: `the-menu-2022` (terça), `obsession-2026` e `what-you-wish-for-2023` (quinta), `ready-or-not-double-feature-2026` (19:30). Nenhuma sessão tem fim explícito publicado, então todas valem até a meia-noite de São Paulo.
 
@@ -194,6 +201,15 @@ Exceções ao sábado às 20:30: `the-menu-2022` (terça), `obsession-2026` e `w
 - **Créditos com nome que não é o da tela.** A música de Laranja Mecânica sai como Wendy Carlos, nome atual, e o crédito de 1971 é Walter Carlos. O roteiro de Eles Vivem sai como "John Carpenter (como Frank Armitage)", o pseudônimo da tela. Em Entrevista com o Demônio a menina é só "Lilly", como o filme a chama; o sobrenome D'Abo das bases não é dito em cena. Em Rocky, Adrian, Paulie e Mickey saem sem os sobrenomes, que o filme não diz. O promotor sai só como Jergens, como no crédito da tela, porque o filme lhe dá dois primeiros nomes, George e Miles.
 - **Imagens.** Nada com nudez, violência sexual ou o final. Sangue, só um fio no lábio de Nada na briga do beco de Eles Vivem (cena 14), que quase não se vê a 960 px; a troca sem sangue está anotada no relatório. Em Laranja Mecânica, nada do bar Korova nem a arte do triângulo, que tem uma figura nua. O hero de Laranja Mecânica é o close de Alex, de fundo escuro: com o túnel dos quatro drugues, a primeira escolha, o rótulo da sessão e o título caíam sobre a luz branca no cartão da home no celular, e o rótulo sumia. O túnel ficou no painel da direção. Entrevista com o Demônio tem só 6 cenas aproveitáveis sem letreiro no TMDB. Das outras 8 sem letreiro, 5 são arte promocional, uma é montagem e duas são o mesmo grito de Jack, de contexto não confirmado. A galeria leva as 6 e 3 recortes delas, e o site repete até 14. O cartaz de Rocky é a capa do DVD brasileiro de 25 anos, com "ROCKY" e, abaixo, "UM LUTADOR"; o cartaz principal em português do TMDB mostra o abraço do final.
 - **Trailers** de canal oficial: Warner Bros. Entertainment (Laranja Mecânica, trailer do lançamento em 4K, em inglês), Shout! Studios (Eles Vivem, trailer da edição de colecionador, em inglês), Diamond Films Brasil (Entrevista com o Demônio, legendado) e Amazon MGM Studios (Rocky, em inglês). Nenhum trailer brasileiro oficial foi achado para os três mais antigos.
+
+**Sessões de dezembro de 2026 e janeiro de 2027.** Fatos, créditos, imagens, trailers e textos com as fontes estão em `reference/fase2/relatorios/sessoes-2026-12.md`, e os dados da pesquisa, com todas as URLs, em `reference/fase2/relatorios/sessoes-2026-12/`. Cada ficha teve uma verificação independente, e cada texto, uma revisão independente. Decisões desta entrada:
+
+- **Datas.** O proprietário corrigiu a própria lista: Entrevista com o Demônio já estava em 05/12 e não entra de novo, e cada filme seguinte subiu uma data. A lista dava 2026 para 23/01 e 30/01; essas duas sessões, que vêm depois de 16/01/2027, ficaram em 2027. Cães de Guerra é War Dogs (2016).
+- **Ano.** Sisu sai como 2022 (Festival de Toronto, 09/09/2022; cinema na Finlândia em 2023) e Demolição como 2015 (abertura do Festival de Toronto, 10/09/2015; EUA em 2016), pela primeira exibição pública, como Entrevista com o Demônio. Os outros cinco não mudam por nenhum critério.
+- **Classificação.** Nenhuma portaria pôde ser consultada: o in.gov.br redirecionou toda busca do DOU para a página inicial da Imprensa Nacional. Os sete valores são indicações de plataformas brasileiras, com pelo menos duas fontes do filme certo: Advogado do Diabo 18; A Origem 14; os outros cinco 16. O de Sisu é o selo A16, autoclassificação. Fontes em `reference/fase2/relatorios/classificacao-etaria.md`, linhas 27 a 33.
+- **Créditos.** Ariadne, de A Origem, sai como Elliot Page, nome atual, como Wendy Carlos. Em Demolição a montagem, do próprio Vallée com o pseudônimo Jay M. Glen, saiu por repetir a direção, como em Entrevista com o Demônio, e o filme não tem compositor creditado. Os Coen saem na ordem do registro do Oscar: Joel e Ethan. Efeito Borboleta usa a duração e a idade da versão de cinema (113 min).
+- **Imagens.** Nada com nudez, sangue em destaque ou o final. Em Sisu, todo quadro com os soldados alemães mostra insígnia das SS legível, e por isso nenhuma cena mostra os alemães. Em Efeito Borboleta, as cenas com as crianças são só de momentos sem abuso. Em Demolição, a cena 9 mostra Chris apontando uma pistola para Davis, que usa colete, sem disparo nem sangue. Advogado do Diabo, Sisu, Cães de Guerra e Efeito Borboleta têm de 8 a 10 cenas, porque o TMDB não tem mais stills aceitáveis.
+- **Trailers.** Efeito Borboleta usa o Rotten Tomatoes Classic Trailers, segunda exceção ao canal oficial depois de O Senhor das Armas, porque não há upload de estúdio nem de distribuidora. Sisu usa o trailer da Sony britânica, em inglês: o único oficial em português é da HBO Max, com a data de estreia na plataforma e chamada de assinatura no cartão. O de Advogado do Diabo é o oficial da Warner, em 270p. A Origem e Cães de Guerra têm trailer legendado da Warner Bros. Pictures Brasil.
 
 ## 7. Evidência dos testes
 
@@ -257,6 +273,30 @@ Depois de tirar o aperto das letras, sem o build anterior ao lado: Edge sem jane
 | Site original da Siena, no ar, Edge sem janela, n=6 | 3.913 | 3.736 | 1.710 e 1.713 |
 
 O ENTER é um timer fixo de 3,5 s, contado desde que o `app.js` começa a rodar (230 a 490 ms depois da navegação, nas 60 visitas abaixo). Em 60 visitas perfiladas com a abertura nova, 30 no Edge e 30 no Chrome, com jogo aberto, o timer atrasou no máximo 6 ms, a espera do quadro seguinte foi de no máximo 7 ms, e a preparação terminou de 2,75 a 3,3 s antes do timer, nunca depois. A referência antiga de 1.838 ms até a home era de antes da formatação do PC: o site original, medido agora, dá o mesmo valor deste site.
+
+### Sessões de dezembro de 2026 e janeiro de 2027, 10/12/2026
+
+Build final com as 32 sessões, servido em 4322, no Edge sem janela. As suítes rodaram uma de cada vez. Só as partes que as sessões novas alcançam rodaram: o código do site não mudou.
+
+| Verificação | Resultado | Observação |
+|---|---|---|
+| `npm run build` | Passou | 40 páginas |
+| `tools/checar-textos.mjs` | 32 sessões dentro dos limites | |
+| `tools/testes/ordem.mjs` | 106 de 106 | Relógio controlado em America/Sao_Paulo. Cada virada de domingo, de 13/12/2026 a 31/01/2027, na home e na Programação, inclusive a troca de ano em 27/12. Rocky em destaque até 12/12 às 23:59; Advogado do Diabo a partir de 13/12; Demolição a partir de 24/01; o aviso "Sem sinal" a partir de 31/01/2027 às 00:00. A ordem completa das 32 em 31/01/2027, o término explícito na última sessão, e a home aberta e ociosa que recarrega nas viradas |
+| `tools/testes/paginas.mjs`, matriz | 210 de 210 | As sete sessões novas a 1440 e a 390 px |
+| `tools/testes/paginas.mjs`, dados, marca e links | 822 de 823, e links repetidos: 53 de 53 | A falha foi o perfil do X: o oEmbed público do X respondeu 503 duas vezes seguidas, e 200 para a mesma consulta feita à mão logo depois. Na terceira rodada dos links, 53 de 53 |
+| `tools/testes/paginas.mjs`, títulos | 1.290 de 1.290 | Home e Programação nos instantes do teste, com sessão futura, título longo e aviso |
+| `tools/testes/paginas.mjs`, menus | 432 de 432 | Com os sete filmes novos nas listas |
+| `tools/testes/trailers.mjs`, oEmbed, tocar e saída | 61 de 61 | Os sete trailers novos tocam pelo clique, com som. Em A Origem o player escolheu a faixa original em inglês, não a dublagem automática; os outros seis informam só a faixa padrão, sem idioma. Antes, Laranja Mecânica e Doutor Sono, que também têm dublagem automática listada, tocaram a faixa original |
+| `tools/testes/varredura.mjs` | Nenhum achado | Todo o `dist/` |
+| Título do herói | Conferido | A 1440 e a 390 px, nas sete sessões novas e nas 25 anteriores, as linhas medidas do título são o dobro de `linhasTitulo` em todas, porque o texto é duplicado para a animação: nenhuma linha quebra a mais |
+| Home em cada data | Vista uma a uma | Captura a 390 e a 1440 px no sábado de cada sessão nova, com o relógio falso: a sessão certa em destaque, com o rótulo "Sessão de hoje" legível sobre a imagem; em 31/01/2027, o aviso |
+
+**Mudanças nos testes.** `ordem.mjs` ganhou as sete sessões (`DEZ`) e as viradas de 13/12/2026 a 31/01/2027; os casos que dependem da última sessão do catálogo usam `ULTIMA`, o último item de `DEZ`, em vez do slug escrito em cada caso. `trailers.mjs` passou a registrar, sem aprovar nem reprovar, a faixa de áudio que o player escolheu.
+
+**Tutorial.** Não foi regravado. Ele mostra a home com uma sessão em destaque, e é isso que a home continua mostrando: sem as sessões novas, a home voltaria ao aviso em 13/12.
+
+**O que não foi verificado nesta parte.** A interação completa (`interacoes.mjs`), a identidade, a abertura e a janela real não rodaram, porque nada no código mudou. Safari, Firefox, aparelhos reais e a publicação na Vercel. Os trailers tocaram a partir deste PC, no Brasil. O momento de cada imagem no filme foi deduzido, sem conferência em vídeo.
 
 ### Imagem padrão de compartilhamento, descrição e LICENSE, 16/11/2026
 
@@ -598,5 +638,6 @@ Do ícone do trailer, sem alteração: o clique com o botão do meio abre a aba 
 - Imagens com símbolos nazistas em `truth-treachery-2026` e `inglourious-basterds-2009`.
 - Título "Verdade e Traição", como publicado, contra "Verdade & Traição", o oficial no Diário Oficial; títulos em inglês mantidos (`The Long Walk`, `The Running Man`, `The Menu`).
 - Classificação etária de Laranja Mecânica: 18, a indicação mais restritiva entre as fontes brasileiras, porque a versão da sessão não está definida. Se a sessão usar a cópia restaurada e houver portaria dessa versão com 16, trocar o valor no JSON. Os detalhes estão em `reference/fase2/relatorios/classificacao-etaria.md`.
+- Sessões de 10/12/2026: trailer de Advogado do Diabo oficial em 270p ou a cópia de 720p do Rotten Tomatoes; Sisu com o trailer da Sony britânica, em inglês, ou o da HBO Max Brasil, legendado, com a chamada da plataforma; a exceção de canal em Efeito Borboleta; a cena 9 de Demolição, com Chris apontando uma pistola para Davis; a montagem de Demolição, fora por repetir a direção; "Bruno" ou "Bruno Helldorf" em Sisu; e a cópia de Efeito Borboleta, se for a versão do diretor (cerca de 120 min, sem idade publicada). Detalhes em `reference/fase2/relatorios/sessoes-2026-12.md`.
 - As leituras são de fontes secundárias: nenhum filme foi assistido por quem escreveu. Detalhes só de memória estão em `reference/fase2/relatorios/` e no registro da revisão.
 

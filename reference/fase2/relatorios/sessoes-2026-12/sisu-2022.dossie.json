@@ -1,0 +1,641 @@
+{
+  "slug": "sisu-2022",
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/sisu-2022/dossie.json",
+  "fatos": [
+    {
+      "id": "f01",
+      "tipo": "forma",
+      "descricao": "O filme abre com uma cartela que define o título. Sisu seria uma palavra finlandesa que “não pode ser traduzida”, “a white-knuckled form of courage and unimaginable determination”, que se manifesta “when all hope is lost”. Divergência: Irish Times, uma das críticas do Flickering Myth e a sinopse oficial reproduzida pelo Heaven of Horror trazem “in the face of overwhelming odds” no lugar de “when all hope is lost”. A maioria das críticas cita a segunda forma.",
+      "momento": "Abertura",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.thewrap.com/sisu-movie-review-jalmari-helander-wwii-action/",
+        "https://www.bfi.org.uk/sight-and-sound/reviews/sisu-brutal-pulpy-enjoyably-ludicrous-finnish-war-movie",
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://spectator.com/article/i-may-never-recover-sisu-reviewed/",
+        "https://www.flickeringmyth.com/movie-review-sisu-2023-2/",
+        "https://www.irishtimes.com/culture/film/review/2023/05/26/sisu-gold-thieving-nazis-pick-on-the-wrong-guy/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f02",
+      "tipo": "contexto-na-tela",
+      "descricao": "Depois da cartela, mapas animados e um narrador resumem o contexto. A guerra está no fim; Finlândia e União Soviética assinaram o Armistício de Moscou, que obriga a Finlândia a desarmar os nazistas e expulsá-los da Lapônia. Os nazistas adotam a terra arrasada e destroem “all roads, bridges, villages and towns in their path”.",
+      "momento": "Abertura",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.indiewire.com/criticism/movies/sisu-review-1234831480/",
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://www.empireonline.com/movies/reviews/sisu/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f03",
+      "tipo": "fala",
+      "descricao": "O narrador apresenta o protagonista sem dizer o nome dele: “Deep in the wilderness of Lapland, there is a man who has decided to leave the war behind him. For good.” A narração é em inglês com sotaque carregado (IndieWire).",
+      "momento": "Abertura",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://www.indiewire.com/criticism/movies/sisu-review-1234831480/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.empireonline.com/movies/reviews/sisu/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f04",
+      "tipo": "cena",
+      "descricao": "Aatami garimpa sozinho, só com o cavalo e o cachorro. Aviões de guerra passam por cima, explosões distantes acendem o horizonte à noite, e ele segue cavando sem levantar os olhos. Empire descreve o jantar junto à tenda enquanto os aviões rugem; Film Companion diz que os olhos dele ficam presos ao chão.",
+      "momento": "1º ato, garimpo",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.empireonline.com/movies/reviews/sisu/",
+        "https://www.indiewire.com/criticism/movies/sisu-review-1234831480/",
+        "https://www.irishtimes.com/culture/film/review/2023/05/26/sisu-gold-thieving-nazis-pick-on-the-wrong-guy/",
+        "https://www.canberratimes.com.au/story/8281631/killing-nazis-for-gold-and-revenge/",
+        "https://www.filmcompanion.in/reviews/tiff-2022-the-gory-darkly-comic-sisu-is-finnish-john-wick",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f05",
+      "tipo": "cena",
+      "descricao": "Uma pepita pequena leva a um veio grosso. Aatami quebra o ouro em pedaços e enche os alforjes do cavalo para levar à cidade e trocar.",
+      "momento": "1º ato, garimpo",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://spectator.com/article/i-may-never-recover-sisu-reviewed/",
+        "https://www.canberratimes.com.au/story/8281631/killing-nazis-for-gold-and-revenge/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f06",
+      "tipo": "forma",
+      "descricao": "A descoberta do veio é filmada como um ato de adoração: a luz quente do metal no rosto de Aatami, olhar de reverência e coro na trilha (Film Companion). A legenda descritiva da transcrição registra, logo depois da escavação, respiração trêmula, um soluço contido e choro. Só uma crítica descreve o enquadramento e só a legenda registra o choro: conferir na tela antes de usar o choro.",
+      "momento": "1º ato, garimpo",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.filmcompanion.in/reviews/tiff-2022-the-gory-darkly-comic-sisu-is-finnish-john-wick",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f07",
+      "tipo": "personagem",
+      "descricao": "O corpo de Aatami é mostrado coberto de cicatrizes antigas, “a body more scar than skin” (Empire). In Review Online descreve a câmera percorrendo cicatrizes fundas e largas enquanto ele se lava.",
+      "momento": "1º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.empireonline.com/movies/reviews/sisu/",
+        "https://inreviewonline.com/2023/04/28/sisu/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f08",
+      "tipo": "cena",
+      "descricao": "Na estrada, Aatami cruza um comboio da SS em retirada: tanque, caminhões e um caminhão com prisioneiras finlandesas. O comandante é Bruno Helldorf; o segundo é Wolf. Eles o deixam passar. A primeira fala de personagem depois da narração vem do comboio: “He's riding to his death anyway.” A ordem das falas vem da transcrição, que não diz quem fala.",
+      "momento": "1º ato, estrada",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.canberratimes.com.au/story/8281631/killing-nazis-for-gold-and-revenge/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f09",
+      "tipo": "som",
+      "descricao": "Ao longo da estrada há corpos enforcados em postes. Film Companion destaca o silêncio e o trote do cavalo, que acelera ao passar pelas fileiras de enforcados.",
+      "momento": "1º ato, estrada",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.empireonline.com/movies/reviews/sisu/",
+        "https://www.thewrap.com/sisu-movie-review-jalmari-helander-wwii-action/",
+        "https://www.filmcompanion.in/reviews/tiff-2022-the-gory-darkly-comic-sisu-is-finnish-john-wick",
+        "https://taylorholmes.com/2023/05/21/insane-movie-sisu-ending-explained/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f10",
+      "tipo": "fala",
+      "descricao": "Um segundo grupo de soldados para Aatami: “Where do you think you're going, old man? There's nothing down there. We made sure of that.” Ao achar o ouro, um diz “This old fucker is a gold miner” e outro grita “We're rich, boys!”. Há tiros, o cachorro gane, e mandam o velho ajoelhar: “Get down on your knees, grandpa!”",
+      "momento": "1º ato, estrada",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f11",
+      "tipo": "cena",
+      "descricao": "Aatami crava a faca de lado, atravessando a cabeça de um soldado, e mata o grupo inteiro. Divergência sobre a arma de um dos tiros seguintes: Empire fala em espingarda disparada por baixo da cabeça; In Review Online, em uma MP-40 pelo queixo.",
+      "momento": "1º ato, estrada",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.flickeringmyth.com/movie-review-sisu-2023/",
+        "https://www.empireonline.com/movies/reviews/sisu/",
+        "https://inreviewonline.com/2023/04/28/sisu/",
+        "https://www.filmink.com.au/reviews/sisu/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f12",
+      "tipo": "objeto",
+      "descricao": "Atraído pelos tiros, Helldorf encontra os mortos e uma pepita de ouro. Só então o comboio se interessa pelo velho que deixou passar.",
+      "momento": "1º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://dmtalkies.com/sisu-ending-explained-2022-action-thriller-film-jalmari-helander/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f13",
+      "tipo": "cena",
+      "descricao": "Perseguido pelo tanque até um campo minado, Aatami perde o cavalo numa mina. Ele recolhe as pepitas espalhadas enquanto Helldorf e os soldados olham, e detona outra mina de propósito para fugir na fumaça.",
+      "momento": "1º ato, campo minado",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://www.flickeringmyth.com/movie-review-sisu-2023/",
+        "https://taylorholmes.com/2023/05/21/insane-movie-sisu-ending-explained/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f14",
+      "tipo": "cena",
+      "descricao": "Aatami arremessa uma mina terrestre que acerta um soldado no rosto e explode. Empire fala em minas usadas como frisbees explosivos.",
+      "momento": "1º ato, campo minado",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.empireonline.com/movies/reviews/sisu/",
+        "https://www.timeout.com/movies/sisu-2023",
+        "https://inreviewonline.com/2023/04/28/sisu/",
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://johnnyalucard.com/2023/05/27/film-review-sisu-2022/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f15",
+      "tipo": "fala",
+      "descricao": "Enquanto os soldados mandados atrás de Aatami explodem nas minas, Helldorf pergunta: “How many mines did we bury here?” A resposta é “All of them.” As minas são do próprio exército alemão. Variação nas citações: Time Out escreve “did we use” e The Wrap “did you bury”; a transcrição traz “did we bury”.",
+      "momento": "1º ato, campo minado",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://www.timeout.com/movies/sisu-2023",
+        "https://www.thewrap.com/sisu-movie-review-jalmari-helander-wwii-action/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f16",
+      "tipo": "fala",
+      "descricao": "Para atravessar o campo minado, Helldorf ordena: “Pick two of our female friends and bring them to me. And some rope.” Duas prisioneiras são postas à frente do tanque para abrir caminho.",
+      "momento": "1º ato, campo minado",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f17",
+      "tipo": "objeto",
+      "descricao": "O nome do protagonista chega pela placa de identificação militar que Helldorf recolhe: “The dog tags belong to a man named Aatami Korpi.” Até aí, nem o narrador o nomeou.",
+      "momento": "Fim do 1º ato, rádio",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f18",
+      "tipo": "fala",
+      "descricao": "Pelo rádio, o general manda o comboio dar meia-volta e seguir para a Noruega imediatamente. Alguém pergunta se o general foi avisado de que o homem acabou de matar sete dos deles. Foi. A resposta do general: “He thinks we were lucky.”",
+      "momento": "Fim do 1º ato, rádio",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f19",
+      "tipo": "fala",
+      "descricao": "A biografia de Aatami chega pelo rádio, de terceira mão: quem fala ao rádio cita o general, “and I quote”, que o chama de homem com quem não se mexe. Comando finlandês, perdeu casa e família para os russos na Guerra de Inverno, virou soldado vingativo “who took orders from no one”. Os próprios finlandeses desistiram de controlá-lo e o mandaram sozinho caçar patrulhas russas: “a one-man death squad”. Críticos chamam a cena de exposição no meio do filme (Inverse, Flickering Myth).",
+      "momento": "Fim do 1º ato, rádio",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.inverse.com/entertainment/sisu-review",
+        "https://www.flickeringmyth.com/movie-review-sisu-2023-2/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f20",
+      "tipo": "fala",
+      "descricao": "O número e o apelido vêm com ressalva: “The reports are unconfirmed, but it looks like he has over 300 Russian kills.” E: “The Russians, they gave him a name. They call him Koschei, ‘The Immortal.’” Helldorf repete, incrédulo: “Immortal?” O apelido foi dado pelo inimigo.",
+      "momento": "Fim do 1º ato, rádio",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.canberratimes.com.au/story/8281631/killing-nazis-for-gold-and-revenge/",
+        "https://www.flickeringmyth.com/movie-review-sisu-2023-2/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f21",
+      "tipo": "fala",
+      "descricao": "Helldorf desobedece a ordem e diz em voz alta o que ninguém mais diz: “We are losing the war.” Em poucos meses tudo acaba para eles, e na volta “they will hang us all”. Conclusão: “That gold is our way out.”",
+      "momento": "Fim do 1º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://www.flickeringmyth.com/movie-review-sisu-2023-2/",
+        "https://screenanarchy.com/2022/09/tiff-2022-review-sisu-really-really-really-loves-blowing-up-nazis.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f22",
+      "tipo": "cena",
+      "descricao": "Os alemães soltam cães farejadores. Aatami manda o próprio cachorro embora e espalha gasolina para apagar o rastro; os cães perdem o cheiro (“There's gasoline on the road”). Segundo a Wikipedia, a gasolina sai de um dos caminhões alemães.",
+      "momento": "2º ato, perseguição",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://www.thewrap.com/sisu-movie-review-jalmari-helander-wwii-action/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f23",
+      "tipo": "cena",
+      "descricao": "Cercado, Aatami pega fogo e se joga na água. Deep Focus fala em rio; DMTalkies, em lago (a Wikipedia diz lago). Duas fontes, uma delas um site de resumos de qualidade irregular: conferir antes de usar.",
+      "momento": "2º ato, perseguição",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://dmtalkies.com/sisu-ending-explained-2022-action-thriller-film-jalmari-helander/"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f24",
+      "tipo": "fala",
+      "descricao": "No lago, Helldorf diz “Immortal or not, a man needs air” e manda três soldados num barco. Debaixo d'água, Aatami corta a garganta de dois e respira o ar que escapa do pescoço deles. Film Companion: os soldados somem sob a água e reaparecem como manchas vermelhas na superfície.",
+      "momento": "2º ato, lago",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://johnnyalucard.com/2023/05/27/film-review-sisu-2022/",
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://www.filmcompanion.in/reviews/tiff-2022-the-gory-darkly-comic-sisu-is-finnish-john-wick"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f25",
+      "tipo": "fala",
+      "descricao": "O terceiro soldado do barco tenta fugir. Wolf grita “One more meter and I'll have you shot! Desertion is punishable by death” e o mata.",
+      "momento": "2º ato, lago",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f26",
+      "tipo": "cena",
+      "descricao": "Na margem, Aatami usa o corpo de um soldado como escudo contra os tiros e escapa. Kim Newman cita também a bateia de garimpo usada como escudo.",
+      "momento": "2º ato, lago",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://www.bfi.org.uk/sight-and-sound/reviews/sisu-brutal-pulpy-enjoyably-ludicrous-finnish-war-movie",
+        "https://johnnyalucard.com/2023/05/27/film-review-sisu-2022/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f27",
+      "tipo": "cena",
+      "descricao": "Numa pausa, Aatami tira estilhaços e balas do próprio corpo e costura as feridas com uma agulha improvisada. A legenda descritiva registra som de carne queimando, sugerindo cauterização. A posição exata da cena diverge: Deep Focus não a situa; DMTalkies a põe depois do enforcamento.",
+      "momento": "2º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://azbigmedia.com/lifestyle/review-heres-why-sisu-comes-off-a-bit-undercooked/",
+        "https://dmtalkies.com/sisu-ending-explained-2022-action-thriller-film-jalmari-helander/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f28",
+      "tipo": "som",
+      "descricao": "Logo depois do som de queimadura, a legenda descritiva registra tiros com eco, gritos distorcidos, explosões e um bebê chorando, até o som sumir. Parece uma memória da família perdida, mas isso é leitura: só a transcrição registra a sequência.",
+      "momento": "2º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "confianca": "baixa"
+    },
+    {
+      "id": "f29",
+      "tipo": "som",
+      "descricao": "A trilha de Juri Seppä e Tuomas Wäinölä alterna coro gutural e canto de garganta com guitarras de heavy metal e frases de guitarra de western spaghetti. Variety ouve Morricone; ScreenAnarchy, didgeridoo.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://www.heavenofhorror.com/reviews/sisu-2023/",
+        "https://www.flickeringmyth.com/movie-review-sisu-2023-2/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://screenanarchy.com/2022/09/tiff-2022-review-sisu-really-really-really-loves-blowing-up-nazis.html"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f30",
+      "tipo": "estrutura",
+      "descricao": "O filme é dividido em capítulos com cartelas de título, na ordem: The Gold, The Nazis, Minefield, The Legend, Scorched Earth, Kill 'Em All. Divergência na contagem: ScreenAnarchy e Canberra Times falam em seis partes, e a Spectator diz que o último capítulo é Kill 'Em All; a Eye for Film conta sete, com um Final Chapter. Deep Focus descreve os títulos em amarelo (uma fonte).",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.eyeforfilm.co.uk/review/sisu-2022-film-review-by-andrew-robertson",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.indiewire.com/criticism/movies/sisu-review-1234831480/",
+        "https://www.filmcompanion.in/reviews/tiff-2022-the-gory-darkly-comic-sisu-is-finnish-john-wick",
+        "https://spectator.com/article/i-may-never-recover-sisu-reviewed/",
+        "https://screenanarchy.com/2022/09/tiff-2022-review-sisu-really-really-really-loves-blowing-up-nazis.html",
+        "https://www.canberratimes.com.au/story/8281631/killing-nazis-for-gold-and-revenge/",
+        "https://www.deepfocusreview.com/reviews/sisu/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f31",
+      "tipo": "forma",
+      "descricao": "As letras dos títulos de capítulo vão ficando gastas e estropiadas à medida que o herói apanha (ScreenAnarchy). Uma fonte só: conferir na tela.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://screenanarchy.com/2022/09/tiff-2022-review-sisu-really-really-really-loves-blowing-up-nazis.html"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "f32",
+      "tipo": "forma",
+      "descricao": "O filme é falado em inglês. Os alemães falam inglês entre si, com sotaques misturados (o elenco tem norueguês, finlandês e britânico), e os finlandeses também, com uma exceção (Deep Focus). A Wikipedia em inglês dá o idioma como inglês; a finlandesa, como finlandês e inglês.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.bfi.org.uk/sight-and-sound/reviews/sisu-brutal-pulpy-enjoyably-ludicrous-finnish-war-movie",
+        "https://www.indiewire.com/criticism/movies/sisu-review-1234831480/",
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://www.heavenofhorror.com/reviews/sisu-2023/",
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://fi.wikipedia.org/wiki/Sisu_(elokuva)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f33",
+      "tipo": "forma",
+      "descricao": "Aatami passa quase o filme todo sem dizer palavra: grunhe, grita, ofega. Quase todo o diálogo é dos nazistas e das prisioneiras, e boa parte do 1º ato não tem diálogo nenhum.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.flickeringmyth.com/movie-review-sisu-2023-2/",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.inverse.com/entertainment/sisu-review",
+        "https://loudandclearreviews.com/sisu-film-review-old-school-revenge/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f34",
+      "tipo": "forma",
+      "descricao": "A fotografia de Kjell Lagerroos usa tela larga e trata a Lapônia como o Oeste americano: céu largo, tundra vazia, rostos castigados em close extremo. Paleta quase monocromática (Kim Newman); a cena noturna da forca não tem cor nenhuma (IndieWire). AZ Big Media descreve brasas e cinzas flutuando sobre panoramas queimados e casas fumegando ao fundo.",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.timeout.com/movies/sisu-2023",
+        "https://screenanarchy.com/2022/09/tiff-2022-review-sisu-really-really-really-loves-blowing-up-nazis.html",
+        "https://www.thewrap.com/sisu-movie-review-jalmari-helander-wwii-action/",
+        "https://johnnyalucard.com/2023/05/27/film-review-sisu-2022/",
+        "https://www.indiewire.com/criticism/movies/sisu-review-1234831480/",
+        "https://azbigmedia.com/lifestyle/review-heres-why-sisu-comes-off-a-bit-undercooked/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f35",
+      "tipo": "personagem",
+      "descricao": "As prisioneiras são cerca de meia dúzia de jovens finlandesas levadas num caminhão do comboio. A violência sexual é sugerida e fica fora de quadro (The Wrap: “off-camera”; Variety: “presumably”). Aino (Mimosa Willamo) é a líder de fato do grupo.",
+      "momento": "1º ao 3º ato",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.thewrap.com/sisu-movie-review-jalmari-helander-wwii-action/",
+        "https://www.bfi.org.uk/sight-and-sound/reviews/sisu-brutal-pulpy-enjoyably-ludicrous-finnish-war-movie",
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://www.canberratimes.com.au/story/8281631/killing-nazis-for-gold-and-revenge/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f36",
+      "tipo": "fala",
+      "descricao": "No caminhão, uma prisioneira, Aino segundo a Deep Focus, ri dos soldados e explica a palavra do título: “He just refuses to die. We have a word for that in Finland, but it's impossible to translate.” E: “this is not about who's the strongest. This is about not giving up.” Termina com “You will make him stronger.” Várias críticas atribuem a fala a uma das prisioneiras sem dar o nome. É a segunda vez que o filme traduz a palavra que diz ser intraduzível. Pode-se usar o conteúdo da fala, não o contexto (ver finalNaoRevelar).",
+      "momento": "3º ato, antes do clímax",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://www.thewrap.com/sisu-movie-review-jalmari-helander-wwii-action/",
+        "https://www.austinchronicle.com/screens/sisu-12833519/",
+        "https://azbigmedia.com/lifestyle/review-heres-why-sisu-comes-off-a-bit-undercooked/",
+        "https://www.fishjellyfilms.com/reviews-main/sisu",
+        "https://www.ukfilmreview.co.uk/reviews/sisu"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f37",
+      "tipo": "objeto",
+      "descricao": "As ferramentas de Aatami viram armas: a picareta de garimpeiro, a faca, o rifle, minas, pedaços de metal, as esteiras do tanque. A picareta é a companheira mais constante (Kim Newman).",
+      "momento": "Filme inteiro",
+      "spoilerDoFinal": false,
+      "fontes": [
+        "https://www.austinchronicle.com/screens/sisu-12833519/",
+        "https://johnnyalucard.com/2023/05/27/film-review-sisu-2022/",
+        "https://inreviewonline.com/2023/04/28/sisu/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f38",
+      "tipo": "cena",
+      "descricao": "Virada do meio: Helldorf pega o cachorro de Aatami (“Come here”), o manda de volta com uma granada de cabo acesa presa à coleira, e Aatami é atordoado ao salvar o cão. Helldorf, Wolf e Schütze o enforcam e levam o ouro. Antes, Helldorf: “Any last words? I didn't think so.” Depois, larga algo com “For your troubles”. A cena se passa nas ruínas de Rovaniemi, segundo a Wikipedia.",
+      "momento": "2º ato, virada",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://www.deepfocusreview.com/reviews/sisu/",
+        "https://dmtalkies.com/sisu-ending-explained-2022-action-thriller-film-jalmari-helander/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f39",
+      "tipo": "cena",
+      "descricao": "Como sobrevive à forca: crava um ferimento num vergalhão para ganhar folga, a vibração de um avião que passa derruba a estrutura, ele mata um dos pilotos e obriga o outro a voar à frente do comboio.",
+      "momento": "2º ato, virada",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://taylorholmes.com/2023/05/21/insane-movie-sisu-ending-explained/",
+        "https://www.flickeringmyth.com/movie-review-sisu-2023/",
+        "https://www.indiewire.com/criticism/movies/sisu-review-1234831480/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f40",
+      "tipo": "fala",
+      "descricao": "O comboio acha o piloto enforcado e Wolf reconhece a corda: “That's the rope I used to hang Korpi with.” Pouco antes, os soldados no caminhão das prisioneiras dizem que Korpi está “hanging from a rope somewhere”, morto.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f41",
+      "tipo": "fala",
+      "descricao": "O comandante abandona os próprios homens para pegar um avião: “The boys have a crateful of booze and a truckful of bitches. I'm sure they'll figure something out.” Depois manda Wolf sair do tanque e matar Aatami, e mata Schütze antes de decolar.",
+      "momento": "3º ato",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu",
+        "https://en.wikipedia.org/wiki/Sisu_(film)"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f42",
+      "tipo": "cena",
+      "descricao": "Aatami mata os guardas e arma as prisioneiras. Aino toma um caminhão, as mulheres abatem o resto da tropa e posam em fila com as armas, num plano com trilha de rock (Loud and Clear). Wolf fica à mercê delas e acaba amarrado à torre do tanque que elas levam a uma unidade finlandesa.",
+      "momento": "Clímax",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://loudandclearreviews.com/sisu-film-review-old-school-revenge/",
+        "https://www.thewrap.com/sisu-movie-review-jalmari-helander-wwii-action/"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f43",
+      "tipo": "cena",
+      "descricao": "Aatami sobe com a picareta num avião soviético já em voo. Helldorf grita “Why won't you die?”. Aatami prende a linha estática a uma bomba e a solta, levando Helldorf junto, numa citação de Dr. Fantástico. O avião cai num pântano.",
+      "momento": "Clímax",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://variety.com/2022/film/reviews/sisu-review-1235375854/",
+        "https://www.eyeforfilm.co.uk/review/sisu-2022-film-review-by-andrew-robertson",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "f44",
+      "tipo": "fala",
+      "descricao": "Desfecho: Aatami sai do pântano, reencontra o cachorro e chega a uma Helsinque destruída. Num banco, despeja o ouro no balcão e diz, em finlandês, a primeira e única fala do filme: quer notas grandes, que pesam menos para carregar. Wikipedia: “Bills. Big ones, please. Won't be so damn heavy to carry.”",
+      "momento": "Desfecho",
+      "spoilerDoFinal": true,
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Sisu_(film)",
+        "https://auralcrave.com/en/2023/08/09/sisu-movie-meaning-what-aatami-korpi-says-at-the-end/",
+        "https://taylorholmes.com/2023/05/21/insane-movie-sisu-ending-explained/",
+        "https://www.springfieldspringfield.co.uk/movie_script.php?movie=sisu"
+      ],
+      "confianca": "alta"
+    }
+  ],
+  "mitosAEvitar": [
+    "Aatami Korpi não existiu. O filme é ficção, com roteiro original de Helander. Helander cita como inspirações Rambo: Programado para Matar (First Blood, 1982) e o atirador finlandês Simo Häyhä (Wikipedia). É bastidor e não entra no texto.",
+    "As mais de 300 mortes são de soldados russos na Guerra de Inverno, não de nazistas. Na tela, o próprio rádio diz que os relatos não estão confirmados (f20). Há blogs que falam em 300 nazistas: está errado.",
+    "Koschei não é invenção do filme: é figura do folclore russo, “o Imortal” ou “o Sem Morte”. Na tela, o nome é dado pelos russos e traduzido só como “The Immortal”. A Wikipedia grafa Koshchei; use a forma dita no filme.",
+    "Não é um filme falado em finlandês. É falado em inglês, inclusive pelos alemães e pelas finlandesas, com uma exceção (f32, f44). A Wikipedia finlandesa lista finlandês e inglês.",
+    "Ano: estreou no Festival de Toronto em 9/9/2022, na Finlândia em 27/1/2023 e nos EUA em 28/4/2023. Box Office Mojo, The Numbers e a Wikipedia finlandesa tratam como filme de 2023. O 2022 do slug corresponde à estreia mundial.",
+    "A frase da cartela tem duas versões em circulação: “when all hope is lost” (maioria das críticas) e “in the face of overwhelming odds” (sinopse oficial, Irish Times). Não citar a cartela entre aspas no texto sem conferir na tela.",
+    "Não dizer que Aatami fica mudo o filme inteiro nem que nunca fala: ele grunhe e grita, e diz uma frase no final (spoiler, f44). No texto, “calado” ou “quase sem palavra” servem; “só fala no fim” entrega o desfecho.",
+    "A raça do cachorro não é consenso: a Spectator diz Bedlington terrier, a The Wrap fala em mestiço de poodle cinza. Não nomear a raça.",
+    "Não dizer que a família de Aatami era mulher e filho: o rádio diz só “his home and his family”. Uma crítica fala em esposa morta; não está na fala transcrita.",
+    "A violência sexual contra as prisioneiras não é mostrada: fica sugerida e fora de quadro (f35). Não descrever como cena vista.",
+    "Número de capítulos: seis ou sete, conforme a fonte (f30). Não afirmar a contagem. Variety diz que cada capítulo dura uns 10 minutos: é estimativa do crítico.",
+    "O tanque do comboio e o avião de transporte do final são de modelo soviético e anacrônicos, segundo a Eye for Film. É bastidor e não entra no texto.",
+    "Não usar como fonte os resumos de recap (DMTalkies, Taylor Holmes) sem confirmação: o blog de Taylor Holmes diz que Aatami prende Schütze à bomba, mas quem cai com a bomba é Helldorf, e Schütze é morto por Helldorf antes (Wikipedia).",
+    "Não fixar Rovaniemi como lugar dito na tela: o nome vem do resumo da Wikipedia, e não achei confirmação de que apareça em cartela ou fala.",
+    "Não afirmar que Aatami chora ao achar o ouro: só a legenda descritiva da transcrição registra soluço e choro (f06).",
+    "Contagem de soldados varia: Flickering Myth fala em 30 homens, a outra crítica do mesmo site em cerca de 100. Não citar número de inimigos.",
+    "O momento de cada fato é a posição na ordem do filme, sem minutagem. Não publicar minuto.",
+    "A comparação com John Wick (Baba Yaga) e com Fury Road é de críticos. Não usar como argumento do texto."
+  ],
+  "finalNaoRevelar": "Não revelar nada a partir da captura de Aatami. Ficam de fora: o cachorro mandado de volta com uma granada na coleira; o enforcamento, a frase de Helldorf sobre últimas palavras e o ouro levado; como ele sobrevive (vergalhão, avião que passa, pilotos); o piloto estrangulado com a mesma corda; Helldorf abandonando os próprios homens e matando Schütze; Aatami armando as prisioneiras, a vingança delas, Wolf amarrado ao tanque; o avião soviético, a picareta em pleno voo, a bomba e a citação de Dr. Fantástico; a queda no pântano; o reencontro com o cachorro; Helsinque, o banco, o ouro no balcão e a única frase de Aatami, sobre notas grandes que pesam menos. Também não dizer que ele sobrevive, que recupera o ouro, que o cachorro vive, que os nazistas morrem todos nem que ele “só fala no fim”. O discurso de Aino sobre a palavra intraduzível (f36) pode ser usado pelo conteúdo, sem dizer que os soldados o julgam morto nem o que acontece depois. O fato de os nazistas tomarem o ouro aparece na sinopse oficial, mas evite dizer como e onde.",
+  "pistasDeTese": [
+    "O herói contado pelo inimigo. Aatami quase não fala, e tudo o que se sabe dele chega por outras bocas: a cartela, um narrador que não o nomeia, uma placa de soldado, um operador de rádio que cita um general, os russos que lhe deram o apelido. A lenda é boato de segunda e terceira mão, com 300 mortes “não confirmadas”. Só no 3º ato uma voz finlandesa, uma prisioneira, conta a história, e ainda assim em inglês e para os carrascos. O filme monta o mito com a voz de quem o teme. Fatos: f03, f17, f18, f19, f20, f33, f36.",
+    "Lutar com o material do inimigo. A terra arrasada da narração vira o terreno de Aatami: as minas que os alemães enterraram (“All of them”), a gasolina dos caminhões deles, o ar dos pulmões deles debaixo d'água, os corpos deles como escudo. Depois, a corda deles (spoiler). O herói quase não traz arma própria além da picareta; devolve aos nazistas o que eles espalharam. Fatos: f02, f14, f15, f22, f24, f26, f37, f40 (spoiler).",
+    "Dois homens saindo da guerra pelo mesmo metal. A narração diz que Aatami deixou a guerra para sempre; Helldorf é o único que diz que a guerra está perdida e quer o ouro como saída da forca. Os dois arriscam a vida pelos mesmos alforjes: Aatami recolhe pepitas no campo minado sob a mira, Helldorf desobedece a ordem do general. O filme não pede patriotismo ao herói: o motivo dele é o ouro. A ironia de Helldorf temer a forca e usá-la contra Aatami é spoiler. Fatos: f03, f05, f13, f18, f21, f38 (spoiler).",
+    "Uma palavra intraduzível dita duas vezes em inglês. A cartela diz que sisu não se traduz e traduz; a prisioneira repete que é impossível traduzir e explica: não é sobre ser o mais forte, é sobre não desistir. O filme finlandês fala inglês, os alemães falam inglês, o narrador tem sotaque. O mito nacional chega já traduzido para exportação, e o filme encena essa tradução duas vezes. Fatos: f01, f03, f32, f36, f44 (spoiler).",
+    "O corpo como único registro. Sem fala, a biografia de Aatami está nas cicatrizes que a câmera percorre, nas feridas que ele mesmo costura e nas cartelas de capítulo que, segundo uma crítica, se desgastam junto com ele. O que o rádio conta como lenda, a pele já mostrava. Fatos: f07, f27, f31, f33.",
+    "As prisioneiras como dispositivo, com cautela. Elas são escolhidas como detector de minas (“and some rope”), a violência que sofrem fica fora de quadro, e é a uma delas que o filme entrega a definição do título. A virada delas é spoiler. Leitura possível: o filme dá às mulheres a palavra-tese e pouco mais. Fatos: f16, f35, f36, f42 (spoiler)."
+  ]
+}

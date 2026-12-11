@@ -1,0 +1,203 @@
+{
+  "slug": "no-country-for-old-men-2007",
+  "titulo": "Onde os Fracos Não Têm Vez",
+  "categoria": "Suspense",
+  "linhasTitulo": 3,
+  "sessao": {
+    "data": "2027-01-23",
+    "hora": "20:30",
+    "sala": "Sala 24",
+    "salaUrl": "https://discord.gg/B5DKdJuuWc"
+  },
+  "filmes": [
+    {
+      "titulo": "Onde os Fracos Não Têm Vez",
+      "tituloOriginal": "No Country for Old Men",
+      "ano": 2007,
+      "direcao": "Joel Coen & Ethan Coen",
+      "duracao": 122,
+      "classificacao": "16",
+      "generos": [
+        "Suspense",
+        "Crime",
+        "Faroeste"
+      ],
+      "trailer": {
+        "youtube": "A0oNrgumrlE",
+        "canal": "Miramax",
+        "idioma": "en",
+        "tituloVideo": "No Country for Old Men | Official Trailer (HD) - Josh Brolin, Tommy Lee Jones | MIRAMAX"
+      },
+      "tmdb": 6977,
+      "imdb": "tt0477348"
+    }
+  ],
+  "sinais": [
+    "suspense",
+    "crime",
+    "faroeste",
+    "perturbador",
+    "clássico",
+    "indicação-da-semana"
+  ],
+  "texto": {
+    "manchete": "O caçador vira rastro",
+    "leitura": "Moss lê o deserto como caçador e adivinha que o último homem parou na sombra. Logo é ele quem vira rastro, pela placa da caminhonete e por um transmissor no meio do dinheiro. Quase sem música, a sala escuta como presa. E o xerife que narra chega depois, ao leite ainda suado.",
+    "descricao": "Um caçador acha dois milhões no deserto do Texas e passa a ser caçado. Os Coen filmam rastros: quem os lê, quem os deixa e o xerife que chega depois.",
+    "notasHome": [
+      {
+        "rotulo": "Transmissor",
+        "frase": "Moss carrega o próprio rastro na pasta"
+      },
+      {
+        "rotulo": "Leite suado",
+        "frase": "O xerife chega a tempo de beber o resto"
+      },
+      {
+        "rotulo": "Quase sem música",
+        "frase": "A gente escuta como quem é caçado"
+      }
+    ],
+    "leituras": [
+      {
+        "rotulo": "Fique parado, por favor",
+        "frase": "Chigurh pede ao motorista que fique parado e atira. Na cena seguinte, Moss diz o mesmo ao antílope. Crime e caça falam igual."
+      },
+      {
+        "rotulo": "Água para quem pediu",
+        "frase": "De madrugada, Moss volta ao deserto com água para o ferido e chama a ideia de burra. A bondade é o que abre a caçada."
+      },
+      {
+        "rotulo": "A moeda de 22 anos",
+        "frase": "A moeda viajou 22 anos até o balcão, diz Chigurh, e não seria justo escolher pelo dono do posto. Quem joga é ele."
+      },
+      {
+        "rotulo": "Ainda suando",
+        "frase": "No trailer, Bell acha o leite ainda suado, serve um copo e senta onde o assassino sentou. Perdeu o homem por minutos."
+      },
+      {
+        "rotulo": "Bipe no meio do dinheiro",
+        "frase": "No Hotel Eagle, Moss acha o transmissor escondido na pasta. Logo um bipe vem pelo corredor, e é ele que dá o aviso."
+      },
+      {
+        "rotulo": "Um boi que acorda",
+        "frase": "Para Carla Jean, Bell fala da arma de ar do abate: o boi nunca sabe o que o atingiu. É a de Chigurh, e o xerife diz que divagou."
+      }
+    ]
+  },
+  "creditos": {
+    "principais": [
+      {
+        "funcao": "Roteiro",
+        "nome": "Joel Coen & Ethan Coen"
+      },
+      {
+        "funcao": "Obra original",
+        "nome": "Cormac McCarthy"
+      },
+      {
+        "funcao": "Fotografia",
+        "nome": "Roger Deakins"
+      },
+      {
+        "funcao": "Música",
+        "nome": "Carter Burwell"
+      }
+    ],
+    "producao": [
+      {
+        "funcao": "Produção",
+        "nome": "Scott Rudin"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Ethan Coen"
+      },
+      {
+        "funcao": "Produção",
+        "nome": "Joel Coen"
+      }
+    ],
+    "elenco": [
+      {
+        "funcao": "Ed Tom Bell",
+        "nome": "Tommy Lee Jones"
+      },
+      {
+        "funcao": "Anton Chigurh",
+        "nome": "Javier Bardem"
+      },
+      {
+        "funcao": "Llewelyn Moss",
+        "nome": "Josh Brolin"
+      },
+      {
+        "funcao": "Carson Wells",
+        "nome": "Woody Harrelson"
+      },
+      {
+        "funcao": "Carla Jean Moss",
+        "nome": "Kelly Macdonald"
+      },
+      {
+        "funcao": "Wendell",
+        "nome": "Garret Dillahunt"
+      }
+    ]
+  },
+  "imagens": {
+    "hero": {
+      "tmdb": "gdUVg9jcPcgYmMCkz385wDOXXi0.jpg"
+    },
+    "cartaz": {
+      "tmdb": "jdlY8Bhcb4Qzfldr1JaexYBgyW3.jpg"
+    },
+    "direcao": {
+      "tmdb": "h2cNRCNIAspdC97nS5PgQVL2jUJ.jpg"
+    },
+    "cenas": [
+      {
+        "tmdb": "gdUVg9jcPcgYmMCkz385wDOXXi0.jpg"
+      },
+      {
+        "tmdb": "h2cNRCNIAspdC97nS5PgQVL2jUJ.jpg"
+      },
+      {
+        "tmdb": "p1nCfonnFIOcqbquh3HIHg3Psup.jpg"
+      },
+      {
+        "tmdb": "nI0hGTD9Z0w3RsmhYvxKqkol3kj.jpg"
+      },
+      {
+        "tmdb": "n7LXYfhGS89ZRMj8YaB9vRtQTpu.jpg"
+      },
+      {
+        "tmdb": "8YSPvk2XI2O5rxPvmQZGCdzWGko.jpg"
+      },
+      {
+        "tmdb": "ycyjQkBbpJcArPVLkOMqVy7fvig.jpg"
+      },
+      {
+        "tmdb": "1ZKBEoPM5Mv7QBoBvhPROb8L72x.jpg"
+      },
+      {
+        "tmdb": "aVcxLRcAkJUUb80Gm2RC2z1GtBp.jpg"
+      },
+      {
+        "tmdb": "pr0RZ0s5PyHGMLZ34xNiO7F2UID.jpg"
+      },
+      {
+        "tmdb": "i3QKzpkpdAh4G0vRXFUJaMrR1sv.jpg"
+      },
+      {
+        "tmdb": "ypeRHd5imQOblCrO6ojFRgm3rXh.jpg"
+      },
+      {
+        "tmdb": "nPTpNLmhQaStYcbgumh4TsUvxyO.jpg"
+      },
+      {
+        "tmdb": "kOjzty1EJen8IZ2wc55Kx5Y3vVc.jpg"
+      }
+    ]
+  }
+}

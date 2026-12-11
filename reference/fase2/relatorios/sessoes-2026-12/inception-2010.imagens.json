@@ -1,0 +1,733 @@
+{
+  "slug": "inception-2010",
+  "tmdbId": 27205,
+  "identidade": {
+    "tmdb": "https://www.themoviedb.org/movie/27205-inception?language=pt-BR",
+    "tituloTmdbPtBR": "A Origem (2010)",
+    "direcaoTmdb": "Christopher Nolan",
+    "estreiaBrasilTmdb": "06/08/2010 (BR)",
+    "classificacaoTmdb": "14",
+    "duracaoTmdb": "2h 28m"
+  },
+  "hero": {
+    "numeroNaFolha": 57,
+    "tmdb": "5JFAjVMRqv7dPl2BvTHujSPBlbY.jpg",
+    "largura": 2114,
+    "altura": 1189,
+    "idioma": "xx",
+    "tipo": "still",
+    "recorte": null,
+    "enviadoPor": "venexxus",
+    "motivo": "Um homem de terno escuro, de costas, no meio do salão do castelo japonês de Saito: escadarias de madeira dos dois lados, lanternas em gaiola, névoa sob o teto. É o cenário do primeiro trabalho de Cobb, no começo do filme (a Wikipedia en cita os interiores do castelo de Saito construídos em estúdio e o \"first chapter in my castle\" de Ken Watanabe). Still, não arte. 2114x1189. Figura no centro: no 16:10 sai a imagem quase inteira; no corte 720x1200 attention (mesmos parâmetros que o script usa na direção, aplicados ao original) e no 390x844 central a figura fica inteira e centrada, da cabeça aos pés; a miniatura 160x110 attention mantém a figura. Luz média na faixa central do corte vertical: 83 de 255 (attention) e 81 (centro), sobre o terno preto, então o rótulo e o título da home no celular ficam legíveis. O topo, com a névoa clara, fica acima da figura. Não precisa de recorte."
+  },
+  "cartaz": {
+    "numeroNaFolha": "pt07",
+    "tmdb": "lqkIBuRyD9mFF5tQ0gKZLfBY54a.jpg",
+    "largura": 2000,
+    "altura": 3000,
+    "idioma": "pt-BR",
+    "tipo": "arte",
+    "recorte": null,
+    "enviadoPor": "tmdb86302081",
+    "motivo": "Pôster pt-BR limpo, com o título \"A ORIGEM\" escrito certo, em vermelho, na base; arte da rua com a cidade dobrada sobre a equipe. É a mesma arte e a mesma tipografia do cartaz brasileiro de cinema com bloco de créditos (pt12, evIIv9Cr2NGQz9Y0Wxywckrj0DK.jpg: \"Warner Bros. Pictures\", \"aorigemofilme.com.br\", \"Agosto nos cinemas\", \"Verifique a classificação indicativa do filme\"), sem o bloco. w780 real 780x1170 (gera 780 e 500; o cartaz-800 sai com 780 porque o script não amplia). Título legível a 500 px, conferido. O pt11 tem a mesma arte, mas com o título mais espaçado, que não bate com o cartaz de cinema."
+  },
+  "direcao": {
+    "numeroNaFolha": 77,
+    "tmdb": "5uVQ9ERsssMfoqG0q5L2NtzWBl3.jpg",
+    "largura": 1422,
+    "altura": 800,
+    "idioma": "xx",
+    "tipo": "still",
+    "recorte": null,
+    "enviadoPor": "allthingsmustpass",
+    "motivo": "Ariadne e Arthur no alto de uma escada que termina no vazio, vistos de baixo, num prédio moderno de vidro e aço: a escada paradoxal que Arthur mostra a Ariadne no treino de arquitetura dos sonhos, primeira metade do filme. Original 1422x800; o site usa o w1280 (1280x720). No corte 720x1200 com sharp attention, os dois ficam inteiros no alto e o teto liso ocupa o meio e a base: área livre para o nome da direção, com luz média de 80 na faixa central. O 390x844 tirado desse arquivo mantém os dois. No 16:10 sai a composição inteira. Sem letreiro. Testadas e recusadas para esse corte: 69, 76 e 11 (o attention corta o rosto ou a pessoa), 60 e 78 (o attention vai para as luminárias), 40 e 68 (sem pessoa no corte ou centro claro demais)."
+  },
+  "cenas": [
+    {
+      "numeroNaFolha": 57,
+      "tmdb": "5JFAjVMRqv7dPl2BvTHujSPBlbY.jpg",
+      "largura": 2114,
+      "altura": 1189,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "venexxus",
+      "motivo": "Cena 1 é o hero. Um homem de terno escuro, de costas, no meio do salão do castelo japonês de Saito: escadarias de madeira dos dois lados, lanternas em gaiola, névoa sob o teto. É o cenário do primeiro trabalho de Cobb, no começo do filme (a Wikipedia en cita os interiores do castelo de Saito construídos em estúdio e o \"first chapter in my castle\" de Ken Watanabe). Still, não arte."
+    },
+    {
+      "numeroNaFolha": 77,
+      "tmdb": "5uVQ9ERsssMfoqG0q5L2NtzWBl3.jpg",
+      "largura": 1422,
+      "altura": 800,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "allthingsmustpass",
+      "motivo": "Cena 2 é a direção. Ariadne e Arthur no alto de uma escada que termina no vazio, vistos de baixo, num prédio moderno de vidro e aço: a escada paradoxal que Arthur mostra a Ariadne no treino de arquitetura dos sonhos, primeira metade do filme."
+    },
+    {
+      "numeroNaFolha": 48,
+      "tmdb": "cPeny1AFySfq4BL9CKmY99wpRaO.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "MovieMadMatt",
+      "motivo": "Cobb de terno escuro à mesa de jantar do castelo de Saito, com bule de ferro e taça de vinho, biombo dourado com pinheiro ao fundo; o interlocutor fica de costas, fora de foco, à esquerda. Começo do filme."
+    },
+    {
+      "numeroNaFolha": 67,
+      "tmdb": "3M8kzUZZ7GimX9dcHBaNTyeZxHV.jpg",
+      "largura": 1422,
+      "altura": 800,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "cj808",
+      "motivo": "Um homem de roupa clara, numa cadeira inclinada para trás sobre uma banheira, num quarto de janelas foscas; outro homem observa à esquerda, na sombra. Pelo cenário, parece o \"chute\" na banheira do começo do filme, mas personagem e momento não foram conferidos em vídeo (ver alertas)."
+    },
+    {
+      "numeroNaFolha": 78,
+      "tmdb": "3MTIDItGNK437vGYBCFzoNl3MxR.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "Absolute_Cinephile",
+      "motivo": "Miles (Michael Caine), o professor e sogro de Cobb, sentado à mesa diante do quadro-negro, com livros e luminária. Faculdade de arquitetura em Paris, primeira metade do filme (Wikipedia en: Stephen Miles, mentor e sogro de Cobb e professor de Ariadne). Os rabiscos no quadro são texto de cena."
+    },
+    {
+      "numeroNaFolha": 69,
+      "tmdb": "hIzqodx5HF91TM1p8Nsm5eZO27D.jpg",
+      "largura": 2844,
+      "altura": 1600,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "gladeraep",
+      "motivo": "Cobb, de jaqueta escura, num anfiteatro de madeira vazio, em meia-luz: a visita à faculdade em Paris, primeira metade do filme."
+    },
+    {
+      "numeroNaFolha": 16,
+      "tmdb": "9vXCbwKnvnfarmm10OqlvC3SIoA.jpg",
+      "largura": 2844,
+      "altura": 1600,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "ZelKami",
+      "motivo": "Cobb e Ariadne caminhando numa calçada de Paris, com transeuntes e carros: a primeira conversa dos dois, começo do treino."
+    },
+    {
+      "numeroNaFolha": 68,
+      "tmdb": "wjyfimg1kyvpPxtHmfo723gnNdu.jpg",
+      "largura": 2844,
+      "altura": 1600,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "gladeraep",
+      "motivo": "Cobb e Ariadne de costas numa rua de Paris, olhando a cidade dobrar e subir à frente deles: o sonho de Ariadne no treino. 2844x1600, a maior versão deste plano no TMDB (6 e 62 são o mesmo plano menor)."
+    },
+    {
+      "numeroNaFolha": 63,
+      "tmdb": "18RLhk7J2aE1tGYNMOYroCMpIEd.jpg",
+      "largura": 1280,
+      "altura": 720,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "filmbypeter",
+      "motivo": "Arthur e Eames sentados numa sala de trabalho cheia de maletas de metal: a preparação do plano (deduzida do cenário). Original 1280x720, o mínimo para cena."
+    },
+    {
+      "numeroNaFolha": 40,
+      "tmdb": "uCVN4Ae0JlB4Jt3hSt8WEC0MhFm.jpg",
+      "largura": 1422,
+      "altura": 800,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "cj808",
+      "motivo": "Uma moto com duas pessoas e uma van numa avenida sob chuva forte: o primeiro nível, a cidade chuvosa sonhada por Yusuf (Wikipedia en). Sem sangue nem ferido."
+    },
+    {
+      "numeroNaFolha": 29,
+      "tmdb": "nsnENNp7hdLYeNGwO3DE0gSg4Um.jpg",
+      "largura": 1600,
+      "altura": 900,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "stuntyblunt",
+      "motivo": "Fischer, de terno marrom, sentado no bar do hotel, conversando com alguém de costas, fora de foco: o segundo nível, o hotel (Wikipedia en cita o cenário do bar do hotel). Meio do filme."
+    },
+    {
+      "numeroNaFolha": 27,
+      "tmdb": "zPZ4virixj8Rq8WqhxcarroDutk.jpg",
+      "largura": 2048,
+      "altura": 1152,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "atrahasis",
+      "motivo": "Arthur e Cobb, de terno, colados à parede num corredor de hotel de luz quente, armas baixas, sem disparo: segundo nível. 2048x1152; 35 é o mesmo quadro em 1280x720."
+    },
+    {
+      "numeroNaFolha": 10,
+      "tmdb": "koYANShm411GCCBwhm5lN96RfBs.jpg",
+      "largura": 1920,
+      "altura": 1080,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "jks6492",
+      "motivo": "Arthur de pé num quarto de hotel, entre pessoas de terno adormecidas na cama, no chão e nas poltronas, ligadas por fios a uma maleta: o segundo nível, antes da descida ao terceiro. Ninguém ferido."
+    },
+    {
+      "numeroNaFolha": 71,
+      "tmdb": "delDni9pF5UG7tSmyXjcGGgUTCZ.jpg",
+      "largura": 3840,
+      "altura": 2160,
+      "idioma": "xx",
+      "tipo": "still",
+      "recorte": null,
+      "enviadoPor": "backdrop_data",
+      "motivo": "Arthur luta com um homem no corredor de hotel girado, paredes e chão trocados: a cena do corredor giratório do segundo nível (Wikipedia en: corredor que girava 360 graus, construído pela produção). 3840x2160; 17 e 21 são o mesmo plano menor. A luta está em andamento, sem resultado e sem sangue."
+    }
+  ],
+  "descartadas": [
+    {
+      "numeroNaFolha": 1,
+      "tmdb": "8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "arte do cartaz teaser: equipe no terraço diante da cidade desmoronando; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 2,
+      "tmdb": "ii8QGacT3MXESqBckQlyrATY0lT.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte do cartaz principal: equipe na rua, armas na mão; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 3,
+      "tmdb": "s3TBrRGB1iav7gFOCNx3H31MoES.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "variante da 1; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 4,
+      "tmdb": "gqby0RhyehP3uRrzmdyUZ0CgPPe.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte de personagem: Arthur no corredor, com estilhaços; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 8,
+      "tmdb": "zlIBglEnHkxmPGVwEfywC7hXncb.jpg",
+      "tamanho": "1440x810",
+      "motivo": "arte: faixas verticais com os rostos do elenco; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 9,
+      "tmdb": "uKc498Sa5V8UTfez75P7EM8Blxp.jpg",
+      "tamanho": "2090x1175",
+      "motivo": "variante da 1; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 13,
+      "tmdb": "dg9UZZSrrKZ0SUcRnlaX1YZ4k8F.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "arte: elenco na rua inundada; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 14,
+      "tmdb": "b5xAbWqVNsp14lCtR2vhaURWo7G.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "arte: corredor girado com o elenco; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 24,
+      "tmdb": "DaNRMZskVejsye2msqqwDuyOjk.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte: Cobb de costas na rua inundada, arma na mão (mesma figura do cartaz en09); não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 25,
+      "tmdb": "d7V2s3Xj49GdKgbQ714KGQy6eN3.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "variante da 2; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 26,
+      "tmdb": "yBm3aFsxBZKQwQOCBgQmOUsFvBO.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "variante da 2; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 31,
+      "tmdb": "7dW4BobKP5ijWCLnbhxvcogVvHs.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "variante da 14; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 32,
+      "tmdb": "10gAiH8Cs8FpimMJhZTLMy829p6.jpg",
+      "tamanho": "2560x1440",
+      "motivo": "arte: elenco entre ondas; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 33,
+      "tmdb": "w4aiuhb2T8rOa5qnVfk20Ft9iRl.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "variante da 4; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 41,
+      "tmdb": "lQS7r7rl1zpQhYq1krKqQjwNFo1.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte de personagem em mosaico (Cobb); não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 42,
+      "tmdb": "nkMvhad194v1sciF6b5pmGTr245.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte de personagem em mosaico (Mal); não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 43,
+      "tmdb": "aCAInNkgP890b4ZAFCfAHb7uGZ9.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte de personagem em mosaico (Mal); não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 44,
+      "tmdb": "tc6i0p0uXPaOJWflYzV72xlhEyo.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte de personagem em mosaico (Fischer); não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 45,
+      "tmdb": "td7fdDkQhfTcaUmzsyETrWpckvZ.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte de personagem em mosaico (Eames, com arma); não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 46,
+      "tmdb": "9p61V09nFtCFNK9rsIA1tibBPFw.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte de personagem em mosaico (Arthur); não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 47,
+      "tmdb": "wQqBRG7sgoxnmUVhlwufIhng9R4.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte de personagem em mosaico (Saito); não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 52,
+      "tmdb": "9eMlGQIsVxZPEzZv1r1NPM98XND.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "variante da 2; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 56,
+      "tmdb": "8y9JH6FjGsaFvdFD269D6U9PpiG.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte: labirinto desenhado; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 70,
+      "tmdb": "uM1ki661T9bTYVDteFpGsB2cfz1.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "variante da 2; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 72,
+      "tmdb": "tcUX2aNvqDNjCFrlb0gQUQ2ppU9.jpg",
+      "tamanho": "2400x1350",
+      "motivo": "arte: a equipe caminhando numa rua azulada, composição de cartaz; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 74,
+      "tmdb": "oZsJlLMK4wuUClPG66VMkf7PipX.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "variante da 14; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 75,
+      "tmdb": "ncMSia5IokKyU0nktu7K0B3vd7P.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "variante da 24; não é quadro do filme."
+    },
+    {
+      "numeroNaFolha": 5,
+      "tmdb": "28kKbSUvUz6P5RE1AuMJMO7IMfK.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "arte do pião sobre fundo sépia; não é quadro do filme, e o pião girando é o último plano."
+    },
+    {
+      "numeroNaFolha": 7,
+      "tmdb": "2HmLvOvu1rhfxK50WfJ4jFKy9zQ.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "variante da 5."
+    },
+    {
+      "numeroNaFolha": 65,
+      "tmdb": "lfekRhYSNP0sdfYLEBYHcW2zF90.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "arte do pião em preto e branco."
+    },
+    {
+      "numeroNaFolha": 38,
+      "tmdb": "c2G8CLSH2XRhuuXnnUMssvhCB62.jpg",
+      "tamanho": "1422x800",
+      "motivo": "pião girando sobre fundo escuro desfocado: remete ao último plano."
+    },
+    {
+      "numeroNaFolha": 73,
+      "tmdb": "rmCK5ezLiKhAheVtWG0TNiTLdIz.jpg",
+      "tamanho": "1365x768",
+      "motivo": "pião girando sobre uma mesa clara, junto à janela: provável último plano do filme."
+    },
+    {
+      "numeroNaFolha": 54,
+      "tmdb": "2OSP5MavlpBvVs8wRAxFiqrSKZ9.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "mesa de cozinha com fruteira, brinquedos e o pião deitado: a casa de Cobb, que remete ao desfecho."
+    },
+    {
+      "numeroNaFolha": 12,
+      "tmdb": "lvHNQSGdjxyW2n0rYCqb40NuCh4.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "Mal e Cobb ajoelhados na areia: a vida dos dois no Limbo, revelada perto do fim (Wikipedia en, Plot)."
+    },
+    {
+      "numeroNaFolha": 15,
+      "tmdb": "veeyU7BY4LK6xMQwtMmSuTfcR0M.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "mesmo plano da 12, maior."
+    },
+    {
+      "numeroNaFolha": 66,
+      "tmdb": "t8uPNukXCiiGZDeKFYaeRxpUwup.jpg",
+      "tamanho": "1422x800",
+      "motivo": "uma figura caminhando diante de uma linha de prédios iguais e altos: parece a cidade do Limbo, que a Wikipedia en situa no fim do filme. Fora por precaução."
+    },
+    {
+      "numeroNaFolha": 36,
+      "tmdb": "ugfU1IWGfPPsmc0v3cpDlvuJ3vk.jpg",
+      "tamanho": "1280x720",
+      "motivo": "duas crianças de costas brincando numa praia de pedras: a memória dos filhos de Cobb, que remete ao reencontro do fim. Fora por precaução."
+    },
+    {
+      "numeroNaFolha": 18,
+      "tmdb": "t3MbZFUHiBAQmtEeJrFgPyl1j4d.jpg",
+      "tamanho": "2096x1179",
+      "motivo": "Fischer de roupa de neve num interior: terceiro nível, a fortaleza na neve, onde fica o clímax (Wikipedia en). Fora por precaução."
+    },
+    {
+      "numeroNaFolha": 19,
+      "tmdb": "b9po61n5dvEgQ366SAbdh1Hdjz1.jpg",
+      "tamanho": "1360x765",
+      "motivo": "mesmo enquadramento da 18, menor."
+    },
+    {
+      "numeroNaFolha": 30,
+      "tmdb": "i7CsYZtB0iK9Td1Ub4EQoCZ3ZP5.jpg",
+      "tamanho": "1422x800",
+      "motivo": "Fischer de capuz e óculos de neve, na montanha: terceiro nível. Fora por precaução."
+    },
+    {
+      "numeroNaFolha": 50,
+      "tmdb": "5S3J9ypympwgOBrDBfAy5D1Zu4r.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "Fischer de roupa de neve em close: terceiro nível. Fora por precaução."
+    },
+    {
+      "numeroNaFolha": 51,
+      "tmdb": "61RUDLjeWwlTGGePCvHTLZ61Q86.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "Fischer com uma arma apontada para a própria cabeça: violência."
+    },
+    {
+      "numeroNaFolha": 22,
+      "tmdb": "qr1RmmEkkQo8Pa41gxebZ6GhH7I.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "mão sobre uma arma ao lado do pião girando, copo d'água e telefone numa mesa: arma e pião, imagem escura."
+    },
+    {
+      "numeroNaFolha": 61,
+      "tmdb": "6FyvBvqHez0qqGBQHI9l7MXfBMZ.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "mesmo quadro da 22, com tarjas pretas."
+    },
+    {
+      "numeroNaFolha": 79,
+      "tmdb": "24AzqTgVSh8PzdVa5a8SU4unm2G.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "mesmo quadro da 22, em preto e branco."
+    },
+    {
+      "numeroNaFolha": 53,
+      "tmdb": "wlplHYKyhbQOQYTA3D8laMmCta9.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "Cobb com a arma erguida junto à cabeça e o pião na outra mão: arma junto à cabeça."
+    },
+    {
+      "numeroNaFolha": 23,
+      "tmdb": "tnR3Og76RVIFUpb2mpi8Oi1GuAk.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "Cobb olhando para cima sob vidro com chuva: é a imagem da arte en7, que tem o letreiro INCEPTION; tratada como arte promocional."
+    },
+    {
+      "numeroNaFolha": 28,
+      "tmdb": "5Gy4qQotYci71yRbw91jrxaTvFw.jpg",
+      "tamanho": "3840x2160",
+      "motivo": "a equipe posada numa rua ensolarada de Los Angeles, na pose do cartaz: foto de divulgação, não quadro do filme."
+    },
+    {
+      "numeroNaFolha": 55,
+      "tmdb": "6t8H5mZvlnGv5pjejV8J6yNQ1lH.jpg",
+      "tamanho": "2048x1152",
+      "motivo": "Paris dobrada vista do alto, com a torre Eiffel invertida no meio: não identifiquei esse plano no filme; parece montagem. Centro com o sol estourado."
+    },
+    {
+      "numeroNaFolha": 64,
+      "tmdb": "iA7OdlLyzrcE2fNWlmIvbuiYZ88.jpg",
+      "tamanho": "2048x1152",
+      "motivo": "versão em preto e branco da 55."
+    },
+    {
+      "numeroNaFolha": 6,
+      "tmdb": "ztZ4vw151mw04Bg6rqJLQGBAmvn.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "mesmo plano da 68 (cidade dobrando), recortado sem Cobb, 1920x1080."
+    },
+    {
+      "numeroNaFolha": 62,
+      "tmdb": "zah9yise78vFSMq9UtAQdEUtRfw.jpg",
+      "tamanho": "2732x1536",
+      "motivo": "mesmo plano da 68, 2732x1536."
+    },
+    {
+      "numeroNaFolha": 17,
+      "tmdb": "oSqBrxDe98mVUD3Aslxi4iewJdR.jpg",
+      "tamanho": "2000x1125",
+      "motivo": "mesmo plano da 71 (corredor giratório), 2000x1125."
+    },
+    {
+      "numeroNaFolha": 21,
+      "tmdb": "z2WReSrav4Wgy4NwLDvgw8Y5KUh.jpg",
+      "tamanho": "3000x1688",
+      "motivo": "mesmo plano da 71, 3000x1688."
+    },
+    {
+      "numeroNaFolha": 34,
+      "tmdb": "blneRM7a41eVEo8qzu3U6LJHqFv.jpg",
+      "tamanho": "1312x738",
+      "motivo": "mesmo plano da 57 (hero), 1312x738."
+    },
+    {
+      "numeroNaFolha": 35,
+      "tmdb": "e8uAsD9sbHBy2bkW1EmkJiB3Hke.jpg",
+      "tamanho": "1280x720",
+      "motivo": "mesmo quadro da 27, 1280x720."
+    },
+    {
+      "numeroNaFolha": 59,
+      "tmdb": "jdA5gqpS1Td6MyGerVs2OA5oKu5.jpg",
+      "tamanho": "2048x1152",
+      "motivo": "mesmo quadro da 58."
+    },
+    {
+      "numeroNaFolha": 49,
+      "tmdb": "sq3jRT4so0zhyfcMXwCgUxj2EBC.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "mesma cena da 20 (Fischer sentado na sala de madeira), quadro mais mole e com um rosto desfocado na borda."
+    },
+    {
+      "numeroNaFolha": "pt01",
+      "tmdb": "9e3Dz7aCANy5aRUQF745IlNloJ1.jpg",
+      "tamanho": "2000x3000",
+      "motivo": "Cartaz alternativo: o principal pt-BR do TMDB (é o og:image da página em pt-BR), limpo, \"A ORIGEM\" no alto, arte da equipe na rua. Boa troca se o dono preferir os rostos do elenco."
+    },
+    {
+      "numeroNaFolha": "pt11",
+      "tmdb": "ew7MmtIkLjhkYFKtN8dwKBBMzd0.jpg",
+      "tamanho": "2000x3000",
+      "motivo": "mesma arte do escolhido, com o título mais espaçado, que não bate com o cartaz de cinema brasileiro."
+    },
+    {
+      "numeroNaFolha": "pt12",
+      "tmdb": "evIIv9Cr2NGQz9Y0Wxywckrj0DK.jpg",
+      "tamanho": "1342x1971",
+      "motivo": "cartaz brasileiro de cinema (Warner, \"Agosto nos cinemas\"), com tagline, créditos e bloco de rodapé: texto demais a 500 px. Serve de prova da arte e da tipografia do escolhido."
+    },
+    {
+      "numeroNaFolha": "pt02",
+      "tmdb": "k3UoZhRHg6h2XYzwNAJJvGC2yev.jpg",
+      "tamanho": "2000x3000",
+      "motivo": "mesma arte do pt01."
+    },
+    {
+      "numeroNaFolha": "pt05",
+      "tmdb": "o1SB1gHCmEEURs8P6dfmSC9O3iu.jpg",
+      "tamanho": "2000x3000",
+      "motivo": "arte da equipe com o título rente ao topo."
+    },
+    {
+      "numeroNaFolha": "pt09",
+      "tmdb": "b1DvgHXpVyuIEECJ5tM7cK1ydUK.jpg",
+      "tamanho": "1016x1524",
+      "motivo": "arte do terraço, 1016x1524."
+    },
+    {
+      "numeroNaFolha": "pt10",
+      "tmdb": "A2QSkPxjcMj4apEHO6Sz7aUCmUu.jpg",
+      "tamanho": "2000x3000",
+      "motivo": "arte da equipe com o título em branco."
+    },
+    {
+      "numeroNaFolha": "pt03",
+      "tmdb": "ms1bJvwa4BJycBakQ7afcedGlwY.jpg",
+      "tamanho": "1314x1971",
+      "motivo": "pt-PT."
+    },
+    {
+      "numeroNaFolha": "pt04",
+      "tmdb": "lFrnL8dxEOp6qVj54vyFLi0Qyw.jpg",
+      "tamanho": "892x1337",
+      "motivo": "pt-PT, 892x1337."
+    },
+    {
+      "numeroNaFolha": "pt06",
+      "tmdb": "4VWZyyUTuOZGcamFWfdo9EccuQJ.jpg",
+      "tamanho": "2000x3000",
+      "motivo": "pt-PT, arte do pião."
+    },
+    {
+      "numeroNaFolha": "pt08",
+      "tmdb": "idHNmmHN7HRleTjwleWdMgU9IyC.jpg",
+      "tamanho": "600x900",
+      "motivo": "pt-PT, 600x900."
+    }
+  ],
+  "reservas": [
+    {
+      "numeroNaFolha": 37,
+      "tmdb": "bnvCKhqswKrmoCav9TKcag9ECdi.jpg",
+      "tamanho": "1280x720",
+      "motivo": "Explosão do bistrô em Paris: flores, papéis e pétalas vermelhas voando diante da banca, uma figura no meio. Cena do começo (Wikipedia en: explosão feita com nitrogênio). Fora da galeria porque as pétalas vermelhas espalhadas podem ser lidas como sangue em tamanho pequeno. 1280x720."
+    },
+    {
+      "numeroNaFolha": 60,
+      "tmdb": "r4JNtt4fczC7r6NgL3A45sldzze.jpg",
+      "tamanho": "2048x1148",
+      "motivo": "Arthur caminhando no corredor girado, em plano vertical: segundo nível. Fora para não repetir o corredor da 71."
+    },
+    {
+      "numeroNaFolha": 20,
+      "tmdb": "iDqeLorp5WBynVaRFqMbMgD7buu.jpg",
+      "tamanho": "1422x800",
+      "motivo": "Fischer sentado numa sala de madeira, de terno: provavelmente o cativeiro do primeiro nível; sem violência no quadro."
+    },
+    {
+      "numeroNaFolha": 76,
+      "tmdb": "3TqPVoCqjOU4OP52X5mFnsJGF6Z.jpg",
+      "tamanho": "1671x940",
+      "motivo": "Cobb agachado com arma junto à escada e à lanterna de pedra do castelo: primeiro trabalho. Fora para não repetir o castelo (57 e 48)."
+    },
+    {
+      "numeroNaFolha": 39,
+      "tmdb": "xZW2vLefKEsA7Ph6yVg67gJQZLB.jpg",
+      "tamanho": "1280x720",
+      "motivo": "Eames com um lança-granadas e Arthur ao lado, num galpão: primeiro nível. 1280x720."
+    },
+    {
+      "numeroNaFolha": 11,
+      "tmdb": "56tSqd1kN6nU6sI1lfHO0p6mTS3.jpg",
+      "tamanho": "1920x1080",
+      "motivo": "Arthur reclinado numa poltrona de couro sobre piso xadrez. Cena exata não identificada."
+    },
+    {
+      "numeroNaFolha": 58,
+      "tmdb": "yt2sTGngvQwSqZ2QfyzvJSqtxCj.jpg",
+      "tamanho": "2048x1152",
+      "motivo": "Cobb debruçado sobre uma mesa clara, olhando o pião girar. Não é a mesa do fim, mas o pião é o símbolo do último plano; fica só como reserva."
+    }
+  ],
+  "alertas": [
+    "Identidade conferida no TMDB: id 27205, \"A Origem (2010)\", direção Christopher Nolan (dados estruturados da página pt-BR), 2h 28m, lançamento 06/08/2010 (BR), classificação 14 na página. O cartaz brasileiro de cinema no TMDB (pt12) diz \"Agosto nos cinemas\", o que bate com agosto de 2010. Nada indica outro filme nem outro ano.",
+    "Hero (57): o castelo de Saito aparece no primeiro trabalho, no começo, e também na cena de Saito idoso no Limbo, que abre o filme e volta no fim. O quadro mostra só um homem de terno no salão vazio, sem Saito idoso e sem nada que só se veja no fim. Não conferi em vídeo de qual das duas passagens é o quadro.",
+    "Cena 4 (67, banheira): personagem e momento deduzidos do cenário, sem conferência em vídeo. Textos que citem essa imagem devem descrever só o que se vê.",
+    "Final e viradas: ficaram fora o pião girando (5, 7, 38, 65, 73), a mesa da casa de Cobb (54), Mal e Cobb no Limbo (12, 15), a cidade do Limbo (66), os filhos de Cobb na praia (36) e todo o terceiro nível, a fortaleza na neve (18, 19, 30, 50). As cenas 12 a 14 (corredor, quarto de hotel e luta no corredor girado) são do segundo nível, na metade final do filme, sem resultado e sem desfecho.",
+    "Armas: aparecem baixas ou sem alvo nas cenas 10 (moto na chuva, objeto erguido pelo garupa), 12 (Arthur e Cobb no corredor) e na reserva 39. Nenhum disparo, sangue ou ferido. Ficaram fora a arma na cabeça (51, 53) e a arma ao lado do pião (22, 61, 79).",
+    "Cinco cenas têm original abaixo de 1920 px, todas com 1280 ou mais: 77 (1422x800, a direção, que o site já tira do w1280), 67 (1422x800), 40 (1422x800), 29 (1600x900) e 63 (1280x720, no limite).",
+    "Cartaz: o escolhido (lqkIBuRyD9mFF5tQ0gKZLfBY54a.jpg) foi enviado por usuário do TMDB (tmdb86302081) e não está travado. A arte e a tipografia do título são as do cartaz brasileiro de cinema com créditos da Warner (pt12, evIIv9Cr2NGQz9Y0Wxywckrj0DK.jpg, enviado por ThiagoPx), mas não confirmei a origem do arquivo limpo em fonte da distribuidora. Troca segura dentro do TMDB: o principal pt-BR, 9e3Dz7aCANy5aRUQF745IlNloJ1.jpg (pt01), que a página em pt-BR usa.",
+    "Erro no TMDB: o backdrop no-NO uLNw0dgFV0SSHrxhKnOscaJlMZ1.jpg (2560x1440, enviado por AaronPierce) não é de A Origem: mostra homens de uniforme cinza com número numa plateia escura, nenhum ator nem cenário deste filme (pelo uniforme e pelos rostos parece Um Sonho de Liberdade, de 1994; não conferido). Não foi usado.",
+    "Todos os 28 backdrops com idioma (pt 3, en 8, es 4, ru 3, zh 2, ro 2, fr, hu, no, pl, sr e tr 1 cada) têm letreiro de título, salvo o ru-RU 3hrGstJE0oGG6iFElpq6Vp00u16.jpg (arte do elenco na rua inundada) e o no-NO do alerta acima. Nenhum entrou.",
+    "Lista sem idioma: 79 backdrops. 14 escolhidos, 7 reservas, 58 descartados: 30 artes (27 de cartaz ou personagem e 3 do pião), 3 do final, 4 do Limbo ou da memória dos filhos, 4 do terceiro nível, 5 com arma na cabeça ou ao lado do pião, 4 de divulgação ou origem duvidosa e 8 quase duplicatas.",
+    "Data: as listas foram lidas em 10/12/2026, entre 00:20 e 00:45 (Brasília), e não em 09/12, porque o trabalho parou por limite de uso. A primeira tentativa, com cabeçalho de navegador, recebeu 403 com desafio do Cloudflare; com o cliente padrão do curl e do fetch do Node, as páginas responderam 200. O desafio não foi contornado.",
+    "A checagem de nudez, sangue e letreiro foi feita nas miniaturas w300 dos 107 backdrops, na w780 de 36 backdrops candidatos e de 7 pôsteres pt-BR, e na w1280 das 14 escolhidas; os originais só foram abertos para os testes de recorte do hero.",
+    "Não revisei os termos de uso e de atribuição do TMDB. Para cada imagem ficam o arquivo, o usuário que a enviou e a página de origem."
+  ],
+  "totais": {
+    "backdropsSemTexto": 79,
+    "backdropsComIdioma": 28,
+    "postersPtBR": 8,
+    "postersPtPT": 4,
+    "postersSemIdioma": 15,
+    "postersEn": 64,
+    "postersTodosOsIdiomas": 238,
+    "vistas": "backdrops 107 (79 sem idioma e 28 com idioma), pôsteres 91 (12 pt, 15 sem idioma, 64 en) nas folhas de contato; 36 backdrops candidatos e 7 pôsteres pt-BR em w780, 14 escolhidas em w1280; 10 originais nos testes de recorte do hero"
+  },
+  "medidasDeLuz": {
+    "nota": "Luminância média (0 a 255) da faixa de 40% a 60% da altura nos cortes verticais do hero; quanto menor, mais escuro o centro do cartão da home no celular.",
+    "escolhido": "57: attention 83, centro 81",
+    "testadas": "69: 64/52 (attention perde o rosto); 48: 83/68 (corte perde Cobb); 27: 102/85; 68: 149/114; 71: 196/125; 60: 147/104; 78: 131/105; 16: 86/83; 10: 154/132"
+  },
+  "folhasDeContato": [
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-backdrops-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-backdrops-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-backdrops-3.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-backdrops-4.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-backdrops-idiomas.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-posters-pt.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-posters-xx.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-posters-en.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/ver-a.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/ver-b.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/ver-c.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/ver-d.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/ver-e.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/ver-f.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-cartaz-ptbr.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/zoom-titulo-cartaz.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-cartaz-comparacao.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-cenas-escolhidas-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/folha-cenas-escolhidas-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/zoom-b40-b67.jpg"
+  ],
+  "previasDeRecorte": [
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/previa-hero-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/previa-hero-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/previa-direcao-1.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/previa-direcao-2.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/previa-direcao-3.jpg",
+    "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens-trab/folhas/previa-final-hero-direcao-cartaz.jpg"
+  ],
+  "verificacaoTamanhos": "HEAD 200 image/jpeg no original e na versão usada (w1280, w780 no cartaz) das 16 imagens distintas escolhidas; tamanho real lido do cabeçalho JPEG por GET parcial, 16 de 16 iguais ao da página do TMDB. Detalhe em imagens-trab/tamanhos.txt.",
+  "fontes": {
+    "filme": "https://www.themoviedb.org/movie/27205-inception?language=pt-BR",
+    "backdrops": "https://www.themoviedb.org/movie/27205-inception/images/backdrops?image_language=xx",
+    "backdropsPorIdioma": "https://www.themoviedb.org/movie/27205-inception/images/backdrops?image_language=<pt|en|es|fr|hu|no|pl|ro|ru|sr|tr|zh>",
+    "postersPt": "https://www.themoviedb.org/movie/27205-inception/images/posters?image_language=pt",
+    "postersEn": "https://www.themoviedb.org/movie/27205-inception/images/posters?image_language=en",
+    "postersXx": "https://www.themoviedb.org/movie/27205-inception/images/posters?image_language=xx",
+    "cdn": "https://image.tmdb.org/t/p/{original|w1280|w780}/<arquivo>",
+    "contextoDasCenas": "https://en.wikipedia.org/wiki/Inception (Plot, Cast, Filming; lida pela API em 10/12/2026) e https://pt.wikipedia.org/wiki/A_Origem"
+  },
+  "arquivo": "C:/Users/Usuario/AppData/Local/Temp/claude/s/099032603687/scratchpad/sessoes-dez/inception-2010/imagens.json"
+}
