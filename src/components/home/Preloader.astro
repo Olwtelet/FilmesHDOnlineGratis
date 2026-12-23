@@ -1,30 +1,30 @@
 ---
 /**
- * Abertura da home (div.preloader-w): "o sinal encontra o cinema", em CSS, sem vídeo nenhum (bloco 7 do tema), e os botões
- * ENTRAR que a fecham. O <video> vazio fica porque o app.js lê video.muted ao iniciar: sem o elemento, o runtime inteiro para.
- * A carta vai em seis faixas, que chegam fora de fase; o nome vai em duas cópias, a recortada nas barras e a branca. O leitor de
- * tela não ouve nenhuma, porque a abertura inteira é aria-hidden.
+ * Abertura da home, "Convergência" (docs/TEMA.md, "Abertura"). A caixa [data-abertura="cena"] recebe o canvas da cena em WebGL2, que
+ * local-abertura.js cria e um worker desenha. Ela fica fora do div.preloader-w porque sobrevive a ele: ao apertar ENTRAR, o app.js
+ * remove a camada em 300 ms, e a luz da cena ainda cobre a troca para a home. O nome em HTML é a reserva, em CSS (bloco 7 do tema):
+ * três cópias, vermelha, verde e azul, que se somam no branco, e a branca, para movimento reduzido e para quando nada mais carrega.
+ * O leitor de tela não ouve nada disso, porque tudo é aria-hidden. O <video> vazio fica porque o app.js lê video.muted ao iniciar:
+ * sem o elemento, o runtime inteiro para.
  */
 import { PRELOADER } from '../../data/home';
 import ExploreButton from '../ui/ExploreButton.astro';
+const [ate, depois] = PRELOADER.nome[2].split(/(?<=r)(?=á)/i); // entre os dois vai um respiro
 ---
 
+<div data-abertura="cena" class="ab-cena" aria-hidden="true"></div>
 <div data-preloader="w" class="preloader-w">
   <video muted="" playsinline="true" class="preloader-video desktop"></video>
   <div class="abertura" aria-hidden="true">
-    <div class="ab-sinal">
-      {['f1', 'f2', 'f3', 'f4', 'f5', 'f6'].map((f) => <div class={`ab-fatia ${f}`}><div class="ab-carta"></div></div>)}
-    </div>
-    <i class="ab-linha"></i>
     <div class="ab-nome">
-      {['cor', 'branco'].map((c) => <div class={`ab-canal ab-${c}`}><span>{PRELOADER.nome[0]}</span> <span>{PRELOADER.nome[1]} <span>{PRELOADER.nome[2]}</span></span></div>)}
+      {['cor ab-r', 'cor ab-g', 'cor ab-b', 'branco'].map((c) => <div class={`ab-canal ab-${c}`}><span>{PRELOADER.nome[0]}</span> <span>{PRELOADER.nome[1]} <span>{depois ? <Fragment><i>{ate}</i>{depois}</Fragment> : ate}</span></span></div>)}
     </div>
-    <div class="ab-faixa"></div>
   </div>
   <div class="preloader-cont">
     <div data-preloader="btn" class="preloader-btn-w">
       <ExploreButton label={PRELOADER.enterLabel} modifier="desktop" ticket="explore-stroke" />
       <ExploreButton label={PRELOADER.enterLabel} modifier="mobile" arrow="single" ticket="dash" />
     </div>
+    <button type="button" data-abertura="rever" class="ab-rever">{PRELOADER.reverLabel}</button>
   </div>
 </div>

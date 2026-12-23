@@ -227,11 +227,11 @@ async function aba({ caminho, quando, depois, passo }) {
     passo: async (page) => {
       // nenhuma barra da abertura nem o ENTER podem aparecer em quadro nenhum da recarga
       await page.addInitScript(() => {
-        window.__abertura = false;
+        window.__viuAbertura = false;
         const olhar = () => {
-          const a = document.querySelector('.abertura');
+          const a = [...document.querySelectorAll('.abertura, .ab-cena')].find((e) => e.getClientRects().length > 0);
           const b = document.querySelector('[data-preloader="btn"]');
-          if ((a && a.getClientRects().length > 0) || (b && b.getClientRects().length > 0 && getComputedStyle(b).visibility !== 'hidden')) window.__abertura = true;
+          if (a || (b && b.getClientRects().length > 0 && getComputedStyle(b).visibility !== 'hidden')) window.__viuAbertura = true;
           requestAnimationFrame(olhar);
         };
         requestAnimationFrame(olhar);
@@ -243,7 +243,7 @@ async function aba({ caminho, quando, depois, passo }) {
     },
   });
   const e = await estadoDoPrimeiro(t.page);
-  const abertura = await t.page.evaluate(() => window.__abertura);
+  const abertura = await t.page.evaluate(() => window.__viuAbertura);
   confere('aba aberta na home, ociosa: recarrega e mostra o aviso', t.recargas() >= 1 && e.sessao === 'AVISO', `recargas ${t.recargas()}`);
   confere('aba aberta na home: não repete a abertura', !abertura);
   await t.ctx.close();

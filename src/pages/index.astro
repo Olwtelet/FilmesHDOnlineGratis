@@ -12,10 +12,13 @@ import { HOME_META } from '../data/home';
 <BaseLayout title={HOME_META.title} rotate="before">
   <Fragment slot="head-local">
     {/* Abertura vista há menos de 1 h (a mesma regra do app.js): some antes do primeiro quadro, e ele só faz o fade do fundo.
-        Senão, a abertura toca, e a faixa do topo espera o sinal junto com ela. A fonte do nome tem font-display: block; se ainda não
-        chegou quando o nome começa a aparecer, a abertura inteira fica na reserva e não troca de fonte com o ENTER na tela. O ouvinte
-        fica aqui, e não num script deferido, para não perder esse instante numa rede lenta. */}
-    <script is:inline data-local-replica>(function(){var h=document.documentElement,m=/(?:^|; )preloader_shown=(\d+)/.exec(document.cookie);h.classList.add(m&&Date.now()-m[1]<36e5?'abertura-vista':'abertura-ativa');document.addEventListener('animationstart',function(e){if(e.animationName!=='ab-reserva'&&e.target.classList&&e.target.classList.contains('ab-nome')&&document.fonts&&!document.fonts.check('800 100px "Sinal Abertura"'))h.classList.add('abertura-reserva')})})()</script>
+        Senão, a abertura toca, e a faixa do topo espera o ENTRAR. A fonte do nome da reserva em CSS tem font-display: block; se ainda
+        não chegou quando ele começa a aparecer, a reserva inteira fica na fonte do sistema e não troca com o ENTRAR na tela. O ouvinte
+        fica aqui, e não num script deferido, para não perder esse instante numa rede lenta.
+        O worker da cena também nasce aqui: se esperasse os scripts deferidos, ficaria preso atrás da tarefa longa do app.js. Ele
+        baixa a máscara e compila a cena enquanto a página carrega, e só começa quando local-abertura.js manda. */}
+    <script is:inline data-local-replica>(function(){var h=document.documentElement,m=/(?:^|; )preloader_shown=(\d+)/.exec(document.cookie);if(m&&Date.now()-m[1]<36e5){h.classList.add('abertura-vista');return}h.classList.add('abertura-ativa');if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!matchMedia('(forced-colors: active)').matches){var e=window.__cena={avisos:[]};try{var c=e.tela=document.createElement('canvas'),f=c.transferControlToOffscreen(),d=Math.min(devicePixelRatio||1,2),w=e.worker=new Worker('/assets/js/local-abertura-cena.js');w.onmessage=function(a){e.avisos.push(a.data)};w.onerror=function(a){a.preventDefault();e.avisos.push({tipo:'caiu',motivo:'worker: '+(a.message||'não carregou')})};w.postMessage({tipo:'comecar',tela:f,largura:innerWidth*d,altura:innerHeight*d,nivel:matchMedia('(pointer: coarse)').matches?1:0},[f])}catch(x){e.erro=String(x)}}document.addEventListener('animationstart',function(e){if(e.animationName!=='ab-reserva'&&e.target.classList&&e.target.classList.contains('ab-nome')&&document.fonts&&!document.fonts.check('800 100px "Sinal Abertura"'))h.classList.add('abertura-reserva')})})()</script>
+    <script is:inline defer src="/assets/js/local-abertura.js" data-local-replica></script>
     <script is:inline defer src="/assets/js/local-preloader.js" data-local-replica></script>
   </Fragment>
   <div data-page="home" data-taxi-view="" class="pw h-screen home">

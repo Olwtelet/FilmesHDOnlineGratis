@@ -89,7 +89,7 @@ Testam o build na 4322. Sobem navegador sem janela, menos os três marcados como
 | `node tools/testes/paginas.mjs` | Toda página em cada tamanho: console, rede, CSP, corte de texto, dados contra o JSON, links |
 | `node tools/testes/trailers.mjs` | Todos os trailers tocando e todos os caminhos de fechar |
 | `node tools/testes/interacoes.mjs` | Teclado, mouse, toque, som, menu, filtro, cadeia de navegação, RSS e peso |
-| `node tools/testes/abertura.mjs` | Tempos do ENTER e da home, quadros da abertura, caminhos de falha |
+| `node tools/testes/abertura.mjs` | Tempos do ENTRAR e da home, quadros da abertura, pular, rever e desistir, caminhos de falha, volta dentro da hora |
 | `node tools/testes/identidade.mjs` | Abertura, cartão, trailer, leituras, canais, cursor e ida e volta à home a 320, 390, 820, 1440 e 1920 px. Janela real só na parte `aba` |
 | `node tools/testes/janela-real.mjs` | Janela real: primeira visita, tutorial, rolo e um trailer no Chrome e no Brave |
 | `node tools/testes/volta-home.mjs` | Janela real: pausas na volta à home, com e sem cache, com antes e depois por `--referencia` |
@@ -98,7 +98,7 @@ Cada suíte aceita `--url` e `--canal=msedge|chrome`. Rode uma por vez: elas usa
 
 ## Inicialização da home
 
-A primeira visita antiga podia travar no vídeo da abertura, em Chrome e Brave reais, por causa do decodificador. A investigação está em [docs/historico/README-replica-siena.md](docs/historico/README-replica-siena.md). Na Fase 2 o vídeo saiu: a abertura, "o sinal encontra o cinema", é feita em CSS (preto, traço de sincronismo, carta SMPTE fora de fase, captura, nome, repouso, ENTER por volta de 6 s), sem decodificador nenhum. A ordem é conferida por `tools/testes/abertura.mjs` e `janela-real.mjs`, que leem o tempo das próprias animações e os pixels dos primeiros quadros.
+A primeira visita antiga podia travar no vídeo da abertura, em Chrome e Brave reais, por causa do decodificador. A investigação está em [docs/historico/README-replica-siena.md](docs/historico/README-replica-siena.md). Na Fase 2 o vídeo saiu. A abertura atual, "Convergência", é uma cena em WebGL2 desenhada num worker, fora do alcance da tarefa longa do `app.js`: três lâmpadas atrás do nome recortado numa parede, com o ENTRAR 8,2 s depois do primeiro quadro. Sem worker, sem WebGL2 ou sem placa de vídeo, uma versão em CSS assume. O roteiro, os modos e os limites estão em [docs/TEMA.md](docs/TEMA.md#abertura). A ordem é conferida por `tools/testes/abertura.mjs` e `janela-real.mjs`, que leem as marcas da própria cena e os pixels dos primeiros quadros.
 
 `public/assets/js/local-preloader.js` e `local-imagens.js` continuam observando a carga e só agem sobre um estado que falhou:
 
@@ -106,7 +106,7 @@ A primeira visita antiga podia travar no vídeo da abertura, em Chrome e Brave r
 |---|---|---|
 | Imagem de textura falha | Home oculta para sempre | A imagem vira um pixel transparente e a home segue |
 | Máscara do WebGL falha | Nenhum filme aparece | Vira um pixel branco: os filmes aparecem sem recorte |
-| `app.js` falha ou WebGL indisponível | Sem ENTER, preso | ENTER de reserva aos 5,8 s quando a abertura toca (3,5 s com movimento reduzido ou na volta dentro da hora) e home em coluna simples, com rolagem |
+| `app.js` falha ou WebGL indisponível | Sem ENTER, preso | ENTER de reserva junto com o da abertura, 8,2 s na cena e 5,8 s na versão em CSS (3,5 s com movimento reduzido ou na volta dentro da hora), e home em coluna simples, com rolagem |
 | Contexto WebGL perdido | Filmes somem | Mostra as imagens do DOM |
 | Segundo clique no ENTER | Tutorial roda de novo | Só o primeiro clique vale |
 | Home oculta 12 s depois de o overlay sair e da última textura, ou 120 s com textura pendente | Continua oculta | Libera a home |

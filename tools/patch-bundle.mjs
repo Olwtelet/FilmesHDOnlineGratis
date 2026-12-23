@@ -11,14 +11,19 @@ const MAIN = 'css/main.css';
 
 const TROCAS = [
   {
-    // Abertura "o sinal encontra o cinema": a sequência dura 4,5 s e o nome repousa antes do ENTER, que vem 5,8 s depois do
-    // primeiro quadro da abertura (o início das animações do nome), e nunca antes de 3,5 s depois de o app.js rodar, como no
-    // original: com o app.js atrasado, a abertura já acabou e não sobra espera morta. Com movimento reduzido a abertura é curta e
-    // o ENTER continua aos 3,5 s. local-preloader.js e os testes da abertura usam a mesma regra.
+    // Abertura "Convergência": quem sabe a hora do ENTER é public/assets/js/local-abertura.js, que toca a cena em WebGL ou a reserva em
+    // CSS e aceita pular. O app.js entrega a ele a função que mostra o botão. Sem esse script, valem os 3,5 s do original.
     arquivo: APP,
     nome: 'ENTER depois da abertura nova',
-    de: 'setTimeout(()=>{this.showButton()},3500)',
-    para: 'setTimeout(()=>{this.showButton()},(()=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return 3500;var n=document.querySelector(".ab-nome"),a=n&&n.getAnimations?n.getAnimations()[0]:null,t=a&&a.startTime!=null?a.startTime:performance.now();return Math.max(3500,t+5800-performance.now())})())',
+    de: 'L.to(this.video,{opacity:1,duration:.1}),setTimeout(()=>{this.showButton()},3500)',
+    para: 'L.to(this.video,{opacity:1,duration:.1}),(window.__abertura?window.__abertura.aoEnter(()=>{this.showButton()}):setTimeout(()=>{this.showButton()},3500))',
+  },
+  {
+    // A saída da abertura: com a cena no ar, a camada só sai, e a home só acende, quando a luz já tomou a tela.
+    arquivo: APP,
+    nome: 'home espera a luz da abertura',
+    de: 'L.to(this.wrapper,{autoAlpha:0,duration:.3,onComplete:()=>{this.wrapper.remove(),P.PRELOADER_CLICKED=!0}})',
+    para: '(e=>{window.__abertura&&window.__abertura.aoFechar(e)||L.to(this.wrapper,{autoAlpha:0,duration:.3,onComplete:e})})(()=>{this.wrapper.remove(),P.PRELOADER_CLICKED=!0})',
   },
   {
     // Fase 2: o giro de entrada da home para em items[0] (a próxima sessão), para qualquer quantidade de itens.

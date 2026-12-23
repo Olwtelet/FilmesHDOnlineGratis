@@ -4,6 +4,8 @@ Data file: `trailers.json` in this folder. It has 98 tested IDs, flat, with `rol
 
 ## Result
 
+> **Update, 2026-12-23.** The primary for Aquilo que Você Deseja, `E9secK4nEGI` (Looke Filmes, pt-BR dublado), is gone: the video and the whole channel `@LookeFilmes` answer 404, and so does the vertical `lk5vhGnFFTg`. The site now uses the rank 2 alternate below, `JiljqpKZNpw` (Magnolia Pictures & Magnet Releasing, English). The Looke main channel, `@looke`, returned nothing for the film, and the dubbed copies still up are from third-party channels. The tables and `trailers.json` keep the state of the original survey.
+
 All 22 features have a primary ID that passes every check: oEmbed 200, embed preview `OK` with `playableInEmbed:true`, `BR` in `availableCountries`, and real playback (`getPlayerState() === 1`, clock advancing, no error) in both headless Chrome and headless Edge.
 
 | Primaries | Count | Films |

@@ -1,5 +1,5 @@
-// De onde vem a demora do ENTER: separa a thread ocupada (o timer de 3.500 ms dispara tarde) da falta de quadros (o timer dispara
-// na hora e o tween do botão espera o rAF). Rode com o PC parado e nada mais usando a GPU: os tempos são o resultado.
+// De onde vem a demora do ENTRAR: o worker da cena avisa a hora, e o aviso espera se a thread da página estiver ocupada (tarefa longa)
+// ou se faltar quadro (o tween do botão espera o rAF). Rode com o PC parado e nada mais usando a GPU: os tempos são o resultado.
 //   node tools/testes/abertura-perfil.mjs [--url=http://localhost:4322] [--canal=msedge] [--n=10] [--lotes=A,B,D] [--saida=pasta]
 // Lotes: A visita fria (navegador novo a cada visita); B igual, com perfil de CPU; D navegador só e contexto novo a cada visita,
 // como em abertura.mjs: a diferença entre D e A é o peso do cache de programas. Nenhum clique: a visita termina 1 s depois do ENTER.
@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { ENTER } from '../lib/abertura.mjs';
 
 const arg = (n, d) => (process.argv.find((a) => a.startsWith(`--${n}=`)) || `--${n}=${d}`).split('=').slice(1).join('=');
 const URL_BASE = arg('url', 'http://localhost:4322').replace(/\/$/, '');
@@ -25,25 +26,14 @@ const mediana = (a) => {
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const SONDA = () => {
-  const m = (window.__p = { registrado: null, disparo: null, fimDisparo: null, estilo: null, longas: [], quadros: [] });
-  const original = window.setTimeout;
-  window.setTimeout = function (fn, atraso, ...resto) {
-    // o timer do ENTER: o do app.js que chama showButton; o atraso vem da abertura (tools/patch-bundle.mjs)
-    if (m.registrado === null && typeof fn === 'function' && /showButton/.test(String(fn))) {
-      m.registrado = performance.now();
-      m.atraso = atraso;
-      const cb = fn;
-      fn = function () {
-        m.disparo = performance.now();
-        try {
-          return cb.apply(this, arguments);
-        } finally {
-          m.fimDisparo = performance.now();
-        }
-      };
-    }
-    return original.call(this, fn, atraso, ...resto);
-  };
+  const m = (window.__p = { pedido: null, disparo: null, fimDisparo: null, estilo: null, longas: [], quadros: [] });
+  // o app.js entrega a função que mostra o ENTRAR por __abertura.aoEnter (tools/patch-bundle.mjs)
+  let api;
+  Object.defineProperty(window, '__abertura', { configurable: true, get: () => api, set: (v) => {
+    api = v;
+    const pedir = v.aoEnter;
+    v.aoEnter = (fn) => { m.pedido = performance.now(); pedir(() => { m.disparo = performance.now(); try { fn(); } finally { m.fimDisparo = performance.now(); } }); };
+  } });
   const observar = (tipo, destino, ler) => {
     try {
       new PerformanceObserver((l) => { for (const e of l.getEntries()) destino.push(ler(e)); }).observe({ type: tipo, buffered: true });
@@ -74,17 +64,17 @@ function porFuncao(perfil) {
 }
 
 function analisar(m) {
-  const devido = m.registrado + m.atraso;
+  const devido = m.inicio + ENTER.gl;
   const longas = m.longas.slice().sort((a, b) => a[0] - b[0]);
   // bloco contínuo de tarefas iniciado antes do instante devido: é ele que atrasa o timer
-  let ocupadoAte = m.registrado;
+  let ocupadoAte = m.pedido;
   for (const [ini, dur] of longas) if (ini <= devido && ini <= ocupadoAte + 50) ocupadoAte = Math.max(ocupadoAte, ini + dur);
   return {
     enter: m.estilo,
-    tLl: m.registrado,
+    tLl: m.pedido,
     atrasoTimer: m.disparo - devido,
     atrasoTick: m.estilo - m.fimDisparo,
-    margem: m.atraso - (ocupadoAte - m.registrado),
+    margem: devido - ocupadoAte,
     emCurso: longas.find(([ini, dur]) => ini <= devido && devido <= ini + dur) || null,
     longas,
     quadros: m.quadros,
@@ -107,7 +97,8 @@ async function visita(browser, comPerfil) {
   await page.goto(`${URL_BASE}/`, { waitUntil: 'commit', timeout: LIMITE });
   await page.waitForFunction(() => window.__p && window.__p.estilo !== null, null, { timeout: LIMITE });
   await dormir(1000);
-  const m = await page.evaluate(() => window.__p);
+  const m = await page.evaluate(() => ({ ...window.__p, inicio: window.__abertura.marcas.inicio, modo: window.__abertura.modo }));
+  if (m.modo !== 'gl') throw new Error(`a cena não tocou: modo ${m.modo}`);
   const perfil = cdp ? (await cdp.send('Profiler.stop')).profile : null;
   await ctx.close();
   return { ...analisar(m), perfil, erros };
@@ -133,10 +124,10 @@ for (const lote of LOTES) {
   if (unico) await unico.close();
   console.log(`\n${CANAL} lote ${lote}, n=${N}`);
   console.log(`  ENTER ${fmt(series.map((s) => s.enter))} ms`);
-  console.log(`  início do timer (t_ll) ${fmt(series.map((s) => s.tLl))} ms`);
-  console.log(`  atraso do timer ${fmt(series.map((s) => s.atrasoTimer))} ms; acima de 20 ms em ${series.filter((s) => s.atrasoTimer > 20).length} de ${N}`);
+  console.log(`  app.js pede o ENTRAR em ${fmt(series.map((s) => s.tLl))} ms`);
+  console.log(`  atraso do aviso ${fmt(series.map((s) => s.atrasoTimer))} ms; acima de 20 ms em ${series.filter((s) => s.atrasoTimer > 20).length} de ${N}`);
   console.log(`  espera do quadro ${fmt(series.map((s) => s.atrasoTick))} ms`);
-  console.log(`  margem até o timer ${fmt(series.map((s) => s.margem))} ms; negativa em ${series.filter((s) => s.margem < 0).length} de ${N}`);
+  console.log(`  margem até o aviso ${fmt(series.map((s) => s.margem))} ms; negativa em ${series.filter((s) => s.margem < 0).length} de ${N}`);
   const funcoes = [...somaFuncoes].sort((a, b) => b[1] - a[1]).slice(0, 25).map(([k, ms]) => [k, +(ms / N).toFixed(1)]);
   if (funcoes.length) {
     console.log('  tempo próprio médio por visita, até 1 s depois do ENTER:');

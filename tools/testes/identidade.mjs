@@ -60,11 +60,11 @@ async function abrir(caminho, opcoes = DESKTOP, { semCookies = false, antes } = 
   return { ctx, page };
 }
 // Formas claras separadas sobre fundo escuro: duas letras que se tocam contam como uma. A caixa do texto não enxerga isso.
-async function contarFormas(png) {
+async function contarFormas(png, limiar = 128) {
   const { data, info } = await sharp(png).greyscale().raw().toBuffer({ resolveWithObject: true });
   const { width: l, height: a, channels } = info;
   const claro = new Uint8Array(l * a);
-  for (let i = 0; i < l * a; i++) claro[i] = data[i * channels] > 128 ? 1 : 0;
+  for (let i = 0; i < l * a; i++) claro[i] = data[i * channels] > limiar ? 1 : 0;
   let formas = 0;
   const pilha = [];
   for (let i = 0; i < l * a; i++) {
@@ -97,47 +97,78 @@ const pronta = (page) => page.waitForFunction(() => {
 }, null, { timeout: 90000 });
 
 // ------------------------------------------------------------------------------------------------ abertura
+// O nome na cena é luz num canvas: a caixa dele sai dos pixels brancos acima do ENTRAR. Na reserva, em CSS, sai do texto.
+async function caixaBranca(png, ate) {
+  const { data, info } = await sharp(png).greyscale().raw().toBuffer({ resolveWithObject: true });
+  const c = { left: info.width, right: 0, top: info.height, bottom: 0 };
+  for (let y = 8; y < Math.min(ate, info.height); y++) for (let x = 0; x < info.width; x++) if (data[(y * info.width + x) * info.channels] > 235) { c.left = Math.min(c.left, x); c.right = Math.max(c.right, x); c.top = Math.min(c.top, y); c.bottom = Math.max(c.bottom, y); }
+  return c;
+}
 if (PARTES.includes('abertura')) {
+  const pronto = (page) => page.waitForFunction(() => { const b = document.querySelector('[data-preloader="btn"]'); return b && b.onclick && document.documentElement.classList.contains('abertura-pronta') && +getComputedStyle(b).opacity > 0.9; }, null, { timeout: 60000 });
+  const lerBotoes = (page) => page.evaluate(() => {
+    const caixas = (s) => [...document.querySelectorAll(s)].map((b) => b.getBoundingClientRect()).filter((q) => q.width > 0).map((q) => ({ top: q.top, bottom: q.bottom, left: q.left, right: q.right }));
+    return { entrar: caixas('[data-preloader="btn"] a, [data-preloader="btn"] button')[0] || null, rever: caixas('[data-abertura="rever"]')[0] || null, vw: innerWidth, vh: innerHeight, simbolo: document.querySelectorAll('.ab-simbolo, .ab-janela, .ab-dentro').length };
+  });
+  // 20 letras e o acento do Á: nenhuma encosta na outra, nem o acento na linha de cima
+  const conferir = async (rotulo, page, caixa, b, png, limiar, escala) => {
+    confere(`${rotulo}: nome grande`, caixa.right - caixa.left >= b.vw * 0.5, `${Math.round(caixa.right - caixa.left)} de ${b.vw} px`);
+    confere(`${rotulo}: nome inteiro na janela`, caixa.left >= 0 && caixa.right < b.vw && caixa.top >= 0, JSON.stringify(caixa));
+    const e = (v) => Math.max(0, Math.round(v * escala)), corte = { left: e(caixa.left - 4), top: e(caixa.top - 4) };
+    const formas = await contarFormas(await sharp(png).extract({ ...corte, width: Math.min(e(b.vw), e(caixa.right + 4)) - corte.left, height: e(caixa.bottom + 4) - corte.top }).png().toBuffer(), limiar);
+    confere(`${rotulo}: nenhuma letra encosta na outra`, formas === 21, `${formas} formas, esperadas 21`);
+    confere(`${rotulo}: nome não encosta no ENTRAR`, !!b.entrar && caixa.bottom <= b.entrar.top, `nome até ${Math.round(caixa.bottom)}, botão em ${Math.round(b.entrar?.top)}`);
+    confere(`${rotulo}: console limpo`, !page.erros.length, page.erros.slice(0, 2).join(' | '));
+  };
   for (const { nome, opcoes } of LARGURAS) {
-    const pedidos = [];
-    const { ctx, page } = await abrir('/', opcoes, { semCookies: true, antes: (p) => p.on('request', (r) => pedidos.push(r.url())) });
-    // a captura: o nome acabou de abrir, recortado nas barras, e as cores ainda não escorreram para o branco
-    await page.waitForFunction(() => { const a = document.querySelector('.ab-nome').getAnimations().find((x) => x.animationName === 'ab-abre'); return a && a.currentTime >= a.effect.getTiming().delay + 250; }, null, { timeout: 30000 });
-    await page.screenshot({ path: path.join(SAIDA, `abertura-${nome}-meio.jpg`), type: 'jpeg', quality: 78 });
-    await page.waitForFunction(() => { const b = document.querySelector('[data-preloader="btn"]'); return b && b.onclick && +getComputedStyle(b).opacity > 0.9; }, null, { timeout: 60000 });
-    await page.screenshot({ path: path.join(SAIDA, `abertura-${nome}-enter.jpg`), type: 'jpeg', quality: 78 });
-    const m = await page.evaluate(() => {
-      // a caixa do texto de uma cópia: as três ficam alinhadas no ENTER, e as caixas dos div das cópias cobririam a tela inteira
-      const nomeEl = document.querySelector('.ab-nome');
-      const copia = document.querySelector('.ab-branco');
-      const r = document.createRange();
-      r.selectNodeContents(copia);
-      const linhas = [...r.getClientRects()].filter((q) => q.width > 4);
-      const caixa = { top: Math.min(...linhas.map((q) => q.top)), bottom: Math.max(...linhas.map((q) => q.bottom)), left: Math.min(...linhas.map((q) => q.left)), right: Math.max(...linhas.map((q) => q.right)) };
-      const btn = [...document.querySelectorAll('[data-preloader="btn"] a, [data-preloader="btn"] button, [data-preloader="btn"] > *')].map((b) => b.getBoundingClientRect()).filter((q) => q.width > 0)[0];
-      const cs = getComputedStyle(nomeEl);
-      return { corpo: parseFloat(cs.fontSize), fonte: cs.fontFamily, carregada: document.fonts.check(`800 ${cs.fontSize} "Sinal Abertura"`) && !document.documentElement.classList.contains('abertura-reserva'), caixa, btnTopo: btn ? btn.top : null, vw: innerWidth, vh: innerHeight, simbolo: document.querySelectorAll('.ab-simbolo, .ab-janela, .ab-dentro').length, texto: copia.textContent.replace(/\s+/g, ' ').trim() };
-    });
-    confere(`abertura ${nome}: sem o símbolo`, m.simbolo === 0, `${m.simbolo} nós`);
-    confere(`abertura ${nome}: nome completo, na fonte do tema`, /filmes hd online gr[áa]tis/i.test(m.texto) && m.carregada, `${m.texto}, ${m.fonte}`);
-    confere(`abertura ${nome}: nome grande`, m.caixa.right - m.caixa.left >= m.vw * 0.5, `corpo ${m.corpo.toFixed(1)} px, ${Math.round(m.caixa.right - m.caixa.left)} de ${m.vw} px`);
-    confere(`abertura ${nome}: nome inteiro na janela`, m.caixa.left >= 0 && m.caixa.right <= m.vw && m.caixa.top >= 0, JSON.stringify(m.caixa));
-    // 20 letras e o acento do Á: nenhuma encosta na outra, nem o acento na linha de cima
-    const png = await page.screenshot({ clip: { x: Math.max(0, m.caixa.left - 4), y: Math.max(0, m.caixa.top - 4), width: Math.min(m.vw, m.caixa.right + 4) - Math.max(0, m.caixa.left - 4), height: m.caixa.bottom - m.caixa.top + 8 } });
-    const formas = await contarFormas(png);
-    confere(`abertura ${nome}: nenhuma letra encosta na outra`, formas === 21, `${formas} formas, esperadas 21`);
-    confere(`abertura ${nome}: nome não encosta no ENTRAR`, m.btnTopo !== null && m.caixa.bottom <= m.btnTopo, `nome até ${Math.round(m.caixa.bottom)}, botão em ${Math.round(m.btnTopo)}`);
-    confere(`abertura ${nome}: a máscara grande do símbolo não é pedida`, !pedidos.some((u) => /simbolo-mascara\.webp/.test(u)));
-    confere(`abertura ${nome}: console limpo`, !page.erros.length, page.erros.slice(0, 2).join(' | '));
-    await ctx.close();
+    const escala = opcoes.deviceScaleFactor || 1;
+    await Promise.all([
+      (async () => {
+        const pedidos = [];
+        const { ctx, page } = await abrir('/', opcoes, { semCookies: true, antes: (p) => p.on('request', (r) => pedidos.push(r.url())) });
+        const inicio = await page.waitForFunction(() => window.__abertura?.marcas.inicio, null, { timeout: 30000 }).then((h) => h.jsonValue());
+        await page.waitForFunction((t) => performance.now() > t, inicio + 3600);
+        await page.screenshot({ path: path.join(SAIDA, `abertura-${nome}-meio.jpg`), type: 'jpeg', quality: 78 });
+        await pronto(page);
+        await page.waitForTimeout(3200); // a névoa assenta e o "rever com som" aparece
+        const png = await page.screenshot();
+        fs.writeFileSync(path.join(SAIDA, `abertura-${nome}-enter.png`), png);
+        const b = await lerBotoes(page);
+        const px = await caixaBranca(png, b.entrar.top * escala);
+        const caixa = Object.fromEntries(Object.entries(px).map(([k, v]) => [k, v / escala]));
+        confere(`abertura ${nome}: toca na cena`, await page.evaluate(() => window.__abertura.modo === 'gl'), await page.evaluate(() => window.__abertura.motivo || ''));
+        await conferir(`abertura ${nome}`, page, caixa, b, png, 215, escala);
+        confere(`abertura ${nome}: "rever com som" na tela, sem encostar no ENTRAR`, !!b.rever && b.rever.bottom <= b.vh && b.rever.right <= b.vw && (b.rever.top >= b.entrar.bottom || b.rever.left >= b.entrar.right), JSON.stringify({ entrar: b.entrar, rever: b.rever }));
+        confere(`abertura ${nome}: sem o símbolo`, b.simbolo === 0 && !pedidos.some((u) => /simbolo-mascara\.webp/.test(u)), `${b.simbolo} nós`);
+        await ctx.close();
+      })(),
+      (async () => {
+        const { ctx, page } = await abrir('/', opcoes, { semCookies: true, antes: (p) => p.route('**/local-abertura-cena.js', (r) => r.abort()) });
+        await pronto(page);
+        const png = await page.screenshot();
+        fs.writeFileSync(path.join(SAIDA, `abertura-${nome}-reserva.png`), png);
+        const b = await lerBotoes(page);
+        const m = await page.evaluate(() => {
+          // a caixa do texto de uma cópia: as três ficam alinhadas no ENTRAR, e as caixas dos div das cópias cobririam a tela inteira
+          const nomeEl = document.querySelector('.ab-nome'), copia = document.querySelector('.ab-r'), r = document.createRange();
+          r.selectNodeContents(copia);
+          const linhas = [...r.getClientRects()].filter((q) => q.width > 4), cs = getComputedStyle(nomeEl);
+          return { modo: window.__abertura.modo, corpo: cs.fontSize, fonte: cs.fontFamily, carregada: document.fonts.check(`800 ${cs.fontSize} "Sinal Abertura"`) && !document.documentElement.classList.contains('abertura-reserva'), texto: copia.textContent.replace(/\s+/g, ' ').trim(),
+            caixa: { top: Math.min(...linhas.map((q) => q.top)), bottom: Math.max(...linhas.map((q) => q.bottom)), left: Math.min(...linhas.map((q) => q.left)), right: Math.max(...linhas.map((q) => q.right)) } };
+        });
+        confere(`reserva ${nome}: nome completo, na fonte do tema`, m.modo === 'css' && /filmes hd online gr[áa]tis/i.test(m.texto) && m.carregada, `${m.texto}, ${m.fonte}, ${m.corpo}`);
+        await conferir(`reserva ${nome}`, page, m.caixa, b, png, 128, escala);
+        await ctx.close();
+      })(),
+    ]);
   }
   const { ctx, page } = await abrir('/', { ...DESKTOP, reducedMotion: 'reduce' }, { semCookies: true });
   await dormir(1500);
   const calma = await page.evaluate(() => {
-    const ver = (s) => { const e = document.querySelector(s); return e ? getComputedStyle(e).display : null; };
-    return { carta: ver('.ab-sinal'), barras: ver('.ab-linha'), copias: [ver('.ab-cor')], nome: +getComputedStyle(document.querySelector('.ab-nome')).opacity * +getComputedStyle(document.querySelector('.ab-branco')).opacity, cor: getComputedStyle(document.querySelector('.ab-branco')).color };
+    const vistas = [...document.querySelectorAll('.ab-canal')].filter((e) => e.getClientRects().length), so = vistas[0];
+    return { modo: window.__abertura.modo, cena: !!document.querySelector('.ab-cena'), copias: vistas.length, nome: +getComputedStyle(document.querySelector('.ab-nome')).opacity * (so ? +getComputedStyle(so).opacity : 0), cor: so && getComputedStyle(so).color };
   });
-  confere('abertura com movimento reduzido: só o nome, branco, sobre preto', calma.carta === 'none' && calma.barras === 'none' && calma.copias.every((c) => c === 'none') && calma.nome > 0.9 && calma.cor === 'rgb(255, 255, 255)', JSON.stringify(calma));
+  confere('abertura com movimento reduzido: só o nome, branco, sobre preto', calma.modo === 'calma' && !calma.cena && calma.copias === 1 && calma.nome > 0.9 && calma.cor === 'rgb(255, 255, 255)', JSON.stringify(calma));
   await page.screenshot({ path: path.join(SAIDA, 'abertura-movimento-reduzido.jpg'), type: 'jpeg', quality: 78 });
   await ctx.close();
 }

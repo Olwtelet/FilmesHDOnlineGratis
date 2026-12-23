@@ -14,10 +14,11 @@
   if (!wrapper) return;
 
   var TICK_MS = 250;
-  // app.js shows ENTER this long after it runs: 5.8 s while the opening plays, counted from its first frame (tools/patch-bundle.mjs);
-  // 3.5 s with reduced motion, and on a return within the hour, when there is no opening at all
-  var ENTER_MS = matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.contains('abertura-vista') ? 3500 : 5800;
-  var ENTER_AFTER_APP_MS = ENTER_MS + 2500; // no failure was seen, but ENTER did not come
+  // local-abertura.js tells app.js when to show ENTER (tools/patch-bundle.mjs): 8.2 s after the first frame of the scene, 5.8 s after the
+  // start of its CSS fallback, and 3.5 s after app.js with reduced motion or on a return within the hour, when there is no opening
+  var abertura = window.__abertura;
+  var ENTER_MS = !abertura || abertura.modo === 'calma' || abertura.modo === 'vista' ? 3500 : 8200;
+  var ENTER_AFTER_APP_MS = ENTER_MS + (ENTER_MS > 3500 ? 5000 : 2500); // no failure was seen, but ENTER did not come; the scene may take 2.8 s to start
   var ENTER_LIMIT_MS = 15000; // app.js still not there
   var CLOSE_LIMIT_MS = 1800; // the original fades the overlay in 300 ms
   var HOME_LIMIT_MS = 12000; // the home is still hidden this long after ENTER and after the last texture image
@@ -110,18 +111,14 @@
     state.enterAccepted = true;
     state.enterAcceptedAt = performance.now();
     note('enter-accepted');
-    sair();
+    sair(true, e);
   }, true);
 
-  // A saída repete o gesto da captura: o nome se comprime numa linha enquanto a camada some (bloco 7 do tema). Começa já no
-  // aperto do botão principal: depois do clique o app.js monta a home, e a animação só começaria quando a camada já estivesse
-  // sumindo. Se o aperto não vira clique (soltou fora, arrastou, toque longo), o nome volta.
-  function sair(sim) {
-    var abertura = wrapper.querySelector('.abertura');
-    if (abertura) abertura.classList.toggle('ab-saindo', sim !== false);
-  }
+  // A saída da abertura (local-abertura.js) começa já no aperto do botão principal: depois do clique o app.js monta a home, e ela
+  // só começaria quando a camada já estivesse sumindo. Se o aperto não vira clique (soltou fora, arrastou, toque longo), ela volta.
+  function sair(sim, e) { if (abertura) abertura.sair(sim, e); }
   document.addEventListener('pointerdown', function (e) {
-    if (e.button === 0 && e.isPrimary && btn.contains(e.target) && btn.onclick && !state.enterAccepted) sair();
+    if (e.button === 0 && e.isPrimary && btn.contains(e.target) && btn.onclick && !state.enterAccepted) sair(true, e);
   }, true);
   var desistir = function () { setTimeout(function () { if (!state.enterAccepted) sair(false); }, 60); };
   ['pointerup', 'pointercancel', 'contextmenu'].forEach(function (tipo) { document.addEventListener(tipo, desistir, true); });
@@ -200,7 +197,7 @@
       }
       return;
     }
-    if (state.runtimeDead && now - started >= ENTER_MS) return showFallbackEnter('runtime did not start');
+    if (state.runtimeDead && (abertura && ENTER_MS > 3500 ? abertura.entrou || now - started >= ENTER_AFTER_APP_MS : now - started >= ENTER_MS)) return showFallbackEnter('runtime did not start');
     if (appLoadedAt !== null && now - appLoadedAt >= ENTER_AFTER_APP_MS) return showFallbackEnter('no handler after app.js');
     if (appLoadedAt === null && now - started >= ENTER_LIMIT_MS) showFallbackEnter('app.js not loaded in time');
   }
@@ -214,6 +211,7 @@
     if (document.hidden || wasHidden) {
       // timers and frames are throttled in a hidden tab; the first tick back only restarts the clocks
       wasHidden = document.hidden;
+      started = now;
       if (appLoadedAt !== null) appLoadedAt = now;
       if (state.enterAcceptedAt) state.enterAcceptedAt = now;
       if (closedAt !== null) closedAt = now;

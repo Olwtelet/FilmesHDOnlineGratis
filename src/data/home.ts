@@ -15,6 +15,8 @@ export const PRELOADER = {
   /** as linhas de SITE.name: duas em tela larga, três no celular em pé */
   nome: ['Filmes HD', 'Online', 'Grátis'],
   enterLabel: 'ENTRAR',
+  /** toca a abertura de novo, agora com o som, que o navegador só libera depois de um gesto */
+  reverLabel: 'Rever com som',
 };
 
 export const TUTORIAL = {

@@ -13,6 +13,7 @@ import path from 'node:path';
 import { spawn, execSync } from 'node:child_process';
 import { chromium } from 'playwright';
 import sharp from 'sharp';
+import { ENTER, LER_ABERTURA, SONDA_ABERTURA, ordemCerta } from '../lib/abertura.mjs';
 
 const arg = (n, d) => (process.argv.find((a) => a.startsWith(`--${n}=`)) || `--${n}=${d}`).split('=').slice(1).join('=');
 const URL_BASE = arg('url', 'http://localhost:4322').replace(/\/$/, '');
@@ -42,57 +43,6 @@ const mediana = (a) => {
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 };
 
-// A ordem da abertura, lida uma vez na hora do ENTER, das próprias animações CSS: nada de ler estilo a cada quadro durante a carga.
-// pintura: primeiro quadro do documento; sinal: o traço ou a primeira faixa da carta começa; captura: a carta começa a se
-// comprimir no traço; nome: o nome começa a abrir; parado: a última animação do traço, das faixas, da captura e do nome terminou.
-// Também: quantas cópias do nome estão à vista, se a faixa do topo espera, e se a fonte do nome já estava pronta quando ele
-// começou a aparecer (a SONDA anota) ou se a abertura ficou na reserva. Com movimento reduzido não há sinal nem captura.
-const LER_ORDEM = () => {
-  const pintura = performance.getEntriesByType('paint').find((e) => e.name === 'first-paint')?.startTime ?? null;
-  const de = (fn) => document.getAnimations().filter((a) => a.animationName && a.startTime !== null && fn(a)).map((a) => ({ nome: a.animationName, ini: a.startTime + a.effect.getTiming().delay, fim: a.startTime + a.effect.getComputedTiming().endTime }));
-  const em = (sel) => (a) => !!a.effect.target?.matches?.(sel) && !a.effect.pseudoElement;
-  const sinal = de(em('.ab-linha, .ab-fatia'));
-  const captura = de((a) => a.animationName === 'ab-captura')[0] || null;
-  const nome = de((a) => em('.ab-nome')(a) && a.animationName !== 'ab-reserva' && a.animationName !== 'ab-fecha');
-  const tudo = de((a) => em('.ab-linha, .ab-fatia, .ab-sinal, .ab-nome, .ab-canal')(a) && a.animationName !== 'ab-reserva' && a.animationName !== 'ab-fecha');
-  const faixa = de(em('.ab-faixa'))[0] || null;
-  const topo = de((a) => a.effect.pseudoElement === '::before' && a.animationName === 'ab-vem')[0] || null;
-  const raiz = document.documentElement.classList;
-  const r = (x) => (x == null ? null : Math.round(x));
-  const relogio = document.querySelector('.ab-nome')?.getAnimations?.().find((a) => a.animationName !== 'ab-reserva');
-  return {
-    pintura: r(pintura),
-    inicio: relogio && relogio.startTime !== null ? r(relogio.startTime) : null,
-    sinal: sinal.length ? r(Math.min(...sinal.map((x) => x.ini))) : null,
-    captura: r(captura?.ini),
-    nome: nome.length ? r(Math.min(...nome.map((x) => x.ini))) : null,
-    parado: tudo.length ? r(Math.max(...tudo.map((x) => x.fim))) : null,
-    faixa: r(faixa?.ini),
-    topo: r(topo?.ini),
-    ativa: raiz.contains('abertura-ativa'),
-    copias: [...document.querySelectorAll('.ab-canal')].filter((e) => getComputedStyle(e).display !== 'none').length,
-    reserva: raiz.contains('abertura-reserva'),
-    fonte: window.__m?.fonteNoNome ?? null,
-  };
-};
-// Preto por pelo menos 400 ms depois do primeiro quadro, faixa do topo inclusive. O sinal começa antes da captura, e o nome só
-// abre na captura, nunca antes; com movimento reduzido não há sinal nem captura. O nome fica parado pelo menos 1 s antes do ENTER.
-// A faixa da abertura acende com o sinal (com o nome, no movimento reduzido); a da página, só depois de tudo parar. Duas cópias do
-// nome à vista (uma no movimento reduzido), e a fonte pronta quando o nome apareceu, ou a abertura na reserva.
-function ordemCerta(o, enter, calmo = false) {
-  if (!o || o.pintura === null || o.nome === null || o.parado === null) return { ok: false, texto: JSON.stringify(o) };
-  const primeiro = Math.min(o.nome, o.sinal ?? Infinity, o.faixa ?? Infinity);
-  const preto = primeiro - o.pintura;
-  const historia = calmo ? o.sinal === null && o.captura === null : o.sinal !== null && o.captura !== null && o.sinal < o.captura && o.nome >= o.captura && o.nome <= o.captura + 600;
-  const folga = enter - o.parado;
-  const faixas = o.faixa !== null && (calmo ? Math.abs(o.faixa - o.nome) <= 60 : o.faixa >= o.sinal - 20 && o.faixa < o.captura) && o.topo !== null && o.topo >= o.parado - 100;
-  const copias = o.ativa && faixas && o.copias === (calmo ? 1 : 2);
-  const fonte = o.reserva || o.fonte === true;
-  const ok = preto >= 400 && historia && folga >= 1000 && copias && fonte;
-  const d = (x) => (x === null ? '-' : x - o.pintura);
-  return { ok, preto, folga, texto: `preto ${preto} ms, sinal ${d(o.sinal)}, captura ${d(o.captura)}, nome ${d(o.nome)}, parado ${d(o.parado)}, ENTER ${Math.round(enter - o.pintura)} ms depois do primeiro quadro; ${o.copias} cópias, faixa ${d(o.faixa)}, topo ${o.topo === null ? 'sem espera' : d(o.topo)}; fonte ${o.reserva ? 'na reserva' : o.fonte === true ? 'pronta' : o.fonte === false ? 'atrasada e sem reserva' : 'sem registro'}` };
-}
-
 async function emularCelular(cdp) {
   await cdp.send('Emulation.setUserAgentOverride', { userAgent: UA_CELULAR }).catch(() => {});
   await cdp.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true }).catch(() => {});
@@ -100,9 +50,7 @@ async function emularCelular(cdp) {
 }
 const SONDA = () => {
   if (window.__m) return;
-  const m = (window.__m = { enter: null, clique: null, home: null, animou: false, quadros: 0, erros: [], longa: 0, fonteNoNome: null });
-  // no instante em que o nome começa a aparecer, a fonte dele já tinha chegado? Se não, local-preloader.js precisa fixar a reserva
-  document.addEventListener('animationstart', (e) => { if (e.animationName !== 'ab-reserva' && e.target.classList?.contains('ab-nome') && m.fonteNoNome == null) m.fonteNoNome = document.fonts.check('800 100px "Sinal Abertura"'); }, true);
+  const m = (window.__m = { enter: null, clique: null, home: null, animou: false, quadros: 0, erros: [], longa: 0 });
   try {
     new PerformanceObserver((l) => { for (const e of l.getEntries()) m.longa = Math.max(m.longa, Math.round(e.duration)); }).observe({ type: 'longtask', buffered: true });
   } catch {}
@@ -112,7 +60,7 @@ const SONDA = () => {
   const olhar = () => {
     m.quadros++;
     const ab = document.querySelector('.abertura');
-    if (ab && ab.getClientRects().length > 0 && ab.getAnimations({ subtree: true }).some((a) => a.playState === 'running')) m.animou = true;
+    if (window.__abertura?.marcas.inicio || (ab && ab.getClientRects().length > 0 && ab.getAnimations({ subtree: true }).some((a) => a.playState === 'running'))) m.animou = true;
     const btn = document.querySelector('[data-preloader="btn"]');
     if (m.enter === null && btn && getComputedStyle(btn).visibility === 'visible') m.enter = performance.now();
     const taxi = document.querySelector('[data-taxi]');
@@ -136,6 +84,7 @@ async function abrirNavegador(tipo, perfil, largura) {
   const navegador = await chromium.connectOverCDP(`http://127.0.0.1:${porta}`);
   const ctx = navegador.contexts()[0];
   await ctx.addInitScript(SONDA);
+  await ctx.addInitScript(SONDA_ABERTURA);
   const page = ctx.pages()[0] || (await ctx.newPage());
   return { filho, navegador, ctx, page };
 }
@@ -147,6 +96,16 @@ async function fechar({ filho, navegador }, perfil) {
   try { fs.rmSync(perfil, { recursive: true, force: true }); } catch {}
 }
 
+// Um perfil recém-criado passa os primeiros 10 s ou mais parando a tela inteira em saltos de até 1,5 s, com qualquer página, até uma
+// vazia, e até a janela de outro navegador ao lado. A visita só começa depois de 3 s seguidos sem salto; o cache do site segue vazio.
+const esperarCalma = (page) => page.evaluate(() => new Promise((ok) => {
+  const t0 = performance.now(); let antes = 0, desde = 0, saltos = 0;
+  requestAnimationFrame(function ver(t) {
+    if (antes && t - antes > 50) { saltos++; desde = t; }
+    desde = desde || t; antes = t;
+    if (t - desde > 3000 || t - t0 > 40000) ok({ espera: Math.round(t - t0), saltos }); else requestAnimationFrame(ver);
+  });
+}));
 async function visita(page, cdp, rotulo, comFoto) {
   const r = { rotulo, midia: [], console: [] };
   const aoConsole = (m) => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) r.console.push(m.text().slice(0, 200)); };
@@ -170,7 +129,7 @@ async function visita(page, cdp, rotulo, comFoto) {
   }
   await page.waitForFunction(() => { const b = document.querySelector('[data-preloader="btn"]'); return window.__m && window.__m.enter !== null && b && b.onclick && +getComputedStyle(b).opacity > 0.5; }, null, { timeout: 60000 });
   if (comFoto) await page.screenshot({ path: path.join(SAIDA, `${rotulo}-enter.jpg`), type: 'jpeg', quality: 70 }).catch(() => {});
-  r.ordem = await page.evaluate(LER_ORDEM).catch(() => null);
+  r.ordem = await page.evaluate(LER_ABERTURA).catch(() => null);
   const pintado = await page.evaluate(() => performance.timeOrigin + (performance.getEntriesByType('paint').find((e) => e.name === 'first-paint')?.startTime ?? 0));
   r.ambiente = await page.evaluate(() => ({ largura: innerWidth, calmo: matchMedia('(prefers-reduced-motion: reduce)').matches }));
   await cdp.send('Page.stopScreencast').catch(() => {});
@@ -181,7 +140,8 @@ async function visita(page, cdp, rotulo, comFoto) {
   const aceso = luz.findIndex((v) => v > 12);
   r.escuro = aceso > 0 ? Math.round(doc[aceso].t * 1000 - pintado) : aceso === 0 ? 0 : null;
   if (comFoto && doc.length > 8) {
-    const alvos = [0, 600, 1050, 1400, 1800, 2300, 2800, 3200, 3400, 3550, 3750, 4100, 4600, 5300, 99999]; // o último: o quadro do ENTER
+    const desde = MODO === 'calmo' ? 0 : r.ordem?.marcas.inicio - r.ordem?.pintura || 0;
+    const alvos = [0, 900, 1500, 2200, 2900, 3600, 4300, 5000, 5600, 6000, 6500, 6900, 7200, 7600, 99999].map((ms) => ms + desde); // o último: o quadro do ENTER
     const idx = alvos.map((ms) => doc.reduce((m, q, i) => (Math.abs(q.t * 1000 - pintado - ms) < Math.abs(doc[m].t * 1000 - pintado - ms) ? i : m), 0));
     const blocos = await Promise.all(idx.map(async (i, k) => {
       const legenda = Buffer.from(`<svg width="240" height="22"><rect width="100%" height="100%" fill="#222"/><text x="6" y="16" font-family="monospace" font-size="14" fill="#fff">${Math.round(doc[i].t * 1000 - pintado)} ms</text></svg>`);
@@ -193,11 +153,14 @@ async function visita(page, cdp, rotulo, comFoto) {
   const antes = await page.evaluate(() => ({ quadros: window.__m.quadros, t: performance.now() }));
   await page.click('[data-preloader="btn"]');
   await page.waitForFunction(() => window.__m.home !== null, null, { timeout: 60000 });
+  // a luz da saída acaba e a página fica sem nada da abertura; os quadros da cena, medidos no worker, vêm com a última mensagem
+  r.luz = MODO === 'calmo' ? null : await page.waitForFunction(() => window.__abertura.marcas.fim, null, { timeout: 15000 }).then(async (h) => (await h.jsonValue()) - (await page.evaluate(() => window.__m.clique)), () => null);
+  r.cena = await page.evaluate(() => window.__abertura.medidas).catch(() => null);
   const m1 = await page.evaluate(() => ({ ...window.__m }));
   r.enter = m1.enter;
   r.home = m1.home - m1.clique;
   r.animou = m1.animou;
-  r.fps = Math.round(((m1.quadros - antes.quadros) * 1000) / (m1.home - antes.t));
+  r.fps = Math.round(((m1.quadros - antes.quadros) * 1000) / (m1.home - antes.t || 1));
   r.longa = m1.longa;
   // tutorial: o vídeo começa 2 s depois do ENTER, e abaixo de 992 px não existe
   if (MODO === 'celular') {
@@ -253,9 +216,15 @@ function julgar(r) {
     return;
   }
   confere(`${nome}: abertura anima`, r.animou);
-  const o = ordemCerta(r.ordem, r.enter, MODO === 'calmo');
-  confere(`${nome}: preto, sinal, nome e ENTER, nessa ordem`, o.ok, o.texto);
+  const o = ordemCerta(r.ordem, r.enter, MODO === 'calmo' ? 'calma' : 'gl');
+  confere(`${nome}: a ordem da abertura`, o.ok, o.texto);
   confere(`${nome}: começa preto, pelos quadros`, r.escuro !== null && r.escuro >= 400, `${r.escuro} ms do primeiro quadro pintado até o primeiro com luz`);
+  if (r.cena) {
+    // só até o ENTRAR: depois dele a cena desce de propósito para 30 quadros por segundo
+    let ate = 0; const q = r.cena.intervalos.filter((x) => (ate += x) <= ENTER.gl).sort((a, b) => a - b), saltos = q.filter((x) => x > 50).length;
+    confere(`${nome}: a cena corre lisa`, q.length > 300 && q[Math.floor(q.length * 0.95)] <= 34 && saltos <= 3, `nível ${r.cena.nivel}, ${q.length} quadros, mediana ${q[q.length >> 1]} ms, p95 ${q[Math.floor(q.length * 0.95)]} ms, ${saltos} acima de 50 ms`);
+  }
+  if (MODO !== 'calmo') confere(`${nome}: a luz da saída acaba`, r.luz !== null && r.luz <= 3500, `${r.luz === null ? '-' : Math.round(r.luz)} ms depois do clique`);
   if (MODO === 'celular') confere(`${nome}: emulação de celular valeu`, r.ambiente?.largura === 390, JSON.stringify(r.ambiente));
   if (MODO === 'calmo') confere(`${nome}: movimento reduzido valeu`, r.ambiente?.calmo === true, JSON.stringify(r.ambiente));
   confere(`${nome}: home abre`, r.home > 0, `ENTER ${r.enter.toFixed(0)} ms, home ${r.home.toFixed(0)} ms depois do clique, ${r.fps} q/s, tarefa longa ${r.longa} ms`);
@@ -279,7 +248,8 @@ for (const tipo of NAVEGADORES) {
         await cdp.send('Media.enable').catch(() => {});
         // o Playwright termina de preparar a página depois de conectar e, no Brave, desfazia a emulação feita antes disso
         await n.page.evaluate(() => 1);
-        await dormir(300);
+        const calma = await esperarCalma(n.page);
+        console.log(`info  ${tipo}-${largura}-${i}: perfil novo calmo em ${calma.espera} ms, ${calma.saltos} saltos antes do site`);
         if (MODO === 'celular') await emularCelular(cdp);
         if (MODO === 'calmo') await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
         const limpa = await visita(n.page, cdp, `${tipo}-${largura}-${i}-limpa`, i === 0);

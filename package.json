@@ -9,6 +9,7 @@
     "start": "astro build && node tools/serve.mjs 4322",
     "imagens": "node tools/imagens-sessoes.mjs",
     "marca": "node tools/marca.mjs",
+    "abertura": "node tools/gerar-abertura.mjs",
     "og": "node tools/gerar-og.mjs",
     "textos": "node tools/checar-textos.mjs",
     "tutorial": "node tools/gravar-tutorial.mjs"

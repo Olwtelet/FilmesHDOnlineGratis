@@ -58,17 +58,64 @@ Outros tokens: `--faixa-smpte` e `--faixa-altura` (a faixa de 7 barras), `--scan
 
 ## Tratamentos
 
-- **Barras:** só em quatro lugares. Faixa de 3 px no topo de todas as páginas, faixa de separação no rodapé, a carta de ajuste da abertura e a microbarra de 22 px do cursor.
+- **Barras:** só em três lugares: a faixa de 3 px no topo de todas as páginas, a faixa de separação no rodapé e a microbarra de 22 px do cursor. Na abertura elas não são desenhadas: as sete cores nascem da soma das três luzes.
 - **Cursor:** uma mira de calibração em `local-cursor.js` e no bloco 8c de `tema-sinal.css`, com anel, ponto central e a microbarra. O ponto fica exatamente sob o mouse, e o anel o segue com um pequeno atraso. Muda para link, arrasto, play e setas. Com toque, movimento reduzido, contraste alto e cores forçadas, volta o cursor do sistema.
 - **Monitor:** scanlines a 4%, vinheta leve e um ruído estático quase invisível, num único pseudoelemento fixo do `body`, sem animação e sem `mix-blend-mode`. Essa camada fica sobre tudo, inclusive os filmes, que não recebem nenhum outro filtro. A força está em `--scan-alfa`, `--vinheta-alfa` e no `slope` de `--ruido`.
 - **Títulos grandes:** um desvio de cor de 0,012 em nas bordas, como no site de referência.
-- **Abertura:** "o sinal encontra o cinema", sem vídeo desde a Fase 2. O `<video>` da abertura fica vazio porque o `app.js` exige o elemento. Começa em preto total, inclusive a faixa do topo; um traço fino de sincronismo cresce na altura do nome. A carta SMPTE chega em seis faixas, cada uma uma camada do tamanho dela, deslocadas de lado e fora de fase, que se acertam em duas correções de horizontal. Na captura, a carta se comprime no traço e o nome abre dele, com as letras recortadas nas barras (`background-clip: text` com `--faixa-smpte`); depois uma cópia branca cobre as cores e o nome repousa branco sobre preto até o ENTER, que vem do timer do `app.js` (5,8 s depois do primeiro quadro da abertura, ou 3,5 s com movimento reduzido). Ao apertar ENTRAR, o nome se comprime numa linha. Os tempos ficam nas variáveis `--linha0`, `--sinal0`, `--captura`, `--nome0` e `--branco0` de `.abertura`; a faixa do topo da página espera fixos 6,4 s (3,3 s com movimento reduzido), porque corre noutro relógio, e uma cópia dentro da abertura acende com a carta.
+- **Abertura:** "Convergência", uma cena em WebGL2 com som opcional. Está na seção [Abertura](#abertura).
 - **Favicon:** a forma da máscara, com transparência e um halo de 1 px no tom contrário. Pelo SVG, branca com o sistema no escuro e quase preta no claro; o halo contorna a forma quando a guia e a página discordam do tema.
 - **Sons:** quatro efeitos curtos, sintetizados por `tools/gerar-sons.mjs` e tocados por `local-som.js`, só em computador com mouse. O realce do botão de ação é um estalo de seletor com o tom de 1 kHz da carta de teste. O clique é uma sintonia que trava numa quinta (1 kHz e 1,5 kHz). Abrir o menu é o sinal entrando: um baque grave, uma subida de 440 a 880 Hz e um chiado baixo pulsando a 24 Hz, como o obturador de um projetor. Fechar é o mesmo gesto descendo, com o filtro fechando. Não há grave abaixo de 70 Hz nem chiado acima de 9 kHz. O botão COM SOM / SEM SOM fica no rodapé do menu principal, ao lado do copyright (bloco 7f).
 - **Ingressos:** silhueta, furos e tracejado preservados, em cinza escuro em vez de creme. O hover usa as cores de função.
 - **Timecode e canal:** o tempo do player e os números do menu (01, 02, 03) passaram para a letra mono. Não há timecode correndo nem marca de canal fixa.
 - **Ritmo dos estudos de caso:** o corte entre o antigo papel e as seções pretas virou um fio neutro de 1 px, em `box-shadow`, sem ocupar espaço.
 - **Impressão:** o bloco 9 tira as marcas de monitor e troca os tokens por tinta sobre papel.
+
+## Abertura
+
+**A ideia.** Um projetor de três tubos forma a imagem somando vermelho, verde e azul, e as sete cores da carta SMPTE são exatamente as sete somas possíveis dessas luzes. Na abertura, o nome do site é um recorte numa parede preta, com as três lâmpadas atrás. Enquanto elas não convergem, o que se vê é o tema; quando convergem, o que se lê é o nome.
+
+| Segundo | O que acontece | Constante em `TEMPOS` |
+|---|---|---|
+| 0 | Preto total, inclusive a faixa do topo | |
+| 0,45 | A lâmpada vermelha acende atrás de letras gigantes; a luz atravessa a névoa e desenha o nome invertido no chão | `vermelha` |
+| 1,6 e 2,7 | Verde e azul. Onde as luzes se cruzam no chão aparecem amarelo, ciano, magenta e branco | `verde`, `azul` |
+| 5,0 | A câmera já recuou e as letras do chão se leem; a luz quase some | `folego` |
+| 5,9 | O nome acende fraco, com as cores fora de lugar e sem o acento: GRATIS | `quase` |
+| 6,25 | As três cores se juntam no branco, e a luz recua até quase nada | `fecha` |
+| 6,75 | No escuro, só o acento do Á se abre | `acento` |
+| 7,02 a 7,3 | A luz sai do acento e corre pelas letras, pela névoa e pelo chão até a última letra; aí o quadro estoura, uma vez só | `trava` |
+| 7,3 a 9,5 | A lâmpada desce até ficar atrás do acento, e as cores voltam aos feixes | |
+| 8,2 | ENTRAR, a faixa do topo e "Rever com som" | `enter` |
+
+No clique, a câmera mergulha pelo acento, a luz toma a tela, esfria como um filamento (branco, âmbar, brasa) e os filmes da home surgem de dentro dela. A home é montada por baixo desde 0,28 s depois do clique, escondida pela própria luz.
+
+**Arquivos**
+
+| Arquivo | O que faz |
+|---|---|
+| `src/pages/index.astro` | O script do `head` cria o worker e o canvas antes de tudo: a máscara baixa e a cena compila enquanto a página carrega. |
+| `public/assets/js/local-abertura-cena.js` | A cena, num worker com `OffscreenCanvas`: shaders, roteiro (`TEMPOS`, `FORMATOS`), níveis de qualidade e o laço de quadros. A tarefa longa do `app.js` não a segura. |
+| `public/assets/js/local-abertura.js` | Na página: escolhe o modo, mostra o ENTRAR, trata pular, rever, a saída e as falhas. Expõe `window.__abertura`. |
+| `public/assets/js/local-abertura-som.js` | O som, sintetizado na hora em Web Audio. Só é baixado depois de um gesto. Os tempos em `T` precisam ser iguais aos de `TEMPOS`. |
+| `public/assets/css/tema-sinal.css`, bloco 7 | O lugar do canvas, o ENTRAR e as versões do nome em HTML. |
+| `tools/gerar-abertura.mjs` (`npm run abertura`) | Gera as duas máscaras do nome a partir da fonte e mede os quatro cantos do acento, por onde a câmera entra. Falha se `FORMATOS` estiver diferente e imprime os números do cartaz em CSS. |
+
+**Modos**, escolhidos por `local-abertura.js` e escritos em classes do `html`:
+
+- `gl`: a cena. O worker mede quanto custa um quadro pesado, com a tela ainda preta, e escolhe entre cinco níveis (resolução, passos da névoa, grãos de poeira). Durante a abertura só desce de nível se os quadros atrasarem **e** a medição confirmar que a placa é a causa.
+- `css`: sem worker, sem WebGL2, sem placa de vídeo, sem a máscara ou com uma placa lenta demais. Três cópias do nome, vermelha, verde e azul, chegam de longe e se somam no branco. Dura 5 s.
+- `calma`: movimento reduzido ou cores forçadas. O nome branco aparece devagar, parado, e o ENTRAR vem aos 3,5 s.
+- `vista`: volta dentro de 1 h. Nada toca.
+- Sem nenhum script, o CSS acende o nome branco sozinho aos 4,5 s. Se o controle chegar depois disso, a tela fica como está e o ENTRAR vem em seguida.
+
+**Gestos.** Uma tecla, um clique ou um toque antes do ENTRAR leva ao instante do acento, sem entrar no site. Volume, mídia, Tab e atalhos não contam. "Rever com som" toca tudo do começo. O som segue as regras de `local-som.js`: nada antes de um gesto, nada no toque (a não ser que a pessoa peça o som) e nada com SEM SOM.
+
+**Limites que valem para qualquer mudança**
+
+- Um clarão só, na trava. O roteiro não pode ter mais de três por segundo.
+- Seis segundos depois do ENTRAR a câmera e a luz começam a frear, e aos quatorze o canvas para de desenhar.
+- Mudou um tempo em `TEMPOS`: acerte `T` no som e `ENTER_MS` em `local-preloader.js`. Os testes leem os tempos da própria cena. Mudou o nome, a fonte ou o vão entre as linhas: rode `npm run abertura`.
+- O formato em pé (largura menor que 0,8 da altura) tem máscara e câmera próprias: três linhas da mesma largura, como um cartaz.
 
 ## Tipografia
 

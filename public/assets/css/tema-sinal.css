@@ -366,92 +366,95 @@ body::after { /* scanlines e vinheta de monitor */
   content: ""; position: absolute; inset: 0 0 auto; height: var(--faixa-altura); background: var(--faixa-smpte); pointer-events: none;
 }
 
-/* 7. Abertura: "o sinal encontra o cinema". Em quatro tempos, contados do primeiro quadro da abertura:
-      1. Expectativa: preto, e aos .7 s um traço fino de sincronismo cresce do centro, na altura do nome.
-      2. Formação: a 1,15 s a carta SMPTE chega em seis faixas fora de fase, cada uma deslocada de lado, e se acerta em duas
-         correções de horizontal, como um monitor travando o sincronismo. A luz só sobe, sem piscar.
-      3. Captura: o sinal fica formado por um instante e, aos 3,15 s, cai. A carta se comprime no traço e, quando chega nele,
-         aos 3,55 s, o nome abre do traço na vertical, recortado nas próprias barras; trava de lado e, aos 4 s, as cores escorrem
-         para o branco sobre preto.
-      4. Repouso: o nome fica parado desde 4,5 s; o ENTER vem do timer do app.js, 5,8 s depois de ele rodar (tools/patch-bundle.mjs).
-      Ao apertar ENTRAR, o nome se comprime de volta numa linha enquanto a camada some, sem atrasar a home (local-preloader.js).
-      Só transform, translate, scale e opacity, no compositor: nada para na tarefa longa do app.js, e nada roda depois de 4,5 s. */
+/* 7. Abertura, "Convergência" (docs/TEMA.md). A cena é um canvas em WebGL2: quem desenha é local-abertura-cena.js, num worker, e
+      quem decide o modo é local-abertura.js, pelas classes do html. Aqui ficam o lugar do canvas, o "rever com som" e as versões do
+      nome em HTML:
+        abertura-css    a reserva: três cópias do nome, vermelha, verde e azul, chegam de longe e se somam no branco. Dura 5 s;
+        sem classe      nada carregou: o nome branco aparece sozinho aos 4,5 s;
+        movimento reduzido ou cores forçadas: só o nome branco, aparecendo devagar aos ,75 s.
+      Só transform, translate, scale e opacity, no compositor: nada para na tarefa longa do app.js. */
 @font-face { /* a mesma Archivo do Sinal Display, mas invisível até chegar: o nome nunca aparece numa fonte e troca para outra */
   font-family: 'Sinal Abertura';
   src: url('/assets/fonts/tema/archivo-latin-wdth-normal.woff2') format('woff2');
-  font-weight: 800; font-stretch: 77%; font-style: normal; font-display: block;
+  font-weight: 650 800; font-stretch: 77%; font-style: normal; font-display: block;
 }
 .preloader-w { background-color: #000; }
 .preloader-w .preloader-video { display: none; } /* vazio, só porque o app.js exige o elemento */
 .preloader-cont { z-index: 1; }
-.abertura-vista .abertura { display: none; }
-.abertura { position: absolute; inset: 0; overflow: hidden; contain: strict;
-  --linha0: .7s; --sinal0: 1.15s; --captura: 3.15s; --nome0: 3.55s; --branco0: 4s;
-  --eixo: calc(50% - 6svh); } /* a altura do centro do nome, que fica 12svh acima do pé da tela */
-/* 1. o traço de sincronismo, que também é o eixo da captura */
-.ab-linha { position: absolute; left: 0; right: 0; top: var(--eixo); height: 2px; margin-top: -1px;
-  background: linear-gradient(90deg, transparent, #fff 18% 82%, transparent);
-  animation: ab-linha 3.15s linear var(--linha0) both; }
-/* 2. a carta em seis faixas: cada faixa recorta a carta inteira na sua altura, e só ela vira camada */
-.ab-sinal { position: absolute; inset: 0; transform-origin: 50% var(--eixo); animation: ab-captura .5s cubic-bezier(.55,0,.85,.35) var(--captura) both; }
-.ab-fatia { position: absolute; left: 0; right: 0; top: calc(var(--y) * 1%); height: calc(var(--h) * 1%); overflow: hidden; }
-.ab-fatia > .ab-carta { top: calc(var(--y) / var(--h) * -100%); height: calc(100 / var(--h) * 100%); bottom: auto; }
-.ab-fatia.f1 { --y: 0; --h: 14; animation: ab-fase-1 1.45s linear var(--sinal0) both; }
-.ab-fatia.f2 { --y: 14; --h: 20; animation: ab-fase-2 1.45s linear calc(var(--sinal0) + .2s) both; }
-.ab-fatia.f3 { --y: 34; --h: 18; animation: ab-fase-3 1.45s linear calc(var(--sinal0) + .05s) both; }
-.ab-fatia.f4 { --y: 52; --h: 15; animation: ab-fase-4 1.45s linear calc(var(--sinal0) + .3s) both; }
-.ab-fatia.f5 { --y: 67; --h: 8; animation: ab-fase-5 1.45s linear calc(var(--sinal0) + .13s) both; }
-.ab-fatia.f6 { --y: 75; --h: 25; animation: ab-fase-6 1.45s linear calc(var(--sinal0) + .25s) both; }
-.ab-carta { position: absolute; inset: 0; background-repeat: no-repeat;
-  background-image: var(--faixa-smpte),
-    linear-gradient(90deg, var(--smpte-azul) 0 14.2857%, #131313 0 28.5714%, var(--smpte-magenta) 0 42.8571%, #131313 0 57.1428%, var(--smpte-ciano) 0 71.4285%, #131313 0 85.7142%, var(--smpte-cinza) 0 100%),
-    linear-gradient(90deg, #00214c 0 17.86%, #fff 0 35.71%, #32006a 0 53.57%, #131313 0 71.43%, #090909 0 76.2%, #131313 0 80.95%, #1d1d1d 0 85.7%, #131313 0 100%);
-  background-size: 100% 67%, 100% 8%, 100% 25%;
-  background-position: 0 0, 0 72.83%, 0 100%; }
-/* 3. o nome: abre do traço, recortado nas barras, e fixa em branco. O bloco fica um pouco acima do centro, para o ENTRAR. */
-.ab-nome { position: absolute; inset: 0 0 12svh; opacity: 1;
-  font-family: 'Sinal Abertura', 'Sinal Reserva', Arial, sans-serif; font-size: min(12vw, 26svh); line-height: 1; letter-spacing: 0; font-kerning: none; text-transform: uppercase; /* sem aperto: com ele, o R e o Á de GRÁTIS se tocam */
-  animation: ab-abre .55s cubic-bezier(.2,.8,.2,1) var(--nome0) both; }
+.abertura-vista .abertura, .abertura-vista .ab-cena { display: none; }
+/* o canvas, logo abaixo da camada: quando o app.js a remove, a luz da saída continua cobrindo a home */
+.ab-cena { position: fixed; inset: 0; z-index: 99999998; pointer-events: none; }
+.ab-cena canvas { display: block; width: 100%; height: 100%; }
+.abertura-gl .ab-cena { background: #000; }
+.abertura-gl .preloader-w { background-color: transparent; }
+.abertura-gl .abertura { display: none; }
+.abertura-gl body::after { opacity: 0; } /* a cena tem o próprio grão e a própria vinheta */
+/* A faixa de barras do topo fecha a história: as sete cores viram branco, e ela acende com o ENTRAR. Sem o script, aos 7 s. */
+html.abertura-ativa body::before { animation: ab-vem .8s linear 7s both; }
+html.abertura-gl:not(.abertura-pronta) body::before, html.abertura-css:not(.abertura-pronta) body::before { animation: none; opacity: 0; } /* com o modo decidido, quem manda é o ENTRAR, e não o relógio do CSS */
+html.abertura-ativa.abertura-pronta body::before { animation: ab-acende .8s linear both; }
+/* O ENTRAR é o único gesto da tela: o bilhete cheio, da cor da luz, e maior que os outros do site */
+@media (forced-colors: none) { /* com cores forçadas, o bilhete vazado do site: a seta segue a cor do sistema, e o preenchimento não */
+  .abertura-ativa .preloader-btn-w .explore-btn-w.desktop { color: var(--sinal-preto); }
+  .abertura-ativa .preloader-btn-w .explore-btn-w.desktop [data-explore="bg"] { fill: var(--sinal-texto); stroke: var(--sinal-texto); }
+  .abertura-ativa .preloader-btn-w .explore-btn-w.desktop [data-explore="line"] { stroke: var(--sinal-preto); }
+}
+@media (hover: hover) { .abertura-ativa .preloader-btn-w .explore-btn-w.desktop:hover [data-explore="bg"] { fill: var(--cor-ativo-fundo); stroke: var(--cor-ativo-fundo); } }
+@media (min-width: 768px) {
+  /* o site só troca as variantes em 991 px, e a .mobile não tem hover nem foco para o tablet e para meia janela */
+  .preloader-btn-w .explore-btn-w.desktop { display: flex; } .preloader-btn-w .explore-btn-w.mobile { display: none; }
+  .abertura-ativa .preloader-cont { padding-bottom: 13svh; } .abertura-ativa .preloader-btn-w { scale: 1.25; transform-origin: 50% 100%; }
+}
+/* foco: por dentro, porque o .preloader-btn-w recorta o que passa da borda, e do tamanho do bilhete (142x44), que é mais estreito que o botão */
+.preloader-btn-w .explore-btn-w:focus-visible { outline: none; }
+.preloader-btn-w .explore-btn-w:focus-visible::after { content: ""; position: absolute; z-index: 1; top: 6px; bottom: 6px; left: 50%; width: 128px; margin-left: -64px; border: 2px solid var(--sinal-preto); pointer-events: none; }
+/* Rever com som: num canto, em voz baixa, só depois do ENTRAR e só quando há cena para rever */
+.ab-rever { position: absolute; right: 12px; bottom: 14px; padding: 10px 12px; border: 0; background: rgb(0 0 0 / .78); color: var(--sinal-texto); cursor: pointer;
+  font: 500 12px/1.3 var(--font-rotulo); visibility: hidden; opacity: 0; transition: opacity .6s linear, color .15s linear, visibility 0s .6s; }
+.abertura-gl.abertura-pronta .ab-rever { visibility: visible; opacity: 1; transition: opacity .6s linear .9s, color .15s linear, visibility 0s .9s; }
+.ab-rever:focus-visible { outline: 2px solid var(--cor-ativo); outline-offset: 2px; }
+@media (hover: hover) { .ab-rever:hover { color: var(--cor-ativo); } }
+.preloader-cont { transition: opacity .25s linear; }
+.abertura-revendo .preloader-cont { opacity: 0; pointer-events: none; }
+.abertura-gl.abertura-saindo .preloader-cont, .abertura-gl.abertura-saindo .cursor-sinal-no, .abertura-luz .cursor-sinal-no { display: none; } /* de uma vez: um fade, ou o cursor trocando de forma, faria o navegador compilar shaders e travar o mergulho na primeira visita */
+@media only screen and (max-width: 600px) and (orientation: portrait) { .ab-rever { right: auto; left: 50%; translate: -50% 0; bottom: 4px; white-space: nowrap; } .preloader-cont > .preloader-btn-w { margin-bottom: 34px; } }
+
+/* O nome em HTML. O bloco fica um pouco acima do centro, para o ENTRAR. */
+.abertura { position: absolute; inset: 0; overflow: hidden; contain: strict; }
+.ab-nome { position: absolute; inset: 0 0 12svh; isolation: isolate;
+  font-family: 'Sinal Abertura', 'Sinal Reserva', Arial, sans-serif; font-weight: 800; font-size: min(12vw, 26svh); line-height: 1; letter-spacing: 0; font-kerning: none; text-transform: uppercase;
+  animation: ab-vem .8s ease-out 4.5s both; }
 .abertura-reserva .ab-nome { font-family: 'Sinal Reserva', Arial, sans-serif; } /* a fonte não chegou até o nome aparecer: a reserva fica até o fim, sem troca (script do head em pages/index.astro) */
 .ab-canal { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; white-space: nowrap; }
 .ab-canal > span { display: block; }
-.ab-cor { color: transparent; background: var(--faixa-smpte); -webkit-background-clip: text; background-clip: text; animation: ab-trava .6s cubic-bezier(.2,.7,.25,1) var(--nome0) both; }
-.ab-branco { color: #fff; animation: ab-vem .5s ease-in-out var(--branco0) both; }
-.abertura.ab-saindo .ab-nome { animation: ab-abre .55s cubic-bezier(.2,.8,.2,1) var(--nome0) both, ab-fecha .24s cubic-bezier(.4,0,.2,1) both; } /* começa no aperto do ENTRAR e termina como uma linha, que some com a camada; a entrada continua na lista, para um ENTRAR apertado antes de o nome abrir não o fazer saltar à vista */
+.ab-canal i { font-style: normal; margin-right: .045em; } /* o R e o Á de GRÁTIS quase se tocam */
+.ab-branco { color: #fff; }
+.ab-cor { display: none; mix-blend-mode: screen; }
+.ab-r { color: #f00; --x: -34vw; --y: 9svh; --e: 1.9; }
+.ab-g { color: #0f0; --x: 30vw; --y: 5svh; --e: 1.6; }
+.ab-b { color: #00f; --x: 3vw; --y: -26svh; --e: 1.4; }
+.abertura-css .ab-nome { animation: ab-soma 5s linear both; }
+.abertura-css .ab-cor { display: flex; animation: ab-converge 5s cubic-bezier(.6,0,.18,1) both, ab-vem 1s ease-out both; }
+.abertura-css .ab-r { animation-delay: 0s, .7s; } .abertura-css .ab-g { animation-delay: 0s, 1.4s; } .abertura-css .ab-b { animation-delay: 0s, 2.1s; }
+.abertura-css .ab-branco { display: none; }
+.abertura-css.abertura-fim .ab-nome { animation: ab-vem .4s ease-out both; }
+.abertura-css.abertura-fim .ab-cor { animation: none; }
+.abertura-css.abertura-saindo .ab-nome { animation: ab-mergulha .32s cubic-bezier(.6,0,1,.6) both; } /* a câmera entra pelo nome enquanto a camada some */
 @media only screen and (max-width: 600px) and (orientation: portrait) {
-  .ab-nome { font-size: min(21vw, 13svh); }
+  /* um cartaz: três linhas da mesma largura; as de baixo são maiores e mais leves, para a haste não engrossar. Os números saem de tools/gerar-abertura.mjs */
+  .ab-nome { font-size: min(19.4vw, 14svh); }
   .ab-canal { text-align: center; }
-  .ab-canal span span { display: block; }
+  .ab-canal > span + span { font-size: 1.466em; font-weight: 650; margin-top: -0.104em; }
+  .ab-canal span span { display: block; font-size: 0.984em; margin-top: -0.067em; }
 }
-/* A faixa do topo também espera o sinal. A da página corre noutro relógio, porque o body nasce antes da abertura, então fica
-   escondida até depois do ENTER; uma cópia dentro da abertura acende junto com as primeiras faixas da carta. */
-html.abertura-ativa body::before { animation: ab-vem 0s linear 6.4s both; }
-.ab-faixa { position: absolute; inset: 0 0 auto; height: var(--faixa-altura); background: var(--faixa-smpte); animation: ab-vem .4s linear var(--sinal0) both; }
 @keyframes ab-vem { from { opacity: 0 } to { opacity: 1 } }
-@keyframes ab-linha {
-  0% { opacity: 0; scale: 0 1 } 8% { opacity: .6 } 14% { scale: 1 1 } 25% { opacity: .22 } 78% { opacity: .22 }
-  90% { opacity: .95; scale: 1 1 } 100% { opacity: 0; scale: 1 1 } }
-@keyframes ab-captura { 0% { scale: 1 1; opacity: 1 } 80% { scale: 1 .006; opacity: 1 } 100% { scale: 1 .006; opacity: 0 } }
-/* fase: aparece fora do lugar, segura, corrige uma vez, segura, corrige de novo e assenta */
-@keyframes ab-fase-1 { 0% { opacity: 0; translate: -7vw 0 } 18% { opacity: 1 } 40% { translate: -7vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 52% { translate: 2vw 0 } 78% { translate: 2vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 92%, 100% { opacity: 1; translate: 0 0 } }
-@keyframes ab-fase-2 { 0% { opacity: 0; translate: 12vw 0 } 18% { opacity: 1 } 40% { translate: 12vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 52% { translate: -3vw 0 } 78% { translate: -3vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 92%, 100% { opacity: 1; translate: 0 0 } }
-@keyframes ab-fase-3 { 0% { opacity: 0; translate: -3vw 0 } 18% { opacity: 1 } 40% { translate: -3vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 52% { translate: 1vw 0 } 78% { translate: 1vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 92%, 100% { opacity: 1; translate: 0 0 } }
-@keyframes ab-fase-4 { 0% { opacity: 0; translate: 8vw 0 } 18% { opacity: 1 } 40% { translate: 8vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 52% { translate: -2vw 0 } 78% { translate: -2vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 92%, 100% { opacity: 1; translate: 0 0 } }
-@keyframes ab-fase-5 { 0% { opacity: 0; translate: -14vw 0 } 18% { opacity: 1 } 40% { translate: -14vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 52% { translate: 4vw 0 } 78% { translate: 4vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 92%, 100% { opacity: 1; translate: 0 0 } }
-@keyframes ab-fase-6 { 0% { opacity: 0; translate: 5vw 0 } 18% { opacity: 1 } 40% { translate: 5vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 52% { translate: -1.5vw 0 } 78% { translate: -1.5vw 0; animation-timing-function: cubic-bezier(.3,0,.2,1) } 92%, 100% { opacity: 1; translate: 0 0 } }
-@keyframes ab-abre { 0% { opacity: 0; scale: 1 .02 } 12% { opacity: 1 } 100% { opacity: 1; scale: 1 1 } }
-@keyframes ab-trava { 0% { translate: 1.4vw 0 } 45% { translate: -.35vw 0 } 100% { translate: 0 0 } }
-@keyframes ab-fecha { from { scale: 1 1 } to { scale: 1 .012 } }
-@media (prefers-reduced-motion: reduce) { /* versão curta: o preto, e o nome branco aparecendo devagar aos .75 s; o ENTER volta aos 3,5 s */
-  .ab-sinal, .ab-linha, .ab-cor { display: none; }
-  .ab-nome, .abertura.ab-saindo .ab-nome { animation: ab-vem .8s ease-out .75s both; }
-  .ab-branco { animation: none; }
-  .ab-faixa { animation-duration: .8s; animation-delay: .75s; }
+@keyframes ab-acende { from { opacity: 0 } to { opacity: 1 } } /* igual, com outro nome: a troca recomeça a animação */
+@keyframes ab-soma { 0%, 80% { opacity: .72 } 90%, 100% { opacity: 1 } }
+@keyframes ab-converge { 0%, 12% { translate: var(--x) var(--y); scale: var(--e) } 82% { translate: calc(var(--x) * .02) calc(var(--y) * .02); scale: 1; animation-timing-function: ease-in-out } 90%, 100% { translate: 0 0; scale: 1 } }
+@keyframes ab-mergulha { from { scale: 1; opacity: 1 } to { scale: 2.6; opacity: 0 } }
+@media (prefers-reduced-motion: reduce), (forced-colors: active) { /* versão curta: o preto, e o nome branco aparecendo devagar aos .75 s; o ENTER volta aos 3,5 s */
+  .ab-nome { animation: ab-vem .8s ease-out .75s both; }
   html.abertura-ativa body::before { animation-delay: 3.3s; }
-}
-@media (forced-colors: active) { /* o sistema troca as cores: o recorte nas barras viraria um bloco */
-  .ab-sinal, .ab-linha, .ab-cor { display: none; }
-  .ab-branco { animation: none; }
 }
 
 /* 7b. Fase 2: home, Programação e menu */
@@ -812,7 +815,7 @@ html.trailer-aberto .cursor-sinal-no, .cursor-sinal-no[data-mira="texto"] { disp
 
 /* 9. Impressão: sem as marcas de monitor, e tinta sobre papel, com ou sem os gráficos de fundo */
 @media print {
-  body::before, body::after, .s.footer::before, .abertura { display: none; }
+  body::before, body::after, .s.footer::before, .abertura, .ab-cena { display: none; }
   :root {
     --aberracao: none;
     --sinal-preto: #fff; --sinal-superficie-1: #fff; --sinal-superficie-2: #fff; --sinal-superficie-3: #fff; --sinal-ingresso: #fff; --contato-fundo: #fff;
