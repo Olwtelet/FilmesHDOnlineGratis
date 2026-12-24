@@ -14,7 +14,7 @@
 //   node tools/gerar-sons.mjs --wav     só as matrizes
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { codificar } from './lib/mp3.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const MATRIZES = path.join(ROOT, 'reference/sons');
@@ -147,21 +147,6 @@ function wav(amostras, silencioFinal) {
   for (let i = 0; i < amostras.length; i++) buf.writeInt16LE(Math.round(Math.max(-1, Math.min(1, amostras[i])) * 32767), 44 + i * 2);
   return buf;
 }
-/** quadros MPEG-1 Layer III do arquivo: conta e soma a duração (1152 amostras por quadro) */
-function quadrosMp3(buf) {
-  let i = 0, quadros = 0, taxa = 0;
-  if (buf.toString('latin1', 0, 3) === 'ID3') i = 10 + ((buf[6] & 0x7f) << 21 | (buf[7] & 0x7f) << 14 | (buf[8] & 0x7f) << 7 | (buf[9] & 0x7f));
-  const KBPS = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320], TAXAS = [44100, 48000, 32000];
-  while (i + 4 <= buf.length) {
-    if (buf[i] !== 0xff || (buf[i + 1] & 0xe0) !== 0xe0) { i++; continue; }
-    const kb = KBPS[buf[i + 2] >> 4], tx = TAXAS[(buf[i + 2] >> 2) & 3], pad = (buf[i + 2] >> 1) & 1;
-    if (!kb || !tx) { i++; continue; }
-    taxa = tx; quadros++;
-    i += Math.floor((144000 * kb) / tx) + pad;
-  }
-  return { quadros, taxa, segundos: taxa ? (quadros * 1152) / taxa : 0 };
-}
-
 const SONS = { cta_in: ctaIn(), cta_out: ctaOut(), menu_IN: menuIn(), menu_OUT: menuOut() };
 fs.mkdirSync(MATRIZES, { recursive: true });
 fs.mkdirSync(SAIDA, { recursive: true });
@@ -176,15 +161,10 @@ for (const [nome, amostras] of Object.entries(SONS)) {
   const pasta = fs.mkdtempSync(path.join(process.env.TEMP || process.env.TMPDIR || '/tmp', 'sons-'));
   const tmp = path.join(pasta, `${nome}.wav`), mp3 = path.join(pasta, `${nome}.mp3`);
   const destino = path.join(SAIDA, `${nome}.mp3`);
-  let ok = false, info = { quadros: 0, segundos: 0 };
+  let info;
   try {
     fs.writeFileSync(tmp, wav(amostras, 0.4));
-    for (let tentativa = 1; tentativa <= 4 && !ok; tentativa++) {
-      execFileSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', path.join(ROOT, 'tools/lib/mp3-windows.ps1'), '-Entrada', tmp, '-Saida', mp3, '-Taxa', String(TAXA), '-Kbps', '96', '-Canais', '1'], { stdio: 'pipe' });
-      info = quadrosMp3(fs.readFileSync(mp3));
-      ok = info.taxa === TAXA && info.segundos >= amostras.length / TAXA + 0.05; // o som inteiro e mais 50 ms
-    }
-    if (!ok) throw new Error(`${nome}: o MP3 saiu curto (${info.segundos.toFixed(3)} s) depois de 4 tentativas; o arquivo publicado não mudou`);
+    info = codificar(tmp, mp3, { taxa: TAXA, kbps: 96, canais: 1, segundos: amostras.length / TAXA + 0.05 }); // o som inteiro e mais 50 ms
     fs.copyFileSync(mp3, destino);
   } finally {
     fs.rmSync(pasta, { recursive: true, force: true });

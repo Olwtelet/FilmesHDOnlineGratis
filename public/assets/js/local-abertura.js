@@ -90,7 +90,9 @@
   // ------------------------------------------------------------------------------------------------------------------- a cena
   function medir() {
     var dpr = Math.min(window.devicePixelRatio || 1, DPR_MAX);
-    return { largura: Math.max(1, Math.round(caixa.clientWidth * dpr)), altura: Math.max(1, Math.round(caixa.clientHeight * dpr)) };
+    // livre: onde o ENTRAR começa, em fração da altura. O lugar dele já existe antes de ele aparecer, e em pé a carta precisa acabar antes
+    var topo = Array.prototype.reduce.call(botoes.querySelectorAll('.explore-btn-w'), function (y, x) { return x.getClientRects().length ? x.getBoundingClientRect().top : y; }, 0);
+    return { largura: Math.max(1, Math.round(caixa.clientWidth * dpr)), altura: Math.max(1, Math.round(caixa.clientHeight * dpr)), livre: topo / (caixa.clientHeight || 1) };
   }
   var hora = function (m) { return m.quando - performance.timeOrigin; }; // a hora do worker, no relógio da página
   function limpar() { raiz.classList.remove('abertura-ativa', 'abertura-gl', 'abertura-css', 'abertura-pronta', 'abertura-fim', 'abertura-revendo', 'abertura-saindo', 'abertura-luz'); }
@@ -99,7 +101,8 @@
       clearInterval(relogio); comecou = true; api.marcas.inicio = Math.round(m.quando - performance.timeOrigin); api.medidas = m.medidas;
     },
     trava: function () { if (!api.marcas.trava) api.marcas.trava = agora(); },
-    saltou: function (m) { tocarNaHora(function (som) { som.trava(hora(m) + m.trava * 1000); }); },
+    desliga: function (m) { tocarNaHora(function (som) { som.emendar(hora(m), m.t); }); },
+    saltou: function (m) { tocarNaHora(function (som) { som.emendar(hora(m), m.t, true); }); },
     reviu: function (m) { reviuEm = agora(); tocarNaHora(function (som) { som.tocar(hora(m)); }); },
     saiu: function (m) { tocarNaHora(function (som) { som.sair(hora(m), m.falta); }); },
     enter: function () { if (!saindo) entrar(); },
@@ -121,14 +124,14 @@
     trabalhador.onmessage = function (e) { ouvir(e.data); };
     trabalhador.onerror = function (e) { e.preventDefault(); cair('worker: ' + (e.message || 'não carregou')); };
     var m = medir();
-    trabalhador.postMessage({ tipo: 'valendo', largura: m.largura, altura: m.altura, oculta: document.hidden });
+    trabalhador.postMessage({ tipo: 'valendo', largura: m.largura, altura: m.altura, livre: m.livre, oculta: document.hidden });
     relogio = setInterval(function () { if (!document.hidden && (espera += 100) >= ESPERA_MS) cair('sem quadro em ' + ESPERA_MS + ' ms'); }, 100);
     cena.avisos.splice(0).forEach(ouvir);
   }
   var redimensionar;
   addEventListener('resize', function () {
     clearTimeout(redimensionar);
-    redimensionar = setTimeout(function () { if (trabalhador && caixa.isConnected) { var m = medir(); trabalhador.postMessage({ tipo: 'tamanho', largura: m.largura, altura: m.altura }); } }, 120);
+    redimensionar = setTimeout(function () { if (trabalhador && caixa.isConnected) { var m = medir(); trabalhador.postMessage({ tipo: 'tamanho', largura: m.largura, altura: m.altura, livre: m.livre }); } }, 120);
   });
 
   document.addEventListener('visibilitychange', function () { if (trabalhador) trabalhador.postMessage({ tipo: 'oculta', sim: document.hidden }); });
@@ -180,12 +183,15 @@
   function ligarSom(pedido) {
     var acordou;
     try { contexto = contexto || new (window.AudioContext || window.webkitAudioContext)({ latencyHint: 'interactive' }); acordou = contexto.state === 'running' ? null : contexto.resume(); } catch (x) { return Promise.reject(x); }
-    ligado = Promise.all([baixarSom(), acordou]).then(function (r) { r[0].ligar(contexto, pedido); return r[0]; });
+    ligado = Promise.all([baixarSom(), acordou]).then(function (r) { return Promise.resolve(r[0].ligar(contexto, pedido)).then(function () { return r[0]; }); });
     ligado.catch(function () {});
     return ligado;
   }
-  function tocarNaHora(fn) { if (ligado) ligado.then(fn).catch(function () {}); }
+  // se um gesto novo já trocou o pedido, o que esperava pelo antigo não vale mais: chegando tarde, cortaria a música que está tocando
+  function tocarNaHora(fn) { var meu = ligado; if (meu) meu.then(function (som) { if (meu === ligado) fn(som); }).catch(function () {}); }
   function calar() { tocarNaHora(function (som) { som.calar(); }); }
+  function prepararSaida() { baixarSom().then(function (som) { return som.baixar('abertura-saida'); }).catch(function () {}); }
+  botoes.addEventListener('pointerover', function (e) { if (trabalhador && entrou && comSom(e) && e.target.closest('.explore-btn-w')) prepararSaida(); }); // o mouse chegou ao ENTRAR: a música da saída precisa estar aqui no clique
 
   // ------------------------------------------------------------------------------------------------------------------- a saída
   // No aperto do ENTRAR a câmera se inclina para o nome; se o aperto não virar clique, volta (quem avisa é local-preloader.js). No
@@ -194,7 +200,7 @@
     var clique = sim && !!e && e.type === 'click';
     if (firme || (sim === saindo && !clique)) return;
     saindo = sim; firme = clique;
-    if (trabalhador && sim && e && comSom(e)) { if (clique) ligarSom(false); else baixarSom().catch(function () {}); }
+    if (trabalhador && sim && e && comSom(e)) { if (clique) ligarSom(false); else prepararSaida(); }
     if (trabalhador) trabalhador.postMessage({ tipo: 'sair', sim: sim, firme: clique });
     if (!clique) return;
     raiz.classList.add('abertura-saindo'); api.marcas.saida = agora();

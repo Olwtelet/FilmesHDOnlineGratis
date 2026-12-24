@@ -58,7 +58,7 @@ Outros tokens: `--faixa-smpte` e `--faixa-altura` (a faixa de 7 barras), `--scan
 
 ## Tratamentos
 
-- **Barras:** só em três lugares: a faixa de 3 px no topo de todas as páginas, a faixa de separação no rodapé e a microbarra de 22 px do cursor. Na abertura elas não são desenhadas: as sete cores nascem da soma das três luzes.
+- **Barras:** só em três lugares: a faixa de 3 px no topo de todas as páginas, a faixa de separação no rodapé e a microbarra de 22 px do cursor. A abertura da home é a exceção: a TV liga na carta inteira, as sete barras entram nas letras e, no fim, saem do acento e pousam no chão.
 - **Cursor:** uma mira de calibração em `local-cursor.js` e no bloco 8c de `tema-sinal.css`, com anel, ponto central e a microbarra. O ponto fica exatamente sob o mouse, e o anel o segue com um pequeno atraso. Muda para link, arrasto, play e setas. Com toque, movimento reduzido, contraste alto e cores forçadas, volta o cursor do sistema.
 - **Monitor:** scanlines a 4%, vinheta leve e um ruído estático quase invisível, num único pseudoelemento fixo do `body`, sem animação e sem `mix-blend-mode`. Essa camada fica sobre tudo, inclusive os filmes, que não recebem nenhum outro filtro. A força está em `--scan-alfa`, `--vinheta-alfa` e no `slope` de `--ruido`.
 - **Títulos grandes:** um desvio de cor de 0,012 em nas bordas, como no site de referência.
@@ -72,22 +72,30 @@ Outros tokens: `--faixa-smpte` e `--faixa-altura` (a faixa de 7 barras), `--scan
 
 ## Abertura
 
-**A ideia.** Um projetor de três tubos forma a imagem somando vermelho, verde e azul, e as sete cores da carta SMPTE são exatamente as sete somas possíveis dessas luzes. Na abertura, o nome do site é um recorte numa parede preta, com as três lâmpadas atrás. Enquanto elas não convergem, o que se vê é o tema; quando convergem, o que se lê é o nome.
+**A ideia.** Uma TV de tubo liga na carta de barras da SMPTE e perde o sincronismo. A imagem que sobe no lugar dela é a sessão: o nome do site, recortado numa parede preta, com três lâmpadas atrás. Vermelho, verde e azul são os canhões da TV, e as sete cores da carta são as sete somas possíveis deles; por isso as cores do chão nascem da luz, e nenhuma é pintada. No fim a TV desliga num fio de luz, o fio entra no acento do Á, e a luz branca sai dele em sete barras de borda dura, que descem e dobram no chão até virar a carta de novo.
+
+**O prisma, do nosso jeito.** O que separa a luz é o acento, que é a letra que faltava. O que sai não é um arco-íris: são as sete barras, chapadas, na ordem da carta, com a faixa trocada e a de baixo. Fica fora qualquer coisa que lembre a capa famosa: triângulo, espectro contínuo, leque simétrico para a direita e fio branco vindo da esquerda no quadro de repouso.
 
 | Segundo | O que acontece | Constante em `TEMPOS` |
 |---|---|---|
 | 0 | Preto total, inclusive a faixa do topo | |
-| 0,45 | A lâmpada vermelha acende atrás de letras gigantes; a luz atravessa a névoa e desenha o nome invertido no chão | `vermelha` |
-| 1,6 e 2,7 | Verde e azul. Onde as luzes se cruzam no chão aparecem amarelo, ciano, magenta e branco | `verde`, `azul` |
-| 5,0 | A câmera já recuou e as letras do chão se leem; a luz quase some | `folego` |
-| 5,9 | O nome acende fraco, com as cores fora de lugar e sem o acento: GRATIS | `quase` |
-| 6,25 | As três cores se juntam no branco, e a luz recua até quase nada | `fecha` |
-| 6,75 | No escuro, só o acento do Á se abre | `acento` |
-| 7,02 a 7,3 | A luz sai do acento e corre pelas letras, pela névoa e pelo chão até a última letra; aí o quadro estoura, uma vez só | `trava` |
-| 7,3 a 9,5 | A lâmpada desce até ficar atrás do acento, e as cores voltam aos feixes | |
-| 8,2 | ENTRAR, a faixa do topo e "Rever com som" | `enter` |
+| 0,5 | A TV abre a partir de um fio. Chuvisco, depois a carta, primeiro em preto e branco e em seguida com a cor travada, num tubo 4:3 de cantos redondos | `liga` |
+| 1,9 | A carta perde o sincronismo: o azul e o verde caem, o quadro entorta e rola | `solta` |
+| 2,2, 3,05 e 3,9 | O quadro seguinte já é a sala vermelha, e a janela 4:3 abre até a tela inteira. Verde e azul entram um tempo depois do outro, e no chão aparecem amarelo, ciano, magenta e branco | `vermelha`, `verde`, `azul` |
+| 4,75 | A câmera já recuou e as letras do chão se leem; a luz quase some | `folego` |
+| 5,175 | O nome acende com as sete barras dentro, os canhões fora de lugar e sem o acento: GRATIS | `quase` |
+| 5,6 | Os três canhões se juntam e as bordas ficam limpas | `fecha` |
+| 6,025 | A TV desliga: a imagem achata num fio na altura do acento, e a metade direita dele recolhe | `desliga` |
+| 6,875 | No escuro e no silêncio, um pulso corre pelo fio | `feixe` |
+| 7,3 | O pulso toca o acento. O nome inteiro acende em branco, e as barras saem uma a uma, a cada 0,07 s (`PASSO`) | `trava` |
+| 7,7 a 9,5 | O fio some para dentro do acento, a carta termina de pousar no chão e as cores voltam aos feixes | |
+| 8,15 | ENTRAR, a faixa do topo e "Rever com som" | `enter` |
 
-No clique, a câmera mergulha pelo acento, a luz toma a tela, esfria como um filamento (branco, âmbar, brasa) e os filmes da home surgem de dentro dela. A home é montada por baixo desde 0,28 s depois do clique, escondida pela própria luz.
+No clique, a câmera mergulha pelo acento, as sete barras se abrem em volta dele como uma roda de cores e viram branco. A luz toma a tela, esfria como um filamento (branco, âmbar, brasa) e os filmes da home surgem de dentro dela. A home é montada por baixo desde 0,28 s depois do clique, escondida pela própria luz.
+
+**Os defeitos são de TV, nunca de fita.** Linhas de varredura, vidro curvo, chuvisco, cor com menos definição que o brilho e escorrida para a direita, xadrez de subportadora onde a cor muda, perda de sincronismo e o fio ao ligar e desligar. Nada de VHS: sem rasgo, sem faixa de rastreio, sem data no canto.
+
+**A trilha** é composta e sintetizada por `tools/gerar-trilha.mjs`, na mesma grade da imagem: um tempo a cada 0,85 s, contado de `liga`, e a trava na cabeça do terceiro compasso. As notas saem da carta. O tom de 1 kHz é um si, e o brilho de cada barra, em degraus, dá as outras: si, lá, fá#, mi, dó#, si e sol#, do branco ao azul. São seis das sete notas de lá maior. Falta o ré, como falta o acento ao nome: nenhuma voz o toca até a trava, quando ele entra no baixo. O lá, que é a casa, só chega ao baixo na saída, então quem resolve a música é o clique no ENTRAR. Enquanto a imagem está na TV, o som sai de um alto-falante pequeno, em mono; depois da trava, as mesmas sete notas soam num galpão.
 
 **Arquivos**
 
@@ -96,26 +104,29 @@ No clique, a câmera mergulha pelo acento, a luz toma a tela, esfria como um fil
 | `src/pages/index.astro` | O script do `head` cria o worker e o canvas antes de tudo: a máscara baixa e a cena compila enquanto a página carrega. |
 | `public/assets/js/local-abertura-cena.js` | A cena, num worker com `OffscreenCanvas`: shaders, roteiro (`TEMPOS`, `FORMATOS`), níveis de qualidade e o laço de quadros. A tarefa longa do `app.js` não a segura. |
 | `public/assets/js/local-abertura.js` | Na página: escolhe o modo, mostra o ENTRAR, trata pular, rever, a saída e as falhas. Expõe `window.__abertura`. |
-| `public/assets/js/local-abertura-som.js` | O som, sintetizado na hora em Web Audio. Só é baixado depois de um gesto. Os tempos em `T` precisam ser iguais aos de `TEMPOS`. |
+| `public/assets/js/local-abertura-som.js` | Toca a trilha. Só é baixado depois de um gesto com som, ou quando o mouse chega ao ENTRAR. A primeira parte vai do começo ao silêncio; a segunda, do silêncio em diante; a terceira é a saída. A segunda entra na hora que o worker avisa, e por isso a trava soa junto com a imagem mesmo se a cena atrasar. |
+| `public/assets/audio/abertura-a.mp3`, `-b`, `-saida` | A trilha, 351 KB ao todo. |
+| `tools/gerar-trilha.mjs`, `tools/lib/sintese.mjs` | A composição e os timbres, sem amostra de terceiros. Confere volume, picos, silêncio antes da trava e a ausência do ré antes de gravar; se algo falha, nada é trocado. `TRILHA=<pasta>` grava os WAV, com a trilha inteira num arquivo só, para ouvir. |
 | `public/assets/css/tema-sinal.css`, bloco 7 | O lugar do canvas, o ENTRAR e as versões do nome em HTML. |
 | `tools/gerar-abertura.mjs` (`npm run abertura`) | Gera as duas máscaras do nome a partir da fonte e mede os quatro cantos do acento, por onde a câmera entra. Falha se `FORMATOS` estiver diferente e imprime os números do cartaz em CSS. |
 
 **Modos**, escolhidos por `local-abertura.js` e escritos em classes do `html`:
 
 - `gl`: a cena. O worker mede quanto custa um quadro pesado, com a tela ainda preta, e escolhe entre cinco níveis (resolução, passos da névoa, grãos de poeira). Durante a abertura só desce de nível se os quadros atrasarem **e** a medição confirmar que a placa é a causa.
-- `css`: sem worker, sem WebGL2, sem placa de vídeo, sem a máscara ou com uma placa lenta demais. Três cópias do nome, vermelha, verde e azul, chegam de longe e se somam no branco. Dura 5 s.
-- `calma`: movimento reduzido ou cores forçadas. O nome branco aparece devagar, parado, e o ENTRAR vem aos 3,5 s.
+- `css`: sem worker, sem WebGL2, sem placa de vídeo, sem a máscara ou com uma placa lenta demais. Três cópias do nome, vermelha, verde e azul, chegam de longe e se somam no branco, e as sete barras descem do acento e dobram no chão. Dura 5 s.
+- `calma`: movimento reduzido ou cores forçadas. O nome branco e as barras aparecem devagar, parados, e o ENTRAR vem aos 3,5 s.
 - `vista`: volta dentro de 1 h. Nada toca.
 - Sem nenhum script, o CSS acende o nome branco sozinho aos 4,5 s. Se o controle chegar depois disso, a tela fica como está e o ENTRAR vem em seguida.
 
-**Gestos.** Uma tecla, um clique ou um toque antes do ENTRAR leva ao instante do acento, sem entrar no site. Volume, mídia, Tab e atalhos não contam. "Rever com som" toca tudo do começo. O som segue as regras de `local-som.js`: nada antes de um gesto, nada no toque (a não ser que a pessoa peça o som) e nada com SEM SOM.
+**Gestos.** Uma tecla, um clique ou um toque antes do ENTRAR leva ao fio de luz, meio segundo antes da trava, sem entrar no site. Volume, mídia, Tab e atalhos não contam. "Rever com som" toca tudo do começo. O som segue as regras de `local-som.js`: nada antes de um gesto, nada no toque (a não ser que a pessoa peça o som) e nada com SEM SOM.
 
 **Limites que valem para qualquer mudança**
 
-- Um clarão só, na trava. O roteiro não pode ter mais de três por segundo.
+- Mais de três clarões por segundo só em área pequena. A medição dos quadros, por célula de 1/48 da tela, dá até 3,5 por segundo em no máximo 2% dela, deitada, em pé e na saída; a WCAG 2.3.1 aceita uma área pequena de clarões.
+- O preto de antes de a TV ligar é preto de verdade: numa aba de fundo, é ele que fica na tela.
 - Seis segundos depois do ENTRAR a câmera e a luz começam a frear, e aos quatorze o canvas para de desenhar.
-- Mudou um tempo em `TEMPOS`: acerte `T` no som e `ENTER_MS` em `local-preloader.js`. Os testes leem os tempos da própria cena. Mudou o nome, a fonte ou o vão entre as linhas: rode `npm run abertura`.
-- O formato em pé (largura menor que 0,8 da altura) tem máscara e câmera próprias: três linhas da mesma largura, como um cartaz.
+- Mudou um tempo em `TEMPOS`: rode `node tools/gerar-trilha.mjs`, confira `EMENDA`, `TRAVA` e `SAIDA` em `local-abertura-som.js` e acerte `ENTER_MS` em `local-preloader.js`. Os testes leem os tempos da própria cena. Mudou o nome, a fonte ou o vão entre as linhas: rode `npm run abertura`.
+- O formato em pé (largura menor que 0,9 da altura) tem máscara e câmera próprias: três linhas da mesma largura, como um cartaz. Nele as barras pousam acima do ENTRAR: a página mede onde o botão começa e manda à cena, que sobe o nome e encurta a carta quando a tela é baixa.
 
 ## Tipografia
 

@@ -371,7 +371,9 @@ body::after { /* scanlines e vinheta de monitor */
       nome em HTML:
         abertura-css    a reserva: três cópias do nome, vermelha, verde e azul, chegam de longe e se somam no branco. Dura 5 s;
         sem classe      nada carregou: o nome branco aparece sozinho aos 4,5 s;
-        movimento reduzido ou cores forçadas: só o nome branco, aparecendo devagar aos ,75 s.
+        movimento reduzido  o nome branco com as barras, aparecendo devagar aos ,75 s;
+        cores forçadas  igual, só o nome.
+      Todas acabam no quadro em que a cena descansa: do acento do Á caem as sete barras, que dobram no chão e viram a carta.
       Só transform, translate, scale e opacity, no compositor: nada para na tarefa longa do app.js. */
 @font-face { /* a mesma Archivo do Sinal Display, mas invisível até chegar: o nome nunca aparece numa fonte e troca para outra */
   font-family: 'Sinal Abertura';
@@ -409,15 +411,16 @@ html.abertura-ativa.abertura-pronta body::before { animation: ab-acende .8s line
 .preloader-btn-w .explore-btn-w:focus-visible { outline: none; }
 .preloader-btn-w .explore-btn-w:focus-visible::after { content: ""; position: absolute; z-index: 1; top: 6px; bottom: 6px; left: 50%; width: 128px; margin-left: -64px; border: 2px solid var(--sinal-preto); pointer-events: none; }
 /* Rever com som: num canto, em voz baixa, só depois do ENTRAR e só quando há cena para rever */
-.ab-rever { position: absolute; right: 12px; bottom: 14px; padding: 10px 12px; border: 0; background: rgb(0 0 0 / .78); color: var(--sinal-texto); cursor: pointer;
+.ab-rever { position: absolute; left: 12px; bottom: 14px; padding: 10px 12px; border: 0; background: rgb(0 0 0 / .78); color: var(--sinal-texto); cursor: pointer;
   font: 500 12px/1.3 var(--font-rotulo); visibility: hidden; opacity: 0; transition: opacity .6s linear, color .15s linear, visibility 0s .6s; }
 .abertura-gl.abertura-pronta .ab-rever { visibility: visible; opacity: 1; transition: opacity .6s linear .9s, color .15s linear, visibility 0s .9s; }
 .ab-rever:focus-visible { outline: 2px solid var(--cor-ativo); outline-offset: 2px; }
 @media (hover: hover) { .ab-rever:hover { color: var(--cor-ativo); } }
 .preloader-cont { transition: opacity .25s linear; }
 .abertura-revendo .preloader-cont { opacity: 0; pointer-events: none; }
+.abertura-gl:not(.abertura-pronta) .cursor-sinal-no { display: none; } /* a sessão começou: o cursor volta com o ENTRAR. Ele entrando em cena no meio dela custava até 0,5 s parado, pelo mesmo motivo da linha de baixo */
 .abertura-gl.abertura-saindo .preloader-cont, .abertura-gl.abertura-saindo .cursor-sinal-no, .abertura-luz .cursor-sinal-no { display: none; } /* de uma vez: um fade, ou o cursor trocando de forma, faria o navegador compilar shaders e travar o mergulho na primeira visita */
-@media only screen and (max-width: 600px) and (orientation: portrait) { .ab-rever { right: auto; left: 50%; translate: -50% 0; bottom: 4px; white-space: nowrap; } .preloader-cont > .preloader-btn-w { margin-bottom: 34px; } }
+@media only screen and (max-width: 600px) and (orientation: portrait) { .ab-rever { left: 50%; translate: -50% 0; bottom: 4px; white-space: nowrap; } .preloader-cont > .preloader-btn-w { margin-bottom: 34px; } }
 
 /* O nome em HTML. O bloco fica um pouco acima do centro, para o ENTRAR. */
 .abertura { position: absolute; inset: 0; overflow: hidden; contain: strict; }
@@ -427,7 +430,20 @@ html.abertura-ativa.abertura-pronta body::before { animation: ab-acende .8s line
 .abertura-reserva .ab-nome { font-family: 'Sinal Reserva', Arial, sans-serif; } /* a fonte não chegou até o nome aparecer: a reserva fica até o fim, sem troca (script do head em pages/index.astro) */
 .ab-canal { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; white-space: nowrap; }
 .ab-canal > span { display: block; }
-.ab-canal i { font-style: normal; margin-right: .045em; } /* o R e o Á de GRÁTIS quase se tocam */
+.ab-canal i { position: relative; display: inline-block; font-style: normal; margin-right: .045em; } /* o R e o Á de GRÁTIS quase se tocam */
+/* As barras partem do acento, que na Archivo fica a ,345em do começo do Á e a ,03em do alto da linha. ::before é a queda, de altura --q: um
+   leque de 38 graus, sete fatias iguais. ::after é o chão, preso ao pé dela: as mesmas sete larguras (a tangente de cada ângulo, vezes --q),
+   deitadas em perspectiva com o ponto de fuga no meio da tela (--m é a distância do acento até ele), e no fim a faixa trocada e a de baixo */
+.ab-branco i, .ab-b i { --q: min(31svh, 21vw); --m: 1.62em; --d: var(--q); }
+.ab-branco i::before, .ab-b i::before, .ab-branco i::after, .ab-b i::after { content: ""; position: absolute; z-index: -1; left: calc(100% + .39em - var(--q) * .035); top: .03em; width: calc(var(--q) * .7614); pointer-events: none; }
+.ab-branco i::before, .ab-b i::before { height: calc(var(--q) + 1px); opacity: .8;
+  background: conic-gradient(from 144deg at calc(var(--q) * .035) 0, var(--smpte-azul) 5.43deg, var(--smpte-vermelho) 0 10.86deg, var(--smpte-magenta) 0 16.29deg, var(--smpte-verde) 0 21.71deg, var(--smpte-ciano) 0 27.14deg, var(--smpte-amarelo) 0 32.57deg, var(--smpte-cinza) 0 38deg, transparent 0); }
+.ab-branco i::after, .ab-b i::after { top: calc(.03em + var(--q)); height: var(--d); transform-origin: calc(var(--q) * .035 - var(--m)) 0; transform: perspective(100svh) rotateX(60deg);
+  --1: calc(var(--q) * .0948); --2: calc(var(--q) * .1907); --3: calc(var(--q) * .2895); --4: calc(var(--q) * .3932); --5: calc(var(--q) * .5043); --6: calc(var(--q) * .6255);
+  background:
+    linear-gradient(90deg, var(--smpte-cinza) var(--1), var(--smpte-amarelo) 0 var(--2), var(--smpte-ciano) 0 var(--3), var(--smpte-verde) 0 var(--4), var(--smpte-magenta) 0 var(--5), var(--smpte-vermelho) 0 var(--6), var(--smpte-azul) 0) 0 0 / 100% 78.1% no-repeat,
+    linear-gradient(90deg, var(--smpte-azul) var(--1), #000 0 var(--2), var(--smpte-magenta) 0 var(--3), #000 0 var(--4), var(--smpte-ciano) 0 var(--5), #000 0 var(--6), var(--smpte-cinza) 0) 0 82% / 100% 6% no-repeat,
+    linear-gradient(90deg, #003f69 calc(var(--q) * .1188), #fff 0 calc(var(--q) * .2401), #410077 0 calc(var(--q) * .3673), #000 0) 0 100% / 100% 16% no-repeat #000; }
 .ab-branco { color: #fff; }
 .ab-cor { display: none; mix-blend-mode: screen; }
 .ab-r { color: #f00; --x: -34vw; --y: 9svh; --e: 1.9; }
@@ -437,8 +453,9 @@ html.abertura-ativa.abertura-pronta body::before { animation: ab-acende .8s line
 .abertura-css .ab-cor { display: flex; animation: ab-converge 5s cubic-bezier(.6,0,.18,1) both, ab-vem 1s ease-out both; }
 .abertura-css .ab-r { animation-delay: 0s, .7s; } .abertura-css .ab-g { animation-delay: 0s, 1.4s; } .abertura-css .ab-b { animation-delay: 0s, 2.1s; }
 .abertura-css .ab-branco { display: none; }
+.abertura-css .ab-b i::before { animation: ab-desce .25s linear 4.5s both; } .abertura-css .ab-b i::after { animation: ab-vem .25s linear 4.7s both; }
 .abertura-css.abertura-fim .ab-nome { animation: ab-vem .4s ease-out both; }
-.abertura-css.abertura-fim .ab-cor { animation: none; }
+.abertura-css.abertura-fim .ab-cor, .abertura-css.abertura-fim .ab-b i::before, .abertura-css.abertura-fim .ab-b i::after { animation: none; }
 .abertura-css.abertura-saindo .ab-nome { animation: ab-mergulha .32s cubic-bezier(.6,0,1,.6) both; } /* a câmera entra pelo nome enquanto a camada some */
 @media only screen and (max-width: 600px) and (orientation: portrait) {
   /* um cartaz: três linhas da mesma largura; as de baixo são maiores e mais leves, para a haste não engrossar. Os números saem de tools/gerar-abertura.mjs */
@@ -446,8 +463,12 @@ html.abertura-ativa.abertura-pronta body::before { animation: ab-acende .8s line
   .ab-canal { text-align: center; }
   .ab-canal > span + span { font-size: 1.466em; font-weight: 650; margin-top: -0.104em; }
   .ab-canal span span { display: block; font-size: 0.984em; margin-top: -0.067em; }
+  /* --v: do acento até um pouco acima do ENTRAR. Nas telas baixas a queda e o chão encolhem para caber */
+  .ab-branco i, .ab-b i { --v: calc(56svh - 142px - .39em); --q: min(1.32em, var(--v) * .76); --m: .16em; --d: min((var(--v) - var(--q)) * 1.75, 24svh); }
 }
+@media (forced-colors: active) { .ab-canal i::before, .ab-canal i::after { display: none; } }
 @keyframes ab-vem { from { opacity: 0 } to { opacity: 1 } }
+@keyframes ab-desce { from { opacity: 0 } to { opacity: .8 } }
 @keyframes ab-acende { from { opacity: 0 } to { opacity: 1 } } /* igual, com outro nome: a troca recomeça a animação */
 @keyframes ab-soma { 0%, 80% { opacity: .72 } 90%, 100% { opacity: 1 } }
 @keyframes ab-converge { 0%, 12% { translate: var(--x) var(--y); scale: var(--e) } 82% { translate: calc(var(--x) * .02) calc(var(--y) * .02); scale: 1; animation-timing-function: ease-in-out } 90%, 100% { translate: 0 0; scale: 1 } }

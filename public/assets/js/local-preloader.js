@@ -14,10 +14,10 @@
   if (!wrapper) return;
 
   var TICK_MS = 250;
-  // local-abertura.js tells app.js when to show ENTER (tools/patch-bundle.mjs): 8.2 s after the first frame of the scene, 5.8 s after the
+  // local-abertura.js tells app.js when to show ENTER (tools/patch-bundle.mjs): 8.15 s after the first frame of the scene, 5.8 s after the
   // start of its CSS fallback, and 3.5 s after app.js with reduced motion or on a return within the hour, when there is no opening
   var abertura = window.__abertura;
-  var ENTER_MS = !abertura || abertura.modo === 'calma' || abertura.modo === 'vista' ? 3500 : 8200;
+  var ENTER_MS = !abertura || abertura.modo === 'calma' || abertura.modo === 'vista' ? 3500 : 8150;
   var ENTER_AFTER_APP_MS = ENTER_MS + (ENTER_MS > 3500 ? 5000 : 2500); // no failure was seen, but ENTER did not come; the scene may take 2.8 s to start
   var ENTER_LIMIT_MS = 15000; // app.js still not there
   var CLOSE_LIMIT_MS = 1800; // the original fades the overlay in 300 ms

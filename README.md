@@ -42,6 +42,7 @@ Gera `dist/` e serve em **http://localhost:4322** com `tools/serve.mjs`, que res
 | `npm run tutorial` | Regrava o vídeo do tutorial a partir da home servida na 4322 |
 | `npm run marca` | Gera a máscara do símbolo, favicons, ícones de toque e cartão de teste a partir de `reference/brand/simbolo.png` |
 | `node tools/imagens-quem-faz.mjs` | Gera o retrato do Olwtelet (`goat.png`, com o céu estendido) e o símbolo da Sala 24 (`simbolo.png`) do Sobre |
+| `node tools/gerar-trilha.mjs` | Compõe e confere a trilha da abertura e grava os três MP3 com o codificador do Windows |
 | `node tools/gerar-sons.mjs` | Sintetiza os quatro efeitos sonoros (matrizes em `reference/sons/`) e grava os MP3 com o codificador do Windows |
 | `node tools/patch-bundle.mjs` | Reaplica as edições locais do `app.js` e do `main.css`; rodar de novo não altera nada |
 
@@ -98,7 +99,7 @@ Cada suíte aceita `--url` e `--canal=msedge|chrome`. Rode uma por vez: elas usa
 
 ## Inicialização da home
 
-A primeira visita antiga podia travar no vídeo da abertura, em Chrome e Brave reais, por causa do decodificador. A investigação está em [docs/historico/README-replica-siena.md](docs/historico/README-replica-siena.md). Na Fase 2 o vídeo saiu. A abertura atual, "Convergência", é uma cena em WebGL2 desenhada num worker, fora do alcance da tarefa longa do `app.js`: três lâmpadas atrás do nome recortado numa parede, com o ENTRAR 8,2 s depois do primeiro quadro. Sem worker, sem WebGL2 ou sem placa de vídeo, uma versão em CSS assume. O roteiro, os modos e os limites estão em [docs/TEMA.md](docs/TEMA.md#abertura). A ordem é conferida por `tools/testes/abertura.mjs` e `janela-real.mjs`, que leem as marcas da própria cena e os pixels dos primeiros quadros.
+A primeira visita antiga podia travar no vídeo da abertura, em Chrome e Brave reais, por causa do decodificador. A investigação está em [docs/historico/README-replica-siena.md](docs/historico/README-replica-siena.md). Na Fase 2 o vídeo saiu. A abertura atual, "Convergência", é uma cena em WebGL2 desenhada num worker, fora do alcance da tarefa longa do `app.js`: uma TV liga na carta de barras, o nome do site acende com as três lâmpadas atrás, e as sete barras saem do acento do Á, com o ENTRAR 8,2 s depois do primeiro quadro. Sem worker, sem WebGL2 ou sem placa de vídeo, uma versão em CSS assume. O roteiro, os modos e os limites estão em [docs/TEMA.md](docs/TEMA.md#abertura). A ordem é conferida por `tools/testes/abertura.mjs` e `janela-real.mjs`, que leem as marcas da própria cena e os pixels dos primeiros quadros.
 
 `public/assets/js/local-preloader.js` e `local-imagens.js` continuam observando a carga e só agem sobre um estado que falhou:
 

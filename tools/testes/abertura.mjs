@@ -9,7 +9,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import sharp from 'sharp';
-import { ENTER, LER_ABERTURA, SONDA_ABERTURA, ordemCerta } from '../lib/abertura.mjs';
+import { ENTER, LER_ABERTURA, SAIDA as MERGULHO, SONDA_ABERTURA, TEMPOS, ordemCerta } from '../lib/abertura.mjs';
 
 const arg = (n, d) => (process.argv.find((a) => a.startsWith(`--${n}=`)) || `--${n}=${d}`).split('=').slice(1).join('=');
 const URL_BASE = arg('url', 'http://localhost:4322').replace(/\/$/, '');
@@ -18,7 +18,7 @@ const N = +arg('n', 8);
 const PARTES = arg('partes', 'tempos,quadros,gestos,falhas,retorno').split(',');
 const SO = new RegExp(arg('so', '.'));
 const SAIDA = path.resolve(arg('saida', path.join(os.tmpdir(), 'fhdog-abertura')));
-// O ENTRAR vem 8,2 s depois do primeiro quadro da cena (TEMPOS, em local-abertura-cena.js), que precisa aparecer em até 2 s. A home fica visível
+// O ENTRAR vem 8,15 s depois do primeiro quadro da cena (TEMPOS, em local-abertura-cena.js), que precisa aparecer em até 2 s. A home fica visível
 // por baixo da luz da saída, que toma a tela 0,7 s depois do clique e começa logo a esfriar; a luz tem de ter ido embora em até 3 s.
 const REF = { primeiroQuadro: 2000, homeLimpa: 1709.5, homeCache: 1712.5, luz: 3000 };
 const FOLGA = 50;
@@ -129,7 +129,7 @@ if (PARTES.includes('tempos')) {
   for (const [rotulo, lista] of [['limpa', limpa], ['com cache', cache]]) {
     const r = lista.map((v) => ordemCerta(v.ordem, v.enter, 'gl'));
     const ruins = r.filter((x) => !x.ok);
-    confere(`${CANAL} ${rotulo}: preto, lâmpadas, trava e ENTRAR, nessa ordem, em todas as visitas`, !ruins.length, ruins.length ? ruins[0].texto : `preto ${Math.min(...r.map((x) => x.preto))} a ${Math.max(...r.map((x) => x.preto))} ms; nome pronto ${Math.min(...r.map((x) => x.folga))} a ${Math.max(...r.map((x) => x.folga))} ms antes do ENTRAR, n=${r.length}`);
+    confere(`${CANAL} ${rotulo}: preto, TV, trava e ENTRAR, nessa ordem, em todas as visitas`, !ruins.length, ruins.length ? ruins[0].texto : `preto ${Math.min(...r.map((x) => x.preto))} a ${Math.max(...r.map((x) => x.preto))} ms; nome pronto ${Math.min(...r.map((x) => x.folga))} a ${Math.max(...r.map((x) => x.folga))} ms antes do ENTRAR, n=${r.length}`);
   }
 }
 
@@ -341,12 +341,23 @@ if (PARTES.includes('falhas')) {
   }
 }
 
+// O som contra a imagem: anota quando cada parte da trilha começa e o que o worker avisa, no mesmo relógio
+const SONDA_SOM = () => {
+  const m = (window.__som = []), comeca = AudioBufferSourceNode.prototype.start, W = Worker;
+  AudioBufferSourceNode.prototype.start = function (quando = 0, pula = 0) {
+    const c = this.context; // zero: a hora em que o começo do arquivo soaria, já com o atraso do sistema
+    if (this.buffer?.duration > 2) m.push({ parte: this.buffer.duration, zero: performance.now() + (Math.max(quando, c.currentTime) - c.currentTime - pula + Math.min(0.25, c.outputLatency || c.baseLatency || 0)) * 1000 });
+    return comeca.call(this, quando, pula);
+  };
+  window.Worker = class extends W { constructor(...a) { super(...a); this.addEventListener('message', (e) => { if (e.data.quando) m.push({ aviso: e.data.tipo, hora: e.data.quando - performance.timeOrigin }); }); } };
+};
 // Os gestos: pular, rever com som, desistir do ENTRAR, mudar o tamanho da janela, esconder a aba e a cena que cai no meio
 if (PARTES.includes('gestos')) {
   const nova = async (opcoes = {}) => {
     const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, ...opcoes });
     await ctx.addInitScript(SONDA);
     await ctx.addInitScript(SONDA_ABERTURA);
+    await ctx.addInitScript(SONDA_SOM);
     const page = await ctx.newPage();
     page.erros = novosErros(page);
     page.pedidos = [];
@@ -369,7 +380,7 @@ if (PARTES.includes('gestos')) {
       await pronto(page);
       const e = await estado(page);
       confere('gestos: uma tecla leva ao clímax, e o ENTRAR vem em seguida, sem entrar no site', e.marcas.enter - e.marcas.pulo < 1150 && e.marcas.trava < e.marcas.enter && e.camada && !e.marcas.saida, JSON.stringify(e.marcas));
-      confere('gestos: sem mouse, nenhum som é pedido', !page.pedidos.some((u) => /abertura-som/.test(u)));
+      confere('gestos: sem mouse, nenhum som é pedido', !page.pedidos.some((u) => /abertura-(som|a|b|saida)\./.test(u)));
       confere('gestos, tecla: console limpo', !page.erros.length, page.erros.slice(0, 2).join(' | '));
       await page.context().close();
     })(),
@@ -380,6 +391,15 @@ if (PARTES.includes('gestos')) {
       await pronto(page);
       const e = await estado(page);
       confere('gestos: um clique leva ao clímax', e.marcas.enter - e.marcas.pulo < 1150 && e.camada && !e.marcas.saida, JSON.stringify(e.marcas));
+      // cada parte da trilha tem um instante que precisa cair junto com o da imagem; 60 ms é o que ainda se percebe como junto
+      const juntos = async (rotulo, qual, aviso, ponto) => {
+        const m = await page.evaluate(() => window.__som.splice(0));
+        const partes = m.filter((x) => x.parte), a = m.find((x) => x.aviso === aviso), p = partes[qual];
+        const erro = p && a ? Math.round(p.zero + (ponto + atraso) * 1000 - a.hora) : null;
+        confere(`gestos: ${rotulo}`, erro !== null && Math.abs(erro) <= 60, erro === null ? JSON.stringify(m) : `${erro} ms`);
+      };
+      const { EMENDA, ATRASO: atraso } = await page.evaluate(() => ({ ...window.__aberturaSom })), TRAVA_NA_B = TEMPOS.trava - EMENDA;
+      await juntos('o clique que pula traz o som, e a trava soa junto com a imagem', 0, 'trava', TRAVA_NA_B);
       // rever com som: a abertura toca de novo, inteira, e o ENTRAR volta no fim dela
       await page.waitForTimeout(1600);
       await page.dblclick('[data-abertura="rever"]'); // o segundo clique não pode pular a reprise que o primeiro pediu
@@ -389,7 +409,7 @@ if (PARTES.includes('gestos')) {
       await page.waitForFunction(() => !document.documentElement.classList.contains('abertura-revendo'), null, { timeout: 15000 });
       const levou = Date.now() - t0;
       confere('gestos: rever toca a abertura inteira e devolve o ENTRAR', levou > ENTER.gl - 400 && levou < ENTER.gl + 1500 && !(await page.evaluate(() => document.querySelector('.preloader-cont').inert)), `${levou} ms`);
-      confere('gestos: rever pede o som', page.pedidos.some((u) => /abertura-som/.test(u)));
+      await juntos('rever toca a trilha inteira, e a trava soa junto com a imagem', 1, 'trava', TRAVA_NA_B);
       // aperta, sai de cima e solta: nada acontece; depois entra
       const b = await page.locator(BOTAO).boundingBox();
       await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2);
@@ -402,6 +422,7 @@ if (PARTES.includes('gestos')) {
       confere('gestos: soltar fora do ENTRAR não entra', d.camada && !d.marcas.saida, d.classes);
       await page.click(BOTAO);
       const saiu = await page.waitForFunction(() => __abertura.marcas.fim, null, { timeout: 10000 }).then(() => true, () => false);
+      await juntos('o fim da música cai quando a luz toma a tela', 0, 'cheio', MERGULHO);
       const f = await estado(page);
       confere('gestos: depois de desistir, o ENTRAR ainda entra, e nada da abertura fica na página', saiu && !f.camada && !f.cena && !/abertura-/.test(f.classes), JSON.stringify(f));
       confere('gestos, mouse: console limpo', !page.erros.length, page.erros.slice(0, 2).join(' | '));

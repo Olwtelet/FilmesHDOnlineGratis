@@ -97,7 +97,8 @@ const pronta = (page) => page.waitForFunction(() => {
 }, null, { timeout: 90000 });
 
 // ------------------------------------------------------------------------------------------------ abertura
-// O nome na cena é luz num canvas: a caixa dele sai dos pixels brancos acima do ENTRAR. Na reserva, em CSS, sai do texto.
+// O nome na cena é luz num canvas: a caixa dele sai dos pixels brancos. Ele acaba antes de 60% da altura; abaixo disso, o branco é o da carta
+// deitada no chão. Na reserva, em CSS, a caixa sai do texto, e o corte fica acima do cinza das barras (192).
 async function caixaBranca(png, ate) {
   const { data, info } = await sharp(png).greyscale().raw().toBuffer({ resolveWithObject: true });
   const c = { left: info.width, right: 0, top: info.height, bottom: 0 };
@@ -134,7 +135,7 @@ if (PARTES.includes('abertura')) {
         const png = await page.screenshot();
         fs.writeFileSync(path.join(SAIDA, `abertura-${nome}-enter.png`), png);
         const b = await lerBotoes(page);
-        const px = await caixaBranca(png, b.entrar.top * escala);
+        const px = await caixaBranca(png, Math.min(b.entrar.top, b.vh * 0.64) * escala);
         const caixa = Object.fromEntries(Object.entries(px).map(([k, v]) => [k, v / escala]));
         confere(`abertura ${nome}: toca na cena`, await page.evaluate(() => window.__abertura.modo === 'gl'), await page.evaluate(() => window.__abertura.motivo || ''));
         await conferir(`abertura ${nome}`, page, caixa, b, png, 215, escala);
@@ -157,7 +158,7 @@ if (PARTES.includes('abertura')) {
             caixa: { top: Math.min(...linhas.map((q) => q.top)), bottom: Math.max(...linhas.map((q) => q.bottom)), left: Math.min(...linhas.map((q) => q.left)), right: Math.max(...linhas.map((q) => q.right)) } };
         });
         confere(`reserva ${nome}: nome completo, na fonte do tema`, m.modo === 'css' && /filmes hd online gr[áa]tis/i.test(m.texto) && m.carregada, `${m.texto}, ${m.fonte}, ${m.corpo}`);
-        await conferir(`reserva ${nome}`, page, m.caixa, b, png, 128, escala);
+        await conferir(`reserva ${nome}`, page, m.caixa, b, png, 215, escala);
         await ctx.close();
       })(),
     ]);
@@ -168,7 +169,7 @@ if (PARTES.includes('abertura')) {
     const vistas = [...document.querySelectorAll('.ab-canal')].filter((e) => e.getClientRects().length), so = vistas[0];
     return { modo: window.__abertura.modo, cena: !!document.querySelector('.ab-cena'), copias: vistas.length, nome: +getComputedStyle(document.querySelector('.ab-nome')).opacity * (so ? +getComputedStyle(so).opacity : 0), cor: so && getComputedStyle(so).color };
   });
-  confere('abertura com movimento reduzido: só o nome, branco, sobre preto', calma.modo === 'calma' && !calma.cena && calma.copias === 1 && calma.nome > 0.9 && calma.cor === 'rgb(255, 255, 255)', JSON.stringify(calma));
+  confere('abertura com movimento reduzido: um nome só, branco, parado sobre preto', calma.modo === 'calma' && !calma.cena && calma.copias === 1 && calma.nome > 0.9 && calma.cor === 'rgb(255, 255, 255)', JSON.stringify(calma));
   await page.screenshot({ path: path.join(SAIDA, 'abertura-movimento-reduzido.jpg'), type: 'jpeg', quality: 78 });
   await ctx.close();
 }

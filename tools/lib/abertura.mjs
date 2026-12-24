@@ -7,7 +7,7 @@ import vm from 'node:vm';
 const mundo = {};
 mundo.self = mundo.window = mundo; // fora de um worker o arquivo só publica self.Abertura
 vm.runInNewContext(fs.readFileSync(path.resolve(import.meta.dirname, '../../public/assets/js/local-abertura-cena.js'), 'utf8'), mundo);
-export const { FORMATOS, TEMPOS, SAIDA, ESFRIA } = mundo.Abertura;
+export const { FORMATOS, TEMPOS, PASSO, SAIDA, ESFRIA } = mundo.Abertura;
 /** ms do primeiro quadro da abertura até o ENTRAR: na cena e na reserva em CSS. Com movimento reduzido, conta do app.js. */
 export const ENTER = { gl: TEMPOS.enter * 1000, css: 5800, calma: 3500 };
 
@@ -44,7 +44,7 @@ export const LER_ABERTURA = () => {
 
 /**
  * A ordem certa em cada modo, com `enter` em ms da navegação. Em todos: preto por pelo menos 400 ms depois do primeiro quadro.
- *   gl: a cena à vista e nenhuma cópia do nome em HTML; as lâmpadas travam e o ENTRAR vem nos tempos do roteiro;
+ *   gl: a cena à vista e nenhuma cópia do nome em HTML; a trava e o ENTRAR vêm nos tempos do roteiro;
  *   css: três cópias, paradas pelo menos 0,4 s antes do ENTRAR; calma: só a branca, parada pelo menos 1 s antes.
  * A faixa do topo espera o ENTRAR (menos em calma, em que ela corre pelo relógio do CSS), e a fonte está pronta quando o nome em
  * HTML aparece, ou a abertura inteira fica na de reserva.
@@ -56,7 +56,7 @@ export function ordemCerta(o, enter, modo = 'gl') {
   const { inicio, trava } = o.marcas;
   if (modo === 'gl' && (inicio == null || trava == null)) return ruim('sem as marcas da cena:');
   if (modo !== 'gl' && (o.nome === null || o.parado === null)) return ruim('sem as animações do nome:');
-  const preto = Math.round((modo === 'gl' ? inicio + TEMPOS.vermelha * 1000 : o.nome) - o.pintura);
+  const preto = Math.round((modo === 'gl' ? inicio + TEMPOS.liga * 1000 : o.nome) - o.pintura);
   const folga = Math.round(enter - (modo === 'gl' ? trava : o.parado));
   const perto = (x, alvo) => x >= alvo - 60 && x <= alvo + 250; // o aviso do worker espera a tarefa longa do app.js, se ela estiver no meio
   const tempo = modo === 'gl' ? perto(trava - inicio, TEMPOS.trava * 1000) && perto(enter - inicio, ENTER.gl) : modo === 'css' ? perto(enter - inicio, ENTER.css) : true;
