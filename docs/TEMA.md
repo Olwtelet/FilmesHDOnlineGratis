@@ -58,7 +58,7 @@ Outros tokens: `--faixa-smpte` e `--faixa-altura` (a faixa de 7 barras), `--scan
 
 ## Tratamentos
 
-- **Barras:** só em três lugares: a faixa de 3 px no topo de todas as páginas, a faixa de separação no rodapé e a microbarra de 22 px do cursor. A abertura da home é a exceção: a TV liga na carta inteira, as sete barras entram nas letras e, no fim, saem do acento e pousam no chão.
+- **Barras:** só em três lugares: a faixa de 3 px no topo de todas as páginas, a faixa de separação no rodapé e a microbarra de 22 px do cursor. A abertura da home é a exceção: a TV liga na carta inteira, as sete barras entram nas letras e, no fim, saem do acento e pousam no chão. A imagem do link (`public/og/padrao-v3.jpg`) segue a abertura: as barras são o rastro das letras e a luz que sai da TV.
 - **Cursor:** uma mira de calibração em `local-cursor.js` e no bloco 8c de `tema-sinal.css`, com anel, ponto central e a microbarra. O ponto fica exatamente sob o mouse, e o anel o segue com um pequeno atraso. Muda para link, arrasto, play e setas. Com toque, movimento reduzido, contraste alto e cores forçadas, volta o cursor do sistema.
 - **Monitor:** scanlines a 4%, vinheta leve e um ruído estático quase invisível, num único pseudoelemento fixo do `body`, sem animação e sem `mix-blend-mode`. Essa camada fica sobre tudo, inclusive os filmes, que não recebem nenhum outro filtro. A força está em `--scan-alfa`, `--vinheta-alfa` e no `slope` de `--ruido`.
 - **Títulos grandes:** um desvio de cor de 0,012 em nas bordas, como no site de referência.

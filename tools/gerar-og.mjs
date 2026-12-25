@@ -1,25 +1,26 @@
 // Gera as imagens de compartilhamento em public/og/, 1200x630, JPEG:
-//   padrao-v2.jpg  a imagem padrão do site: o símbolo e o nome, e nenhum outro texto. O nome vai em três linhas grandes entre
-//                  fios, como "CURADORIA / CINEMA / AO VIVO" no rodapé, com a faixa de cores embaixo e as linhas de varredura
-//                  do monitor. A mesma imagem é gravada também em padrao.jpg, para que os links antigos sigam valendo; o
-//                  nome novo fura o cache das redes, que guardam a imagem pela URL.
+//   padrao-v3.jpg  a imagem padrão do site, a que aparece quando alguém manda o link: uma TV antiga exibindo o título de
+//                  abertura, com o nome e nenhum outro texto. A cena está em tools/lib/og-padrao.html e pede WebGL2 (cerca
+//                  de meio minuto numa placa de vídeo). A mesma imagem é gravada nos nomes antigos (ANTIGAS), para que os
+//                  links já enviados sigam valendo; o nome novo fura o cache das redes, que guardam a imagem pela URL.
 //   <slug>.jpg     cena da sessão escurecida, símbolo, nome, data, hora, sala e título
 // Lê src/data/sessoes/*.json direto e monta cada imagem num navegador sem janela, com as fontes e as cores do tema.
-// O símbolo é a máscara de tools/marca.mjs; o nome é só tipografia.
+// O símbolo das sessões é a máscara de tools/marca.mjs; o nome é só tipografia.
 //   node tools/gerar-og.mjs            todas
-//   node tools/gerar-og.mjs <slug>     uma sessão e a padrão
+//   node tools/gerar-og.mjs <slug>     só uma sessão
 //   node tools/gerar-og.mjs padrao     só a padrão
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import sharp from 'sharp';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const PUBLICO = path.join(ROOT, 'public');
 const DADOS = path.join(ROOT, 'src/data/sessoes');
 const SAIDA = path.join(PUBLICO, 'og');
 const ORIGEM = 'http://og.local';
-const NOME = 'Filmes HD Online Grátis';
-const PADRAO = 'padrao-v2.jpg';
+const PADRAO = 'padrao-v3.jpg', ANTIGAS = ['padrao.jpg', 'padrao-v2.jpg'];
+const LIMITE_KB = 280; // o WhatsApp descarta imagem pesada
 const SO = process.argv[2];
 const SO_PADRAO = SO === 'padrao';
 
@@ -31,24 +32,6 @@ body::before { display: none; }
 .simbolo { background: currentColor; -webkit-mask: url(/assets/img/site/simbolo-mascara.webp) center / auto 128.3% no-repeat; mask: url(/assets/img/site/simbolo-mascara.webp) center / auto 128.3% no-repeat; aspect-ratio: .8; }
 .faixa { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: var(--faixa-smpte); }
 `;
-
-function padrao() {
-  // o símbolo à esquerda, na altura do bloco do nome; o bloco centrado na vertical, com os fios indo até a borda direita
-  const linhas = ['Filmes HD', 'Online', 'Grátis'];
-  if (linhas.join(' ') !== NOME) throw new Error('o nome da imagem padrão mudou');
-  return `
-  <style>${BASE}
-    body::after { content: ""; position: absolute; inset: 0; pointer-events: none;
-      background: repeating-linear-gradient(rgb(0 0 0 / .18) 0 1px, transparent 1px 3px), radial-gradient(120% 95% at 50% 50%, transparent 58%, rgb(0 0 0 / .55) 100%); }
-    main { position: absolute; inset: 0 0 12px; display: flex; align-items: center; padding-left: 92px; gap: 54px; }
-    .simbolo { flex: none; height: 352px; }
-    h1 { flex: 1; margin: 0; font: 800 122px/.86 var(--font-display); text-transform: uppercase; text-shadow: var(--aberracao); }
-    h1 span { display: block; padding: 12px 0 6px; border-bottom: 1px solid rgb(232 233 234 / .38); }
-    h1 span:first-child { border-top: 1px solid rgb(232 233 234 / .38); }
-  </style>
-  <main><div class="simbolo"></div><h1>${linhas.map((l) => `<span>${esc(l)}</span>`).join('')}</h1></main>
-  <div class="faixa"></div>`;
-}
 
 function sessao(s) {
   const titulo = s.tituloCurto ?? s.titulo;
@@ -129,9 +112,16 @@ async function gerar(arquivo, corpo) {
   console.log(`og/${arquivo} ${Math.round(fs.statSync(path.join(SAIDA, arquivo)).size / 1024)} KB`);
 }
 
-await gerar(PADRAO, padrao());
-// a URL antiga continua servindo a imagem padrão, agora a nova
-fs.copyFileSync(path.join(SAIDA, PADRAO), path.join(SAIDA, 'padrao.jpg'));
-console.log(`og/padrao.jpg = og/${PADRAO}`);
+if (!SO || SO_PADRAO) {
+  html = fs.readFileSync(path.join(ROOT, 'tools/lib/og-padrao.html'), 'utf8');
+  await pagina.goto(`${ORIGEM}/`, { waitUntil: 'networkidle' });
+  await pagina.evaluate(() => window.pronta);
+  // cor inteira, sem subamostragem: as barras têm borda dura
+  const jpeg = await sharp(await pagina.screenshot()).jpeg({ quality: 86, mozjpeg: true, chromaSubsampling: '4:4:4' }).toBuffer();
+  if (jpeg.length > LIMITE_KB * 1024) throw new Error(`a imagem padrão passou de ${LIMITE_KB} KB`);
+  // os nomes antigos continuam respondendo, com a imagem nova
+  for (const nome of [PADRAO, ...ANTIGAS]) fs.writeFileSync(path.join(SAIDA, nome), jpeg);
+  console.log(`og/${PADRAO} ${Math.round(jpeg.length / 1024)} KB, também em ${ANTIGAS.join(' e ')}`);
+}
 for (const s of sessoes) await gerar(`${s.slug}.jpg`, sessao(s));
 await navegador.close();

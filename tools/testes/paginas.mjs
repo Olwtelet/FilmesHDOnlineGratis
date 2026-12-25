@@ -1073,10 +1073,10 @@ function parteDados() {
   // Home: a descrição padrão curta nas três metas e a imagem padrão nova; as outras páginas sem imagem própria usam a mesma
   const metasDe = (arquivo) => { const m = {}; nos(parse(fs.readFileSync(path.join(DIST, arquivo), 'utf8')), (n) => { if (n.tagName === 'meta') { const k = atributo(n, 'property') || atributo(n, 'name'); if (k) m[k] = atributo(n, 'content'); } }); return m; };
   const DESCRICAO = 'Curadoria de cinema e sessões ao vivo no Discord.';
-  const IMAGEM = 'https://filmeshdonlinegratis.vercel.app/og/padrao-v2.jpg';
+  const IMAGEM = 'https://filmeshdonlinegratis.vercel.app/og/padrao-v3.jpg';
   const metasHome = metasDe('index.html');
   confere('home: description, og:description e twitter:description são a frase padrão', metasHome.description === DESCRICAO && metasHome['og:description'] === DESCRICAO && metasHome['twitter:description'] === DESCRICAO, JSON.stringify([metasHome.description, metasHome['og:description'], metasHome['twitter:description']]));
-  confere('home: og:image e twitter:image na URL nova da imagem padrão, com texto alternativo', metasHome['og:image'] === IMAGEM && metasHome['twitter:image'] === IMAGEM && /símbolo/.test(metasHome['og:image:alt'] || '') && !/prova de balas/i.test(metasHome['og:image:alt'] || ''), `${metasHome['og:image']} | ${metasHome['og:image:alt']}`);
+  confere('home: og:image e twitter:image na URL nova da imagem padrão, com texto alternativo', metasHome['og:image'] === IMAGEM && metasHome['twitter:image'] === IMAGEM && metasHome['og:image:type'] === 'image/jpeg' && /TV/.test(metasHome['og:image:alt'] || '') && metasHome['twitter:image:alt'] === metasHome['og:image:alt'] && !/prova de balas/i.test(metasHome['og:image:alt'] || ''), `${metasHome['og:image']} | ${metasHome['og:image:alt']}`);
   for (const arq of ['programacao/index.html', 'sobre/index.html', 'contato/index.html', 'termos/index.html', '404.html']) {
     const m = metasDe(arq);
     confere(`${arq}: imagem padrão nova e descrição própria`, m['og:image'] === IMAGEM && m['twitter:image'] === IMAGEM && !!m.description && m.description !== DESCRICAO, `${m['og:image']} | ${(m.description || '').slice(0, 50)}`);
@@ -1174,7 +1174,7 @@ function parteDados() {
 // ---------------------------------------------------------------------------------------------------------------------
 async function parteMarca() {
   const OG = path.join(DIST, 'og');
-  for (const s of [...SLUGS, 'padrao-v2', 'padrao']) {
+  for (const s of [...SLUGS, 'padrao-v3', 'padrao-v2', 'padrao']) {
     const f = path.join(OG, `${s}.jpg`);
     if (!fs.existsSync(f)) { confere(`og ${s}`, false, 'não existe'); continue; }
     const m = await sharp(f).metadata();
@@ -1263,22 +1263,19 @@ async function parteMarca() {
   const fontesColoridas = ['logo.jpg', 'logo-recorte.json', 'Logo da Sala 24.jpg'].filter((f) => fs.existsSync(path.join(RAIZ, 'reference/brand', f)));
   const geradores = ['tools/marca.mjs', 'tools/gerar-og.mjs', 'tools/imagens-quem-faz.mjs'].filter((f) => /logo\.jpg|logo-recorte|simbolo-cor|Logo da Sala 24/.test(fs.readFileSync(path.join(RAIZ, f), 'utf8')));
   confere('marca colorida fora do build, das fontes e dos geradores', !coloridosSite.length && !fontesColoridas.length && !geradores.length && !/simbolo-cor/.test(tema) && fs.existsSync(FONTE), [...coloridosSite, ...fontesColoridas, ...geradores].join(', '));
-  // Imagens de compartilhamento, todas: o símbolo branco na área dele, sem cor
-  // a URL antiga da imagem padrão serve a imagem nova, e o gerador não escreve mais o lema
-  confere('og padrao.jpg igual a padrao-v2.jpg, e o gerador sem o lema', fs.existsSync(path.join(OG, 'padrao.jpg')) && fs.readFileSync(path.join(OG, 'padrao.jpg')).equals(fs.readFileSync(path.join(OG, 'padrao-v2.jpg'))) && !/prova de balas/i.test(fs.readFileSync(path.join(RAIZ, 'tools/gerar-og.mjs'), 'utf8')));
-  // só o símbolo e o nome: acima da faixa de cores, nenhum pixel claro fora do bloco deles (x 98 a 971, y 132 a 484 em 16/11/2026),
-  // então lema, subtítulo, data ou texto pequeno que voltem à arte reprovam
-  if (fs.existsSync(path.join(OG, 'padrao-v2.jpg'))) {
-    const { data, info } = await sharp(path.join(OG, 'padrao-v2.jpg')).removeAlpha().raw().toBuffer({ resolveWithObject: true });
-    let fora = 0;
-    for (let y = 0; y < 610; y++) for (let x = 0; x < info.width; x++) {
-      if (x >= 80 && x <= 1000 && y >= 115 && y <= 500) continue;
-      const i = (y * info.width + x) * 3;
-      if (Math.min(data[i], data[i + 1], data[i + 2]) > 120) fora++;
-    }
-    confere('og padrao-v2: nada claro fora do símbolo e do nome', info.width === 1200 && info.height === 630 && fora === 0, `${info.width}x${info.height}, ${fora} pixels claros fora do bloco`);
+  // Imagens de compartilhamento. Nas das sessões, o símbolo branco na área dele, sem cor
+  // as URLs antigas da imagem padrão servem a imagem nova, e nem o gerador nem a cena escrevem o lema
+  {
+    const nova = fs.readFileSync(path.join(OG, 'padrao-v3.jpg')), codigo = ['tools/gerar-og.mjs', 'tools/lib/og-padrao.html'].map((f) => fs.readFileSync(path.join(RAIZ, f), 'utf8')).join('\n');
+    confere('og padrao.jpg e padrao-v2.jpg iguais a padrao-v3.jpg, sem o lema', ['padrao.jpg', 'padrao-v2.jpg'].every((f) => fs.existsSync(path.join(OG, f)) && fs.readFileSync(path.join(OG, f)).equals(nova)) && !/prova de balas/i.test(codigo));
+    confere('og padrao-v3: leve o bastante para o WhatsApp', nova.length <= 280 * 1024, `${Math.round(nova.length / 1024)} KB`);
+    // o nome cabe no quadrado que o WhatsApp corta no centro (x 285 a 915), e nada mais é branco: na TV ficam só os reflexos do friso
+    const { data, info } = await sharp(nova).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    let dentro = 0, fora = 0;
+    for (let y = 0; y < info.height; y++) for (let x = 0; x < info.width; x++) { const i = (y * info.width + x) * 3; if (Math.min(data[i], data[i + 1], data[i + 2]) > 225) { if (x >= 340 && x <= 880 && y >= 95 && y <= 445) dentro++; else fora++; } }
+    confere('og padrao-v3: o nome grande no centro, e nenhum outro texto claro', dentro >= 60000 && fora <= 400, `${dentro} pixels brancos no nome, ${fora} fora`);
   }
-  for (const [s, caixa, minimo] of [['padrao-v2', { left: 110, top: 150, width: 240, height: 310 }, 15000], ...SLUGS.map((slug) => [slug, { left: 50, top: 38, width: 80, height: 100 }, 2000])]) {
+  for (const [s, caixa, minimo] of SLUGS.map((slug) => [slug, { left: 50, top: 38, width: 80, height: 100 }, 2000])) {
     const f = path.join(OG, `${s}.jpg`);
     if (!fs.existsSync(f)) continue;
     const px = await sharp(f).extract(caixa).removeAlpha().raw().toBuffer();

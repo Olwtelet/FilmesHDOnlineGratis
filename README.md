@@ -37,7 +37,7 @@ Gera `dist/` e serve em **http://localhost:4322** com `tools/serve.mjs`, que res
 | `npm run build` | Gera `dist/` |
 | `npm run preview` | Serve um `dist/` já gerado na 4322 |
 | `npm run imagens` | Baixa e gera as imagens das sessões. Aceita um slug; `--forcar` refaz |
-| `npm run og` | Gera os cartões de compartilhamento em `public/og/` |
+| `npm run og` | Gera os cartões de compartilhamento em `public/og/`. O padrão, a TV antiga, é uma cena em WebGL2 e leva cerca de meio minuto com placa de vídeo |
 | `npm run textos` | Confere o texto editorial além do que o build valida |
 | `npm run tutorial` | Regrava o vídeo do tutorial a partir da home servida na 4322 |
 | `npm run marca` | Gera a máscara do símbolo, favicons, ícones de toque e cartão de teste a partir de `reference/brand/simbolo.png` |
