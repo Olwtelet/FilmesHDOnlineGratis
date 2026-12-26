@@ -27,7 +27,8 @@ const externo = (href: string, texto: string) => `<a href="${href}" target="_bla
 
 const EMAIL_LINK = `<a href="mailto:${EMAIL.main}">${EMAIL.main}</a>`;
 const POLITICA_GOOGLE = externo('https://policies.google.com/privacy?hl=pt-BR', 'política de privacidade do Google');
-const REVISAO = p('Última revisão: 31 de outubro de 2026.');
+const revisao = (data: string): LegalBlock => p(`Última revisão: ${data}.`);
+const REVISAO = revisao('31 de outubro de 2026');
 
 export const LEGAL_PAGES: Record<LegalSlug, LegalPage> = {
   cookies: {
@@ -72,11 +73,14 @@ export const LEGAL_PAGES: Record<LegalSlug, LegalPage> = {
       p(`Se você é titular de algum desses materiais e quer pedir correção ou retirada, escreva para ${EMAIL_LINK}.`),
       h3('Textos e código'),
       p(`Os textos da curadoria e o código próprio do site são de ${SITE.author}. Bibliotecas e outros recursos de terceiros usados no site seguem as licenças deles.`),
+      h3('Sons'),
+      p('Os sons do site são montados com gravações reais. Os televisores e as chaves foram gravados por OverlookHotelRecords, CHallSmith, Fission9 e cookies+policy, no Freesound, e os instrumentos da abertura são da VSCO 2 Community Edition, de Sam Gossner e Versilian Studios. Todas essas gravações estão em domínio público (CC0 1.0).'),
+      p('A acústica é a do Dixon Studio Theatre, da University of York, do acervo OpenAIR (www.openairlib.net), por Ben Lavin, Darren Robinson e Ya-Hsin Chou, usada sob a licença ' + externo('https://creativecommons.org/licenses/by/4.0/deed.pt-br', 'Creative Commons Atribuição 4.0 Internacional') + '. Ela foi alterada: passou de quatro canais para estéreo, perdeu o som direto e parte da cauda, e foi aplicada aos sons.'),
       h3('Links externos'),
       p('Os links para Discord, YouTube, X e GitHub levam a serviços de terceiros, com termos próprios. Este site não controla o que acontece neles.'),
       h3('Mudanças'),
       p('Estes termos podem mudar junto com o site. Vale a versão publicada nesta página.'),
-      REVISAO,
+      revisao('26 de dezembro de 2026'),
     ],
   },
   privacy: {

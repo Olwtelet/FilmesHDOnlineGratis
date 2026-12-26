@@ -10,3 +10,7 @@ backups/
 reference/retirados-fase2/
 reference/sessoes-origem/
 reference/fase2/tutorial/tutorial-mestre.webm
+
+# gravações de origem dos sons (tools/fontes-som.mjs baixa de novo as que não pedem conta)
+reference/sons/fontes/
+reference/sons/escuta.html

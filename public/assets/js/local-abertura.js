@@ -34,6 +34,7 @@
   var api = (window.__abertura = {
     modo: 'vista', motivo: null, marcas: {}, medidas: null,
     get entrou() { return entrou; },
+    get comMusica() { return !!ligado; }, // algum gesto já ligou a trilha: então a saída também vai tocar, venha de onde vier o ENTRAR
     aoEnter: function (fn) {
       if (api.modo === 'vista' || api.modo === 'calma') setTimeout(fn, CALMA_MS);
       else if (entrou) setTimeout(fn, 400); // o app.js chegou depois do fim: dá a ele um instante para montar a home
@@ -190,7 +191,7 @@
   // se um gesto novo já trocou o pedido, o que esperava pelo antigo não vale mais: chegando tarde, cortaria a música que está tocando
   function tocarNaHora(fn) { var meu = ligado; if (meu) meu.then(function (som) { if (meu === ligado) fn(som); }).catch(function () {}); }
   function calar() { tocarNaHora(function (som) { som.calar(); }); }
-  function prepararSaida() { baixarSom().then(function (som) { return som.baixar('abertura-saida'); }).catch(function () {}); }
+  function prepararSaida() { baixarSom().then(function (som) { return som.baixar('trilha-saida'); }).catch(function () {}); }
   botoes.addEventListener('pointerover', function (e) { if (trabalhador && entrou && comSom(e) && e.target.closest('.explore-btn-w')) prepararSaida(); }); // o mouse chegou ao ENTRAR: a música da saída precisa estar aqui no clique
 
   // ------------------------------------------------------------------------------------------------------------------- a saída

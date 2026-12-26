@@ -64,7 +64,7 @@ Outros tokens: `--faixa-smpte` e `--faixa-altura` (a faixa de 7 barras), `--scan
 - **Títulos grandes:** um desvio de cor de 0,012 em nas bordas, como no site de referência.
 - **Abertura:** "Convergência", uma cena em WebGL2 com som opcional. Está na seção [Abertura](#abertura).
 - **Favicon:** a forma da máscara, com transparência e um halo de 1 px no tom contrário. Pelo SVG, branca com o sistema no escuro e quase preta no claro; o halo contorna a forma quando a guia e a página discordam do tema.
-- **Sons:** quatro efeitos curtos, sintetizados por `tools/gerar-sons.mjs` e tocados por `local-som.js`, só em computador com mouse. O realce do botão de ação é um estalo de seletor com o tom de 1 kHz da carta de teste. O clique é uma sintonia que trava numa quinta (1 kHz e 1,5 kHz). Abrir o menu é o sinal entrando: um baque grave, uma subida de 440 a 880 Hz e um chiado baixo pulsando a 24 Hz, como o obturador de um projetor. Fechar é o mesmo gesto descendo, com o filtro fechando. Não há grave abaixo de 70 Hz nem chiado acima de 9 kHz. O botão COM SOM / SEM SOM fica no rodapé do menu principal, ao lado do copyright (bloco 7f).
+- **Sons:** peças de televisores gravadas de verdade, recortadas por `tools/gerar-sons.mjs` e tocadas por `local-som.js`, só em computador com mouse. O clique nos botões de ação é o seletor de canais de uma TV portátil Sharp dos anos 70 andando uma posição: são sete giros, um para cada barra da carta, em ordem. Abrir o menu é a tecla do painel de uma TV analógica, apertada; fechar é a mesma tecla, solta. COM SOM e SEM SOM são a chave de força da mesma Sharp, e ao desligar ela é a última coisa que se ouve. Passar o ponteiro não faz som. O mesmo gesto nunca toca a mesma tomada duas vezes seguidas, e nenhum som de interface tem nota: a nota pertence à abertura. O botão COM SOM / SEM SOM fica no rodapé do menu principal, ao lado do copyright (bloco 7f).
 - **Ingressos:** silhueta, furos e tracejado preservados, em cinza escuro em vez de creme. O hover usa as cores de função.
 - **Timecode e canal:** o tempo do player e os números do menu (01, 02, 03) passaram para a letra mono. Não há timecode correndo nem marca de canal fixa.
 - **Ritmo dos estudos de caso:** o corte entre o antigo papel e as seções pretas virou um fio neutro de 1 px, em `box-shadow`, sem ocupar espaço.
@@ -95,7 +95,15 @@ No clique, a câmera mergulha pelo acento, as sete barras se abrem em volta dele
 
 **Os defeitos são de TV, nunca de fita.** Linhas de varredura, vidro curvo, chuvisco, cor com menos definição que o brilho e escorrida para a direita, xadrez de subportadora onde a cor muda, perda de sincronismo e o fio ao ligar e desligar. Nada de VHS: sem rasgo, sem faixa de rastreio, sem data no canto.
 
-**A trilha** é composta e sintetizada por `tools/gerar-trilha.mjs`, na mesma grade da imagem: um tempo a cada 0,85 s, contado de `liga`, e a trava na cabeça do terceiro compasso. As notas saem da carta. O tom de 1 kHz é um si, e o brilho de cada barra, em degraus, dá as outras: si, lá, fá#, mi, dó#, si e sol#, do branco ao azul. São seis das sete notas de lá maior. Falta o ré, como falta o acento ao nome: nenhuma voz o toca até a trava, quando ele entra no baixo. O lá, que é a casa, só chega ao baixo na saída, então quem resolve a música é o clique no ENTRAR. Enquanto a imagem está na TV, o som sai de um alto-falante pequeno, em mono; depois da trava, as mesmas sete notas soam num galpão.
+**A trilha** é uma orquestra que afina pela televisão. A TV dá o tom de 1 kHz da carta, que é um si, e os músicos procuram essa nota. Não há melodia nem acorde: até o ENTRAR tudo é si, em oitavas, e o que muda é quem toca, onde está e o quanto está fora do lugar.
+
+- **As três lâmpadas são três chaves e três naipes.** Vermelho são os violoncelos, verde as violas, azul os violinos. Cada um entra desafinado, dentro do alto-falante da TV, e sai dele enquanto a janela 4:3 se abre.
+- **A convergência se ouve.** No nome sem acento, três sopros desafinados, um por canhão, batem entre si; quando as cores se juntam, viram uma nota só.
+- **O acento é o primeiro ataque.** Até a trava ninguém ataca uma nota, só entra nela. O Á é o primeiro golpe de arco da peça, com a orquestra inteira.
+- **As sete barras são as sete somas dos três naipes**, como na luz: o branco são todos, o amarelo são violoncelos e violas, e assim por diante. Em cada uma gira um canal do seletor da Sharp, os mesmos sete giros que depois respondem aos cliques no site.
+- **O ENTRAR muda o chão, não a nota.** O clique é a chave da TV. O si continua, e quando a luz toma a tela o contrabaixo desce ao mi, que ninguém tocou antes.
+
+Só são gerados o tom da carta, que na vida real também é um seno, e um sopro de sala quase inaudível. O resto são instrumentos e aparelhos gravados, na acústica medida do Dixon Studio Theatre, em York (crédito em `/termos/` e no [LICENSE](../LICENSE)). Enquanto a imagem está na TV, o som sai de um alto-falante pequeno, em mono; na trava ele se abre na sala. Fica fora o que faz uma trilha parecer trailer: respiro invertido, grave de impacto, varredura de filtro, arpejo e cauda longa artificial.
 
 **Arquivos**
 
@@ -105,8 +113,9 @@ No clique, a câmera mergulha pelo acento, as sete barras se abrem em volta dele
 | `public/assets/js/local-abertura-cena.js` | A cena, num worker com `OffscreenCanvas`: shaders, roteiro (`TEMPOS`, `FORMATOS`), níveis de qualidade e o laço de quadros. A tarefa longa do `app.js` não a segura. |
 | `public/assets/js/local-abertura.js` | Na página: escolhe o modo, mostra o ENTRAR, trata pular, rever, a saída e as falhas. Expõe `window.__abertura`. |
 | `public/assets/js/local-abertura-som.js` | Toca a trilha. Só é baixado depois de um gesto com som, ou quando o mouse chega ao ENTRAR. A primeira parte vai do começo ao silêncio; a segunda, do silêncio em diante; a terceira é a saída. A segunda entra na hora que o worker avisa, e por isso a trava soa junto com a imagem mesmo se a cena atrasar. |
-| `public/assets/audio/abertura-a.mp3`, `-b`, `-saida` | A trilha, 351 KB ao todo. |
-| `tools/gerar-trilha.mjs`, `tools/lib/sintese.mjs` | A composição e os timbres, sem amostra de terceiros. Confere volume, picos, silêncio antes da trava e a ausência do ré antes de gravar; se algo falha, nada é trocado. `TRILHA=<pasta>` grava os WAV, com a trilha inteira num arquivo só, para ouvir. |
+| `public/assets/audio/trilha-a.mp3`, `-b`, `-saida` | A trilha, 445 KB ao todo. A saída traz a chave da TV sozinha no começo, porque ela responde ao clique, e a música 0,4 s depois, porque ela segue a imagem. |
+| `tools/gerar-trilha.mjs`, `tools/lib/mesa.mjs` | A partitura e a mesa que lê as gravações, acerta a afinação, põe cada som no teatro e mistura. Confere volume, picos, silêncio antes do fio, a trava como maior momento, o ataque do acento, os sete giros por cima da orquestra, a convergência dos sopros e que o mi só chega na saída; se algo falha, nada é trocado. `TRILHA=<pasta>` grava os WAV, com a trilha inteira num arquivo só, para ouvir. |
+| `tools/fontes-som.mjs`, `tools/lib/fontes-som.json` | De onde vem cada gravação, de quem é e com que licença. Confere as que estão em `reference/sons/fontes/` (fora do git) e baixa as que não pedem conta. |
 | `public/assets/css/tema-sinal.css`, bloco 7 | O lugar do canvas, o ENTRAR e as versões do nome em HTML. |
 | `tools/gerar-abertura.mjs` (`npm run abertura`) | Gera as duas máscaras do nome a partir da fonte e mede os quatro cantos do acento, por onde a câmera entra. Falha se `FORMATOS` estiver diferente e imprime os números do cartaz em CSS. |
 
@@ -125,7 +134,7 @@ No clique, a câmera mergulha pelo acento, as sete barras se abrem em volta dele
 - Mais de três clarões por segundo só em área pequena. A medição dos quadros, por célula de 1/48 da tela, dá até 3,5 por segundo em no máximo 2% dela, deitada, em pé e na saída; a WCAG 2.3.1 aceita uma área pequena de clarões.
 - O preto de antes de a TV ligar é preto de verdade: numa aba de fundo, é ele que fica na tela.
 - Seis segundos depois do ENTRAR a câmera e a luz começam a frear, e aos quatorze o canvas para de desenhar.
-- Mudou um tempo em `TEMPOS`: rode `node tools/gerar-trilha.mjs`, confira `EMENDA`, `TRAVA` e `SAIDA` em `local-abertura-som.js` e acerte `ENTER_MS` em `local-preloader.js`. Os testes leem os tempos da própria cena. Mudou o nome, a fonte ou o vão entre as linhas: rode `npm run abertura`.
+- Mudou um tempo em `TEMPOS`: rode `node tools/gerar-trilha.mjs`, confira `EMENDA`, `TRAVA`, `SAIDA` e `MUSICA` em `local-abertura-som.js` e acerte `ENTER_MS` em `local-preloader.js`. Os testes leem os tempos da própria cena. Mudou o nome, a fonte ou o vão entre as linhas: rode `npm run abertura`.
 - O formato em pé (largura menor que 0,9 da altura) tem máscara e câmera próprias: três linhas da mesma largura, como um cartaz. Nele as barras pousam acima do ENTRAR: a página mede onde o botão começa e manda à cena, que sobe o nome e encurta a carta quando a tela é baixa.
 
 ## Tipografia

@@ -12,7 +12,7 @@ Este aviso vale para as partes originais deste repositório, criadas por Olwtele
 - os dados em src/, exceto os dados factuais dos filmes (fichas, elenco, créditos, classificação etária, gêneros, anos, durações e os identificadores e nomes de arquivo do TMDB, do IMDb e do YouTube), que não são reivindicados;
 - as ferramentas em tools/, inclusive o código das edições de tools/patch-bundle.mjs. Não estão incluídos os arquivos de terceiros que elas editam, nem os trechos do app.js e do main.css originais citados ou adaptados nos campos de e para de tools/patch-bundle.mjs, que seguem a seção 3;
 - os textos da curadoria: manchetes, leituras, descrições e notas das sessões, os textos das páginas, e a documentação em README.md e docs/, exceto o conteúdo da Siena reproduzido em docs/historico/ (veja a seção 3);
-- os efeitos sonoros sintetizados por tools/gerar-sons.mjs, em public/assets/audio/ e reference/sons/;
+- a composição da trilha da abertura e a escolha, o recorte e a montagem dos sons, feitos por tools/gerar-trilha.mjs e tools/gerar-sons.mjs, em public/assets/audio/ e reference/sons/. As gravações de que eles são feitos não estão incluídas e seguem a seção 3;
 - a marca e as imagens do titular em reference/brand/ e os arquivos gerados a partir delas: favicons, ícones, máscaras do símbolo e imagens dos cartões do Sobre;
 - a composição das imagens de compartilhamento em public/og/: o desenho, a tipografia e a disposição. As cenas de filmes que aparecem nelas não estão incluídas.
 
@@ -35,13 +35,14 @@ Este aviso não reivindica nenhum direito sobre materiais de terceiros. Eles seg
 - jQuery 3.5.1 (public/assets/js/jquery-3.5.1.min.js), cuja licença é indicada no cabeçalho do arquivo.
 - Runtime e imagens do Webflow (public/assets/js/webflow*.js, public/assets/img/webflow/ e o script inline do Webflow em src/layouts/BaseLayout.astro). Licença não identificada no repositório.
 - Fontes Archivo e JetBrains Mono (public/assets/fonts/tema/), distribuídas sob a SIL Open Font License, com o copyright dos respectivos projetos registrado nos arquivos.
+- Gravações usadas nos sons do site, listadas uma a uma em tools/lib/fontes-som.json, com página, autor e licença. Os televisores e as chaves, de OverlookHotelRecords, CHallSmith, Fission9 e cookies+policy, no Freesound, e os instrumentos do VSCO 2 Community Edition, de Sam Gossner e Versilian Studios, estão em CC0 1.0. A acústica do teatro é a resposta ao impulso do Dixon Studio Theatre, da Universidade de York, publicada no acervo OpenAIR, com crédito a www.openairlib.net, Ben Lavin, Darren Robinson, Ya-Hsin Chou e University of York, sob a licença Creative Commons Atribuição 4.0 (https://creativecommons.org/licenses/by/4.0/); aqui ela foi convertida para estéreo, teve o som direto retirado e a cauda encurtada, e foi aplicada às outras gravações.
 - Desenhos dos ícones de Discord, X e YouTube, vindos do projeto simple-icons. As marcas Discord, X e YouTube pertencem aos seus titulares.
 - Imagens de filmes obtidas pelo TMDB e tudo o que é derivado delas: public/assets/img/sessoes/, os recortes de cenas em public/assets/img/sobre/, as cenas nas imagens de compartilhamento das sessões e as imagens de filmes que aparecem no vídeo do tutorial e nas capturas de tela em reference/fase2/capturas/. Pertencem aos estúdios, distribuidoras e fotógrafos de cada filme.
 - Trailers, exibidos pelo YouTube. O repositório não guarda nenhum arquivo de vídeo: guarda os identificadores, os títulos e os canais dos vídeos, metadados públicos nos relatórios em reference/fase2/relatorios/ e capturas de tela em que aparecem quadros dos trailers. Os trailers e esses quadros pertencem aos seus titulares.
 - Dados factuais dos filmes, levantados em fontes externas (TMDB, IMDb, YouTube, portarias de classificação, plataformas e exibidores), guardados em src/data/ e nos relatórios em reference/fase2/relatorios/. Este aviso não reivindica esses dados, e o uso de cada fonte segue os termos dela. Títulos, nomes, créditos e marcas de filmes e de serviços pertencem aos seus titulares.
 - Dependências npm listadas em package.json e package-lock.json, cada uma sob a sua licença.
 
-Os avisos de licença e de direitos que acompanham esses materiais continuam valendo e não são substituídos por este aviso: entre eles, o bloco de licenças no fim de public/assets/js/app.js, o cabeçalho do jQuery, os metadados das fontes e os avisos de direitos nos arquivos de referência da Siena.
+Os avisos de licença e de direitos que acompanham esses materiais continuam valendo e não são substituídos por este aviso: entre eles, o bloco de licenças no fim de public/assets/js/app.js, os créditos em tools/lib/fontes-som.json, o cabeçalho do jQuery, os metadados das fontes e os avisos de direitos nos arquivos de referência da Siena.
 
 
 4. Relação com os termos do site

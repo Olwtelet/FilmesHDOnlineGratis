@@ -1,6 +1,7 @@
 // Abertura da home contra o build em produção: tempos do ENTER e da home, quadros do primeiro carregamento, caminhos de falha
 // e visita de volta. Sempre headless. Rode com nada mais usando a máquina: os tempos são a parte que importa aqui.
-//   node tools/testes/abertura.mjs [--url=http://localhost:4322] [--canal=msedge] [--n=8] [--partes=tempos,quadros,gestos,falhas,retorno] [--so=regex] [--saida=pasta]
+//   node tools/testes/abertura.mjs [--url=http://localhost:4322] [--canal=msedge] [--n=8] [--partes=tempos,quadros,gestos,falhas,retorno] [--so=regex] [--fila] [--saida=pasta]
+// --fila: os gestos um caso por vez, e não todos juntos. Com um jogo aberto, várias cenas ao mesmo tempo caem na reserva em CSS e reprovam.
 // --so escolhe casos de quadros e de falhas pelo nome, para dividir a suíte em dois processos.
 // Referência dos tempos: o site original da Siena medido nesta máquina em 02/11/2026 (Edge a 1440x900, n=6). O ENTER da visita limpa lá
 // depende da rede, então esse fica o do protótipo em reference/fase2/relatorios/preloader.md, seção 5. Em outra máquina, meça de novo.
@@ -15,6 +16,7 @@ const arg = (n, d) => (process.argv.find((a) => a.startsWith(`--${n}=`)) || `--$
 const URL_BASE = arg('url', 'http://localhost:4322').replace(/\/$/, '');
 const CANAL = arg('canal', 'msedge');
 const N = +arg('n', 8);
+const FILA = process.argv.includes('--fila');
 const PARTES = arg('partes', 'tempos,quadros,gestos,falhas,retorno').split(',');
 const SO = new RegExp(arg('so', '.'));
 const SAIDA = path.resolve(arg('saida', path.join(os.tmpdir(), 'fhdog-abertura')));
@@ -344,10 +346,12 @@ if (PARTES.includes('falhas')) {
 // O som contra a imagem: anota quando cada parte da trilha começa e o que o worker avisa, no mesmo relógio
 const SONDA_SOM = () => {
   const m = (window.__som = []), comeca = AudioBufferSourceNode.prototype.start, W = Worker;
-  AudioBufferSourceNode.prototype.start = function (quando = 0, pula = 0) {
+  AudioBufferSourceNode.prototype.start = function (...a) {
+    const [quando = 0, pula = 0, dura] = a; // com duração é um trecho: a chave do ENTRAR ou uma tomada do Howler
     const c = this.context; // zero: a hora em que o começo do arquivo soaria, já com o atraso do sistema
-    if (this.buffer?.duration > 2) m.push({ parte: this.buffer.duration, zero: performance.now() + (Math.max(quando, c.currentTime) - c.currentTime - pula + Math.min(0.25, c.outputLatency || c.baseLatency || 0)) * 1000 });
-    return comeca.call(this, quando, pula);
+    if (dura !== undefined) m.push({ trecho: dura, em: performance.now() });
+    else if (this.buffer?.duration > 2) m.push({ parte: this.buffer.duration, zero: performance.now() + (Math.max(quando, c.currentTime) - c.currentTime - pula + Math.min(0.25, c.outputLatency || c.baseLatency || 0)) * 1000 });
+    return comeca.apply(this, a);
   };
   window.Worker = class extends W { constructor(...a) { super(...a); this.addEventListener('message', (e) => { if (e.data.quando) m.push({ aviso: e.data.tipo, hora: e.data.quando - performance.timeOrigin }); }); } };
 };
@@ -369,8 +373,10 @@ if (PARTES.includes('gestos')) {
   const estado = (page) => page.evaluate(() => ({ modo: __abertura.modo, motivo: __abertura.motivo, marcas: { ...__abertura.marcas }, classes: document.documentElement.className, camada: !!document.querySelector('[data-preloader="w"]'), cena: !!document.querySelector('.ab-cena') }));
   const pronto = (page) => page.waitForFunction(() => { const b = document.querySelector('[data-preloader="btn"]'); return document.documentElement.classList.contains('abertura-pronta') && b.onclick && +getComputedStyle(b).opacity > 0.9; }, null, { timeout: 30000 });
   const BOTAO = '[data-preloader="btn"]';
+  let antes = Promise.resolve();
+  const caso = FILA ? (fn) => (antes = antes.then(fn)) : (fn) => fn();
   await Promise.all([
-    (async () => {
+    caso(async () => {
       const page = await nova();
       await page.waitForTimeout(1500);
       await page.keyboard.press('Tab');
@@ -380,11 +386,18 @@ if (PARTES.includes('gestos')) {
       await pronto(page);
       const e = await estado(page);
       confere('gestos: uma tecla leva ao clímax, e o ENTRAR vem em seguida, sem entrar no site', e.marcas.enter - e.marcas.pulo < 1150 && e.marcas.trava < e.marcas.enter && e.camada && !e.marcas.saida, JSON.stringify(e.marcas));
-      confere('gestos: sem mouse, nenhum som é pedido', !page.pedidos.some((u) => /abertura-(som|a|b|saida)\./.test(u)));
+      confere('gestos: sem mouse, nenhum som é pedido', !page.pedidos.some((u) => /(abertura-som|trilha-(a|b|saida))\./.test(u)));
+      // o ENTRAR pelo teclado, sem trilha ligada, tem o clique comum dos outros botões
+      await page.evaluate(() => { window.__som.length = 0; [...document.querySelectorAll('[data-preloader="btn"] .explore-btn-w')].find((x) => x.getClientRects().length).focus(); });
+      await page.keyboard.press('Enter');
+      await page.waitForFunction(() => __abertura.marcas.saida, null, { timeout: 5000 });
+      await page.waitForTimeout(500);
+      const teclado = await page.evaluate(() => ({ partes: window.__som.filter((x) => x.parte).length, trechos: window.__som.filter((x) => x.trecho).map((x) => x.trecho) }));
+      confere('gestos: pelo teclado, o ENTRAR soa como os outros botões', teclado.partes === 0 && teclado.trechos.join() === '0.44', JSON.stringify(teclado));
       confere('gestos, tecla: console limpo', !page.erros.length, page.erros.slice(0, 2).join(' | '));
       await page.context().close();
-    })(),
-    (async () => {
+    }),
+    caso(async () => {
       const page = await nova();
       await page.waitForTimeout(1500);
       await page.mouse.click(700, 500);
@@ -398,7 +411,7 @@ if (PARTES.includes('gestos')) {
         const erro = p && a ? Math.round(p.zero + (ponto + atraso) * 1000 - a.hora) : null;
         confere(`gestos: ${rotulo}`, erro !== null && Math.abs(erro) <= 60, erro === null ? JSON.stringify(m) : `${erro} ms`);
       };
-      const { EMENDA, ATRASO: atraso } = await page.evaluate(() => ({ ...window.__aberturaSom })), TRAVA_NA_B = TEMPOS.trava - EMENDA;
+      const { EMENDA, MUSICA, ATRASO: atraso } = await page.evaluate(() => ({ ...window.__aberturaSom })), TRAVA_NA_B = TEMPOS.trava - EMENDA;
       await juntos('o clique que pula traz o som, e a trava soa junto com a imagem', 0, 'trava', TRAVA_NA_B);
       // rever com som: a abertura toca de novo, inteira, e o ENTRAR volta no fim dela
       await page.waitForTimeout(1600);
@@ -422,13 +435,15 @@ if (PARTES.includes('gestos')) {
       confere('gestos: soltar fora do ENTRAR não entra', d.camada && !d.marcas.saida, d.classes);
       await page.click(BOTAO);
       const saiu = await page.waitForFunction(() => __abertura.marcas.fim, null, { timeout: 10000 }).then(() => true, () => false);
-      await juntos('o fim da música cai quando a luz toma a tela', 0, 'cheio', MERGULHO);
+      const tocou = await page.evaluate(() => ({ partes: window.__som.filter((x) => x.parte).length, trechos: window.__som.filter((x) => x.trecho).map((x) => [x.trecho, Math.round(x.em - __abertura.marcas.saida)]) }));
+      confere('gestos: o ENTRAR responde ao clique com a chave da TV e toca a música uma vez, sem o clique comum por cima', tocou.partes === 1 && tocou.trechos.length === 1 && tocou.trechos[0][0] === 0.35 && tocou.trechos[0][1] < 120, JSON.stringify(tocou));
+      await juntos('o fim da música cai quando a luz toma a tela', 0, 'cheio', MUSICA + MERGULHO);
       const f = await estado(page);
       confere('gestos: depois de desistir, o ENTRAR ainda entra, e nada da abertura fica na página', saiu && !f.camada && !f.cena && !/abertura-/.test(f.classes), JSON.stringify(f));
       confere('gestos, mouse: console limpo', !page.erros.length, page.erros.slice(0, 2).join(' | '));
       await page.context().close();
-    })(),
-    (async () => {
+    }),
+    caso(async () => {
       const page = await nova();
       await page.waitForTimeout(2500);
       await page.setViewportSize({ width: 600, height: 1000 }); // troca de formato no meio: duas linhas por três
@@ -439,10 +454,10 @@ if (PARTES.includes('gestos')) {
       await page.screenshot({ path: path.join(SAIDA, 'gestos-janela-mudada.jpg'), type: 'jpeg', quality: 80 });
       confere('gestos: a janela muda de formato no meio e a cena segue', e.modo === 'gl' && !e.motivo && medida.l === medida.il && medida.a === medida.ia, JSON.stringify({ ...medida, motivo: e.motivo }));
       await page.context().close();
-    })(),
+    }),
   ]);
   await Promise.all([
-    (async () => {
+    caso(async () => {
       // rever pelo teclado: no fim, o foco volta para o ENTRAR, e o Enter entra
       const page = await nova();
       await page.keyboard.press('Space');
@@ -459,8 +474,8 @@ if (PARTES.includes('gestos')) {
       const entrou = await page.waitForFunction(() => __abertura.marcas.fim, null, { timeout: 10000 }).then(() => true, () => false);
       confere('gestos: depois de rever pelo teclado, o foco volta ao ENTRAR, e o Enter entra', /explore-btn-w/.test(foco) && entrou, foco);
       await page.context().close();
-    })(),
-    (async () => {
+    }),
+    caso(async () => {
       // em repouso a cena para de desenhar, mudar a janela não a deixa preta, e ela acorda para sair
       const page = await nova();
       const medidas = () => page.evaluate(() => new Promise((ok) => { const w = window.__cena.worker, antes = w.onmessage; w.onmessage = (e) => { if (e.data.tipo === 'medidas') { w.onmessage = antes; ok(e.data.medidas.intervalos.length); } else antes(e); }; w.postMessage({ tipo: 'medidas' }); }));
@@ -477,8 +492,8 @@ if (PARTES.includes('gestos')) {
       const saiu = await page.waitForFunction(() => __abertura.marcas.fim, null, { timeout: 10000 }).then(() => true, () => false);
       confere('gestos: em repouso a cena para de desenhar, sobrevive à janela mudada e acorda para sair', a === b && claro > 230 && saiu, JSON.stringify({ a, b, claro, saiu }));
       await page.context().close();
-    })(),
-    (async () => {
+    }),
+    caso(async () => {
       // o worker emudece na saída, sem erro nenhum: a camada não pode ficar cobrindo a home
       const page = await nova();
       await page.keyboard.press('Space');
@@ -488,8 +503,8 @@ if (PARTES.includes('gestos')) {
       const abriu = await page.waitForFunction(() => !document.querySelector('.ab-cena') && getComputedStyle(document.querySelector('[data-taxi]')).visibility !== 'hidden', null, { timeout: 8000 }).then(() => true, () => false);
       confere('gestos: a cena emudece na saída e a home abre', abriu, (await estado(page)).motivo);
       await page.context().close();
-    })(),
-    (async () => {
+    }),
+    caso(async () => {
       // faltam texturas da home no clique: a luz cede até uma brasa e só acaba com a home à vista
       const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
       await ctx.addInitScript(SONDA);
@@ -509,7 +524,7 @@ if (PARTES.includes('gestos')) {
       const casa = await page.evaluate(() => getComputedStyle(document.querySelector('[data-taxi]')).visibility);
       confere('gestos: com texturas faltando, a luz espera como brasa e a home abre quando elas chegam', !!meio.brasa && !meio.fim && brilho.channels[0].mean > 20 && brilho.channels[0].mean < 170 && saiu && casa !== 'hidden', JSON.stringify({ meio, vermelho: +brilho.channels[0].mean.toFixed(0), azul: +brilho.channels[2].mean.toFixed(0), saiu, casa }));
       await ctx.close();
-    })(),
+    }),
   ]);
   // a cena cai no meio: o nome aparece pronto, com o ENTRAR; cai na saída: a home abre do mesmo jeito
   for (const quando of ['no meio', 'na saída']) {

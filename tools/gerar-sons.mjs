@@ -1,173 +1,91 @@
-// Gera os quatro efeitos sonoros do site em public/assets/audio/, por síntese, sem amostra de terceiros:
-//   cta_in.mp3     realce: o ponteiro entra num botão de ação (EXPLORAR, ENTRAR, FECHAR). Um estalo de seletor e um bipe
-//                  curto de 1 kHz, o tom de referência da carta de teste. É o mais curto e o mais baixo, porque é o mais frequente.
-//   cta_out.mp3    acionar: o clique nesses botões. Uma varredura curta de sintonia que trava num intervalo de quinta (1 kHz e 1,5 kHz).
-//   menu_IN.mp3    abrir o menu: o sinal entrando. Um baque grave e macio, uma subida de 440 a 880 Hz que pousa num acorde
-//                  curto, e um chiado bem baixo, filtrado, pulsando a 24 Hz como o obturador de um projetor.
-//   menu_OUT.mp3   fechar o menu: o gesto contrário, não o arquivo invertido. A nota desce de 880 a 330 Hz com o filtro fechando,
-//                  como um sinal que se apaga, e termina num baque grave. Um pouco mais baixo que o de abrir.
-// Tudo em 48 kHz, mono, sem grave abaixo de 70 Hz (que alto-falante de notebook não toca) e sem agudo acima de 9 kHz, com o
-// ataque na primeira amostra. As matrizes WAV ficam em reference/sons/. O MP3 sai pelo codificador do próprio Windows
-// (tools/lib/mp3-windows.ps1); ele às vezes perde os últimos quadros, então o WAV leva 400 ms de silêncio no fim e o
-// resultado é conferido: a duração tem de cobrir o som inteiro.
-//   node tools/gerar-sons.mjs           matrizes e MP3
+// Monta os sons de interface em public/assets/audio/ a partir de gravações de televisores e de chaves de verdade. Nada aqui é sintetizado.
+//   seletor.mp3      o clique nos botões de ação (EXPLORAR, FECHAR, VOLTAR): o seletor de canais de uma TV portátil Sharp dos anos 70
+//                    andando uma posição. São sete giros da mesma gravação, um para cada barra da carta, tocados em ordem.
+//   menu-abre.mp3    abrir o menu, a leitura ou o painel de um filme: a tecla do painel de uma TV analógica, apertada. Três tomadas.
+//   menu-fecha.mp3   fechar: a mesma tecla, solta. Três tomadas.
+//   chave.mp3        COM SOM e SEM SOM: a chave de força da mesma TV Sharp, ligando e desligando.
+// Passar o ponteiro não faz som: era o mais repetido e o único que não respondia a uma ação.
+// Cada arquivo traz as tomadas em fila. local-som.js toca uma por vez: a quantidade de tomadas em SOM e o PASSO_MS dele têm
+// de ser os que este gerador imprime no fim.
+// Origem, autor e licença de cada gravação: tools/lib/fontes-som.json. Os arquivos ficam em reference/sons/fontes/ (fora do git);
+// node tools/fontes-som.mjs confere quais estão lá e baixa os que não pedem conta. As tomadas prontas, em WAV, ficam em reference/sons/.
+//   node tools/gerar-sons.mjs           recorta, confere e grava as matrizes e os MP3
 //   node tools/gerar-sons.mjs --wav     só as matrizes
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
+import * as S from './lib/mesa.mjs';
 import { codificar } from './lib/mp3.mjs';
+import { gravacao } from './fontes-som.mjs';
+const { Faixa, db, s3 } = S;
 
-const ROOT = path.resolve(import.meta.dirname, '..');
-const MATRIZES = path.join(ROOT, 'reference/sons');
-const SAIDA = path.join(ROOT, 'public/assets/audio');
-const TAXA = 48000;
-const SO_WAV = process.argv.includes('--wav');
+const ROOT = path.resolve(import.meta.dirname, '..'), MATRIZES = path.join(ROOT, 'reference/sons'), SAIDA = path.join(ROOT, 'public/assets/audio');
+const PASSO = 0.5;         // de quanto em quanto tempo começa uma tomada dentro do arquivo
+const ANTES = 0.006;       // o que se ouve antes do impacto: a peça já cedendo. Mais que isto vira atraso no dedo
+const VOLUME = -24;        // volume percebido de toda tomada no arquivo (momentâneo, em LUFS): nenhuma salta mais que as outras
+const TEATRO = S.lugar(gravacao('teatro'), { some: [0.12, 0.3] }); // só as primeiras reflexões da mesma sala da abertura
 
-// --- blocos de síntese ---------------------------------------------------------------------------------------------------
-function gerador(semente) {
-  let s = semente >>> 0;
-  return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296 * 2 - 1; };
-}
-/** filtro biquad (RBJ), aplicado a uma amostra por vez; frequência pode variar por amostra */
-function biquad(tipo, q) {
-  let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
-  return (x, f) => {
-    const w = (2 * Math.PI * Math.min(f, TAXA * 0.45)) / TAXA, c = Math.cos(w), al = Math.sin(w) / (2 * q);
-    let b0, b1, b2;
-    if (tipo === 'passa-baixa') { b0 = (1 - c) / 2; b1 = 1 - c; b2 = (1 - c) / 2; }
-    else if (tipo === 'passa-alta') { b0 = (1 + c) / 2; b1 = -(1 + c); b2 = (1 + c) / 2; }
-    else { b0 = al; b1 = 0; b2 = -al; } // passa-faixa, ganho de pico 0 dB
-    const a0 = 1 + al, a1 = -2 * c, a2 = 1 - al;
-    const y = (b0 * x + b1 * x1 + b2 * x2 - a1 * y1 - a2 * y2) / a0;
-    x2 = x1; x1 = x; y2 = y1; y1 = y;
-    return y;
-  };
-}
-/** oscilador senoidal com fase acumulada (a frequência pode mudar sem estalo) */
-function seno() { let fase = 0; return (f) => { fase += (2 * Math.PI * f) / TAXA; return Math.sin(fase); }; }
-const db = (v) => Math.pow(10, v / 20);
-/** envelope: ataque linear em a segundos, depois queda exponencial com constante tau */
-const env = (t, a, tau) => (t < 0 ? 0 : t < a ? t / a : Math.exp(-(t - a) / tau));
-/** entre 0 e 1, com saída suave */
-const suave = (x) => { const v = Math.max(0, Math.min(1, x)); return 1 - Math.pow(1 - v, 3); };
+// peso: quanto o corpo grave é aliviado, em dB. morre: em quanto tempo caem o grave, o meio e o agudo, porque a TV Sharp estava ligada e o
+// chiado dela não pode sobrar depois da peça. estalo: o contato de uma tecla gravada em silêncio, por cima do giro, uma tecla para cada um.
+// em: onde a peça bate, em segundos da gravação. dur: até onde vai a tomada. grave: o corte embaixo, em Hz
+const SONS = {
+  seletor: { fonte: 'tv-sharp', dur: 0.24, some: 0.1, grave: 100, peso: -16, agudo: 11000, sala: -5, morre: [0.06, 0.028, 0.011], estalo: -6, em: [19.985, 21.6, 22.87, 24.11, 13.875, 16.85, 15.26] },
+  'menu-abre': { fonte: 'teclas-tv', dur: 0.4, some: 0.3, grave: 85, agudo: 15000, sala: -6, em: [0.35, 2.385, 4.37] },
+  'menu-fecha': { fonte: 'teclas-tv', dur: 0.2, some: 0.09, grave: 95, agudo: 15000, sala: -9, em: [1.39, 3.39, 5.43] },
+  chave: { fonte: 'tv-sharp', dur: 0.3, some: 0.12, grave: 90, agudo: 11000, sala: -9, morre: [0.09, 0.06, 0.04], em: [0.405, 28.35] },
+};
 
-function render(duracao, fn) {
-  const n = Math.round(duracao * TAXA), out = new Float32Array(n);
-  for (let i = 0; i < n; i++) out[i] = fn(i / TAXA, i);
-  return out;
-}
-/** acabamento comum: corta abaixo de 70 Hz e acima de 9 kHz, satura de leve (calor analógico), abre e fecha sem estalo,
- *  normaliza o pico */
-function acabar(sinal, picoDb) {
-  const pa = biquad('passa-alta', 0.707), pb = biquad('passa-baixa', 0.707);
-  const n = sinal.length, out = new Float32Array(n);
-  for (let i = 0; i < n; i++) out[i] = pb(pa(sinal[i], 70), 9000);
-  // a saturação recebe o sinal com pico 0,85: só arredonda os picos, sem acrescentar zumbido de harmônicos
-  let p0 = 0;
-  for (const v of out) p0 = Math.max(p0, Math.abs(v));
-  for (let i = 0; i < n; i++) out[i] = Math.tanh(1.15 * (out[i] * 0.85) / p0) / Math.tanh(1.15);
-  const fim = Math.round(0.012 * TAXA);
-  for (let i = 0; i < fim; i++) out[n - 1 - i] *= i / fim;
-  let pico = 0;
-  for (const v of out) pico = Math.max(pico, Math.abs(v));
-  const g = db(picoDb) / pico;
-  for (let i = 0; i < n; i++) out[i] *= g;
-  return out;
-}
-
-// --- os quatro sons -------------------------------------------------------------------------------------------------------
-function ctaIn() {
-  const ruido = gerador(11), pf = biquad('passa-faixa', 2.2), s1 = seno(), s2 = seno();
-  return acabar(render(0.12, (t) => {
-    const estalo = pf(ruido(), 2300) * env(t, 0.0004, 0.0016) * db(-6);
-    const f = 1000 + 40 * Math.exp(-t / 0.012); // pousa em 1 kHz
-    const bipe = (s1(f) + db(-20) * s2(2 * f)) * env(t, 0.003, 0.03);
-    return estalo + 0.55 * bipe;
-  }), -7);
-}
-
-function ctaOut() {
-  const ruido = gerador(23), pf = biquad('passa-faixa', 5), click = biquad('passa-faixa', 1.6);
-  const varre = seno(), a = seno(), b = seno(), a2 = seno();
-  const TRAVA = 0.045;
-  return acabar(render(0.3, (t) => {
-    // sintonia: ruído estreito e uma portadora subindo, antes de travar
-    const p = Math.min(1, t / TRAVA);
-    const sintonia = (pf(ruido(), 600 + 1800 * suave(p)) * db(-14) + varre(500 + 500 * suave(p)) * db(-16)) * (t < TRAVA ? 0.4 + 0.6 * p : Math.exp(-(t - TRAVA) / 0.012));
-    // trava: estalo de relé e a quinta 1 kHz e 1,5 kHz, com um leve desvio de afinação (dois osciladores analógicos)
-    const tt = t - TRAVA;
-    const rele = tt >= 0 ? click(ruido(), 3000) * env(tt, 0.0003, 0.0012) * db(-8) : 0;
-    const quinta = tt >= 0 ? (a(1000) + db(-3) * b(1501.5) + db(-18) * a2(2000)) * env(tt, 0.002, 0.085) : 0;
-    return sintonia + rele + 0.5 * quinta;
-  }), -5);
-}
-
-function menuIn() {
-  const ruido = gerador(37), pf = biquad('passa-faixa', 1.3), bq = seno(), sobe = seno(), c1 = seno(), c2 = seno(), c3 = seno();
-  return acabar(render(0.42, (t) => {
-    // baque: corpo grave que cai de 160 a 90 Hz, curto
-    const baque = bq(90 + 70 * Math.exp(-t / 0.018)) * env(t, 0.002, 0.035) * db(-4);
-    // subida de 440 a 880 Hz em 90 ms, com um tremor lento de fita
-    const wow = 1 + 0.003 * Math.sin(2 * Math.PI * 5.5 * t);
-    const f = (440 + 440 * suave(t / 0.09)) * wow;
-    const glide = sobe(f) * env(t, 0.006, 0.07) * db(-6);
-    // pouso: 880, 1320 e 1760 Hz
-    const tp = t - 0.07;
-    const acorde = tp >= 0 ? (c1(880 * wow) + db(-4) * c2(1320 * wow) + db(-14) * c3(1760 * wow)) * env(tp, 0.012, 0.11) : 0;
-    // o sinal entrando: chiado estreito, baixo, pulsando a 24 Hz, que some em 160 ms
-    const obturador = 0.65 + 0.35 * Math.sin(2 * Math.PI * 24 * t);
-    const chiado = pf(ruido(), 2200) * obturador * env(t, 0.01, 0.06) * db(-14);
-    return baque + glide + 0.55 * acorde + chiado;
-  }), -4);
-}
-
-function menuOut() {
-  const ruido = gerador(53), pb = biquad('passa-baixa', 0.9), pf = biquad('passa-faixa', 1.3), desce = seno(), h = seno(), bq = seno();
-  return acabar(render(0.34, (t) => {
-    // a nota desce de 880 a 330 Hz em 140 ms, e o filtro fecha de 6 kHz a 1,1 kHz: o sinal se apaga
-    const p = suave(t / 0.14);
-    const f = 880 - 550 * p;
-    const nota = (desce(f) + db(-8) * h(2 * f)) * env(t, 0.004, 0.09);
-    const fechado = pb(nota, 6000 - 4900 * p) * db(-4);
-    const chiado = pf(ruido(), 1800) * (0.65 + 0.35 * Math.sin(2 * Math.PI * 24 * t)) * env(t, 0.006, 0.045) * db(-18);
-    // baque final, macio
-    const tb = t - 0.12;
-    const baque = tb >= 0 ? bq(80 + 40 * Math.exp(-tb / 0.02)) * env(tb, 0.003, 0.03) * db(-8) : 0;
-    return fechado + chiado + baque;
-  }), -6);
-}
-
-// --- WAV e MP3 -------------------------------------------------------------------------------------------------------------
-function wav(amostras, silencioFinal) {
-  const n = amostras.length + Math.round(silencioFinal * TAXA);
-  const buf = Buffer.alloc(44 + n * 2);
-  buf.write('RIFF', 0); buf.writeUInt32LE(36 + n * 2, 4); buf.write('WAVE', 8);
-  buf.write('fmt ', 12); buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(1, 22);
-  buf.writeUInt32LE(TAXA, 24); buf.writeUInt32LE(TAXA * 2, 28); buf.writeUInt16LE(2, 32); buf.writeUInt16LE(16, 34);
-  buf.write('data', 36); buf.writeUInt32LE(n * 2, 40);
-  for (let i = 0; i < amostras.length; i++) buf.writeInt16LE(Math.round(Math.max(-1, Math.min(1, amostras[i])) * 32767), 44 + i * 2);
-  return buf;
-}
-const SONS = { cta_in: ctaIn(), cta_out: ctaOut(), menu_IN: menuIn(), menu_OUT: menuOut() };
-fs.mkdirSync(MATRIZES, { recursive: true });
-fs.mkdirSync(SAIDA, { recursive: true });
-for (const [nome, amostras] of Object.entries(SONS)) {
-  const matriz = path.join(MATRIZES, `${nome}.wav`);
-  fs.writeFileSync(matriz, wav(amostras, 0));
-  let pico = 0, soma = 0;
-  for (const v of amostras) { pico = Math.max(pico, Math.abs(v)); soma += v * v; }
-  const linha = `${nome}: ${(amostras.length / TAXA * 1000).toFixed(0)} ms, pico ${(20 * Math.log10(pico)).toFixed(1)} dBFS, RMS ${(10 * Math.log10(soma / amostras.length)).toFixed(1)} dBFS`;
-  if (SO_WAV) { console.log(linha); continue; }
-  // MP3: o WAV com folga de silêncio e o MP3 ficam na pasta temporária; o arquivo publicado só é trocado depois de conferido
-  const pasta = fs.mkdtempSync(path.join(process.env.TEMP || process.env.TMPDIR || '/tmp', 'sons-'));
-  const tmp = path.join(pasta, `${nome}.wav`), mp3 = path.join(pasta, `${nome}.mp3`);
-  const destino = path.join(SAIDA, `${nome}.mp3`);
-  let info;
-  try {
-    fs.writeFileSync(tmp, wav(amostras, 0.4));
-    info = codificar(tmp, mp3, { taxa: TAXA, kbps: 96, canais: 1, segundos: amostras.length / TAXA + 0.05 }); // o som inteiro e mais 50 ms
-    fs.copyFileSync(mp3, destino);
-  } finally {
-    fs.rmSync(pasta, { recursive: true, force: true });
+const ESTALOS = ['tecla-1', 'tecla-2', 'tecla-3', 'rotativa-1', 'tecla-4', 'tecla-5', 'rotativa-2'];
+function tomada(som, em) {
+  // primeiro limpa um trecho largo, e só nele procura o impacto: com o apito do tubo e o ronco da rede por cima, a procura se engana
+  const g = S.ler(gravacao(som.fonte)), INI = Math.min(em, 0.15), bruto = S.tocar(new Faixa(INI + 0.75), g, { de: em - INI });
+  for (const q of [0.54, 1.31]) S.filtrar(bruto, 'alta', som.grave, q); // 24 dB por oitava: some o ronco da sala, fica o corpo do móvel
+  for (const q of [0.51, 0.6, 0.9, 2.56]) S.filtrar(bruto, 'baixa', som.agudo, q); // 48 dB por oitava: o apito do tubo, em 15,7 kHz
+  if (som.peso) bruto.somar(S.filtrar(bruto.copia(), 'baixa', 330, 0.6), db(som.peso) - 1); // alivia o corpo grave, que num notebook nem existe e numa caixa grande engole o estalo
+  const i0 = Math.round(Math.max(0, INI - 0.04) * S.TAXA), i1 = Math.round((INI + 0.05) * S.TAXA), alto = (i) => Math.max(Math.abs(bruto.L[i]), Math.abs(bruto.R[i])); let p = 0, k = i0; for (let i = i0; i < i1; i++) p = Math.max(p, alto(i)); while (alto(k) < p * 0.35) k++;
+  const bate = k / S.TAXA, forca = (de, ate) => { let e = 0, n = 0; for (let i = Math.max(0, Math.round(de * S.TAXA)); i < Math.round(ate * S.TAXA); i++, n++) e += bruto.L[i] ** 2 + bruto.R[i] ** 2; return 10 * Math.log10(e / Math.max(1, n) + 1e-12); };
+  const f = new Faixa(PASSO - 0.05).somar(bruto, 1, ANTES - bate);
+  if (som.morre) {
+    const cai = (tau) => (t) => (t < ANTES + 0.012 ? 1 : Math.exp(-(t - ANTES - 0.012) / tau)), baixo = S.filtrar(f.copia(), 'baixa', 450, 0.5), alto2 = S.filtrar(f.copia(), 'alta', 2200, 0.5), meio = f.copia().somar(baixo, -1).somar(alto2, -1);
+    f.ganho(() => 0).somar(baixo.ganho(cai(som.morre[0]))).somar(meio.ganho(cai(som.morre[1]))).somar(alto2.ganho(cai(som.morre[2])));
   }
-  console.log(`${linha}; mp3 ${info.quadros} quadros, ${info.segundos.toFixed(3)} s, ${(fs.statSync(destino).size / 1024).toFixed(1)} KB`);
+  if (som.estalo) {
+    const t = S.ler(gravacao(ESTALOS[som.em.indexOf(em)])), contato = S.tocar(new Faixa(0.12), t, { de: S.ataque(t, 0.35) - ANTES, env: (x) => s3(0, 0.003, x) * s3(0.11, 0.03, x) }); S.filtrar(contato, 'alta', 1400); S.filtrar(contato, 'alta', 900);
+    f.somar(contato, (f.pico() / contato.pico()) * db(som.estalo));
+  }
+  f.ganho((t) => s3(0, 0.003, t) * s3(som.dur, som.some, t));
+  f.largura(() => 0.6).somar(S.sala(f, TEATRO), db(som.sala)); f.ganho((t) => s3(f.n / S.TAXA, f.n / S.TAXA - 0.06, t));
+  const v = db(VOLUME - S.volume(new Faixa(0.8).somar(f, 1, 0.2)).maximo); f.ganho(() => v);
+  return { f, sobra: forca(bate, bate + 0.03) - forca(bate - 0.09, bate - 0.025) }; // quanto a peça fica acima do fundo da gravação
 }
+/** em quantas faixas de 25 Hz cabem 80% da energia: um bipe cabe em duas ou três, uma peça batendo ocupa muitas. Os quatro sons
+ *  sintetizados que estes substituíram davam 1, 2, 1 e 10 */
+function riqueza(f) { const e = []; for (let hz = 75; hz < 12000; hz += 25) e.push(db(S.parcial(f, hz, 0, 0.2)) ** 2); const tudo = e.reduce((x, y) => x + y, 0); e.sort((x, y) => y - x); let s = 0, n = 0; while (s < 0.8 * tudo) s += e[n++]; return n; }
+/** o quanto duas tomadas são a mesma: a maior correlação entre elas, com até 2 ms de folga */
+function iguais(a, b) { let m = 0; const n = Math.round(0.12 * S.TAXA); for (let d = -96; d <= 96; d += 2) { let s = 0, x = 0, y = 0; for (let i = 100; i < n; i++) { const p = a.L[i], q = b.L[i + d]; s += p * q; x += p * p; y += q * q; } m = Math.max(m, Math.abs(s) / Math.sqrt(x * y)); } return m; }
+
+const falhas = [], quero = (ok, texto) => { console.log(`${ok ? 'ok   ' : 'FALHA'} ${texto}`); if (!ok) falhas.push(texto); }, prontos = {}, f1 = (x) => x.toFixed(1);
+for (const [nome, som] of Object.entries(SONS)) {
+  const T = som.em.map((em) => tomada(som, em)), fila = new Faixa(PASSO * T.length); T.forEach(({ f }, i) => fila.somar(f, 1, i * PASSO));
+  const picos = T.map(({ f }) => 20 * Math.log10(f.pico())), chega = T.map(({ f }) => { const p = f.pico(); let i = 0; while (Math.abs(f.L[i]) < p * 0.3 && Math.abs(f.R[i]) < p * 0.3) i++; return (1000 * i) / S.TAXA; });
+  console.log(`${nome}: ${T.length} tomadas, pico ${picos.map(f1).join(' ')} dBFS, impacto em ${chega.map(f1).join(' ')} ms, acima do fundo ${T.map((t) => t.sobra.toFixed(0)).join(' ')} dB`);
+  quero(Math.max(...picos) < -1, `${nome}: nenhum pico passa de -1 dBFS`);
+  quero(Math.max(...chega) <= 12, `${nome}: o impacto chega em até 12 ms`);
+  const rica = Math.min(...T.map(({ f }) => riqueza(f))); quero(rica >= 11, `${nome}: nenhuma tomada é um bipe (80% da energia ocupa ${rica} faixas de 25 Hz ou mais)`);
+  const perde = Math.max(...T.map(({ f }) => { const m = (x) => S.volume(new Faixa(0.8).somar(x, 1, 0.2)).maximo; return m(f) - m(S.filtrar(S.filtrar(f.copia(), 'alta', 250), 'alta', 250)); })); quero(perde <= 4, `${nome}: num alto-falante de notebook perde ${f1(perde)} LU`);
+  let par = 0; for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) par = Math.max(par, iguais(T[i].f, T[j].f)); quero(par < 0.9, `${nome}: as tomadas são diferentes entre si (semelhança máxima ${par.toFixed(2)})`);
+  prontos[nome] = { fila, tomadas: T.length };
+}
+if (falhas.length) { console.error(`${falhas.length} conferências falharam; nada foi gravado`); process.exit(1); }
+
+for (const p of [MATRIZES, SAIDA]) fs.mkdirSync(p, { recursive: true });
+const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'sons-'));
+try {
+  for (const [nome, { fila }] of Object.entries(prontos)) {
+    fs.writeFileSync(path.join(MATRIZES, `${nome}.wav`), S.wav(fila, { sobra: 0, canais: 1 })); if (process.argv.includes('--wav')) continue;
+    const w = path.join(pasta, `${nome}.wav`), mp3 = path.join(pasta, `${nome}.mp3`); fs.writeFileSync(w, S.wav(fila, { canais: 1 }));
+    const info = codificar(w, mp3, { taxa: S.TAXA, kbps: 128, canais: 1, segundos: fila.n / S.TAXA + 0.4 });
+    fs.copyFileSync(mp3, path.join(SAIDA, `${nome}.mp3`)); console.log(`${nome}.mp3: ${info.segundos.toFixed(2)} s, ${(fs.statSync(mp3).size / 1024).toFixed(0)} KB`);
+  }
+} finally { fs.rmSync(pasta, { recursive: true, force: true }); }
+console.log(`para local-som.js: ${Object.entries(prontos).map(([n, p]) => `${n} ${p.tomadas}`).join(', ')}, uma a cada ${PASSO} s`);

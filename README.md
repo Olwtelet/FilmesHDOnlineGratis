@@ -13,9 +13,9 @@ Feito em **Astro 7**, gera páginas estáticas. A estrutura, as animações e as
 
 ## Direitos
 
-As partes originais deste repositório pertencem a Olwtelet, com todos os direitos reservados: o código próprio do site e das ferramentas, os textos da curadoria, a documentação (exceto o conteúdo da Siena reproduzido em `docs/historico/`), os sons sintetizados, a marca e as composições das imagens de compartilhamento. Nenhuma licença é concedida para copiar, modificar, redistribuir, republicar ou usar essas partes sem autorização prévia por escrito. Pedidos de autorização: filmeshdonlinegratisbr@gmail.com.
+As partes originais deste repositório pertencem a Olwtelet, com todos os direitos reservados: o código próprio do site e das ferramentas, os textos da curadoria, a documentação (exceto o conteúdo da Siena reproduzido em `docs/historico/`), a composição e a montagem dos sons, a marca e as composições das imagens de compartilhamento. Nenhuma licença é concedida para copiar, modificar, redistribuir, republicar ou usar essas partes sem autorização prévia por escrito. Pedidos de autorização: filmeshdonlinegratisbr@gmail.com.
 
-Os materiais de terceiros seguem os direitos e os termos dos seus titulares, e os avisos de licença que os acompanham continuam valendo. Entre eles estão a estrutura original do site da Siena, as bibliotecas embutidas no `app.js`, o jQuery, o runtime do Webflow, as fontes, os ícones das redes, as imagens de filmes, os trailers, os dados factuais dos filmes e as dependências npm. O texto completo, com o que cada parte cobre, está no [LICENSE](LICENSE).
+Os materiais de terceiros seguem os direitos e os termos dos seus titulares, e os avisos de licença que os acompanham continuam valendo. Entre eles estão a estrutura original do site da Siena, as bibliotecas embutidas no `app.js`, o jQuery, o runtime do Webflow, as fontes, as gravações e a acústica de que os sons são feitos, os ícones das redes, as imagens de filmes, os trailers, os dados factuais dos filmes e as dependências npm. O texto completo, com o que cada parte cobre, está no [LICENSE](LICENSE).
 
 ## Como rodar
 
@@ -42,8 +42,9 @@ Gera `dist/` e serve em **http://localhost:4322** com `tools/serve.mjs`, que res
 | `npm run tutorial` | Regrava o vídeo do tutorial a partir da home servida na 4322 |
 | `npm run marca` | Gera a máscara do símbolo, favicons, ícones de toque e cartão de teste a partir de `reference/brand/simbolo.png` |
 | `node tools/imagens-quem-faz.mjs` | Gera o retrato do Olwtelet (`goat.png`, com o céu estendido) e o símbolo da Sala 24 (`simbolo.png`) do Sobre |
-| `node tools/gerar-trilha.mjs` | Compõe e confere a trilha da abertura e grava os três MP3 com o codificador do Windows |
-| `node tools/gerar-sons.mjs` | Sintetiza os quatro efeitos sonoros (matrizes em `reference/sons/`) e grava os MP3 com o codificador do Windows |
+| `node tools/fontes-som.mjs` | Confere as gravações de origem dos sons em `reference/sons/fontes/` fora do git, e baixa as que faltam. As 12 do Freesound pedem conta: para essas, mostra a página. Rode antes dos dois geradores abaixo |
+| `node tools/gerar-trilha.mjs` | Monta e confere a trilha da abertura e grava os três MP3 com o codificador do Windows |
+| `node tools/gerar-sons.mjs` | Recorta e confere os sons de interface (matrizes em `reference/sons/`) e grava os MP3 com o codificador do Windows |
 | `node tools/patch-bundle.mjs` | Reaplica as edições locais do `app.js` e do `main.css`; rodar de novo não altera nada |
 
 ## Como cadastrar uma sessão

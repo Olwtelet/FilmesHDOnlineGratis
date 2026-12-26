@@ -1,9 +1,10 @@
 # WAV -> MP3 com o codificador do Windows (Media Foundation, "MP3 Encoder ACM Wrapper MFT"), sem instalar nada.
 # Windows PowerShell 5.1:
 #   powershell -NoProfile -ExecutionPolicy Bypass -File tools\lib\mp3-windows.ps1 -Entrada C:\caminho\som.wav -Saida C:\caminho\som.mp3 [-Taxa 48000] [-Kbps 128] [-Canais 2]
-# Usado por tools/gerar-sons.mjs.
+# Usado por tools/lib/mp3.mjs, que serve a tools/gerar-sons.mjs e tools/gerar-trilha.mjs.
 # Testado em 2026-11-10: 48000/128/2 e 44100/96/1 geram MP3 MPEG1 Layer III CBR válidos (ID3v2.3 com TFLT e COMM iTunSMPB,
-# sem cabeçalho Xing/LAME: o atraso do codificador, 672 amostras, não é descontado pelo navegador).
+# sem cabeçalho Xing/LAME: o arquivo começa com 672 amostras de atraso. O Chrome desconta 143 delas: medido em 2026-12-26,
+# o som sai 529 amostras, 11 ms, depois do começo do que ele decodifica).
 param(
   [Parameter(Mandatory = $true)][string]$Entrada,
   [Parameter(Mandatory = $true)][string]$Saida,
